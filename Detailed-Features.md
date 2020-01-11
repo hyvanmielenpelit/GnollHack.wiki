@@ -21,7 +21,6 @@
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
-* Using ranged weapons or thrown weapons in a melee range (1 square) receive a heavy to-hit penalty, up to -20.
 * Characters can carry more than before.
 * Experience level cap increased to 36.
 
@@ -85,6 +84,8 @@
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
 * Attack wands now do different amount of damage than before (especially wands of fire, cold, and lightning, which had the same 6d6 damage before).
 * Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
+* Using ranged weapons or thrown weapons in a melee range (1 square) receive a heavy to-hit penalty, up to -20.
+* Polearms now hit all adjacent squares (i.e., range of SQRT(8)) on all skill levels.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
