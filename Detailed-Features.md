@@ -76,8 +76,16 @@
 * A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 
 ## Spells
-* Most spells have now a material component, which required to mix (prepare) the spell.
+* Most spells have now a material component, which is required to mix (prepare) the spell.
 * Each mixing gives out a number of castings, ranging from 1–50 per spell.
+* Spells use a stat to cast the spell: Int, Wis, Cha, or any combination of them.
+* Revised spell schools
+* New spell casting chance system
+  * Each spell level gives -50% chance to cast the spell
+  * Each experience level gives +20% chance to cast spell
+  * Each point in the used stat gives +10% chance to cast the spell
+  * Each skill level in the spell school gives +80% to cast the spell
+  * All armors and items give a spell casting penalty (or rarely, a spell casting bonus) on top of all of that
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
 * You can hotkey spells with 'Alt+z'.
