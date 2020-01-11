@@ -12,6 +12,9 @@
 ### Armors
 * Gauntlets of power has been renamed Gauntlets of Ogre Power and they give 18/** strength.
 
+### Artifacts
+* Magic Mirror of Merlin does not give double spell damage anymore. It was too overpowered.
+
 ### Gems
 * Touchstone does not need to be blessed to identify gems. Yes, it's really good now!
 * However, there is also a cursed jinxstone. Beware of that!
