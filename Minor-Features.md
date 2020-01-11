@@ -1,12 +1,17 @@
 ## Role Changes
+
 ### Caveman
-* Caveman starts with a random beneficial amulet and lots of food. His starting weapons have also enchantment bonuses.
+* Caveman starts with a random beneficial amulet and lots of food.
+* His starting weapons have enchantment bonuses.
+
 ### Knight
 * Knight cannot jump anymore. Sorry, there goes the chess reference.
 
 ## Item Changes
+
 ### Armors
 * Gauntlets of power has been renamed Gauntlets of Ogre Power and they give 18/** strength.
+
 ### Gems
 * Touchstone does not need to be blessed to identify gems. Yes, it's really good now!
 * However, there is also a cursed jinxstone. Beware of that!
