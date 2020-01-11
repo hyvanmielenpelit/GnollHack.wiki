@@ -1,20 +1,8 @@
+# General
 * Based on NetHack 3.6.2.
 * Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+Y' for exact information.
-* Monsters have stats like the player character.
-* Shopkeepers and the Oracle can identify items.
-* Priests can bless and curse items.
-* Shopkeepers have been trained to spot pets that try to steal items from their shops.
-* Skills are now under 'S' instead of 'Alt+e' or #enhance.
-* Saving is now 'Alt+s' instead of 'S'.
 * The game shows when you have unused skill points.
-* New character description page 'Alt+y'.
-* Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain.
-* New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
-* You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
-* Garden rooms with lots of fruits — And you can dig (Ctrl+d) it for roots and cut down trees for lumber.
-* Library rooms with spell casting monsters.
-* Dragon lairs with dragons – even ancient ones.
 * 5 Difficulty levels.
   * Very easy: Monsters have 1/4 HP.
   * Easy: Monsters have 1/2 HP.
@@ -28,39 +16,68 @@
   * Nymphs give charisma (and no teleportiis anymore).
   * Some lichens give intelligence as well as mind flayers.
   * And so on.
+* There is a warning prompt, when you try to enter a water square.
+* There is a warning prompt, when you try to put a bag into a bag.
+* Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
+* Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
+
+# Monsters
+* Monsters have stats like the player character.
 * Summon nasties monster spell has been heavily nerfed. Sorry liches.
 * Covetousness has been removed from monsters, except for Wizard of Yendor.
+* Monsters are more intelligent than before and can use more different kinds of items.
+* Cockatrice is more dangerous, petrifying you on a successful hit, if it passes MC.
+* Cockatrice corpse is less dangerous, needing to pass MC to petrify a monster.
+* Most monsters with a special attack are more dangerous, since MC% is usually lower in GnollHack than in vanilla NetHack.
+* All monsters except wraiths generate a corpse 100% of time.
+
+# Pets
+* You can command pets to stay put. Useful, when you do not want them to eat corpses.
+* You can give items to your pet and tell it to wear or undress them.
+* You can tell your pet to drop its items.
+* Pets now attack high level monsters but are also in danger to be killed by them.
+* More food for your pets in the dungeon. Especially, more food for the horses in garden rooms.
+* Pets have more hit points in the beginning to prevent them from being killed early.
+* Pets do not attack peaceful monsters.
+
+# Shopkeepers and Priests
+* Shopkeepers and the Oracle can identify items.
+* Priests can bless and curse items.
+* Shopkeepers have been trained to spot pets that try to steal items from their shops.
+
+# Commands and Abilities
+* Skills are now under 'S' instead of 'Alt+e' or #enhance.
+* Saving is now 'Alt+s' instead of 'S'.
+* New character description page 'Alt+y'.
+* New ability menu in 'A'. You can use this to ride and untrap.
+* Untrapping traps grants items. Magical traps usually give out wands.
+* There is now a Disarm Traps skill, which you can improve.
+
+# Roles
+* Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
+
+# Items
+* New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
+* You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
 * New item class Reagents ('9') has been added.
 * New item class Miscellaneous items ('8') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
 * You can gain blind telepathy by eating a panther cap. Good for vegetarians!
 * The number of items compared to NetHack has been greatly increased.
-* Monsters are more intelligent than before and can use more different kinds of items.
+* Vegetable food gives more nutrition.
+* Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
+
+# Dungeon
+* Garden rooms with lots of fruits — And you can dig (Ctrl+d) it for roots and cut down trees for lumber.
+* Library rooms with spell casting monsters.
+* Dragon lairs with dragons – even ancient ones.
+* Two different types of the orc-and-the-pie rooms.
+* A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
+
+# Spells
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
 * You can hotkey spells with 'Alt+z'.
 * Spellbooks crumble to dust when read successfully.
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
-* There is a warning prompt, when you try to enter a water square.
-* There is a warning prompt, when you try to put a bag into a bag.
-* Cockatrice is more dangerous, petrifying you on a successful hit, if it passes MC.
-* Cockatrice corpse is less dangerous, needing to pass MC to petrify a monster.
-* Most monsters with a special attack are more dangerous, since MC% is usually lower in GnollHack than in vanilla NetHack.
-* You can command pets to stay put. Useful, when you do not want them to eat corpses.
-* You can give items to your pet and tell it to wear or undress them.
-* You can tell your pet to drop its items.
-* Pets now attack high level monsters but are also in danger to be killed by them.
-* All monsters except wraiths generate a corpse 100% of time.
-* More food for your pets in the dungeon. Especially, more food for the horses in garden rooms.
-* Vegetable food gives more nutrition.
-* Pets have more hit points in the beginning to prevent them from being killed early.
-* Pets do not attack peaceful monsters.
-* New ability menu in 'A'. You can use this to ride and untrap.
-* Untrapping traps grants items. Magical traps usually give out wands.
-* There is now a Disarm Traps skill, which you can improve.
-* Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
-* Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
-* Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
-* Two different types of the orc-and-the-pie rooms.
-* A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 
 The rest of the changes can be found in [[Minor Features]].
