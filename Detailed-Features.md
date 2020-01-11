@@ -23,7 +23,6 @@
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
 * Using ranged weapons or thrown weapons in a melee range (1 square) receive a heavy to-hit penalty, up to -20.
 * Characters can carry more than before.
-* Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
 * Experience level cap increased to 36.
 
 ## Monsters
@@ -85,6 +84,7 @@
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
 * Attack wands now do different amount of damage than before (especially wands of fire, cold, and lightning, which had the same 6d6 damage before).
+* Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
