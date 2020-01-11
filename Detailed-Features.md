@@ -48,7 +48,7 @@
 * Shopkeepers have been trained to spot pets that try to steal items from their shops.
 
 ## Skills
-* Weapon skills has been combined, so that there are now 14 weapon skills instead of 28.
+* Weapon skills have been combined, so that there are now 14 weapon skills instead of 28.
 * Weapon skills grant more bonuses than before.
 * Revised spell school skills
 * There is now a Disarm Traps skill, which you can improve.
