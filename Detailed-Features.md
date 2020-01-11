@@ -70,7 +70,7 @@
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
 * Most roles have revised intrinsics per level.
-* Tourist starts with a golf bat +2, because he cannot throw darts in a melee range anymore.
+* Tourist starts with a +2 golf bat, because he cannot throw darts in a melee range anymore.
 
 ## Items
 * New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
