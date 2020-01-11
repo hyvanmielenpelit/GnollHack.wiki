@@ -66,6 +66,7 @@
 * The number of items compared to NetHack has been greatly increased.
 * Vegetable food gives more nutrition.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
+* Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
 
 ## Dungeon
 * Garden rooms with lots of fruits — And you can dig (Ctrl+d) it for roots and cut down trees for lumber.
