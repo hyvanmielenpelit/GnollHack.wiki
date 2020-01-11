@@ -87,6 +87,7 @@
 * The number of items generated in the dungeon has been greatly increased compared to NetHack.
 
 ## Spells
+* 14 different spell levels: Minor cantrip, major cantrip, and levels 1–12.
 * Most spells have now a material component, which is required to mix (prepare) the spell.
 * Each mixing gives out a number of castings, ranging from 1–50 per spell.
 * Spells use a stat to cast the spell: Int, Wis, Cha, or any combination of them.
@@ -96,6 +97,8 @@
   * Each point in the used stat gives +10% chance to cast a spell
   * Each skill level in the spell school gives +80% to cast a spell
   * All armors and items give a spell casting penalty (or rarely, a spell casting bonus) on top of all of that
+* Spells do not scale anymore with experience level or magic skill level. Sorry, no more super-powered magic missiles.
+* Skill levels in spell schools reduce mana required to cast spells.
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
 * You can hotkey spells with 'Alt+z'.
