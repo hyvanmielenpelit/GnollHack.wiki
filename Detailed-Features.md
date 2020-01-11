@@ -81,10 +81,10 @@
 * Spells use a stat to cast the spell: Int, Wis, Cha, or any combination of them.
 * Revised spell schools
 * New spell casting chance system
-  * Each spell level gives -50% chance to cast the spell
-  * Each experience level gives +20% chance to cast spell
-  * Each point in the used stat gives +10% chance to cast the spell
-  * Each skill level in the spell school gives +80% to cast the spell
+  * Each spell level gives -50% chance to cast a spell
+  * Each experience level gives +20% chance to cast a spell
+  * Each point in the used stat gives +10% chance to cast a spell
+  * Each skill level in the spell school gives +80% to cast a spell
   * All armors and items give a spell casting penalty (or rarely, a spell casting bonus) on top of all of that
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
