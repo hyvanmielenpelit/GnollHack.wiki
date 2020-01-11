@@ -86,7 +86,7 @@
 * Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
 * Using ranged weapons or thrown weapons in a melee range (1 square) receive a heavy to-hit penalty, up to -20.
 * Polearms now hit all adjacent squares (i.e., range of SQRT(8)) on all skill levels.
-* Thrown weapons or fired missiles, such as darts or arrows, break only at 1/20 chance, when uncursed. When blessed, they do not break at all.
+* Thrown weapons and fired missiles, such as darts and arrows, break only at 1/20 chance, when uncursed. When blessed, they do not break at all.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
