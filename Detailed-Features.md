@@ -21,7 +21,7 @@
   * Normal: Monsters have normal HP.
   * Hard: Monsters have 2x HP.
   * Very Hard: Monsters have 4x HP.
-* Removed attribute training system. Instead, you gain attributes by eating corpses and some fruits.
+* Removed the stat training system. Instead, you gain stats by eating corpses and some fruits.
   * Ogres give constitution.
   * Owlbears give wisdom.
   * Snakes and monkeys give dexterity.
