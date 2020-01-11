@@ -14,6 +14,7 @@ Beta testers are asked to test the balance of the game.
 * Are monsters balanced?
 * Are items balanced?
 * Do difficulty levels work well?
+* Do new mechanics work well?
 
 # Reporting a Bug
 1. Take a screenshot of the problem.
