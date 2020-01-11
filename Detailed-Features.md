@@ -37,6 +37,7 @@
 * Monsters are more intelligent than before and can use more different kinds of items.
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
+* You can hotkey spells with 'Alt+z'.
 * Spellbooks crumble to dust when read successfully.
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
 * There is a warning prompt, when you try to enter a water square.
