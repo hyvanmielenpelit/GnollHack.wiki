@@ -56,3 +56,6 @@ A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a
 
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/)
+
+## Beta Test Information
+[[Beta Test Information Page|Beta Test]]
