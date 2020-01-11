@@ -1,10 +1,10 @@
-# Beta Test Information
+## Beta Test Information
 * Only Windows Release has been made.
 * Only the TTY interface is available. A graphical interface has not been made.
 * Game has been tested well only in the beginning levels. At lower levels there can be bugs. We need to catch and kill them.
 * Higher level spells have not been thoroughly tested.
 
-# Balance Considerations
+## Balance Considerations
 Beta testers are asked to test the balance of the game.
 * Are spells in balance?
   * Material components
@@ -16,7 +16,7 @@ Beta testers are asked to test the balance of the game.
 * Do difficulty levels work well?
 * Do new mechanics work well?
 
-# Reporting a Bug
+## Reporting a Bug
 1. Take a screenshot of the problem.
    * In Windows 10, you can use 'Windows Key + Shift + S' and then select a window capture.
    * In previous Windows versions, you can use the Snipping Tool.
