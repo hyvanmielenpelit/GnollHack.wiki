@@ -50,7 +50,7 @@
 ## Skills
 * Weapon skills have been combined, so that there are now 14 weapon skills instead of 28.
 * Weapon skills grant more bonuses than before.
-* Revised spell school skills
+* Revised spell school skills.
 * There is now a Disarm Traps skill, which you can improve.
 * Untrapping traps grants items. Magical traps usually give out wands.
 
