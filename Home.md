@@ -49,3 +49,4 @@ A NetHack variant developed by Sound Mind Games.
 * New item class Miscellaneous items ('9') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
 * You can gain blind telepathy by eating a panther cap. Good for vegetarians!
 * The number of items compared to NetHack has been greatly increased.
+* Monsters are more intelligent than before and can use more different kinds of items.
