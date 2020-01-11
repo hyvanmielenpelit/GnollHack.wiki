@@ -24,6 +24,7 @@
 * Using ranged weapons or thrown weapons in a melee range (1 square) receive a heavy to-hit penalty, up to -20.
 * Characters can carry more than before.
 * Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
+* Experience level cap increased to 36.
 
 ## Monsters
 * Monsters have stats like the player character.
