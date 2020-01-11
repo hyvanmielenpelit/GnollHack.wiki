@@ -64,7 +64,7 @@
 * New item class Reagents ('9') has been added.
 * New item class Miscellaneous items ('8') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
 * You can gain blind telepathy by eating a panther cap. Good for vegetarians!
-* The number of items compared to NetHack has been greatly increased.
+* The number of items generated in the dungeon has been greatly increased compared to NetHack.
 * Vegetable food gives more nutrition.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
