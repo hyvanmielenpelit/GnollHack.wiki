@@ -1,0 +1,38 @@
+* Based on NetHack 3.6.2.
+* Monsters have stats like the player character.
+* Shopkeepers and the Oracle can identify items.
+* Priests can bless and curse items.
+* Shopkeepers have been trained to spot pets that try to steal items from their shops.
+* Skills are now under 'S' instead of 'Alt+e' or #enhance.
+* Saving is now 'Alt+s' instead of 'S'.
+* The game shows when you have unused skill points.
+* New character description page 'Alt+y'.
+* Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
+* New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain.
+* New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
+* You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
+* Garden rooms with lots of fruits — And you can dig (Ctrl+d) it for roots and cut down trees for lumber.
+* Library rooms with spell casting monsters.
+* Dragon lairs with dragons – even ancient ones.
+* 5 Difficulty levels.
+  * Very easy: Monsters have 1/4 HP.
+  * Easy: Monsters have 1/2 HP.
+  * Normal: Monsters have normal HP.
+  * Hard: Monsters have 2x HP.
+  * Very Hard: Monsters have 4x HP.
+* Removed attribute training system. Instead, you gain attributes by eating corpses and some fruits.
+  * Ogres give constitution.
+  * Owlbears give wisdom.
+  * Snakes and monkeys give dexterity.
+  * Nymphs give charisma (and no teleportiis anymore).
+  * Some lichens give intelligence as well as mind flayers.
+  * And so on.
+* Summon nasties monster spell has been heavily nerfed. Sorry liches.
+* Covetousness has been removed from monsters, except for Wizard of Yeenador.
+* New item class Reagents ('8') has been added.
+* New item class Miscellaneous items ('9') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
+* You can gain blind telepathy by eating a panther cap. Good for vegetarians!
+* The number of items compared to NetHack has been greatly increased.
+* Monsters are more intelligent than before and can use more different kinds of items.
+
+The rest of the changes can be found in [[Minor Features]].
