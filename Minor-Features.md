@@ -1,6 +1,5 @@
 # Role Changes
 * Knight cannot jump anymore. Sorry, there goes the chess reference.
-* Many roles have revised intrinsics per level.
 
 # Item Changes
 * Touchstone does not need to be blessed to identify gems. Yes, it's really good now!
