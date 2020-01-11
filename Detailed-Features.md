@@ -2,7 +2,7 @@
 * Based on NetHack 3.6.2.
 * Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+Y' for exact information.
 * The game shows when you have unused skill points.
-* New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain.
+* New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels.
   * Very easy: Monsters have 1/4 HP.
   * Easy: Monsters have 1/2 HP.
