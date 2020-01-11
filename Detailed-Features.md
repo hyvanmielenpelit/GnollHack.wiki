@@ -54,7 +54,7 @@
 * There is now a Disarm Traps skill, which you can improve.
 * Untrapping traps grants items. Magical traps usually give out wands.
 
-## Commands and Abilities
+## Commands
 * Skills are now under 'S' instead of 'Alt+e' or #enhance.
 * Saving is now 'Alt+s' instead of 'S'.
 * New character description page 'Alt+y'.
