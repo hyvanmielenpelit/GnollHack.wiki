@@ -76,6 +76,8 @@
 * A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 
 ## Spells
+* Most spells have now a material component, which required to mix (prepare) the spell.
+* Each mixing gives out a number of castings, ranging from 1–50 per spell.
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
 * You can hotkey spells with 'Alt+z'.
