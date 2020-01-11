@@ -42,5 +42,8 @@
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
 * There is a warning prompt, when you try to enter a water square.
 * There is a warning prompt, when you try to put a bag into a bag.
+* Cockatrice is more dangerous, petrifying you on a successful hit, if it passes MC.
+* Cockatrice corpse is less dangerous, needing to pass MC to petrify a monster.
+* Most monsters with a special attack are more dangerous, since MC% is usually lower in GnollHack than in vanilla NetHack.
 
 The rest of the changes can be found in [[Minor Features]].
