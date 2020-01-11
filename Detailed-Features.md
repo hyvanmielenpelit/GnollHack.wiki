@@ -23,6 +23,10 @@
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
 * Characters can carry more than before.
 * Experience level cap increased to 36.
+* Players and monsters regenerate hit points at the rate of MaxHP/300 per turn. Regeneration doubles that.
+* Players regenerate mana at the rate of MaxMana/450 per turn. Replenishment doubles that.
+* Players and monsters generally have more hit points and deal more damage than in NetHack.
+* Players and monsters can have higher AC than in NetHack, because Dexterity increases one's AC.
 
 ## Monsters
 * Monsters have stats like the player character.
