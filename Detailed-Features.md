@@ -39,6 +39,7 @@
 * Monster difficulty level is now scientifically feasible, calculated based on `SQRT(Damage_per_turn * HP)`. Real formula is more complex.
 * Undead and mindless monsters do not flee from battle and are immune to fear.
 * Killing monsters gives out experience of about `1 + monster_difficulty_level ^ 2`.
+* Monsters appearing in an encounter give out extra experience, depending on the difficulty level of the encounter.
 
 ## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
