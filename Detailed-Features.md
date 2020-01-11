@@ -49,6 +49,7 @@
 * You can give items to your pet and tell it to wear or undress them.
 * You can tell your pet to drop its items.
 * Pets now attack high level monsters but are also in danger to be killed by them.
+* All monsters except wraiths generate a corpse 100% of time.
 * More food for your pets in the dungeon. Especially, more food for the horses in garden rooms.
 * Vegetable food gives more nutrition.
 * Pets have more hit points in the beginning to prevent them from being killed early.
