@@ -17,6 +17,7 @@ A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a
 * And of course, **Gnoll as a new race** — he can smell the freshness of food items, among others. Woof! Sorry, Gnome, you have been removed as a race.
 
 ## Detailed Features
+* Based on NetHack 3.6.2.
 * Monsters have stats like the player character.
 * Shopkeepers and the Oracle can identify items.
 * Priests can bless and curse items.
