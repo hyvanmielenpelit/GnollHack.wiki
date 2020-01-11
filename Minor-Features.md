@@ -20,6 +20,9 @@
 * However, there is also a cursed jinxstone. Beware of that!
 * Expensive gems are now less expensive.
 
+### Scrolls
+* Added scrolls of protect weapon and protect armor, which do the same as reading an enchant weapon/armor scroll confused.
+
 ## Monster Changes
 * Dragon hatchlings have a chance to drop dragon scales.
 * Silver dragon hatchling now properly has reflection.
