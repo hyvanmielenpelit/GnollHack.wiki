@@ -54,4 +54,4 @@ A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a
 * Monsters are more intelligent than before and can use more different kinds of items.
 
 ## Discussion Forum
-<https://community.soundmindgames.com/forums/gnollhack.18/>
+[GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/)
