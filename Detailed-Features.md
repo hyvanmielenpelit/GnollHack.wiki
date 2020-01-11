@@ -53,5 +53,8 @@
 * Vegetable food gives more nutrition.
 * Pets have more hit points in the beginning to prevent them from being killed early.
 * Pets do not attack peaceful monsters.
+* New ability menu in 'A'. You can use this to ride and untrap.
+* Untrapping traps grants items. Magical traps usually give out wands.
+* There is now Disarm Traps skills, which you can improve.
 
 The rest of the changes can be found in [[Minor Features]].
