@@ -29,3 +29,4 @@
 ## Monster Changes
 * Dragon hatchlings have a chance to drop dragon scales.
 * Silver dragon hatchling now properly has reflection.
+* Juiblex swallowing attack now actually makes monsters sick and kills them in 20 turns.
