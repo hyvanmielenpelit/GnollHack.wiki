@@ -19,3 +19,7 @@
 * Touchstone does not need to be blessed to identify gems. Yes, it's really good now!
 * However, there is also a cursed jinxstone. Beware of that!
 * Expensive gems are now less expensive.
+
+## Monster Changes
+* Dragon hatchlings have a chance to drop dragon scales.
+* Silver dragon hatchling now properly has reflection.
