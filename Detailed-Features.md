@@ -1,4 +1,5 @@
 * Based on NetHack 3.6.2.
+* Stas, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+Y' for exact information.
 * Monsters have stats like the player character.
 * Shopkeepers and the Oracle can identify items.
 * Priests can bless and curse items.
