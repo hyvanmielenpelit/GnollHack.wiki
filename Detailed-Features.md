@@ -60,5 +60,7 @@
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
+* Two different types of the orc-and-the-pie rooms.
+* A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 
 The rest of the changes can be found in [[Minor Features]].
