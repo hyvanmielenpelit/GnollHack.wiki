@@ -25,7 +25,6 @@
 * Characters can carry more than before.
 * Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
 * Experience level cap increased to 36.
-* Players can become slowed, which reduces their speed to 2/3 of their base speed (usually to 8) and negates the fast and very fast intrinsics and extrinsics. So, one's speed can end up being reduced from 20 (very fast) to 8, which is effectively -60% to speed.
 
 ## Monsters
 * Monsters have stats like the player character.
