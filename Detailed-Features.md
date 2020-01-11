@@ -35,6 +35,9 @@
 * Cockatrice corpse is less dangerous, needing to pass MC to petrify a monster.
 * Most monsters with a special attack are more dangerous, since MC% is usually lower in GnollHack than in vanilla NetHack.
 * All monsters except wraiths generate a corpse 100% of time.
+* Couatls, mariliths, and constrictor snakes have now a strangling attack, which kills you in 6 turns.
+* Drowning attack is not instadeath anymore.
+* Purple worms do not instakill pets and monsters anymore.
 
 ## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
