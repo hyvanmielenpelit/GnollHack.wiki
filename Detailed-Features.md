@@ -27,6 +27,8 @@
 * Players regenerate mana at the rate of MaxMana/450 per turn. Replenishment doubles that.
 * Players and monsters generally have more hit points and deal more damage than in NetHack.
 * Players and monsters can have higher AC than in NetHack, because Dexterity increases one's AC.
+* Exchanging weapons with 'x' has been greatly improved. You can wield a one-handed weapon and a shield in one set and a two-handed weapon in a second set, and it works great.
+* Two-weaponing has been greatly improved. It does not use the second readied set weapon anymore. It is toggled by 'Ctrl-x'.
 
 ## Monsters
 * Monsters have stats like the player character.
