@@ -66,6 +66,7 @@
 * Saving is now 'Alt+s' instead of 'S'.
 * New character description page 'Alt+y'.
 * New ability menu in 'A'. You can use this to ride and untrap.
+* Chatting is now 'C' instead of 'Alt+c'.
 
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
