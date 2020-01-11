@@ -57,5 +57,7 @@
 * Untrapping traps grants items. Magical traps usually give out wands.
 * There is now Disarm Traps skills, which you can improve.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
+* Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
+* Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 
 The rest of the changes can be found in [[Minor Features]].
