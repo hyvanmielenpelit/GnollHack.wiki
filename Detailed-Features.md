@@ -1,6 +1,6 @@
 ## General
 * Based on NetHack 3.6.2.
-* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+Y' for exact information.
+* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+y' for exact information.
 * The game shows when you have unused skill points.
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels.
@@ -20,6 +20,7 @@
 * There is a warning prompt, when you try to put a bag into a bag.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
+* Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
 
 ## Monsters
 * Monsters have stats like the player character.
