@@ -11,6 +11,7 @@
 
 ### Armors
 * Gauntlets of power has been renamed Gauntlets of Ogre Power and they give 18/** strength.
+* Dragon scale mails are now much heavier and give a big spell casting penalty.
 
 ### Artifacts
 * Magic Mirror of Merlin does not give double spell damage anymore. It was too overpowered.
