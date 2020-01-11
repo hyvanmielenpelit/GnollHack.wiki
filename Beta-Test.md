@@ -1,0 +1,22 @@
+# Beta Test Information
+* Only Windows Release has been made.
+* Only the TTY interface is available. A graphical interface has not been made.
+* Game has been tested well only in the beginning levels. At lower levels there can be bugs. We need to catch and kill them.
+* Higher level spells have not been thoroughly tested.
+
+# Balance Considerations
+Beta testers are asked to test the balance of the game.
+* Are spells in balance?
+  * Material components
+  * Castings per mixing
+  * Effect
+  * Level
+* Are monsters balanced?
+* Are items balanced?
+* Do difficulty levels work well?
+
+# Reporting a Bug
+1. Take a screenshot of the problem.
+   * In Windows 10, you can use 'Windows Key + Shift + S' and then select a window capture.
+   * In previous Windows versions, you can use the Snipping Tool.
+2. [Make an issue](https://github.com/hyvanmielenpelit/GnollHack/issues) and copy-paste the screenshot to the issue along with a description what happened.
