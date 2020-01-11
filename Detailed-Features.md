@@ -65,7 +65,7 @@
 * Skills are now under 'S' instead of 'Alt+e' or #enhance.
 * Saving is now 'Alt+s' instead of 'S'.
 * New character description page 'Alt+y'.
-* New ability menu in 'A'. You can use this to ride and untrap. Take off many is now 'Alt+T'.
+* New ability menu in 'A'. You can use this to ride and untrap. Take off many is now 'Alt+t'.
 * Chatting is now 'C' instead of 'Alt+c'.
 * 'Alt+c' is now a commands menu.
 
