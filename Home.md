@@ -13,7 +13,7 @@ A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a
 * **Improved chat system** – You can now talk to pets and monsters. For example, you can ask peaceful monsters to join your party, or ask angered Mine Town guards to drop the charge for a fee.
 * **5 Difficulty levels**, ranging from very easy to very hard.
 * **Improved item and artifact system**. Dozens of new items!
-* **Dozens of new monsters**!
+* **Dozens of new monsters**, such as the Otyugh! 
 * And of course, **Gnoll as a new race** — he can smell the freshness of food items, among others. Woof! Sorry, Gnome, you have been removed as a race.
 
 See [[Detailed Features]] for more information.
