@@ -1,1 +1,1 @@
-&copy; Sound Mind Games 2020
+&copy; [Sound Mind Games](https://soundmindgames.org) 2020
