@@ -35,5 +35,9 @@
 * You can gain blind telepathy by eating a panther cap. Good for vegetarians!
 * The number of items compared to NetHack has been greatly increased.
 * Monsters are more intelligent than before and can use more different kinds of items.
+* Spells cannot be forgotten over time.
+* You can remove spells from the spell list through 'Alt+z'.
+* Spellbooks crumble to dust when read successfully.
+* Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
 
 The rest of the changes can be found in [[Minor Features]].
