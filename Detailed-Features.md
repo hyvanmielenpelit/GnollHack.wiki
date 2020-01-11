@@ -22,6 +22,8 @@
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
 * Using ranged weapons or thrown weapons in a melee range (1 square) receive a heavy to-hit penalty, up to -20.
+* Characters can carry more than before.
+* Gold weighs now 10x more than before, but there is also a bag of treasure hauling, which reduces gold weight to 1/32.
 
 ## Monsters
 * Monsters have stats like the player character.
