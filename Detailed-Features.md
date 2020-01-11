@@ -69,7 +69,7 @@
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
 
 ## Dungeon
-* Garden rooms with lots of fruits — And you can dig (Ctrl+d) it for roots and cut down trees for lumber.
+* Garden rooms with lots of fruits — And you can dig (Ctrl+d) in them for roots and cut down trees for lumber.
 * Library rooms with spell casting monsters.
 * Dragon lairs with dragons – even ancient ones.
 * Two different types of the orc-and-the-pie rooms.
