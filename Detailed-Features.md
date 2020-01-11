@@ -39,6 +39,7 @@
 * Drowning attack is not instadeath anymore.
 * Purple worms do not instakill pets and monsters anymore.
 * Monster difficulty level is now scientifically feasible, calculated based on `SQRT(Damage_per_turn * HP)`. Real formula is more complex.
+* Undead and mindless monsters do not flee from battle and are immune to fear.
 
 ## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
