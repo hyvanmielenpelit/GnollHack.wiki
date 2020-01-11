@@ -45,5 +45,8 @@
 * Cockatrice is more dangerous, petrifying you on a successful hit, if it passes MC.
 * Cockatrice corpse is less dangerous, needing to pass MC to petrify a monster.
 * Most monsters with a special attack are more dangerous, since MC% is usually lower in GnollHack than in vanilla NetHack.
+* You can command pets to stay put. Useful, when you do not want them to eat corpses.
+* You can give items to your pet and tell it to wear or undress them.
+* You can tell your pet to drop its items.
 
 The rest of the changes can be found in [[Minor Features]].
