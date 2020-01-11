@@ -56,5 +56,6 @@
 * New ability menu in 'A'. You can use this to ride and untrap.
 * Untrapping traps grants items. Magical traps usually give out wands.
 * There is now Disarm Traps skills, which you can improve.
+* Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 
 The rest of the changes can be found in [[Minor Features]].
