@@ -1,4 +1,4 @@
-# General
+## General
 * Based on NetHack 3.6.2.
 * Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+Y' for exact information.
 * The game shows when you have unused skill points.
@@ -21,7 +21,7 @@
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 
-# Monsters
+## Monsters
 * Monsters have stats like the player character.
 * Summon nasties monster spell has been heavily nerfed. Sorry liches.
 * Covetousness has been removed from monsters, except for Wizard of Yendor.
@@ -31,7 +31,7 @@
 * Most monsters with a special attack are more dangerous, since MC% is usually lower in GnollHack than in vanilla NetHack.
 * All monsters except wraiths generate a corpse 100% of time.
 
-# Pets
+## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
 * You can give items to your pet and tell it to wear or undress them.
 * You can tell your pet to drop its items.
@@ -40,12 +40,12 @@
 * Pets have more hit points in the beginning to prevent them from being killed early.
 * Pets do not attack peaceful monsters.
 
-# Shopkeepers and Priests
+## Shopkeepers and Priests
 * Shopkeepers and the Oracle can identify items.
 * Priests can bless and curse items.
 * Shopkeepers have been trained to spot pets that try to steal items from their shops.
 
-# Commands and Abilities
+## Commands and Abilities
 * Skills are now under 'S' instead of 'Alt+e' or #enhance.
 * Saving is now 'Alt+s' instead of 'S'.
 * New character description page 'Alt+y'.
@@ -53,10 +53,11 @@
 * Untrapping traps grants items. Magical traps usually give out wands.
 * There is now a Disarm Traps skill, which you can improve.
 
-# Roles
+## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
+* Most roles have revised intrinsics per level.
 
-# Items
+## Items
 * New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
 * You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
 * New item class Reagents ('9') has been added.
@@ -66,14 +67,14 @@
 * Vegetable food gives more nutrition.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 
-# Dungeon
+## Dungeon
 * Garden rooms with lots of fruits — And you can dig (Ctrl+d) it for roots and cut down trees for lumber.
 * Library rooms with spell casting monsters.
 * Dragon lairs with dragons – even ancient ones.
 * Two different types of the orc-and-the-pie rooms.
 * A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 
-# Spells
+## Spells
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through 'Alt+z'.
 * You can hotkey spells with 'Alt+z'.
