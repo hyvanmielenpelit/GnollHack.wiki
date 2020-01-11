@@ -42,9 +42,10 @@
 * Pets have more hit points in the beginning to prevent them from being killed early.
 * Pets do not attack peaceful monsters.
 
-## Shopkeepers and Priests
+## Shopkeepers, Priests, and the Oracle
 * Shopkeepers and the Oracle can identify items.
-* Priests can bless and curse items.
+* Priests can bless and curse items, and heal you for a fee.
+* Oracle can also provide enlightenment.
 * Shopkeepers have been trained to spot pets that try to steal items from their shops.
 
 ## Skills
