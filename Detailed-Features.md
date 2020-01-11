@@ -21,6 +21,7 @@
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
+* Using ranged weapons or thrown weapons in melee range (1 square) receive a heavy to-hit penalty, up to -20.
 
 ## Monsters
 * Monsters have stats like the player character.
@@ -46,17 +47,23 @@
 * Priests can bless and curse items.
 * Shopkeepers have been trained to spot pets that try to steal items from their shops.
 
+## Skills
+* Weapon skills has been combined, so that there are now 14 weapon skills instead of 28.
+* Weapon skills grant more bonuses than before.
+* Revised spell school skills
+* There is now a Disarm Traps skill, which you can improve.
+* Untrapping traps grants items. Magical traps usually give out wands.
+
 ## Commands and Abilities
 * Skills are now under 'S' instead of 'Alt+e' or #enhance.
 * Saving is now 'Alt+s' instead of 'S'.
 * New character description page 'Alt+y'.
 * New ability menu in 'A'. You can use this to ride and untrap.
-* Untrapping traps grants items. Magical traps usually give out wands.
-* There is now a Disarm Traps skill, which you can improve.
 
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
 * Most roles have revised intrinsics per level.
+* Tourist starts with a golf bat +2, because he cannot throw darts in a melee range anymore.
 
 ## Items
 * New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
@@ -83,7 +90,6 @@
 * Most spells have now a material component, which is required to mix (prepare) the spell.
 * Each mixing gives out a number of castings, ranging from 1–50 per spell.
 * Spells use a stat to cast the spell: Int, Wis, Cha, or any combination of them.
-* Revised spell schools
 * New spell casting chance system
   * Each spell level gives -50% chance to cast a spell
   * Each experience level gives +20% chance to cast a spell
