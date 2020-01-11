@@ -39,5 +39,7 @@
 * You can remove spells from the spell list through 'Alt+z'.
 * Spellbooks crumble to dust when read successfully.
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
+* There is a warning prompt, when you try to enter a water square.
+* There is a warning prompt, when you try to put a bag into a bag.
 
 The rest of the changes can be found in [[Minor Features]].
