@@ -64,7 +64,6 @@
 * New item class Reagents ('9') has been added.
 * New item class Miscellaneous items ('8') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
 * You can gain blind telepathy by eating a panther cap. Good for vegetarians!
-* The number of items generated in the dungeon has been greatly increased compared to NetHack.
 * Vegetable food gives more nutrition.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
@@ -75,6 +74,7 @@
 * Dragon lairs with dragons – even ancient ones.
 * Two different types of the orc-and-the-pie rooms.
 * A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
+* The number of items generated in the dungeon has been greatly increased compared to NetHack.
 
 ## Spells
 * Most spells have now a material component, which is required to mix (prepare) the spell.
