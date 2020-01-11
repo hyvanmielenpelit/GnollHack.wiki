@@ -67,6 +67,8 @@
 * Vegetable food gives more nutrition.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
+* Attack wands now do different amount of damage than before, especially fire, cold, and lightning, which had the same damage before.
+* You can fire-enchant, lightning-enchant, and cold-enchant items to do more damage on hit. They work similarly to poison.
 
 ## Dungeon
 * Garden rooms with lots of fruits — And you can dig (Ctrl+d) in them for roots and cut down trees for lumber.
