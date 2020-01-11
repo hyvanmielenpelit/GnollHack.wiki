@@ -60,6 +60,7 @@
 
 ## Items
 * New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
+* You can fire-enchant, lightning-enchant, and cold-enchant items to do more damage on hit. They work similarly to poison.
 * You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
 * New item class Reagents ('9') has been added.
 * New item class Miscellaneous items ('8') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
@@ -68,7 +69,6 @@
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
 * Dual-use items, such as a spiked shield, which is a weapon and an armor at the same time.
 * Attack wands now do different amount of damage than before, especially fire, cold, and lightning, which had the same damage before.
-* You can fire-enchant, lightning-enchant, and cold-enchant items to do more damage on hit. They work similarly to poison.
 
 ## Dungeon
 * Garden rooms with lots of fruits — And you can dig (Ctrl+d) in them for roots and cut down trees for lumber.
