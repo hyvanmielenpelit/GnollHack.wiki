@@ -4,17 +4,17 @@
 A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
 ## Main Features
-* A new spell system — Use 'X' to mix spells, 'Z' to cast them, and 'Alt+z' to manage them. Dozens of new spells!
-* Improved ranged combat — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn.
-* Encounter system — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
-* Balanced all monsters – No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
-* Examine items — Gain all information about items using 'Alt-x'.
-* Improved messaging — The game reports damage caused by an attack, item weights, as well as gained experience from kills.
-* Improved chat system – You can now talk to pets and monster. You can ask them to join your party, or ask the angered Mine Town guards to drop the charge for a fee.
-* 5 Difficulty levels, ranging from very easy to very hard.
-* Improved item and artifact system. Dozens of new items!
-* Dozens of new monsters!
-* And of course, Gnoll as a new race — he can smell the freshness of food items, among others. Woof! Sorry, Gnome, you have been removed as a race.
+* **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt+z' to manage them. Dozens of new spells!
+* **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn.
+* **Encounter system** — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
+* **Balanced all monsters** – No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
+* **Examine items** — Gain all information about items using 'Alt-x'.
+* **Improved messaging** — The game reports damage caused by an attack, item weights, as well as gained experience from kills.
+* **Improved chat system** – You can now talk to pets and monster. You can ask them to join your party, or ask the angered Mine Town guards to drop the charge for a fee.
+* **5 Difficulty levels**, ranging from very easy to very hard.
+* **Improved item and artifact system**. Dozens of new items!
+* **Dozens of new monsters**!
+* And of course, **Gnoll as a new race** — he can smell the freshness of food items, among others. Woof! Sorry, Gnome, you have been removed as a race.
 
 ## Detailed Features
 * Monsters have stats like the player character.
