@@ -18,6 +18,6 @@ Beta testers are asked to test the balance of the game.
 
 ## Reporting a Bug
 1. Take a screenshot of the problem.
-   * In Windows 10, you can use 'Windows Key + Shift + S' and then select a window capture.
+   * In Windows 10, you can use 'Windows Key + Shift + s' and then select a window capture. Then click on the GnollHack window.
    * In previous Windows versions, you can use the Snipping Tool.
 2. [Make an issue](https://github.com/hyvanmielenpelit/GnollHack/issues) and copy-paste the screenshot to the issue along with a description what happened.
