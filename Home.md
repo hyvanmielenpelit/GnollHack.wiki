@@ -4,7 +4,8 @@
 A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
 ## Main Features
-* **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. There are over a hundred new spells! Most spells now use material components that need to be mixed in advance. There is a new reagents item class, but reagents can come from any item type.
+* **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. There are over a hundred new spells! Most spells now use material components that need to be mixed in advance. There is a new reagents item class, but spell material components can be of any item type.
+* **New wearable item slots** — You can now also wear robes over armor underneath your cloak, one pair of bracers, and five miscellaneous magic items, but one of each type. There over ten different types, such as ioun stones and belts, including belts of giant strength. Minotaurs are very keen for the new nose ring item type!
 * **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn, and you can swap a sword and a shield for a bow.
 * **Encounter system** — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
 * **Balanced all monsters** — No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
