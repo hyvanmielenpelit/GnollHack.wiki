@@ -13,7 +13,7 @@
   * Owlbears give wisdom.
   * Snakes and monkeys give dexterity.
   * Nymphs give charisma (and no teleportiis anymore).
-  * Some lichens give intelligence as well as mind flayers.
+  * Some lichens give intelligence. Mind flayers do so too.
   * And so on.
 * There is a warning prompt, when you try to enter a water square.
 * There is a warning prompt, when you try to put a bag into a bag.
