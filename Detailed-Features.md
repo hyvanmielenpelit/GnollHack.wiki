@@ -45,7 +45,7 @@
 * Couatls, mariliths, and constrictor snakes have now a strangling attack, which kills you in 6 turns.
 * Drowning attack is not instadeath anymore.
 * Purple worms do not instakill pets and monsters anymore.
-* Monster difficulty level is now mathematically feasible, calculated based on `SQRT(Damage_per_turn * HP)`. Real formula is more complex.
+* Monster difficulty level is now mathematically feasible, calculated based on `SQRT(Damage_per_turn * HP)`. The real formula is more complex.
 * Undead and mindless monsters do not flee from battle and are immune to fear.
 * Killing monsters gives out experience of about `1 + monster_difficulty_level ^ 2`.
 * Monsters appearing in an encounter give out extra experience, depending on the difficulty level of the encounter.
