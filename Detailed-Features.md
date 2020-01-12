@@ -19,12 +19,12 @@
 * There is a warning prompt, when you try to put a bag into a bag.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
-* Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
+* Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt-y).
 * Players and monsters regenerate hit points at the rate of MaxHP/300 per turn. Regeneration doubles that.
 * Players regenerate mana at the rate of MaxMana/450 per turn. Replenishment doubles that.
 * Players and monsters generally have more hit points and deal more damage than in NetHack.
 * Players and monsters can have higher AC than in NetHack, because Dexterity increases one's AC.
-* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+y' for exact information.
+* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl-y' for exact information.
 * Exchanging weapons with 'x' has been greatly improved. You can wield a one-handed weapon and a shield in one set and a two-handed weapon in a second set, and it works great.
 * Two-weaponing has been greatly improved. It does not use the second readied set weapon anymore. It is toggled by 'Ctrl-x'.
 
@@ -74,16 +74,16 @@
 * Martial arts is now a prestige skill that you can improve after you have reached Expert in Bare Handed Combat. It requires 4, 5, 6, 7, and 8 skill point slots at Basic, Skilled, Expert, Master, and Grand Master levels, respectively.
 
 ## Commands
-* Skills are now under 'S' instead of 'Alt+e' or #enhance.
-* Saving is now 'Alt+s' instead of 'S'.
-* New character description page 'Alt+y'.
-* New ability menu in 'A'. You can use this to ride and untrap. Take off many is now 'Alt+t'.
-* Chatting is now 'C' instead of 'Alt+c'.
-* 'Alt+c' is now a commands menu.
+* Skills are now under 'S' instead of 'Alt-e' or #enhance.
+* Saving is now 'Alt-s' instead of 'S'.
+* New character description page 'Alt-y'.
+* New ability menu in 'A'. You can use this to ride and untrap. Take off many is now 'Alt-t'.
+* Chatting is now 'C' instead of 'Alt-c'.
+* 'Alt-c' is now a commands menu.
 * Spell mixing is 'X'.
-* Spell management is 'Alt+z'. This includes a long spell description.
-* Examine items is 'Alt+x'. It gives out all information about the item.
-* 'Ctrl+p' gives out a list of 20 last messages instead of only 1, by default.
+* Spell management is 'Alt-z'. This includes a long spell description.
+* Examine items is 'Alt-x'. It gives out all information about the item.
+* 'Ctrl-p' gives out a list of 20 last messages instead of only 1, by default.
 
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
@@ -108,7 +108,7 @@
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
-* Garden rooms with lots of fruits — And you can dig (Ctrl+d) in them for roots and cut down trees for lumber.
+* Garden rooms with lots of fruits — And you can dig (Ctrl-d) in them for roots and cut down trees for lumber.
 * Library rooms with spell casting monsters.
 * Dragon lairs with dragons – even ancient ones.
 * Two different types of the orc-and-the-pie rooms.
@@ -130,8 +130,8 @@
 * Spells do not scale anymore with experience level or magic skill level. Sorry, no more super-powered magic missiles.
 * Skill levels in spell schools reduce mana required to cast spells.
 * Spells cannot be forgotten over time.
-* You can remove spells from the spell list through 'Alt+z'.
-* You can hotkey spells with 'Alt+z'.
+* You can remove spells from the spell list through 'Alt-z'.
+* You can hotkey spells with 'Alt-z'.
 * Spellbooks crumble to dust when read successfully.
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
 
