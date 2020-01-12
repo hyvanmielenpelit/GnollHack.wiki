@@ -1,6 +1,5 @@
 ## General
 * Based on NetHack 3.6.2.
-* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+y' for exact information.
 * The game shows when you have unused skill points in the status bar.
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels:
@@ -21,14 +20,18 @@
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt+y).
-* Characters can carry more than before.
-* Experience level cap increased to 36.
 * Players and monsters regenerate hit points at the rate of MaxHP/300 per turn. Regeneration doubles that.
 * Players regenerate mana at the rate of MaxMana/450 per turn. Replenishment doubles that.
 * Players and monsters generally have more hit points and deal more damage than in NetHack.
 * Players and monsters can have higher AC than in NetHack, because Dexterity increases one's AC.
+* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl+y' for exact information.
 * Exchanging weapons with 'x' has been greatly improved. You can wield a one-handed weapon and a shield in one set and a two-handed weapon in a second set, and it works great.
 * Two-weaponing has been greatly improved. It does not use the second readied set weapon anymore. It is toggled by 'Ctrl-x'.
+
+## Player Character
+* Experience level cap increased to 36.
+* It requires only 1,000,000 experience points to reach level 30, compared to 100,000,000 in NetHack.
+* Characters can carry more than before.
 
 ## Monsters
 * Monsters have stats like the player character.
