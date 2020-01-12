@@ -8,13 +8,13 @@
   * Normal: Monsters have normal HP.
   * Hard: Monsters have 2x HP.
   * Very Hard: Monsters have 4x HP.
-* Removed the stat training system. Instead, you gain stats by eating corpses and some fruits.
-  * Ogres give constitution.
-  * Owlbears give wisdom.
-  * Snakes and monkeys give dexterity.
-  * Nymphs give charisma (and no teleportiis anymore).
-  * Some lichens give intelligence. Mind flayers do so too.
-  * And so on.
+* Removed the stat training system. Instead, you gain stats by eating corpses and some fruits (a vegetarian option).
+  * Giants and spinach give strength.
+  * Snakes, monkeys, and bananas give dexterity.
+  * Ogres and pomegranates give constitution.
+  * Owlbears and treants (vegetarian) give wisdom.
+  * Nymphs and avocados give charisma (and no teleportiis anymore).
+  * Mind flayers and lichens give intelligence.
 * There is a warning prompt, when you try to enter a water square.
 * There is a warning prompt, when you try to put a bag into a bag.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
