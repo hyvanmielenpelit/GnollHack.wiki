@@ -9,7 +9,7 @@ A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a
 * **Encounter system** — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
 * **Balanced all monsters** — No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
 * **Examine items** — Gain all information about items using 'Alt-x'.
-* **Improved messaging** — The game reports damage caused by an attack, monster difficulty levels, item weights, as well as experience gained from kills.
+* **Improved messaging** — The game reports damage caused by an attack, monster difficulty levels, item weights, the weight summary of inventory items, encumbrance levels, as well as experience gained from kills.
 * **Improved chat system** — You can now talk to pets and monsters. For example, you can ask peaceful monsters to join your party, or ask angered Mine Town guards to drop the charge for a fee.
 * **5 Difficulty levels**, ranging from very easy to very hard.
 * **Improved item and artifact system**. Dozens of new items!
