@@ -12,9 +12,9 @@
   * Giants and spinach give strength.
   * Snakes, monkeys, and bananas give dexterity.
   * Ogres and pomegranates give constitution.
+  * Mind flayers and lichens (vegetarian) give intelligence.
   * Owlbears and treants (vegetarian) give wisdom.
   * Nymphs and avocados give charisma (and no teleportiis anymore).
-  * Mind flayers and lichens give intelligence.
 * There is a warning prompt, when you try to enter a water square.
 * There is a warning prompt, when you try to put a bag into a bag.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
