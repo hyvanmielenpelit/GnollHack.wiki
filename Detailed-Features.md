@@ -47,8 +47,9 @@
 * Purple worms do not instakill pets and monsters anymore.
 * Monster difficulty level is now mathematically feasible, calculated based on `SQRT(damage_per_turn * effective_hit_points)`. The real formula is more complex.
 * Undead and mindless monsters do not flee from battle and are immune to fear.
-* Killing monsters gives out experience of about `1 + monster_difficulty_level ^ 2`.
+* Killing monsters gives out experience of about `1 + monster_difficulty_level ^ 2`. This means that a difficulty level 10 monster gives out about 100 XP and a difficulty level 100 monster gives out about 10,000 XP. 
 * Monsters appearing in an encounter give out extra experience, depending on the difficulty level of the encounter.
+* Monsters range in difficulty levels between 0 and 200, even though the upper limit is not capped.
 
 ## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
@@ -114,6 +115,7 @@
 * Two different types of the orc-and-the-pie rooms.
 * A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 * The number of items generated in the dungeon has been greatly increased compared to NetHack.
+* Higher level monsters appear quicker in GnollHack than in NetHack. The maximum randomly generated monster level is now equal to `2 * dungeon_level + character_level`.
 
 ## Spells
 * 14 different spell levels: Minor cantrip, major cantrip, and levels 1–12.
