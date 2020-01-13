@@ -96,7 +96,7 @@
 * You can fire-enchant, lightning-enchant, and cold-enchant items to do more damage on hit. They work similarly to poison.
 * You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
 * New item class Reagents ('9') has been added.
-* New item class Miscellaneous items ('8') has been added. You can wear 4 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
+* New item class Miscellaneous items ('8') has been added. You can wear 5 miscellaneous items on you, such as belts and ioun stones, but only 1 per miscellaneous item slot.
 * You can gain blind telepathy by eating a panther cap. Good for vegetarians!
 * Vegetable food gives more nutrition.
 * Figurines have been removed from the game. Sorry knights and pacifists, no more Archons and ki-rins as pets from wishes.
