@@ -5,7 +5,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 ## Main Features
 * **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
-* **New powerful spells** — Cast brand new high-level spells such as Wish, Time Stop, Disintegrate, Power Word Kill, and Black Blade of Disaster. There are over a hundred new spells!
+* **Over a hundred new spells** — Cast brand new high-level spells such as Wish, Time Stop, Disintegrate, Power Word Kill, and Black Blade of Disaster.
 * **Improved item and artifact system**. Wield the Sword of Holy Vengeance, wear an orichalcum full plate mail, shoot with a repeating crossbow, and feel the power of Yeenoghu's triple-headed flail or the Wand of Orcus. Or attempt to find the hobbit carrying the One Ring. There are over two hundred new items on the top of over hundred new spellbooks!
 * **New wearable item slots** — You can now also wear a robe over your suit of armor underneath your cloak, as well as one pair of bracers and five miscellaneous magic items, but only one of each type. There over ten different types of miscellaneous magic items, such as ioun stones that orbit around one's head and belts that feature powerful girdles that may imbue the wearer with giant strength. Minotaurs are very keen on the new nose rings!
 * **Examine items** — Gain all information about items using 'Alt-x'.
