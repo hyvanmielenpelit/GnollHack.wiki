@@ -11,7 +11,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Examine items** — Gain all information about items using 'Alt-x'.
 * **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn, and you can swap a sword and a shield for a bow.
 * **Improved two-weapon fighting** — Use a main-gauche or a spiked shield in your left hand. Or a sword with a pair of spiked silver gauntlets, striking also with your gloved left hand. You can now also dual-wield artifacts.
-* **Over a hundred new monsters**, such as the Otyugh and the Dracolich! 
+* **Over a hundred new monsters**, such as the Otyugh and the Dracolich! Fight against improved enemies such marilith, a demoness that can now wield 6 different weapons and constrict you to death with her snake-like body.
 * **Encounter system** — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
 * **Balanced all monsters** — No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
 * **Improved messaging** — The game reports damage caused by an attack, monster difficulty levels, item weights, the weight summary of inventory items, encumbrance levels, as well as experience gained from kills.
