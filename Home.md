@@ -1,7 +1,7 @@
 # GnollHack
 ![GnollHack Logo](https://hyvanmielenpelit.fi/media/1555/gnollhack-icon-v2-256.png)
 
-A NetHack variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
+A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
 ## Main Features
 * **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. There are over a hundred new spells! Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
