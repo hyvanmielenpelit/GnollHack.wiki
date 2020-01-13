@@ -9,6 +9,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **New wearable item slots** — You can now also wear a robe over your suit of armor underneath your cloak, as well as one pair of bracers and five miscellaneous magic items, but only one of each type. There over ten different types of miscellaneous magic items, such as ioun stones that orbit around one's head and belts that feature powerful girdles that may imbue the wearer with giant strength. Minotaurs are very keen on the new nose rings!
 * **Examine items** — Gain all information about items using 'Alt-x'.
 * **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn, and you can swap a sword and a shield for a bow.
+* **Improved two-weapon fighting** — Use a main-gauche or a spiked shield in your left hand. Or a sword with a pair of spiked silver gauntlets, striking also with your gloved left hand. You can now also dual-wield artifacts.
 * **Over a hundred new monsters**, such as the Otyugh and the Dracolich! 
 * **Encounter system** — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
 * **Balanced all monsters** — No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
