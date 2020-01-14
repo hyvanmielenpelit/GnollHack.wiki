@@ -35,7 +35,7 @@
 * Experience level cap increased to 36.
 * It requires only 1,000,000 experience points to reach level 30, compared to 100,000,000 in NetHack.
 * Characters can carry more than before.
-* All characters start with a bag. Rogues start with a bag of treasure hauling and wizards with a bag of wizardry.
+* All characters start with a bag. Rogues start with a bag of treasure hauling and wizards with a bag of wizardry. Other characters start with a normal bag or backpack.
 
 ## Monsters
 * Monsters have stats like the player character.
