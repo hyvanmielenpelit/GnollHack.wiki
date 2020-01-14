@@ -5,6 +5,7 @@
 ## Maximum Skill Level for Roles
 
 * Healer: Basic
+* Knight: Skilled
 
 ## Level 3
 
