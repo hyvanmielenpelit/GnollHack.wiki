@@ -35,7 +35,6 @@
 * Experience level cap increased to 36.
 * It requires only 1,000,000 experience points to reach level 30, compared to 100,000,000 in NetHack.
 * Characters can carry more than before.
-* All characters start with a bag. Rogues start with a bag of treasure hauling and wizards with a bag of wizardry. Other characters start with a normal bag or backpack.
 
 ## Monsters
 * Monsters have stats like the player character.
@@ -96,6 +95,7 @@
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
 * Most roles have revised intrinsics per level.
 * Tourist starts with a +2 golf club, because he cannot throw darts in a melee range anymore.
+* All roles start with a bag. Rogues start with a bag of treasure hauling and wizards with a bag of wizardry. Other roles start with a normal bag or backpack.
 
 ## Items
 * New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
