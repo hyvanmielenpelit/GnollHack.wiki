@@ -1,5 +1,9 @@
-## General
+## Build
 * Based on NetHack 3.6.2.
+* 32-bit — 64-bit version is upcoming, though
+* Windows binaries only at the moment — macOS and Linux are upcoming, though
+
+## General
 * The game shows when you have unused skill points in the status bar.
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels:
