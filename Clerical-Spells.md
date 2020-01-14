@@ -1,3 +1,11 @@
+## Starting Skill for Roles
+
+* 
+
+## Maximum Skill Level for Roles
+
+* Healer: Basic
+
 ## Level 3
 
 * Bless
