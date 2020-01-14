@@ -7,6 +7,7 @@
 * Archaeologist: Basic
 * Barbarian: Basic
 * Caveman: Basic
+* Knight: Skilled
 
 ## Minor Cantrips
 
