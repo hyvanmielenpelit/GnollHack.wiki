@@ -5,6 +5,7 @@
 ## Maximum Skill Level for Roles
 
 * Monk: Skilled
+* Ranger: Basic
 
 ## Level 1
 
