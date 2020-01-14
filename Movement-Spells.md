@@ -10,6 +10,7 @@
 * Ranger: Basic
 * Tourist: Skilled
 * Valkyrie: Basic
+* Wizard: Expert
 
 ## Minor Cantrips
 
