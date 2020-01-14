@@ -5,6 +5,7 @@
 ## Maximum Skill Level for Roles
 
 * Archaeologist: Expert
+* Monk: Basic
 
 ## Minor Cantrips
 
