@@ -2,6 +2,7 @@
 
 * Healer: Skilled
 * Monk: Basic
+* Priest: Basic
 
 ## Maximum Skill Level for Roles
 
@@ -9,6 +10,7 @@
 * Healer: Expert
 * Knight: Skilled
 * Monk: Expert
+* Priest: Expert
 
 ## Major Cantrips
 
