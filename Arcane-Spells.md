@@ -6,6 +6,7 @@
 
 * Archaeologist: Basic
 * Barbarian: Basic
+* Caveman: Basic
 
 ## Minor Cantrips
 
