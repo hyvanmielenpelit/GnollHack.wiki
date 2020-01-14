@@ -9,6 +9,7 @@
 * Priest: Expert
 * Rogue: Skilled
 * Ranger: Expert
+* Samurai: Basic
 
 ## Minor Cantrips
 
