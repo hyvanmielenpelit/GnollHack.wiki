@@ -1,3 +1,11 @@
+## Starting Skill for Roles
+
+* 
+
+## Maximum Skill Level for Roles
+
+* Priest: Skilled
+
 ## Minor Cantrip
 
 * Summoning Call
