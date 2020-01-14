@@ -5,6 +5,7 @@
 ## Maximum Skill Level for Roles
 
 * Priest: Skilled
+* Ranger: Expert
 
 ## Minor Cantrip
 
