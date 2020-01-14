@@ -1,3 +1,11 @@
+## Starting Skill for Roles
+
+* Monk: Basic
+
+## Maximum Skill Level for Roles
+
+* Monk: Skilled
+
 ## Level 1
 
 * Cold-Enchant Item
