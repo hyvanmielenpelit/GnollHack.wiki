@@ -1,12 +1,14 @@
 ## Starting Skill for Roles
 
 * Healer: Skilled
+* Monk: Basic
 
 ## Maximum Skill Level for Roles
 
 * Archaeologist: Basic
 * Healer: Expert
 * Knight: Skilled
+* Monk: Expert
 
 ## Major Cantrips
 
