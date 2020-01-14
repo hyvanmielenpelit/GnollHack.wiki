@@ -1,6 +1,7 @@
 ## Starting Skill for Roles
 
 * Monk: Basic
+* Priest (Lawful or Neutral): Basic
 
 ## Maximum Skill Level for Roles
 
