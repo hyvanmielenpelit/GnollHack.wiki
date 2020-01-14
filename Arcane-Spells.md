@@ -8,6 +8,7 @@
 * Barbarian: Basic
 * Caveman: Basic
 * Knight: Skilled
+* Monk: Basic
 
 ## Minor Cantrips
 
