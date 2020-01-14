@@ -3,6 +3,7 @@
 * [[Arcane Spells]]
 * [[Clerical Spells]]
 * [[Conjuration Spells]]
+* [[Divination Spells]]
 * [[Healing Spells]]
 * [[Movement Spells]]
 * [[Necromancy Spells]]
