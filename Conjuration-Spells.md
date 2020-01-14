@@ -1,11 +1,12 @@
 ## Starting Skill for Roles
 
-* 
+* None
 
 ## Maximum Skill Level for Roles
 
 * Priest: Skilled
 * Ranger: Expert
+* Wizard: Expert
 
 ## Minor Cantrip
 
