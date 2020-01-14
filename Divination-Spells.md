@@ -10,6 +10,7 @@
 * Rogue: Skilled
 * Ranger: Expert
 * Samurai: Basic
+* Tourist: Basic
 
 ## Minor Cantrips
 
