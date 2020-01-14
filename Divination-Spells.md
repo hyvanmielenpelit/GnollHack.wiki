@@ -6,6 +6,7 @@
 
 * Archaeologist: Expert
 * Monk: Basic
+* Priest: Expert
 
 ## Minor Cantrips
 
