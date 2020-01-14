@@ -6,6 +6,7 @@
 
 * Monk: Skilled
 * Ranger: Basic
+* Tourist: Basic
 
 ## Level 1
 
