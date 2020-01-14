@@ -1,0 +1,52 @@
+## Major Cantrips
+
+* Raise Minor Zombie
+
+## Level 2
+
+* Call Ghoul
+* Create Minor Mummy
+* Replenish Undeath
+
+## Level 3
+
+* Raise Skeleton
+
+## Level 4
+
+* Greater Undeath Replenishment
+* Raise Giant Zombie
+* Raise Skeleton Warrior
+* Raise Giant Skeleton
+
+## Level 5
+
+* Create Giant Mummy
+
+## Level 6
+
+* Mass Raise Zombie
+
+## Level 8
+
+* Mass Create Mummy
+* Raise Skeleton Lord
+* Touch of Death
+
+## Level 9
+
+* Finger of Death
+
+## Level 10
+
+* Deathspell
+* Raise Skeleton King
+
+## Level 11
+
+* Create Dracolich
+
+## Level 12
+
+* Armageddon
+* Mass Create Dracolich
