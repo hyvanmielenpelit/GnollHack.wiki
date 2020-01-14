@@ -9,6 +9,7 @@
 * Rogue: Skilled
 * Ranger: Basic
 * Tourist: Skilled
+* Valkyrie: Basic
 
 ## Minor Cantrips
 
