@@ -10,6 +10,7 @@
 * Knight: Skilled
 * Monk: Basic
 * Samurai: Basic
+* Valkyrie: Basic
 
 ## Minor Cantrips
 
