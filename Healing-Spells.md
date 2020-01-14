@@ -1,0 +1,29 @@
+## Major Cantrips
+
+* Cure Blindness
+
+## Level 1
+
+* Healing
+
+## Level 2
+
+* Cure Sickness
+
+## Level 3
+
+* Extra Healing
+* Stone to Flesh
+
+## Level 4
+
+* Cure Petrification
+
+## Level 5
+
+* Greater Healing
+* Restore Ability
+
+## Level 7
+
+* Full Healing
