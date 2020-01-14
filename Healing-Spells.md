@@ -1,10 +1,11 @@
 ## Starting Skill for Roles
 
-* 
+* Healer: Skilled
 
 ## Maximum Skill Level for Roles
 
 * Archaeologist: Basic
+* Healer: Expert
 
 ## Major Cantrips
 
