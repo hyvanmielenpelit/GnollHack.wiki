@@ -6,6 +6,7 @@
 
 * Archaeologist: Basic
 * Healer: Expert
+* Knight: Skilled
 
 ## Major Cantrips
 
