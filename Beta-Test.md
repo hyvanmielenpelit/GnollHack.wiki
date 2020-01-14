@@ -3,6 +3,7 @@
 * Only the TTY interface is available. A graphical interface has not been made.
 * Game has been tested well only in the beginning levels. At lower levels there can be bugs. We need to catch and kill them.
 * Higher level spells have not been thoroughly tested.
+* Remember that Save is now 'Alt-s'.
 
 ## Balance Considerations
 Beta testers are asked to test the balance of the game.
