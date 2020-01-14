@@ -1,6 +1,6 @@
 ## Starting Skill for Roles
 
-* 
+* None
 
 ## Maximum Skill Level for Roles
 
@@ -8,6 +8,7 @@
 * Caveman: Skilled
 * Monk: Basic
 * Rogue: Skilled
+* Wizard: Expert
 
 ## Minor Cantrips
 
