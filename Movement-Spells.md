@@ -1,10 +1,11 @@
 ## Starting Skill for Roles
 
-* 
+* Monk: Basic
 
 ## Maximum Skill Level for Roles
 
 * Barbarian: Basic
+* Monk: Expert
 
 ## Minor Cantrips
 
