@@ -8,6 +8,7 @@
 * Healer: Skilled
 * Knight: Skilled
 * Monk: Expert
+* Priest: Expert
 
 ## Major Cantrips
 
