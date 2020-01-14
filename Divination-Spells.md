@@ -1,3 +1,11 @@
+## Starting Skill for Roles
+
+* Archaeologist: Basic
+
+## Maximum Skill Level for Roles
+
+* Archaeologist: Expert
+
 ## Minor Cantrips
 
 * Detect Food
