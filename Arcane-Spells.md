@@ -1,6 +1,6 @@
 ## Starting Skill for Roles
 
-* 
+* Wizard: Basic
 
 ## Maximum Skill Level for Roles
 
@@ -11,6 +11,7 @@
 * Monk: Basic
 * Samurai: Basic
 * Valkyrie: Basic
+* Wizard: Expert
 
 ## Minor Cantrips
 
