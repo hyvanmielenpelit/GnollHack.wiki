@@ -6,11 +6,11 @@
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels:
-  * Very easy: Monsters have 1/4 HP.
-  * Easy: Monsters have 1/2 HP.
-  * Normal: Monsters have normal HP.
-  * Hard: Monsters have 2x HP.
-  * Very Hard: Monsters have 4x HP.
+  * **Very easy:** Monsters have 1/4 HP.
+  * **Easy:** Monsters have 1/2 HP.
+  * **Normal:** Monsters have normal HP.
+  * **Hard:** Monsters have 2x HP.
+  * **Very Hard:** Monsters have 4x HP.
 * Removed the stat training system. Instead, you gain stats by eating corpses and some fruits (a vegetarian option).
   * Giants and spinach give strength.
   * Snakes, monkeys, and bananas give dexterity.
