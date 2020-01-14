@@ -43,7 +43,7 @@
 ## Level 7
 
 * Circle of Frost
-* Thunderstorn
+* Thunderstorm
 
 ## Level 8
 
