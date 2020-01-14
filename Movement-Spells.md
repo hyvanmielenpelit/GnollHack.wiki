@@ -1,4 +1,4 @@
-## Minor Cantrip
+## Minor Cantrips
 
 * Jumping
 
