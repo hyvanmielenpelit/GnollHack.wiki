@@ -8,6 +8,7 @@
 * Monk: Basic
 * Priest: Expert
 * Rogue: Skilled
+* Ranger: Expert
 
 ## Minor Cantrips
 
