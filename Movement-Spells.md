@@ -8,6 +8,7 @@
 * Monk: Expert
 * Rogue: Skilled
 * Ranger: Basic
+* Tourist: Skilled
 
 ## Minor Cantrips
 
