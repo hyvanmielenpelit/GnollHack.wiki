@@ -11,6 +11,7 @@
 * Knight: Skilled
 * Monk: Expert
 * Priest: Expert
+* Ranger: Basic
 
 ## Major Cantrips
 
