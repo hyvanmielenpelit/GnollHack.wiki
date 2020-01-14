@@ -5,6 +5,7 @@
 ## Maximum Skill Level for Roles
 
 * Archaeologist: Basic
+* Healer: Skilled
 
 ## Major Cantrips
 
