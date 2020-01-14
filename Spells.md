@@ -4,6 +4,7 @@
 * [[Clerical Spells]]
 * [[Conjuration Spells]]
 * [[Divination Spells]]
+* [[Enchantment Spells]]
 * [[Healing Spells]]
 * [[Movement Spells]]
 * [[Necromancy Spells]]
