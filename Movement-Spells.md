@@ -7,6 +7,7 @@
 * Barbarian: Basic
 * Monk: Expert
 * Rogue: Skilled
+* Ranger: Basic
 
 ## Minor Cantrips
 
