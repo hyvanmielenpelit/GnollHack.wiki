@@ -1,0 +1,31 @@
+## Minor Cantrips
+
+* Detect Food
+* Probe Monster
+
+## Major Cantrips
+
+* Detect Monsters
+* Detect Treasure
+* Light
+
+## Level 1
+
+* Detect Unseen
+* Identify
+
+## Level 2
+
+* Clairvoyance
+
+## Level 3
+
+* Telepathy
+
+## Level 4
+
+* Magic Mapping
+
+## Level 6
+
+* Detect Traps
