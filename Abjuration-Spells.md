@@ -1,3 +1,11 @@
+## Starting Skill for Roles
+
+* 
+
+## Maximum Skill Level for Roles
+
+* Archaeologist: Basic
+
 ## Major Cantrips
 
 * Protection from Life Draining
