@@ -1,3 +1,11 @@
+## Starting Skill for Roles
+
+* Priest (Chaotic): Basic
+
+## Maximum Skill Level for Roles
+
+* Priest: Expert
+
 ## Major Cantrips
 
 * Raise Minor Zombie
