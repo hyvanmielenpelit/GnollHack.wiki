@@ -11,6 +11,10 @@
 ### Knight
 * Knight cannot jump anymore. Sorry, there goes the chess reference.
 
+### Wizard
+
+* Wizards start with either (1) a quarterstaff and a cloak of magic resistance or (2) a staff of frost and a leather cloak.
+
 ## Item Changes
 
 ### Armors
