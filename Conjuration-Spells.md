@@ -8,7 +8,7 @@
 * Ranger: Expert
 * Wizard: Expert
 
-## Minor Cantrip
+## Minor Cantrips
 
 * Summoning Call
 
