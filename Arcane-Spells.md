@@ -9,6 +9,7 @@
 * Caveman: Basic
 * Knight: Skilled
 * Monk: Basic
+* Samurai: Basic
 
 ## Minor Cantrips
 
