@@ -8,6 +8,7 @@
 * Knight: Skilled
 * Monk: Skilled
 * Priest: Expert
+* Samurai: Skilled
 
 ## Level 3
 
