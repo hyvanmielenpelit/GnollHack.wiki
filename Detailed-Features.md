@@ -4,7 +4,6 @@
 * Windows binaries only at the moment — macOS and Linux are upcoming, though
 
 ## General
-* The game shows when you have unused skill points in the status bar.
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels:
   * Very easy: Monsters have 1/4 HP.
@@ -77,6 +76,7 @@
 * There is now a Disarm Traps skill, which you can improve.
 * Untrapping traps grants items. Magical traps usually give out wands.
 * Martial arts is now a prestige skill that you can improve after you have reached Expert in Bare Handed Combat. It requires 4, 5, 6, 7, and 8 skill point slots at Basic, Skilled, Expert, Master, and Grand Master levels, respectively.
+* The game shows when you have unused skill points in the status bar.
 
 ## Commands
 * Skills are now under 'S' instead of 'Alt-e' or #enhance.
