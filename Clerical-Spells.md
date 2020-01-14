@@ -1,12 +1,13 @@
 ## Starting Skill for Roles
 
-* 
+* Priest: Basic
 
 ## Maximum Skill Level for Roles
 
 * Healer: Basic
 * Knight: Skilled
 * Monk: Skilled
+* Priest: Expert
 
 ## Level 3
 
