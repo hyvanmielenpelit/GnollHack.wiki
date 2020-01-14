@@ -11,6 +11,7 @@
 * Ranger: Expert
 * Samurai: Basic
 * Tourist: Basic
+* Wizard: Expert
 
 ## Minor Cantrips
 
