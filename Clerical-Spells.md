@@ -6,6 +6,7 @@
 
 * Healer: Basic
 * Knight: Skilled
+* Monk: Skilled
 
 ## Level 3
 
