@@ -89,6 +89,7 @@
 * Spell management is 'Alt-z'. This includes a long spell description.
 * Examine items is 'Alt-x'. It gives out all information about the item.
 * 'Ctrl-p' gives out a list of 20 last messages instead of only 1, by default.
+* If you cannot type $ on your keyboard, you can type ''' (apostrophe) instead.
 
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
