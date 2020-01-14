@@ -6,6 +6,7 @@
 
 * Archaeologist: Basic
 * Caveman: Skilled
+* Monk: Basic
 
 ## Minor Cantrips
 
