@@ -1,12 +1,14 @@
 ## Starting Skill for Roles
 
 * Monk: Basic
+* Wizard: Basic
 
 ## Maximum Skill Level for Roles
 
 * Monk: Skilled
 * Ranger: Basic
 * Tourist: Basic
+* Wizard: Skilled
 
 ## Level 1
 
