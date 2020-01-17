@@ -6,6 +6,8 @@ GnollHack uses the same keys as NetHack for movement.
 
 ### With Number Pad
 You can use the number pad for movement.
+* **1–4, 6–9**: Movement to a direction
+* **5 + Direction**: Run to a direction
 
 ### Without Number Pad
 If you lack a number pad on your keyboard, you can use the following keys for movement (by default configuration):
