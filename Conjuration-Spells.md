@@ -1,6 +1,6 @@
 ## Starting Skill for Roles
 
-* None
+* Ranger: Basic
 
 ## Maximum Skill Level for Roles
 
