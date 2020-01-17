@@ -18,7 +18,7 @@ If you lack a number pad on your keyboard, you can use the following keys for mo
 * **Southeast**: 3
 * **Northwest**: 7
 * **Northeast**: 9
-* **Run**: 'Shift + Direction' or '5 + Direction' or 'g+ Direction'
+* **Run**: 'Shift + Direction' or '5 + Direction' or 'g + Direction'
 
 ## NetHack Commands
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
