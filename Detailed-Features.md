@@ -66,6 +66,7 @@
 * Pets do not attack peaceful monsters.
 * You can see pet hit points by using '/'.
 * Better messaging when the pet is hungry.
+* Riding as a non-knight is easier. The pet loses tamedness slower.
 
 ## Shopkeepers, Priests, and the Oracle
 * Shopkeepers and the Oracle can identify items.
