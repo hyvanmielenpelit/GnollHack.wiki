@@ -2,7 +2,7 @@
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
 ## Basic Movement
-GnollHack uses the same keys and NetHack for movement.
+GnollHack uses the same keys as NetHack for movement.
 
 ### With Number Pad
 You can use the number pad for movement.
