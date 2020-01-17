@@ -53,6 +53,7 @@
 * Killing monsters gives out experience of about `1 + monster_difficulty_level ^ 2`. This means that a difficulty level 10 monster gives out about 100 XP and a difficulty level 100 monster gives out about 10,000 XP. 
 * Monsters appearing in an encounter give out extra experience, depending on the difficulty level of the encounter.
 * Monsters range in difficulty levels between 0 and 200, even though the upper limit is not capped.
+* You can see the monster difficulty level by using '/'.
 
 ## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
@@ -91,7 +92,6 @@
 * Examine items is 'Alt-x'. It gives out all information about the item.
 * 'Ctrl-p' gives out a list of 20 last messages instead of only 1, by default.
 * If you cannot type $ on your keyboard, you can type ''' (apostrophe) instead.
-* You can see the monster difficulty level when using '/'.
 
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
