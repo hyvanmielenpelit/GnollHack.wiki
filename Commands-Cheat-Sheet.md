@@ -10,6 +10,7 @@ Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https:
 ## New Commands in GnollHack
 * **Abilities**: A
 * **Break item**: Ctrl-b
+* **Commands list**: Alt-c
 * **Dig**: Ctrl-d (useful in garden rooms for finding roots)
 * **Character statistics**: Alt-y
 * **Mix (prepare) spells**: X
