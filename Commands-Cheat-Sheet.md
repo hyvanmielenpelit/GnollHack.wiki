@@ -16,6 +16,7 @@ Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https:
 * **Examine item**: Alt-x
 * **Manage spells**: Alt-z
 * **Spell menu**: +
+* **' (apostrophe)**: The same as '$' in the inventory menu (use this if you cannot type '$' on your keyboard).
 
 ## Changed Command Behaviours in GnollHack
 * **Apply wand (a + wand)**: Does not break the wand but applies the effect of the wand to an item.
