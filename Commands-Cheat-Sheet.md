@@ -1,6 +1,22 @@
 ## NetHack Commands
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
+## Basic Movement
+### Number Pad
+You can use the number pad for movement.
+
+### Without Number Pad
+If you lack a number pad on your keyboard, you can use the following keys for movement (by default configuration):
+* **West**: Left Arrow (or 6)
+* **East**: Right Arrow (or 4)
+* **North**: Up Arrow (or 8)
+* **South**: Down Arrow (or 2)
+* **Southwest**: 1
+* **Southeast**: 3
+* **Northwest**: 7
+* **Northeast**: 9
+* **Run**: 'Shift + Direction' or '5 + Direction' or 'g+ Direction'
+
 ## Command Keys Changed in GnollHack
 * **Chat**: C
 * **Skills/Enhance**: S
