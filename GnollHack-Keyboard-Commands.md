@@ -51,4 +51,4 @@ Most of them are valid for GnollHack as well, except for what is reported below.
 * **' (apostrophe)**: The same as '$' (use this if you cannot type '$' on your keyboard).
 * **8**: Select/unselect all miscellaneous items
 * **9**: Select/unselect all reagents
-* **# + number**: Number of items to select. You can use this if you want to select 8 or 9 items in the items list and not select all miscellaneous items or reagents.
+* **# + number**: Number of items to select. You can use this if you want to select 8 or 9 items in the items list and not to select all miscellaneous items or reagents.
