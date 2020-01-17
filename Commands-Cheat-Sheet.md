@@ -23,6 +23,7 @@ If you lack a number pad on your keyboard, you can use the following keys for mo
 ## NetHack Commands
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
+Most of them are valid for GnollHack as well, except for what is reported below.
 
 ## Command Keys Changed in GnollHack
 * **Chat**: C
