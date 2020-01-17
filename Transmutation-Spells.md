@@ -58,4 +58,3 @@
 
 * Create Silver Golem
 * Gaze of Medusa
-* Time Stop
