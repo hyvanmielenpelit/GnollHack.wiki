@@ -2,7 +2,7 @@
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
 ## Basic Movement
-### Number Pad
+### With Number Pad
 You can use the number pad for movement.
 
 ### Without Number Pad
