@@ -29,11 +29,11 @@
 
 * Greater Undeath Replenishment
 * Raise Giant Zombie
-* Raise Skeleton Warrior
 
 ## Level 5
 
 * Create Giant Mummy
+* Raise Skeleton Warrior
 
 ## Level 6
 
