@@ -16,7 +16,6 @@
 * Confuse Monster
 * Mirror Image
 * Protect Armor
-* Slow Monster
 
 ## Level 2
 
