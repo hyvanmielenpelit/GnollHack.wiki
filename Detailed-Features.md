@@ -62,6 +62,7 @@
 * More food for your pets in the dungeon. Especially, more food for the horses in garden rooms.
 * Pets have more hit points in the beginning to prevent them from being killed early.
 * Pets do not attack peaceful monsters.
+* You can see pet hit points by using '/'.
 
 ## Shopkeepers, Priests, and the Oracle
 * Shopkeepers and the Oracle can identify items.
