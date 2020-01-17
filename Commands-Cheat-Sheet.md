@@ -31,6 +31,7 @@ Most of them are valid for GnollHack as well, except for what is reported below.
 * **Sit**: Ctrl-s
 * **Save**: Alt-s
 * **Take off many**: Alt-t
+* **Explore mode**: Alt-e
 
 ## New Commands in GnollHack
 * **Abilities**: A
