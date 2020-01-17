@@ -23,13 +23,13 @@
 ## Level 3
 
 * Call Ghoul
+* Raise Giant Skeleton
 
 ## Level 4
 
 * Greater Undeath Replenishment
 * Raise Giant Zombie
 * Raise Skeleton Warrior
-* Raise Giant Skeleton
 
 ## Level 5
 
