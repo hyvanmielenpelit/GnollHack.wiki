@@ -16,6 +16,10 @@
 
 * Jumping
 
+## Level 1
+
+* Slow Monster
+
 ## Level 2
 
 * Levitation
