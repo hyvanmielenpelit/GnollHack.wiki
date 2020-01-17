@@ -32,6 +32,7 @@
 
 * Create Stone Golem
 * Dig
+* Stone to Flesh
 * Water Breathing
 
 ## Level 5
