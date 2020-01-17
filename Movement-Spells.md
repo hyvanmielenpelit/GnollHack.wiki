@@ -31,3 +31,7 @@
 ## Level 4
 
 * Teleport Away
+
+## Level 9
+
+* Time Stop
