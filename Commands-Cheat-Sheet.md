@@ -16,7 +16,12 @@ Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https:
 * **Examine item**: Alt-x
 * **Manage spells**: Alt-z
 * **Spell menu**: +
-* **' (apostrophe)**: The same as '$' in the inventory menu (use this if you cannot type '$' on your keyboard).
 
 ## Changed Command Behaviours in GnollHack
 * **Apply wand (a + wand)**: Does not break the wand but applies the effect of the wand to an item.
+
+## New item/inventory menu commands
+* **' (apostrophe)**: The same as '$' (use this if you cannot type '$' on your keyboard).
+* **8**: Select/unselect all miscellaneous items
+* **9**: Select/unselect all reagents
+* **# + number**: Number of items to select, you can use this if you want to select 8 or 9 items in the items list and not select all miscellaneous items or reagents.
