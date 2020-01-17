@@ -1,6 +1,6 @@
 ## Starting Skill for Roles
 
-* None
+* Wizard
 
 ## Maximum Skill Level for Roles
 
