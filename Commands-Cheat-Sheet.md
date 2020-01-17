@@ -1,7 +1,7 @@
 ## NetHack Commands
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
-## Commands Keys Changed in GnollHack
+## Command Keys Changed in GnollHack
 * **Chat**: C
 * **Skills/Enhance**: S
 * **Save**: Alt-s
