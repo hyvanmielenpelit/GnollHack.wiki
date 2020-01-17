@@ -1,3 +1,5 @@
+GnollHack uses mostly the same keys as NetHack. Please refer to the in-game documentation for exact information. On this page, there is a summary of changes from NetHack to GnollHack.
+
 ## NetHack Commands
 Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
