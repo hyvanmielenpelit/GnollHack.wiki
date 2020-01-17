@@ -31,6 +31,7 @@
 
 ## Level 4
 
+* Mass Slow
 * Teleport Away
 
 ## Level 9
