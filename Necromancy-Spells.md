@@ -11,15 +11,18 @@
 
 * Raise Minor Zombie
 
+## Level 1
+
+* Raise Skeleton
+
 ## Level 2
 
-* Call Ghoul
 * Create Minor Mummy
 * Replenish Undeath
 
 ## Level 3
 
-* Raise Skeleton
+* Call Ghoul
 
 ## Level 4
 
