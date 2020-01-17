@@ -8,7 +8,7 @@
 * Monk: Skilled
 * Ranger: Basic
 * Tourist: Basic
-* Wizard: Skilled
+* Wizard: Expert
 
 ## Level 1
 
