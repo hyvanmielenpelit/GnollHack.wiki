@@ -24,4 +24,4 @@ Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https:
 * **' (apostrophe)**: The same as '$' (use this if you cannot type '$' on your keyboard).
 * **8**: Select/unselect all miscellaneous items
 * **9**: Select/unselect all reagents
-* **# + number**: Number of items to select, you can use this if you want to select 8 or 9 items in the items list and not select all miscellaneous items or reagents.
+* **# + number**: Number of items to select. You can use this if you want to select 8 or 9 items in the items list and not select all miscellaneous items or reagents.
