@@ -4,6 +4,7 @@ Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https:
 ## Command Keys Changed in GnollHack
 * **Chat**: C
 * **Skills/Enhance**: S
+* **Sit**: Ctrl-s
 * **Save**: Alt-s
 * **Take off many**: Alt-t
 
