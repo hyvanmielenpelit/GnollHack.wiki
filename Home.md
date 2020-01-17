@@ -21,6 +21,9 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 See [[Detailed Features]] for more information.
 
+## Getting Started
+[[Commands Cheat Sheet]]
+
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/)
 
