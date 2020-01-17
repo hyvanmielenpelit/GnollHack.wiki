@@ -1,8 +1,5 @@
 GnollHack uses mostly the same keys as NetHack. Please refer to the in-game documentation for exact information. On this page, there is a summary of changes from NetHack to GnollHack.
 
-## NetHack Commands
-Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
-
 ## Basic Movement
 GnollHack uses the same keys as NetHack for movement.
 
@@ -22,6 +19,10 @@ If you lack a number pad on your keyboard, you can use the following keys for mo
 * **Northwest**: 7
 * **Northeast**: 9
 * **Run**: 'Shift + Direction' or '5 + Direction' or 'g+ Direction'
+
+## NetHack Commands
+Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
+
 
 ## Command Keys Changed in GnollHack
 * **Chat**: C
