@@ -28,7 +28,6 @@
 ## Level 3
 
 * Extra Healing
-* Stone to Flesh
 
 ## Level 4
 
