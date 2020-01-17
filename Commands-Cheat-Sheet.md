@@ -1,8 +1,7 @@
 ## NetHack Commands
-[NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
+Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https://nethackwiki.com/wiki/Commands_(by_key))
 
-## Commands Changed in GnollHack
-* **Break item**: Ctrl-b
+## Commands Keys Changed in GnollHack
 * **Chat**: C
 * **Skills/Enhance**: S
 * **Save**: Alt-s
@@ -10,6 +9,7 @@
 
 ## New Commands in GnollHack
 * **Abilities**: A
+* **Break item**: Ctrl-b
 * **Dig**: Ctrl-d (useful in garden rooms for finding roots)
 * **Character statistics**: Alt-y
 * **Mix (prepare) spells**: X
