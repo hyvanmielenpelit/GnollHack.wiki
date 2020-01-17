@@ -20,7 +20,7 @@ Here's a list of basic NetHack commands by key: [NetHack Commands by Key](https:
 ## Command Behaviours Changed in GnollHack
 * **Apply wand (a + wand)**: Does not break the wand but applies the effect of the wand to an item.
 
-## New item/inventory menu commands
+## New Item/Inventory Menu Commands
 * **' (apostrophe)**: The same as '$' (use this if you cannot type '$' on your keyboard).
 * **8**: Select/unselect all miscellaneous items
 * **9**: Select/unselect all reagents
