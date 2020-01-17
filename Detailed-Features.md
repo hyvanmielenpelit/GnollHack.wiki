@@ -64,6 +64,7 @@
 * Pets have more hit points in the beginning to prevent them from being killed early.
 * Pets do not attack peaceful monsters.
 * You can see pet hit points by using '/'.
+* Better messaging about when the pet is hungry.
 
 ## Shopkeepers, Priests, and the Oracle
 * Shopkeepers and the Oracle can identify items.
