@@ -16,16 +16,13 @@
 
 * Jumping
 
-## Level 1
-
-* Water Walking
-
 ## Level 2
 
 * Levitation
 
 ## Level 3
 
+* Water Walking
 * Haste Self
 
 ## Level 4
