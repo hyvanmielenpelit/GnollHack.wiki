@@ -126,7 +126,7 @@
 * A deserted shop with lots of mimics and a boss mimic, which drops the Wand of Identify.
 * The number of items generated in the dungeon has been greatly increased compared to NetHack.
 * Higher level monsters appear quicker in GnollHack than in NetHack. The maximum difficulty level of a randomly generated monster is now equal to `2 * dungeon_level + character_level`.
-* Fountains are safer to drink with. Bad effects happen only on lower dungeon levels.
+* Fountains are safer to drink from. Bad effects happen only on lower dungeon levels.
 
 ## Spells
 * 14 different spell levels: Minor cantrip, major cantrip, and levels 1–12.
