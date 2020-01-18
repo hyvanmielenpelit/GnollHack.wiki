@@ -11,7 +11,7 @@
   * **Normal:** Monsters have normal HP.
   * **Hard:** Monsters have 2x HP.
   * **Very Hard:** Monsters have 4x HP.
-* Removed the stat training system. Instead, you gain stats by eating corpses and some fruits (a vegetarian option).
+* Removed the attribute training system. Instead, you gain attributes by eating corpses and some fruits (a vegetarian option).
   * Giants and spinach give strength.
   * Snakes, monkeys, and bananas give dexterity.
   * Ogres and pomegranates give constitution.
@@ -22,12 +22,12 @@
 * There is a warning prompt, when you try to put a bag into a bag.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
-* Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new stats page (Alt-y).
+* Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new character page (Alt-y).
 * Players and monsters regenerate hit points at the rate of `MaxHP/300` per turn. Regeneration doubles that.
 * Players regenerate mana at the rate of `MaxMana/450` per turn. Replenishment doubles that.
 * Players and monsters generally have more hit points and deal more damage than in NetHack.
 * Players and monsters can have higher AC than in NetHack, because Dexterity increases one's AC.
-* Stats, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl-y' for exact information.
+* Attributes, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl-y' for exact information.
 * Exchanging weapons with 'x' has been greatly improved. You can wield a one-handed weapon and a shield in one set and a two-handed weapon in a second set, and it works great.
 * Two-weaponing has been greatly improved. It does not use the second readied set weapon anymore. It is toggled by 'Ctrl-x'.
 
@@ -35,9 +35,11 @@
 * Experience level cap increased to 36.
 * It requires only 1,000,000 experience points to reach level 30, compared to 100,000,000 in NetHack.
 * Characters can carry more than before.
+* Changes in Constitution immediately reflect in your maximum hit points.
+* Changes in Intelligence and Wisdom immediately reflect in your maximum mana.
 
 ## Monsters
-* Monsters have stats like the player character.
+* Monsters have attributes like the player character (Strength, Dexterity, etc.).
 * Summon nasties monster spell has been heavily nerfed. Sorry liches.
 * Covetousness has been removed from monsters, except for Wizard of Yendor.
 * Monsters are more intelligent than before and can use more different kinds of items.
@@ -135,11 +137,11 @@
 * Most spells have now a material component, which is required to mix (prepare) the spell.
 * Each mixing gives out a number of castings, ranging from 1–50 per spell.
 * Spells can also have a cooldown, which needs to pass before the spell can be cast again.
-* Spells use a stat to cast the spell: Int, Wis, Cha, or any combination of them.
+* Spells use an attribute to cast the spell: Intelligenec, Wisdom, Charisma, or any combination of them.
 * New spell casting chance system:
   * Each spell level gives -50% chance to cast a spell.
   * Each experience level gives +20% chance to cast a spell.
-  * Each point in the used stat gives +10% chance to cast a spell.
+  * Each point in the used attribute gives +10% chance to cast a spell.
   * Each skill level in the spell school gives +80% to cast a spell.
   * All armors and items give a spell casting penalty (or rarely, a spell casting bonus) on top of all of that.
 * Spells do not scale anymore with experience level or magic skill level. Sorry, no more super-powered magic missiles.
