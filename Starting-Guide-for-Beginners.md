@@ -16,7 +16,7 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 
 ### Melee and Ranged Classes
 * **Rogue**: Lightly armored and cunning, the rogue is skilled at both melee and ranged combat as well as using poison and disarming traps.
-* * **Samurai**: Strong melee warrior, who is also adept at ranged combat.
+* **Samurai**: Strong melee warrior, who is also adept at ranged combat. While playing as a samurai, some item names show up in Japanese.
 
 ### Spell-Casting Classes
 * **Healer**: A lightly equipped physician, who starts with lots of money, healing spells, healing items, and a wand of sleep.
@@ -24,7 +24,7 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 
 ### Miscellaneous Classes
 * Archaeologist: A lightly armored and lightly equipped explorer, who starts with a pick-axe and a touchstone. The archaeologist is often considered one of the most difficult roles to play.
-* **Monk**: A fighter skilled in martial arts and movement spells, the monk cannot wear a body armor or a shield and is restricted to vegetarian food. However, he gains a considerable amount of resistances just by leveling up, and his bare-handed fighting skills are martial art kicks are nothing to sneer at.
+* **Monk**: A fighter skilled in martial arts and movement spells, the monk cannot wear a body armor or a shield and is restricted to vegetarian food. However, he gains a considerable amount of resistances and special abilities just by leveling up, and his bare-handed fighting skills and martial art kicks are nothing to sneer at.
 
 
 ## Basic Commands
