@@ -27,20 +27,6 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 * Experienced players identify items in a shop based on their price. For example, a _scroll of identify_ has a very low price in a shop. Its base price is $20, and the sell price is often about 1/2 of that, so if you are selling a scroll for about $10, means that it is a _scroll of identify_, because no other scroll is so cheap. Similarly, if you find a scroll that costs about $20 in a shop, it is most likely a _scroll of identify_.
 * You can apply _an uncursed or blessed touchstone_ (one of the gray stones) on a gem to identify it.
 
-## Eating
-In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
-* Eating normal animals, such as jackals and sewer rats is safe.
-* Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
-* Eating bats will make you stunned, so don't do that.
-* Some corpses are acidic. You can eat them, but you lose a few hit points for doing so.
-* Some corpses give you stats and resistances, when you eat them. This the best way to gain resistances in the game.
-* Do not eat cockatrice corpses or touch them without gloves. It will instantly petrify you.
-* Do not eat when you are overly satisfied. It might choke and kill you.
-* Some mushrooms can be eaten, others are poisonous.
-* Fruits are good vegetarian food and some of them give you stats.
-* Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
-* Your pet needs also food. You can check its hunger status with '/'.
-
 ## Combat
 ### Melee Combat
 
@@ -63,6 +49,22 @@ In GnollHack as well as in NetHack, you become hungry over time. You should eat 
 
 * You can apply 'a' a polearm to hit with it two squares away.
 * This is a safe way to kill some monsters that have dangerous melee attacks.
+
+
+## Eating
+In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
+* Eating normal animals, such as jackals and sewer rats is safe.
+* Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
+* Eating bats will make you stunned, so don't do that.
+* Some corpses are acidic. You can eat them, but you lose a few hit points for doing so.
+* Some corpses give you stats and resistances, when you eat them. This the best way to gain resistances in the game.
+* Do not eat cockatrice corpses or touch them without gloves. It will instantly petrify you.
+* Do not eat when you are overly satisfied. It might choke and kill you.
+* Some mushrooms can be eaten, others are poisonous.
+* Fruits are good vegetarian food and some of them give you stats.
+* Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
+* Your pet needs also food. You can check its hunger status with '/'.
+
 
 ## Spell Basics
 Spells in GnollHack work differently than in NetHack. Most spells require a material component to prepare. You must first mix the spells using 'X', which gives you a number of castings for that spell. Then, you can cast the spells in a normal way by using 'Z'.
