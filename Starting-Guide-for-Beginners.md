@@ -29,6 +29,60 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 * **Tourist**: A lightly equipped wanderer, who starts with darts, a golf bat, and an expensive camera. The tourist is usually considered as one of the harder classes to play with.
 
 
+## Races
+GnollHack features 5 races:
+* Human
+* Dwarf
+* Elf
+* Gnoll
+* Orc
+
+### Human
+The human race has no special abilities but can be of any class.
+
+### Dwarf
+Dwarves are always lawful and they restricted to the following classes:
+* Archaeologist
+* Caveman
+* Valkyrie
+
+Dwarves have infravision and their attribute maximums are adjusted as follows:
+* Dexterity: 20 (+2 Dexterity)
+* Constitution: 20 (+2 Constitution)
+* Intelligence: 16 (-2 Intelligence)
+* Wisdom: 16 (-2 Wisdom)
+* Charisma: 16 (-2 Charisma)
+
+### Elf
+Elves are always chaotic and they are restricted to the following classes:
+* Priest
+* Ranger
+* Wizard
+
+Elves have infravision and their attribute maximums are adjusted as follows:
+* Strength: 18 (Down from 18/100)
+* Constitution: 16 (-2 to Constitution)
+* Intelligence: 20 (+2 to Intelligence)
+* Wisdom: 20 (+2 to Wisdom)
+
+### Gnoll
+Gnolls can be neutral and chaotic and they are restricted to the following classes:
+* Barbarian
+* Caveman
+* Healer
+* Priest
+* Rogue
+* Ranger
+
+Gnolls can smell rotten food, gain triple amount of nutrition from tripe rations, and their attribute maximums are adjusted as follows:
+* Dexterity: 19 (+1 to Dexterity)
+* Constitution: 19 (+1 to Constitution)
+* Intelligence: 16 (-2 to Intelligence)
+* Wisdom: 16 (-2 to Wisdom)
+* Charisma: 16 (-2 to Charisma)
+
+Gnolls are also immune to lycanthropy.
+
 ## Basic Commands
 * **Save**: Alt-s
 * **Quit**: Alt-q
