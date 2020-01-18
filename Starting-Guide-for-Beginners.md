@@ -235,13 +235,13 @@ Most corpses become rotten very fast, which means that you should eat them immed
 * Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
 * Eating bats will make you stunned, so don't do that.
 * Some corpses are acidic. You can eat them, but you lose a few hit points for doing so.
-* Some corpses give you stats and resistances, when you eat them. This the best way to gain resistances in the game.
+* Some corpses give you attribute points and resistances, when you eat them. This the best way to gain resistances in the game.
 * Do not eat cockatrice corpses or touch them without gloves. It will instantly petrify you.
 * Do not eat zombie or mummy corpses — they are rotten.
 * Wraith corpses can be eaten, though. They will give you an experience level.
 * Do not eat when you are overly satisfied. It might choke and kill you.
 * Some mushrooms can be eaten, others are poisonous.
-* Fruits are good vegetarian food and some of them give you stats.
+* Fruits are good vegetarian food and some of them give you attribute points.
 * Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
 * Eating a lizard corpse heals you from petrification. Lizard corpses also do not rot over time and weigh very little.
 * You should not eat the members of your own race unless you are a caveman or an orc, who can practice cannibalism.
