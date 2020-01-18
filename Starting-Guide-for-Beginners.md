@@ -246,7 +246,7 @@ Most corpses become rotten very fast, which means that you should eat them immed
 * Eating a lizard corpse heals you from petrification. Lizard corpses also do not rot over time and weigh very little.
 * You should not eat the members of your own race unless you are a caveman or an orc, who can practice cannibalism.
 * Do not eat leprechauns or other teleporting monsters. It will give you _teleportiis_. Nymphs are an exception to this in GnollHack.
-* Do not eat shapeshifters like chameleons. It will give make you _polymorph_.
+* Do not eat shapeshifters like chameleons. It will make you _polymorph_.
 * Your pet needs also food. You can check its hunger status with '/'.
 
 
