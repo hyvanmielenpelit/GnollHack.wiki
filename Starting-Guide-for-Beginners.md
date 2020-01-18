@@ -196,7 +196,7 @@ Items in GnollHack and NetHack can be blessed, uncursed, or cursed. If you wield
 ## Combat
 ### Melee Combat
 
-* If you try to move to a square occupied by a monster, you will attack it with your melee weapon.
+If you try to move to a square occupied by a monster, you will attack it with your melee weapon.
 
 ### Ranged Combat with a Launcher, e.g. a Bow
 
