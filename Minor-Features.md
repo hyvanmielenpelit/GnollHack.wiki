@@ -18,7 +18,7 @@
 ## Item Changes
 
 ### Armors
-* Gauntlets of power has been renamed Gauntlets of Ogre Power and they give 18/** strength.
+* Gauntlets of Power have been renamed Gauntlets of Ogre Power and they give 18/** strength.
 * Dragon scale mails are now much heavier and give a big spell casting penalty.
 * Crystal plate mail gives reflection.
 * Bronze plate mail gives a huge bonus to MC.
