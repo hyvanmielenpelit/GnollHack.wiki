@@ -212,7 +212,7 @@ You can fire missiles in GnollHack to 8 basic directions. You need to wield a la
 
 ### Ranged Combat with Throwing Weapons
 
-You can throw items in NetHack to 8 basic directions. The throwing distance of an item is listed with its examine information (Alt-x). One square is 5'&times;5'.
+You can throw items in GnollHack to 8 basic directions. The throwing distance of an item is listed with its examine information (Alt-x). One square is 5'&times;5'.
 
 * Use 't' to throw a throwing weapon in your inventory.
 * You get to-hit penalties depending on the distance you throw the weapon.
