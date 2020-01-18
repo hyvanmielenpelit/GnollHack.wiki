@@ -1,6 +1,6 @@
 ## Beta Test Information
 * Only Windows Release has been made.
-* Only the TTY interface is available. A graphical interface has not yet been made.
+* Only the TTY interface is available. A graphical user interface has not yet been made.
 * Game has been tested well only in the beginning levels. At lower levels there can be bugs. We need to catch and kill them.
 * Higher level spells have not been thoroughly tested.
 * Higher level monsters can be unbalanced, either too easy or too hard, especially those with multiple special abilities.
