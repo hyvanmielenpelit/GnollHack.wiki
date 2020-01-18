@@ -276,3 +276,19 @@ Weapon skills give you bonuses to hit and bonuses to damage.
 Magic school skills give you +80% bonus per skill level to cast appropriate spells and also reduce their mana cost a bit.
 
 A green "Skill" text will appear in the status bar, when you can spend skill slots.
+
+
+## Altars
+Altars are extremely useful in GnollHack. They can belong to any alignment. Regardless of the alignment of the altar, you can use them to identify the blessed/uncursed/cursed status of items by dropping items on them.
+
+### Sacrificing Monsters
+If an altar is of the same alignment as you, you can additionally use the altar to sacrifice monsters to your god by using 'Alt-o' (offer). If the sacrifice is of adequately high level and is not rotten, it can have a number of beneficial effects:
+* It can increase your luck
+* You can be gifted an artifact weapon by your god
+
+Sacrificing is the best way to get artifacts in the early game. Also, having a _wand of create monster_ is greatly useful, when you want to create monsters to sacrifice for your god.
+
+### Converting an altar
+If the altar is of a wrong alignment, you can try to convert it to your god by sacrificing creatures upon it. The chance to convert an altar depends on your experience level, being 50% at level 4 and about 70–85% on high levels.
+
+### Praying at an altar
