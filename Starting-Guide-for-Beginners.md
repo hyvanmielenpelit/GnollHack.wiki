@@ -251,3 +251,16 @@ Each spell has a chance to succeed or to fail. This depends on several factors, 
 * A spell can also have a cooldown, which needs to pass before you can cast the spell again.
 * You do not forget spells over time.
 * Remember that wearing heavy armor will make spell casting more difficult. You can check armor's spell casting penalty by using 'Alt-x'.
+
+
+## Skill Basics
+You gain 1 skill slot every experience level you get. You can spend the skill slots in avaialble skills, which you can find by pressing 'S'. However, you cannot spend skill slots in skills that have not had enough training. Therefore, you need to train the skills before you can level them up. You train weapon skills by successfully hitting with them, and you train magic skills by successfully casting appropriate spells. When your training in a skill exceeds a certain level, you can level it up, granted that you have enough unspent skill slots. Leveling up skills costs the following (except for Martial Arts):
+* Unskilled → Basic: 1 skill slot
+* Basic → Skilled: 2 skill slots
+* Skilled → Expert: 3 skill slots
+
+Weapon skills give you bonuses to hit and bonuses to damage.
+
+Magic school skills give you +80% bonus per skill level to cast appropriate spells and also reduce their mana cost a bit.
+
+A green "Skill" text will appear in the status bar, when you can spend skill slots.
