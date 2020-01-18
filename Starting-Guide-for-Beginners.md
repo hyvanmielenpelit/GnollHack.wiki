@@ -286,7 +286,7 @@ It is not always safe to pray. Usually, there is a delay, called prayer timeout,
 
 
 ## Altars
-Altars are extremely useful in GnollHack. They can belong to any alignment.
+Altars are extremely useful in GnollHack. They can belong to any alignment. There is always an altar of your alignment in the starting room on the dungeon level 1.
 
 ### Identifying Blessed/Uncursed/Cursed status of Items
 Regardless of the alignment of the altar, you can use them to identify the blessed/uncursed/cursed status of items by dropping items on them.
