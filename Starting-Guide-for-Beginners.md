@@ -63,10 +63,12 @@ In GnollHack as well as in NetHack, you become hungry over time. You should eat 
 * It is usually best to keep your melee weapon in one set and your ranged weapon in the second set and change between them by using 'x'. This will not cost you a turn.
 * Use 'Q' to put your arrows or bolts in a quiver.
 * Use 'f' to fire a missile from your quiver.
+* You cannot hit monsters in a melee range with a ranged weapon. There is a to-hit penalty of up to -20 for doing that.
 
 ### Ranged Combat with Throwing Weapons
 
 * Use 't' to throw a throwing weapon in your inventory
+* You cannot hit monsters in a melee range with a throwing weapon. There is a to-hit penalty of up to -20 for doing that.
 
 ### Polearms
 
