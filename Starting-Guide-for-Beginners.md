@@ -178,7 +178,7 @@ If your keyboard lacks a number pad, you can use the **arrow keys** for movement
 * Use 'z' to zap a wand
 * Use 'q' to quaff a potion
 
-Wearing armors give you Armor Class (AC), which makes it more difficult for monsters to hit you. Lower AC is better. Wearing armors also give you Magic Cancellation (MC), which gives you a chance to resist special attacks of a monster, such as lycanthropy or level draining.
+Wearing armors give you Armor Class (AC), which makes it more difficult for monsters to hit you. Lower AC is better. Wearing armors also gives you Magic Cancellation (MC), which gives you a chance to resist special attacks of a monster, such as lycanthropy or level draining. MC does nothing against spells. Magic Resistance, which you can gain from some items, gives you immunity to many spells, though.
 
 
 ## Item Identification
