@@ -178,6 +178,9 @@ If your keyboard lacks a number pad, you can use the **arrow keys** for movement
 * Use 'z' to zap a wand
 * Use 'q' to quaff a potion
 
+Wearing armors give you Armor Class (AC), which makes it more difficult for monsters to hit you. Lower AC is better. Wearing armors also give you Magic Cancellation (MC), which gives you a chance to resist special attacks of a monster, such as lycanthropy or level draining.
+
+
 ## Item Identification
 
 Items in GnollHack and NetHack can be blessed, uncursed, or cursed. If you wield a cursed weapon or put on a cursed armor, ring, or other wearable item, they stick to you and you cannot remove them. Items can have also many negative effects. Therefore, it is often best that you **identify items before you use them**.
