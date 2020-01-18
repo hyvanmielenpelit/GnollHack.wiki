@@ -60,7 +60,7 @@ In GnollHack as well as in NetHack, you become hungry over time. You should eat 
 ### Ranged Combat with a Launcher, e.g. a Bow
 
 * If your ranged weapon is not readied, press 'x' to change weapon sets and then use 'w' to wield your ranged weapon.
-* It is usually best to keep your melee weapon in one set and your ranged weapon in one set and change between them by using 'x'.
+* It is usually best to keep your melee weapon in one set and your ranged weapon in the second set and change between them by using 'x'. This will not cost you a turn.
 * Use 'Q' to put your arrows or bolts in a quiver.
 * Use 'f' to fire a missile from your quiver.
 
