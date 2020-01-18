@@ -42,6 +42,7 @@ Each spell has a chance to succeed or to fail. This depends on several factors, 
 * Mana regenerates over time
 * A spell can also have a cooldown, which needs to pass before you can cast the spell again.
 * You do not forget spells over time.
+* Remember that wearing heavy armor will make spell casting more difficult. You can check armor's spell casting penalty by using 'Alt-x'.
 
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
