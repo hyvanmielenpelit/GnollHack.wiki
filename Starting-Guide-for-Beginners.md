@@ -3,8 +3,8 @@
 * Use 'w' to wield weapons
 * Use 'W' to wear armors
 * Use 'T' or 'Alt-t' to take off armor
-* Use 'P' to put on items
-* Use 'R' to remove items
+* Use 'P' to put on items, such as rings
+* Use 'R' to remove items, such as rings
 * Use ',' to pick up items
 * Use 'd' or 'D' to drop items
 * Use 'Alt-x' to check item stats
