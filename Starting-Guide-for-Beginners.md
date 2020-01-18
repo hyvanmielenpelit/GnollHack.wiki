@@ -200,15 +200,21 @@ If you try to move to a square occupied by a monster, you will attack it with yo
 
 ### Ranged Combat with a Launcher, e.g. a Bow
 
+You can fire missiles in GnollHack to 8 basic directions. You need to wield a launcher to fire appropriate missiles. For example, you need a bow to fire arrows, a crossbow to fire bolts, and a sling to fire sling stones. Fired missiles have a range that is based on the launcher. You can check this range by examining the launcher with 'Alt-x'. One square is 5'&times;5'.
+
 * If your ranged weapon is not readied, press 'x' to change weapon sets and then use 'w' to wield your ranged weapon.
 * It is usually best to keep your melee weapon in one set and your ranged weapon in the second set and change between them by using 'x'. This will not cost you a turn.
 * Use 'Q' to put your arrows or bolts into a quiver.
 * Use 'f' to fire a missile from your quiver.
+* You get to-hit penalties depending on the range that you fire the missile.
 * You cannot hit monsters in a melee range with a ranged weapon. There is a to-hit penalty of up to -20 for doing that.
 
 ### Ranged Combat with Throwing Weapons
 
+You can throw items in NetHack to 8 basic directions. The throwing distance of an item is listed with its examine information (Alt-x). One square is 5'&times;5'.
+
 * Use 't' to throw a throwing weapon in your inventory.
+* You get to-hit penalties depending on the distance you throw the weapon.
 * You cannot hit monsters in a melee range with a throwing weapon. There is a to-hit penalty of up to -20 for doing that.
 
 ### Polearms
