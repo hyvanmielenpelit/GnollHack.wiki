@@ -94,7 +94,7 @@ Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe ratio
 Gnolls are also immune to lycanthropy.
 
 ## Orc
-Orcs are always _chaotic _and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of following classes:
+Orcs are always _chaotic_ and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of following classes:
 * Barbarian
 * Ranger
 * Rogue
