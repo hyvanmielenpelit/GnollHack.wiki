@@ -30,7 +30,7 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 * Use 'Z' to cast prepared spells
 * Use 'Alt-z' to check what exactly the spells do and to manage them
 * Each spell belongs to a spell school
-* Use 'S' to increase skill levels in a spell school, when you have enought training. This will consume one or more skill slots, increase your chance to cast spells in that school by 80%, and reduces their mana cost by a little.
+* Use 'S' to increase skill levels in a spell school, when you have enough training. This will consume one or more skill slots, increase your chance to cast spells in that school by 80%, and reduces their mana cost by a little.
 * Casting a spell consumes mana
 * Mana regenerates over time
 * Spells an also have cooldown, which needs to pass before you can cast the spells again.
