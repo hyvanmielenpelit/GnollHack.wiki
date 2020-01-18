@@ -19,8 +19,8 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 * * **Samurai**: Strong melee warrior, who is also adept at ranged combat.
 
 ### Spell-Casting Classes
-* **Healer**: A lightly equipped physician, who starts with healing spells, healing items, and a wand of sleep.
-* **Priest**: An armored zealot, who is skilled in clerical and healing spells. Chaotic Priest is also skilled in necromancy, while neutral and lawful priest practice abjuration spells.
+* **Healer**: A lightly equipped physician, who starts with lots of money, healing spells, healing items, and a wand of sleep.
+* **Priest**: An armored zealot, who is skilled in clerical and healing spells. A chaotic priest is also skilled in necromancy, while a neutral or lawful priest practices abjuration spells. A priest can also tell an item's blessed/uncursed/cursed status on inspection.
 
 ### Miscellaneous Classes
 * Archaeologist: A lightly armored and lightly equipped explorer, who starts with a pick-axe and a touchstone. The archaeologist is often considered one of the most difficult roles to play.
