@@ -16,7 +16,7 @@
 
 Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weapon or put on a cursed armor, ring, or other wearable item, they stick to you and you cannot remove them. Items can have also many negative effects. Therefore, it is often best that you **identify items before you use them**.
 * You can check if an item is cursed by dropping it on the ground and seeing if your pet steps on it. Pets do not step over cursed items and if they do, the game will tell that they do it "reluctantly".
-* You can also drop items on an altar. This will immediately identify the item's blessed/uncursed/cursed state. Black flash means cursed, no flash means uncursed, white flash means blessed.
+* You can also drop items on an altar. This will immediately identify the item's blessed/uncursed/cursed status. A black flash means cursed, no flash means uncursed, a white flash means blessed.
 * If you find a scroll of identify, you can read it to identify one or more items. Even a cursed scroll will do.
 * Shopkeepers will identify items for a fee.
 * Oracle will identify items for a fee.
