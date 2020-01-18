@@ -279,6 +279,12 @@ Magic school skills give you +80% bonus per skill level to cast appropriate spel
 A green "Skill" text will appear in the status bar, when you can spend skill slots.
 
 
+## Praying
+You can use 'Alt-p' to pray in GnollHack. If you pray in an emergency situation and your god is pleased with you, you will be saved from the situation. You should remember to do so, whenever you have lycanthropy, petrification, low hit points, you are deathly sick, and so on.
+
+It is not always safe to pray. Usually, there is a delay, called prayer timeout, which must pass before you can pray safely. Usually, the first safe time to pray is turn 301, and whenever you pray, you need to wait 50–1000 turns until you can do so again.
+
+
 ## Altars
 Altars are extremely useful in GnollHack. They can belong to any alignment.
 
@@ -299,8 +305,3 @@ If an altar is of wrong alignment, you can try to convert it to your god by sacr
 If you drop _uncursed potions of water_ upon an altar of your alignment and pray, they will be converted to _holy water_. You can _dip items_ (Alt-d) into holy water to make uncursed items blessed and to remove the curse of cursed items.
 
 You can also pray on an altar to receive some favor from your God, such as to get a spellbook.
-
-## Praying
-You can use 'Alt-p' to pray in GnollHack. If you pray in an emergency situation and your god is pleased with you, you will be saved from the situation. You should remember to do so, whenever you have lycanthropy, petrification, low hit points, you are deathly sick, and so on.
-
-It is not always safe to pray. Usually, there is a delay, called prayer timeout, which must pass before you can pray safely. Usually, the first safe time to pray is turn 301, and whenever you pray, you need to wait 50–1000 turns until you can do so again.
