@@ -6,7 +6,7 @@
 * **Commands menu**: Alt-c
 * **Next message**: Enter
 * **Previous messages**: Ctrl-p
-* **Search**: s
+* **Search**: s (finds traps and secret doors at 1/6 or so chance; can be repeated multiple times)
 
 ## Item Basics
 * Use 'i' to check your inventory
