@@ -27,23 +27,6 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 * Experienced players identify items in a shop based on their price. For example, a _scroll of identify_ has a very low price in a shop. Its base price is $20, and the sell price is often about 1/2 of that, so if you are selling a scroll for about $10, means that it is a _scroll of identify_, because no other scroll is so cheap. Similarly, if you find a scroll that costs about $20 in a shop, it is most likely a _scroll of identify_.
 * You can apply _an uncursed or blessed touchstone_ (one of the gray stones) on a gem to identify it.
 
-## Spell Basics
-Spells in GnollHack work differently than in NetHack. Most spells require a material component to prepare. You must first mix the spells using 'X', which gives you a number of castings for that spell. Then, you can cast the spells in a normal way by using 'Z'.
-
-Each spell has a chance to succeed or to fail. This depends on several factors, such as your experience level, the level of the spell, your skill level in the appropriate spell school, your intelligence, wisdom, and charisma, as well as on the armor you are wearing.
-
-* Use 'r' to read spellbooks
-* Use 'X' to mix (prepare) spells
-* Use 'Z' to cast prepared spells
-* Use 'Alt-z' to check what exactly the spells do and to manage them
-* Each spell belongs to a spell school
-* Use 'S' to increase skill levels in a spell school, when you have enough training. This will consume one or more skill slots, increase your chance to cast spells in that school by 80%, and reduces their mana cost by a little.
-* Casting a spell consumes mana
-* Mana regenerates over time
-* A spell can also have a cooldown, which needs to pass before you can cast the spell again.
-* You do not forget spells over time.
-* Remember that wearing heavy armor will make spell casting more difficult. You can check armor's spell casting penalty by using 'Alt-x'.
-
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
 * Eating normal animals, such as jackals and sewer rats is safe.
@@ -80,3 +63,20 @@ In GnollHack as well as in NetHack, you become hungry over time. You should eat 
 
 * You can apply 'a' a polearm to hit with it two squares away.
 * This is a safe way to kill some monsters that have dangerous melee attacks.
+
+## Spell Basics
+Spells in GnollHack work differently than in NetHack. Most spells require a material component to prepare. You must first mix the spells using 'X', which gives you a number of castings for that spell. Then, you can cast the spells in a normal way by using 'Z'.
+
+Each spell has a chance to succeed or to fail. This depends on several factors, such as your experience level, the level of the spell, your skill level in the appropriate spell school, your intelligence, wisdom, and charisma, as well as on the armor you are wearing.
+
+* Use 'r' to read spellbooks
+* Use 'X' to mix (prepare) spells
+* Use 'Z' to cast prepared spells
+* Use 'Alt-z' to check what exactly the spells do and to manage them
+* Each spell belongs to a spell school
+* Use 'S' to increase skill levels in a spell school, when you have enough training. This will consume one or more skill slots, increase your chance to cast spells in that school by 80%, and reduces their mana cost by a little.
+* Casting a spell consumes mana
+* Mana regenerates over time
+* A spell can also have a cooldown, which needs to pass before you can cast the spell again.
+* You do not forget spells over time.
+* Remember that wearing heavy armor will make spell casting more difficult. You can check armor's spell casting penalty by using 'Alt-x'.
