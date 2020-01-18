@@ -9,7 +9,7 @@
 * Use 'd' or 'D' to drop items
 * Use 'Alt-x' to check item stats
 * Use 'x' to change between readied weapon/armor sets
-* Use 'l' to open a container
+* Use 'l' (lowercase L) to open a container
 * Use 'a' to apply an item
 
 ## Item identification
