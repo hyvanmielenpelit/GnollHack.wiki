@@ -100,7 +100,7 @@ Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe ratio
 Gnolls are also _immune to lycanthropy_. Also, dwarves and gnolls are mostly peaceful to you.
 
 
-## Orc
+### Orc
 Orcs are always _chaotic_ and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of the following classes:
 * Barbarian
 * Ranger
