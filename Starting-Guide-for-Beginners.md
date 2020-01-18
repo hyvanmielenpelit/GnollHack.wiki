@@ -68,7 +68,7 @@ Most corpses become rotten very fast, which means that you should eat them immed
 * Some mushrooms can be eaten, others are poisonous.
 * Fruits are good vegetarian food and some of them give you stats.
 * Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
-* Eating a lizard corpse heals you from petrification. Lizard corpse also do not rot over time and weigh very little.
+* Eating a lizard corpse heals you from petrification. Lizard corpses also do not rot over time and weigh very little.
 * Your pet needs also food. You can check its hunger status with '/'.
 
 
