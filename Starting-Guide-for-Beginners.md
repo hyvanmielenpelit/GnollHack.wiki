@@ -302,4 +302,4 @@ You can also pray on an altar to receive some favor from your God, such as to ge
 ## Praying
 You can use 'Alt-p' to pray in GnollHack. If you pray in an emergency situation and your god is pleased with you, you will be saved from the situation. You should remember to do so, whenever you have lycanthropy, petrification, low hit points, you are deathly sick, and so on.
 
-It is not always safe to pray. Usuallyt, there is a delay, called prayer timeout, which must pass before you can pray safely. Usually, the first safe time to pray is turn 301, and whenever you pray, you need to wait 50–1000 turns until you can do so again.
+It is not always safe to pray. Usually, there is a delay, called prayer timeout, which must pass before you can pray safely. Usually, the first safe time to pray is turn 301, and whenever you pray, you need to wait 50–1000 turns until you can do so again.
