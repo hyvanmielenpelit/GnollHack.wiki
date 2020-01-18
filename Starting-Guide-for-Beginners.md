@@ -21,10 +21,12 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 ### Spell-Casting Classes
 * **Healer**: A lightly equipped physician, who starts with lots of money, healing spells, healing items, and a wand of sleep.
 * **Priest**: An armored zealot, who is skilled in clerical and healing spells. A chaotic priest is also skilled in necromancy, while a neutral or lawful priest practices abjuration spells. A priest can also tell an item's blessed/uncursed/cursed status on inspection.
+* **Wizard**: A mighty spell-caster, who is proficient in arcane and enchantment spells. The wizards starts with a considerable amount of magic items and spells and can become expert in more magic schools than any other class.
 
 ### Miscellaneous Classes
 * **Archaeologist**: A lightly armored and lightly equipped explorer, who starts with a pick-axe and a touchstone. The archaeologist is often considered one of the most difficult roles to play.
 * **Monk**: A fighter skilled in martial arts and movement spells, the monk cannot wear a body armor or a shield and is restricted to vegetarian food. However, he gains a considerable amount of resistances and special abilities just by leveling up, and his bare-handed fighting skills and martial art kicks are nothing to sneer at.
+* **Tourist**: A lightly equipped wanderer, who starts with darts, a golf bat, and an expensive camera. The tourist is usually considered as one of the harder classes to play with.
 
 
 ## Basic Commands
