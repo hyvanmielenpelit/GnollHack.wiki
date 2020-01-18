@@ -4,6 +4,9 @@
 * **What is**: /
 * **Help**: ?
 * **Commands menu**: Alt-c
+* **Next message**: Enter
+* **Previous messages**: Ctrl-p
+* **Search**: s
 
 ## Item Basics
 * Use 'i' to check your inventory
