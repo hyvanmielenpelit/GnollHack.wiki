@@ -3,7 +3,7 @@
 * **Quit**: Alt-q
 * **What is**: /
 * **Help**: ?
-* **Command menu**: Alt-c
+* **Commands menu**: Alt-c
 
 ## Item Basics
 * Use 'i' to check your inventory
