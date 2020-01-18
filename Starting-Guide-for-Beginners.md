@@ -38,15 +38,15 @@ GnollHack features 5 races:
 * Orc
 
 ### Human
-The human race has no special abilities but can be of any class.
+The human race has no special abilities but can be of any class and any alignment.
 
 ### Dwarf
-Dwarves are always lawful and they restricted to the following classes:
+Dwarves are always _lawful_ and they restricted to the following classes:
 * Archaeologist
 * Caveman
 * Valkyrie
 
-Dwarves have infravision and their attribute maximums are adjusted as follows:
+Dwarves have _infravision_ and their attribute maximums are adjusted as follows:
 * Dexterity: 20 (+2 Dexterity)
 * Constitution: 20 (+2 Constitution)
 * Intelligence: 16 (-2 Intelligence)
@@ -54,19 +54,19 @@ Dwarves have infravision and their attribute maximums are adjusted as follows:
 * Charisma: 16 (-2 Charisma)
 
 ### Elf
-Elves are always chaotic and they are restricted to the following classes:
+Elves are always _chaotic_ and they are restricted to the following classes:
 * Priest
 * Ranger
 * Wizard
 
-Elves have infravision and their attribute maximums are adjusted as follows:
-* Strength: 18 (Down from 18/100)
+Elves have _infravision_ and their attribute maximums are adjusted as follows:
+* Strength: 18 (down from 18/100)
 * Constitution: 16 (-2 to Constitution)
 * Intelligence: 20 (+2 to Intelligence)
 * Wisdom: 20 (+2 to Wisdom)
 
 ### Gnoll
-Gnolls can be neutral and chaotic and they are restricted to the following classes:
+Gnolls can be _neutral_ and _chaotic_ and they are restricted to the following classes:
 * Barbarian
 * Caveman
 * Healer
@@ -74,7 +74,7 @@ Gnolls can be neutral and chaotic and they are restricted to the following class
 * Rogue
 * Ranger
 
-Gnolls can smell rotten food, gain triple amount of nutrition from tripe rations, and their attribute maximums are adjusted as follows:
+Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe rations, and their attribute maximums are adjusted as follows:
 * Dexterity: 19 (+1 to Dexterity)
 * Constitution: 19 (+1 to Constitution)
 * Intelligence: 16 (-2 to Intelligence)
@@ -82,6 +82,20 @@ Gnolls can smell rotten food, gain triple amount of nutrition from tripe rations
 * Charisma: 16 (-2 to Charisma)
 
 Gnolls are also immune to lycanthropy.
+
+## Orc
+Orcs are always _chaotic _and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of following classes:
+* Barbarian
+* Ranger
+* Rogue
+* Wizard
+
+Their attribute maximums are adjusted as follows:
+* Strength: 18/50 (down from 18/100)
+* Intelligence: 16 (-2 to Intelligence)
+* Wisdom: 16 (-2 to Wisdom)
+* Charisma: 16 (-2 to Charisma)
+
 
 ## Basic Commands
 * **Save**: Alt-s
