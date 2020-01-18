@@ -30,7 +30,7 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 ## Spell Basics
 Spells in GnollHack work differently than in NetHack. Most spells require a material component to prepare. You must first mix the spells using 'X', which gives you a number of castings for that spell. Then, you can cast the spells in a normal way by using 'Z'.
 
-Each spell has a chance to succeed or to fail. This depends on several factors, such as your experience level, the skill level in the appropriate spell school, your intelligence, wisdom, and charisma, as well as on the armor you are wearing.
+Each spell has a chance to succeed or to fail. This depends on several factors, such as your experience level, the level of the spell, your skill level in the appropriate spell school, your intelligence, wisdom, and charisma, as well as on the armor you are wearing.
 
 * Use 'r' to read spellbooks
 * Use 'X' to mix (prepare) spells
