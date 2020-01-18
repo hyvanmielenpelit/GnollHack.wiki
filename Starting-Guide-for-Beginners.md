@@ -13,6 +13,7 @@
 * Use 'a' to apply an item
 * Use 'r' to read a scroll or a spellbook
 * Use 'z' to zap a wand
+* Use 'q' to quaff a potion
 
 ## Item Identification
 
@@ -50,3 +51,24 @@ In GnollHack as well as in NetHack, you become hungry over time. You should eat 
 * Fruits are good vegetarian food and some of them give you stats.
 * Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
 * Your pet needs also food. You can check its hunger status with '/'.
+
+## Combat
+### Melee Combat
+
+* If you try to move to a square occupied by a monster, you will attack it with your melee weapon
+
+### Ranged Combat with a Launcher, e.g. a Bow
+
+* If your ranged weapon is not readied, press 'x' to change weapon sets and then use 'w' to wield your ranged weapon.
+* It is usually best to keep your melee weapon in one set and your ranged weapon in one set and change between them by using 'x'.
+* Use 'Q' to put your arrows or bolts in a quiver.
+* Use 'f' to fire a missile from your quiver.
+
+### Ranged Combat with Throwing Weapons
+
+* Use 't' to throw a throwing weapon in your inventory
+
+### Polearms
+
+* You can apply 'a' a polearm to hit with it two squares away.
+* This is a safe way to kill some monsters that have dangerous melee attacks.
