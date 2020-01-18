@@ -97,7 +97,7 @@ Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe ratio
 * Wisdom: 16 (-2 to Wisdom)
 * Charisma: 16 (-2 to Charisma)
 
-Gnolls are also immune to lycanthropy. Also, dwarves and gnolls are mostly peaceful to you.
+Gnolls are also _immune to lycanthropy_. Also, dwarves and gnolls are mostly peaceful to you.
 
 
 ## Orc
