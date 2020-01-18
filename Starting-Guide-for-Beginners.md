@@ -60,7 +60,7 @@ Dwarves have _infravision_ and their attribute maximums are as follows:
 * Wisdom: 16 (-2 Wisdom)
 * Charisma: 16 (-2 Charisma)
 
-Dwarves are peaceful to you.
+Most dwarves that you encounter on your quest are peaceful to you.
 
 
 ### Elf
@@ -77,7 +77,7 @@ Elves have _infravision_ and their attribute maximums are as follows:
 * Wisdom: 20 (+2 to Wisdom)
 * Charisma: 18
 
-Elves are peaceful to you.
+Most elves that you encounter on your quest are peaceful to you.
 
 
 ### Gnoll
@@ -97,7 +97,7 @@ Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe ratio
 * Wisdom: 16 (-2 to Wisdom)
 * Charisma: 16 (-2 to Charisma)
 
-Gnolls are also _immune to lycanthropy_. Also, dwarves and gnolls are mostly peaceful to you.
+Gnolls are also _immune to lycanthropy_. Also, most dwarves and gnolls that you encounter on your quest are peaceful to you.
 
 
 ### Orc
@@ -115,7 +115,7 @@ Their attribute maximums are as follows:
 * Wisdom: 16 (-2 to Wisdom)
 * Charisma: 16 (-2 to Charisma)
 
-Orcs are mostly peaceful to you.
+Most orcs that you encounter on your quest are peaceful to you.
 
 
 ## Alignment
