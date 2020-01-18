@@ -54,7 +54,7 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
 
-Most corpses become rotten very fast, which means that you should eat the corpses immediately that you have killed them. If you eat a rotten or tainted corpse, you will become deathly sick and die within some turns. If this happens, you can pray to your god (Alt-p) to heal you.
+Most corpses become rotten very fast, which means that you should eat them immediately after you have killed the monsters. If you eat a rotten or tainted corpse, you will become deathly sick and be about to die within some turns. If this happens, you can pray to your god (Alt-p) to heal you.
 
 * Eating normal animals, such as jackals and sewer rats is safe.
 * Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
@@ -63,10 +63,12 @@ Most corpses become rotten very fast, which means that you should eat the corpse
 * Some corpses give you stats and resistances, when you eat them. This the best way to gain resistances in the game.
 * Do not eat cockatrice corpses or touch them without gloves. It will instantly petrify you.
 * Do not eat zombie or mummy corpses — they are rotten.
+* Wraith corpses can be eaten, though. They will give you an experience level.
 * Do not eat when you are overly satisfied. It might choke and kill you.
 * Some mushrooms can be eaten, others are poisonous.
 * Fruits are good vegetarian food and some of them give you stats.
 * Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
+* Eating a lizard corpse heals you from petrification. Lizard corpse also do not rot over time and weigh very little.
 * Your pet needs also food. You can check its hunger status with '/'.
 
 
