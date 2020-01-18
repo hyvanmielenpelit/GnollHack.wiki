@@ -8,7 +8,7 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 ### Melee Classes
 * **Barbarian**: A strong melee warrior, who starts with poison resistance.
 * **Caveman**: A strong melee warrior that uses improvised weapons, such as a club and a sling. He can practice cannibalism without a punishment.
-* **Knight**: A heavily armored warrior, who is able to ride his horse and use a lance for jousting his enemies.
+* **Knight**: A heavily armored warrior, who is able to ride his horse and use a lance for jousting his enemies. The knight also follows a special conduct of honor, which prevents him from attacking fleeing enemies and eating food when satisfied.
 * **Valkyrie**: A strong female melee warrior, who starts with cold resistance and stealth
 
 ### Ranged Classes
