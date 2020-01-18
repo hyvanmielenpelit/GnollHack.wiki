@@ -54,7 +54,7 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
 
-Most corpses become rotted very fast, which means that you should eat the corpses immediately that you have killed them. If you eat a rotten or tainted corpse, you will become deathly sick and die within some turns. If this happens, you can pray to your god (Alt-p) to heal you.
+Most corpses become rotten very fast, which means that you should eat the corpses immediately that you have killed them. If you eat a rotten or tainted corpse, you will become deathly sick and die within some turns. If this happens, you can pray to your god (Alt-p) to heal you.
 
 * Eating normal animals, such as jackals and sewer rats is safe.
 * Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
