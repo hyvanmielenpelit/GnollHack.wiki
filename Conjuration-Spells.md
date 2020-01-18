@@ -33,11 +33,17 @@
 ## Level 5
 
 * Animate Fire
+
+## Level 6
+
 * Call Hierarch Modron
 
 ## Level 7
 
 * Animate Air
+
+## Level 8
+
 * Summon Demon
 
 ## Level 9
@@ -46,6 +52,12 @@
 
 ## Level 10
 
-* Black Blade of Disaster
 * Great Yendorian Summoning
+
+## Level 11
+
+* Black Blade of Disaster
+
+## Level 12
+
 * Wish
