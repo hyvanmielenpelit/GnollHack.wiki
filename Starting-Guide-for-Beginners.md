@@ -293,7 +293,7 @@ If an altar is of the same alignment as you, you can additionally use the altar 
 Sacrificing is the best way to get artifacts in the early game. Also, having a _wand of create monster_ is greatly useful, when you want to create monsters to sacrifice for your god.
 
 ### Converting an Altar
-If an altar is of wrong alignment, you can try to convert it to your god by sacrificing creatures upon it. The chance to convert an altar depends on your experience level, being 50% at level 4 and about 70–85% on high levels.
+If an altar is of wrong alignment, you can try to convert it to your god by sacrificing creatures upon it. The chance to convert an altar depends on your experience level, being 50% at level 4 and about 70–85% at high levels.
 
 ### Praying at an Altar
 If you drop _uncursed potions of water_ upon an altar of your alignment and pray, they will be converted to _holy water_. You can _dip items_ (Alt-d) into holy water to make uncursed items blessed and to remove the curse of cursed items.
