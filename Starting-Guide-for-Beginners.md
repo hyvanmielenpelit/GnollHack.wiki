@@ -28,6 +28,8 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 * You can apply _an uncursed or blessed touchstone_ (one of the gray stones) on a gem to identify it.
 
 ## Spell Basics
+Spells in GnollHack work differently than in NetHack. Most spells require a material component to prepare. You must first mix the spells using 'X', which gives you a number of castings for that spell. Then, you can cast the spells in a normal way by using 'Z'.
+
 * Use 'r' to read spellbooks
 * Use 'X' to mix (prepare) spells
 * Use 'Z' to cast prepared spells
