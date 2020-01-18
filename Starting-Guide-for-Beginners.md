@@ -31,6 +31,20 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 * Use 'Alt-z' to check what exactly the spells do and to manage them
 * Each spell belongs to a spell school
 * Use 'S' to increase skill levels in a spell school, when you have enought training. This will consume one or more skill slots, increase your chance to cast spells in that school by 80%, and reduces their mana cost by a little.
-* Each spell consumes mana
+* Casting a spell consumes mana
 * Mana regenerates over time
 * Spells an also have cooldown, which needs to pass before you can cast the spells again.
+
+## Eating
+In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
+* Eating normal animals, such as jackals and sewer rats is safe.
+* Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
+* Eating bats will make you stunned, so don't do that.
+* Some corpses are acidic. You can eat them, but you lose a few hit points for doing so.
+* Some corpses give you stats and resistances, when you eat them. This the best way to gain resistances in the game.
+* Do not eat cockatrice corpses or touch them without gloves. It will instantly petrify you.
+* Do not eat when you are overly satisfied. It might choke and kill you.
+* Some mushrooms can be eaten, others are poisonous.
+* Fruits are good vegetarian food and some of them give you stats.
+* Eating a floating eye or a panther cap will give you a blind telepathy. (If you are blind, you will see sentient monsters.)
+* Your pet needs also food. You can check its hunger status with '/'.
