@@ -35,7 +35,7 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 * **Commands menu**: Alt-c
 * **Next message**: Enter
 * **Previous messages**: Ctrl-p
-* **Search**: s (finds traps and secret doors at 1/6 or so chance; can be repeated multiple times)
+* **Search**: s (finds traps and secret doors at a 1/6 or so chance; can be repeated multiple times)
 * **Open a door**: o
 * **Close a door**: c
 * **Kick**: k (useful for breaking doors, breaking locks in chests, and for martial arts kicking as a monk)
