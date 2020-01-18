@@ -39,6 +39,7 @@ Spells in GnollHack work differently than in NetHack. Most spells require a mate
 * Casting a spell consumes mana
 * Mana regenerates over time
 * A spell can also have a cooldown, which needs to pass before you can cast the spell again.
+* You do not forget spells over time.
 
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
