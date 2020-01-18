@@ -1,7 +1,7 @@
 ## Basic Commands
 * **Save**: Alt-s
 * **Quit**: Alt-q
-* **What is?**: /
+* **What is**: /
 * **Help**: ?
 * **Command menu**: Alt-c
 
