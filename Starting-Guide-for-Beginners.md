@@ -24,6 +24,7 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 
 ### Miscellaneous Classes
 * Archaeologist: A lightly armored and lightly equipped explorer, who starts with a pick-axe and a touchstone. The archaeologist is often considered one of the most difficult roles to play.
+* **Monk**: A fighter skilled in martial arts and movement spells, the monk cannot wear a body armor or a shield and is restricted to vegetarian food. However, he gains a considerable amount of resistances just by leveling up, and his bare-handed fighting skills are martial art kicks are nothing to sneer at.
 
 
 ## Basic Commands
@@ -35,6 +36,9 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 * **Next message**: Enter
 * **Previous messages**: Ctrl-p
 * **Search**: s (finds traps and secret doors at 1/6 or so chance; can be repeated multiple times)
+* **Open a door**: o
+* **Close a door**: c
+* **Kick**: k (useful for breaking doors, breaking locks in chests, and for martial arts kicking as a monk)
 
 ## Item Basics
 * Use 'i' to check your inventory
