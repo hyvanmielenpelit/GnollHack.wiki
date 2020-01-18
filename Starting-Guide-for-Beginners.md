@@ -219,10 +219,10 @@ You can throw items in NetHack to 8 basic directions. The throwing distance of a
 
 ### Polearms
 
-Polearms is a rare class of weapons that can hit 2 squares away from the player character. Although rarely used, they can be really valuable in some special encounters.
+Polearms are a rare class of weapons that can hit 2 squares away from the player character. Although rarely used, they can be really valuable in some special encounters.
 
 * You can apply 'a' a polearm to hit with it two squares away.
-* This is a safe way to kill some monsters that have dangerous melee attacks.
+* This is a safe way to kill some monsters that have dangerous melee attacks, such as sea creatures.
 
 
 ## Eating
