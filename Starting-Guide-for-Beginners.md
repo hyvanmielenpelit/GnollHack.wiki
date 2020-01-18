@@ -12,11 +12,11 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 * **Valkyrie**: A strong female melee warrior, who starts with cold resistance and stealth
 
 ### Ranged Classes
-* **Ranger**: Lightly armored archer, who is adept at ranged combat, searching and disarming traps.
+* **Ranger**: A lightly armored archer, who is adept at ranged combat, searching and disarming traps.
 
 ### Melee and Ranged Classes
-* **Rogue**: Lightly armored and cunning, the rogue is skilled at both melee and ranged combat as well as using poison and disarming traps.
-* **Samurai**: Strong melee warrior, who is also adept at ranged combat. While playing as a samurai, [some item names show up in Japanese](https://nethackwiki.com/wiki/Samurai#Japanese_names_for_items).
+* **Rogue**: A lightly armored and cunning thug. The rogue is skilled at both melee and ranged combat as well as using poison and disarming traps.
+* **Samurai**: A strong melee warrior, who is also adept at ranged combat. While playing as a samurai, [some item names show up in Japanese](https://nethackwiki.com/wiki/Samurai#Japanese_names_for_items).
 
 ### Spell-Casting Classes
 * **Healer**: A lightly equipped physician, who starts with lots of money, healing spells, healing items, and a wand of sleep.
