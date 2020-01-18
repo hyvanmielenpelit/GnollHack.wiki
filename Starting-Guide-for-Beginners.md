@@ -38,7 +38,13 @@ GnollHack features 5 races:
 * Orc
 
 ### Human
-The human race has no special abilities but can be of any class and any alignment.
+The human race has no special abilities but can be of any class and any alignment. Their attribute maximums are as follows:
+* Strength: 18/100
+* Dexterity: 18
+* Constitution: 18
+* Intelligence: 18
+* Wisdom: 18
+* Charisma: 18
 
 ### Dwarf
 Dwarves are always _lawful_ and they restricted to the following classes:
@@ -46,7 +52,8 @@ Dwarves are always _lawful_ and they restricted to the following classes:
 * Caveman
 * Valkyrie
 
-Dwarves have _infravision_ and their attribute maximums are adjusted as follows:
+Dwarves have _infravision_ and their attribute maximums are as follows:
+* Strenght: 18/100
 * Dexterity: 20 (+2 Dexterity)
 * Constitution: 20 (+2 Constitution)
 * Intelligence: 16 (-2 Intelligence)
@@ -59,11 +66,13 @@ Elves are always _chaotic_ and they are restricted to the following classes:
 * Ranger
 * Wizard
 
-Elves have _infravision_ and their attribute maximums are adjusted as follows:
+Elves have _infravision_ and their attribute maximums are as follows:
 * Strength: 18 (down from 18/100)
+* Dexterity: 18
 * Constitution: 16 (-2 to Constitution)
 * Intelligence: 20 (+2 to Intelligence)
 * Wisdom: 20 (+2 to Wisdom)
+* Charisma: 18
 
 ### Gnoll
 Gnolls can be _neutral_ and _chaotic_ and they are restricted to the following classes:
@@ -74,7 +83,8 @@ Gnolls can be _neutral_ and _chaotic_ and they are restricted to the following c
 * Rogue
 * Ranger
 
-Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe rations, and their attribute maximums are adjusted as follows:
+Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe rations, and their attribute maximums are as follows:
+* Strength: 18/100
 * Dexterity: 19 (+1 to Dexterity)
 * Constitution: 19 (+1 to Constitution)
 * Intelligence: 16 (-2 to Intelligence)
@@ -90,8 +100,10 @@ Orcs are always _chaotic _and have _poison resistance_ and _infravision_. They c
 * Rogue
 * Wizard
 
-Their attribute maximums are adjusted as follows:
+Their attribute maximums are as follows:
 * Strength: 18/50 (down from 18/100)
+* Dexterity: 18
+* Constitution: 18
 * Intelligence: 16 (-2 to Intelligence)
 * Wisdom: 16 (-2 to Wisdom)
 * Charisma: 16 (-2 to Charisma)
