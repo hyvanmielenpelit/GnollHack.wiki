@@ -16,7 +16,7 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 
 ### Melee and Ranged Classes
 * **Rogue**: Lightly armored and cunning, the rogue is skilled at both melee and ranged combat as well as using poison and disarming traps.
-* **Samurai**: Strong melee warrior, who is also adept at ranged combat. While playing as a samurai, some item names show up in Japanese.
+* **Samurai**: Strong melee warrior, who is also adept at ranged combat. While playing as a samurai, [some item names show up in Japanese](https://nethackwiki.com/wiki/Samurai#Japanese_names_for_items).
 
 ### Spell-Casting Classes
 * **Healer**: A lightly equipped physician, who starts with lots of money, healing spells, healing items, and a wand of sleep.
