@@ -67,7 +67,7 @@ Elves are always _chaotic_ and they are restricted to the following classes:
 * Wizard
 
 Elves have _infravision_ and their attribute maximums are as follows:
-* Strength: 18 (down from 18/100)
+* Strength: 18
 * Dexterity: 18
 * Constitution: 16 (-2 to Constitution)
 * Intelligence: 20 (+2 to Intelligence)
@@ -101,7 +101,7 @@ Orcs are always _chaotic _and have _poison resistance_ and _infravision_. They c
 * Wizard
 
 Their attribute maximums are as follows:
-* Strength: 18/50 (down from 18/100)
+* Strength: 18/50
 * Dexterity: 18
 * Constitution: 18
 * Intelligence: 16 (-2 to Intelligence)
