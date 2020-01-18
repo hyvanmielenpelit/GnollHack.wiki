@@ -60,6 +60,9 @@ Dwarves have _infravision_ and their attribute maximums are as follows:
 * Wisdom: 16 (-2 Wisdom)
 * Charisma: 16 (-2 Charisma)
 
+Dwarves are peaceful to you.
+
+
 ### Elf
 Elves are always _chaotic_ and they are restricted to the following classes:
 * Priest
@@ -73,6 +76,9 @@ Elves have _infravision_ and their attribute maximums are as follows:
 * Intelligence: 20 (+2 to Intelligence)
 * Wisdom: 20 (+2 to Wisdom)
 * Charisma: 18
+
+Elves are peaceful to you.
+
 
 ### Gnoll
 Gnolls can be _neutral_ and _chaotic_ and they are restricted to the following classes:
@@ -91,7 +97,8 @@ Gnolls can _smell rotten food_, gain triple amount of nutrition from tripe ratio
 * Wisdom: 16 (-2 to Wisdom)
 * Charisma: 16 (-2 to Charisma)
 
-Gnolls are also immune to lycanthropy.
+Gnolls are also immune to lycanthropy. Also, dwarves and gnolls are mostly peaceful to you.
+
 
 ## Orc
 Orcs are always _chaotic_ and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of following classes:
@@ -107,6 +114,29 @@ Their attribute maximums are as follows:
 * Intelligence: 16 (-2 to Intelligence)
 * Wisdom: 16 (-2 to Wisdom)
 * Charisma: 16 (-2 to Charisma)
+
+Orcs are mostly peaceful to you.
+
+
+## Alignment
+GnollHack, like NetHack, has 3 alignments to choose from, even though all alignments are not available to all classes and all races:
+* Lawful
+* Neutral
+* Chaotic
+
+### Lawful
+* You are not allowed to commit a murder of peaceful human, such as guards.
+* You are not allowd to use poisoned weapons.
+* Some other actions, such as genociding monsters, bring you penalty.
+* Angelic beings and many lawful monsters, such as dwarves and titans, are peaceful to you.
+
+### Neutral
+* You are not allowed to commit a murder of peaceful human, such as guards.
+* Some neutral monsters, such as gnomes and some animals, are peaceful to you.
+
+### Chaotic
+* You mostly do not suffer penalty for commiting "evil" actions.
+* Some chaotic monsters, such as orcs, may be peaceful to you.
 
 
 ## Basic Commands
