@@ -3,9 +3,9 @@
 * Use 'w' to wield weapons
 * Use 'W' to wear armors
 * Use 'T' or 'Alt-t' to take off armor
-* Use ',' to pick up items
 * Use 'P' to put on items
 * Use 'R' to remove items
+* Use ',' to pick up items
 * Use 'd' or 'D' to drop items
 * Use 'x' to change between readied weapon/armor sets
 
