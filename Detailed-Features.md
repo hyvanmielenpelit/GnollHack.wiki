@@ -1,6 +1,6 @@
 ## Build
 * Based on NetHack 3.6.2.
-* 32-bit — 64-bit version is upcoming, though.
+* 64-bit
 * Windows binaries only at the moment — macOS and Linux are upcoming, though.
 
 ## General
