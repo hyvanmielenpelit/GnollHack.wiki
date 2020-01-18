@@ -7,7 +7,10 @@
 * Use 'R' to remove items
 * Use ',' to pick up items
 * Use 'd' or 'D' to drop items
+* Use 'Alt-x' to check item stats
 * Use 'x' to change between readied weapon/armor sets
+* Use 'l' to open a container
+* Use 'a' to apply an item
 
 ## Item identification
 
