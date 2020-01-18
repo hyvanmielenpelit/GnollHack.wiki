@@ -6,9 +6,10 @@ The death in NetHack is permanent, and once dead, you will need to start the gam
 GnollHack features the same classes as NetHack. They are often called _roles_.
 
 ### Melee Classes
-* **Barbarian**: Strong melee warrior, who starts with poison resistance
+* **Barbarian**: A strong melee warrior, who starts with poison resistance.
+* **Caveman**: A strong melee warrior that uses improvised weapons, such as a club and a sling. He can practice cannibalism without a punishment.
 * **Knight**: A heavily armored warrior, who is able to ride his horse and use a lance for jousting his enemies.
-* **Valkyrie**: Strong female melee warrior, who starts with cold resistance and stealth
+* **Valkyrie**: A strong female melee warrior, who starts with cold resistance and stealth
 
 ### Ranged Classes
 * **Ranger**: Lightly armored archer, who is adept at ranged combat, searching and disarming traps.
@@ -18,7 +19,11 @@ GnollHack features the same classes as NetHack. They are often called _roles_.
 * * **Samurai**: Strong melee warrior, who is also adept at ranged combat.
 
 ### Spell-Casting Classes
-* **Priest**: An armored 
+* **Healer**: A lightly equipped physician, who starts with healing spells, healing items, and a wand of sleep.
+* **Priest**: An armored zealot, who is skilled in clerical and healing spells. Chaotic Priest is also skilled in necromancy, while neutral and lawful priest practice abjuration spells.
+
+### Miscellaneous Classes
+* Archaeologist: A lightly armored and lightly equipped explorer, who starts with a pick-axe and a touchstone. The archaeologist is often considered one of the most difficult roles to play.
 
 
 ## Basic Commands
