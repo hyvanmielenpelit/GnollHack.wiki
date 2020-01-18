@@ -279,7 +279,10 @@ A green "Skill" text will appear in the status bar, when you can spend skill slo
 
 
 ## Altars
-Altars are extremely useful in GnollHack. They can belong to any alignment. Regardless of the alignment of the altar, you can use them to identify the blessed/uncursed/cursed status of items by dropping items on them.
+Altars are extremely useful in GnollHack. They can belong to any alignment.
+
+### Identifying Blessed/Uncursed/Cursed status of Items
+Regardless of the alignment of the altar, you can use them to identify the blessed/uncursed/cursed status of items by dropping items on them.
 
 ### Sacrificing Monsters
 If an altar is of the same alignment as you, you can additionally use the altar to sacrifice monsters to your god by using 'Alt-o' (offer). If the sacrifice is of adequately high level and is not rotten, it can have a number of beneficial effects:
