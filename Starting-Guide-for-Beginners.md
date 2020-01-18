@@ -295,7 +295,7 @@ Sacrificing is the best way to get artifacts in the early game. Also, having a _
 If an altar is of wrong alignment, you can try to convert it to your god by sacrificing creatures upon it. The chance to convert an altar depends on your experience level, being 50% at level 4 and about 70–85% on high levels.
 
 ### Praying at an Altar
-If you drop uncursed potions of water upon an altar of your alignment and pray, they will be converted to _holy water_. You can dip items (Alt-d) into holy water to make uncursed items blessed and to remove the curse of cursed items.
+If you drop _uncursed potions of water_ upon an altar of your alignment and pray, they will be converted to _holy water_. You can _dip items_ (Alt-d) into holy water to make uncursed items blessed and to remove the curse of cursed items.
 
 You can also pray on an altar to receive some favor from your God, such as to get a spellbook.
 
