@@ -21,7 +21,7 @@ Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weap
 * Shopkeepers will identify items for a fee.
 * Oracle will identify items for a fee.
 * You can use a _wand of identify_ to identify several items.
-* Experienced players identify items in a shop based on their price.
+* Experienced players identify items in a shop based on their price. For example, a _scroll of identify_ has a very low price in a shop. It's base price is $20, and the sell price is often about 1/2 of that, so if you are selling a scroll for about $10, means that it is a _scroll of identify_, because no other scroll is so cheap.
 * You can apply _an uncursed or blessed touchstone_ (one of the gray stones) on a gem to identify it.
 
 ## Spell Basics
