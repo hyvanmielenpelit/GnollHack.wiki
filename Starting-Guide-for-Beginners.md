@@ -53,7 +53,7 @@ Dwarves are always _lawful_ and they restricted to the following classes:
 * Valkyrie
 
 Dwarves have _infravision_ and their attribute maximums are as follows:
-* Strenght: 18/100
+* Strength: 18/100
 * Dexterity: 20 (+2 Dexterity)
 * Constitution: 20 (+2 Constitution)
 * Intelligence: 16 (-2 Intelligence)
