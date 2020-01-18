@@ -2,7 +2,7 @@
 * Use 'i' to check your inventory
 * Use 'w' to wield weapons
 * Use 'W' to wear armors
-' Use 'T' or 'Alt-t' to take off armor
+* Use 'T' or 'Alt-t' to take off armor
 * Use ',' to pick up items
 * Use 'P' to put on items
 * Use 'R' to remove items
