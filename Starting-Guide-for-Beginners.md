@@ -101,7 +101,7 @@ Gnolls are also _immune to lycanthropy_. Also, dwarves and gnolls are mostly pea
 
 
 ## Orc
-Orcs are always _chaotic_ and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of following classes:
+Orcs are always _chaotic_ and have _poison resistance_ and _infravision_. They can also practice _cannibalism_ without a punishment. They can be of the following classes:
 * Barbarian
 * Ranger
 * Rogue
