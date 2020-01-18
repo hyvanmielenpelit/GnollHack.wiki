@@ -11,6 +11,8 @@
 * Use 'x' to change between readied weapon/armor sets
 * Use 'l' (lowercase L) to open a container
 * Use 'a' to apply an item
+* Use 'r' to read a scroll or a spellbook
+* Use 'z' to zap a wand
 
 ## Item Identification
 
