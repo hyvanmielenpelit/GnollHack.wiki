@@ -152,6 +152,15 @@ GnollHack, like NetHack, has 3 alignments to choose from, even though all alignm
 * **Close a door**: c
 * **Kick**: k (useful for breaking doors, breaking locks in chests, and for martial arts kicking as a monk)
 
+## Basic Movement
+You normally use the **number pad** for movement.
+
+If your keyboard lacks a number pad, you can use the **arrow keys** for movement and the following keys for diagonal movement:
+* **1**: Southwest
+* **3**: Southeast
+* **7**: Northwest
+* **9**: Northeast
+
 ## Item Basics
 * Use 'i' to check your inventory
 * Use 'w' to wield weapons
