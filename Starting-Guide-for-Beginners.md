@@ -1,0 +1,35 @@
+## Item Basics
+* Use 'i' to check your inventory
+* Use 'w' to wield weapons
+* Use 'W' to wear armors
+' Use 'T' or 'Alt-t' to take off armor
+* Use ',' to pick up items
+* Use 'P' to put on items
+* Use 'R' to remove items
+* Use 'd' or 'D' to drop items
+* Use 'x' to change between readied weapon/armor sets
+
+## Item identification
+
+* Items in NetHack can be blessed, uncursed, or cursed. If you wield a cursed weapon or put on a cursed armor, ring, or other wearable item, they stick to you and you cannot remove them.
+* Items can have also many negative effects.
+* Therefore, it is often best that you identify items before you use them.
+* You can check if an item is cursed by dropping it on the ground and seeing if your pet steps on it. Pets do not step over cursed items and if they do, the game will tell that they do it "reluctantly".
+* You can also drop items on an altar. This will immediately identify the item's blessed/uncursed/cursed state. Black flash means cursed, no flash means uncursed, white flash means blessed.
+* If you find a scroll of identify, you can read it to identify one or more items. Even a cursed scroll will do.
+* Shopkeepers will identify items for a fee.
+* Oracle will identify items for a fee.
+* You can use a wand of identify to identify several items.
+* Experienced players identify items in a shop based on their price.
+* You can apply an uncursed or blessed touchstone (one of the graystones) on a gem to identify it.
+
+## Spell Basics
+* Use 'r' to read spellbooks
+* Use 'X' to mix (prepare) spells
+* Use 'Z' to cast prepared spells
+* Use 'Alt-z' to check what exactly the spells do and to manage them
+* Each spell belongs to a spell school
+* Use 'S' to increase skill levels in a spell school, when you have enought training. This will consume one or more skill slots, increase your chance to cast spells in that school by 80%, and reduces their mana cost by a little.
+* Each spell consumes mana
+* Mana regenerates over time
+* Spells an also have cooldown, which needs to pass before you can cast the spells again.
