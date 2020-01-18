@@ -125,13 +125,13 @@ GnollHack, like NetHack, has 3 alignments to choose from, even though all alignm
 * Chaotic
 
 ### Lawful
-* You are not allowed to commit a murder of peaceful human, such as guards.
+* You are not allowed to commit a murder of a peaceful human, such as guards.
 * You are not allowd to use poisoned weapons.
 * Some other actions, such as genociding monsters, bring you penalty.
 * Angelic beings and many lawful monsters, such as dwarves and titans, are peaceful to you.
 
 ### Neutral
-* You are not allowed to commit a murder of peaceful human, such as guards.
+* You are not allowed to commit a murder of a peaceful human, such as guards.
 * Some neutral monsters, such as gnomes and some animals, are peaceful to you.
 
 ### Chaotic
