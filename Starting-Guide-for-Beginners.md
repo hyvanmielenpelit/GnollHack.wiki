@@ -288,7 +288,15 @@ If an altar is of the same alignment as you, you can additionally use the altar 
 
 Sacrificing is the best way to get artifacts in the early game. Also, having a _wand of create monster_ is greatly useful, when you want to create monsters to sacrifice for your god.
 
-### Converting an altar
-If the altar is of a wrong alignment, you can try to convert it to your god by sacrificing creatures upon it. The chance to convert an altar depends on your experience level, being 50% at level 4 and about 70–85% on high levels.
+### Converting an Altar
+If an altar is of wrong alignment, you can try to convert it to your god by sacrificing creatures upon it. The chance to convert an altar depends on your experience level, being 50% at level 4 and about 70–85% on high levels.
 
-### Praying at an altar
+### Praying at an Altar
+If you drop uncursed potions of water upon an altar of your alignment and pray, they will be converted to _holy water_. You can dip items (Alt-d) into holy water to make uncursed items blessed and to remove the curse of cursed items.
+
+You can also pray on an altar to receive some favor from your God, such as to get a spellbook.
+
+## Praying
+You can use 'Alt-p' to pray in GnollHack. If you pray in an emergency situation and your god is pleased with you, you will be saved from the situation. You should remember to do so, whenever you have lycanthropy, petrification, low hit points, you are deathly sick, and so on.
+
+It is not always safe to pray. Usuallyt, there is a delay, called prayer timeout, which must pass before you can pray safely. Usually, the first safe time to pray is turn 301, and whenever you pray, you need to wait 50–1000 turns until you can do so again.
