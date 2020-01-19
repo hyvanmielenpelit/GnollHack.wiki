@@ -25,7 +25,7 @@ See [[Detailed Features]] for more information.
 ## Getting Started
 [[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
 
-[[GnollHack Keyboard Commands]] — See this guide for the basic keyboard command information as well as to familiarize yourself with what commands are different from NetHack. Good for pros and beginners alike.
+[[Keyboard Commands]] — See this guide for the basic keyboard command information as well as to familiarize yourself with what commands are different from NetHack. Good for pros and beginners alike.
 
 
 ## Discussion Forum
