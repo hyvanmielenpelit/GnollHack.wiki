@@ -40,7 +40,6 @@
 * Silver dragon hatchling now properly has reflection.
 * Juiblex's swallowing and sickening attack now actually makes other monsters sick and kills them in 20 turns.
 * Some monsters have a name, which you can ask through chatting.
-* New monster class Gnoll 'G'. Includes Gnolls and Flinds. Gnomes have been moved to 'g'.
 
 ## Skills
 ### Disarm Traps
