@@ -34,11 +34,13 @@
 ### Scrolls
 * Added scrolls of protect weapon and protect armor, which do the same as reading an enchant weapon/armor scroll confused.
 
+
 ## Monster Changes
 * Dragon hatchlings have a chance to drop dragon scales.
 * Silver dragon hatchling now properly has reflection.
 * Juiblex's swallowing and sickening attack now actually makes other monsters sick and kills them in 20 turns.
 * Some monsters have a name, which you can ask through chatting.
+* New monster class Gnoll 'G'. Includes Gnolls and Flinds. Gnomes have been moved to 'g'.
 
 ## Skills
 ### Disarm Traps
