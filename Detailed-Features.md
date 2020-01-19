@@ -58,6 +58,8 @@
 * You can see the monster difficulty level by using '/'.
 * Demons summon other demons more seldomly.
 * Some letter changes. Gnomes are now in 'g', lesser undead in 'z', and greater undead in 'Z'. Zruty is now in 'Y'.
+* New monster class Gnoll 'G'. Includes Gnolls and Flinds.
+
 
 ## Pets
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
