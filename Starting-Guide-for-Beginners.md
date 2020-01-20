@@ -271,6 +271,8 @@ Each spell has a chance to succeed or to fail. This depends on several factors, 
 * You do not forget spells over time.
 * Remember that wearing heavy armor will make spell casting more difficult. You can check armor's spell casting penalty by using 'Alt-x'.
 
+Some spells allow you to choose a direction. You can use the same keys as for movement, and additionally you can use '.' to target yourself.
+
 
 ## Skill Basics
 You gain 1 skill slot every experience level you get. You can spend the skill slots in available skills, which you can find by pressing 'S'. However, you cannot spend skill slots in skills that have not had enough training. Therefore, you need to train the skills before you can level them up. You train weapon skills by successfully hitting with an appropriate weapon, and you train magic skills by successfully casting appropriate spells. When your training in a skill exceeds a certain level, you can level it up, granted that you have enough unspent skill slots. Leveling up skills costs the following (except for Martial Arts):
