@@ -10,6 +10,22 @@
 * Priest: Expert
 * Samurai: Skilled
 
+## Minor Cantrips
+
+* Commune
+
+## Major Cantrips
+
+* Enlightenment
+
+## Level 1
+
+* Stick to Snake
+
+## Level 2
+
+* Stick to Cobra
+
 ## Level 3
 
 * Bless
@@ -42,3 +58,7 @@
 ## Level 9
 
 * Heavenly Army
+
+## Level 10
+
+* Prayer
