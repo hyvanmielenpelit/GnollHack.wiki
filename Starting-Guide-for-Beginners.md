@@ -1,6 +1,6 @@
 GnollHack, like NetHack, is a dungeon-exploration role-playing-game, where you descend to the bottom of the dungeon, gathering items, experience, and new skills while doing so. Your goal is to complete the main quest — to retrieve the Amulet of Yendor from the sanctuary of Moloch and return it to your god. On the way, you will meet many dangerous monsters, such as the Medusa whose mere gaze will turn you to stone, traps, and puzzles, until you have achieved your goal.
 
-The death in GnollHack is permanent, and once dead, you will need to start the game again. However, you can activate an exploration mode by 'Alt-e', which allows you to continue playing after dying.
+Death in GnollHack is permanent, and once dead, you will need to start the game again. However, you can activate an exploration mode by 'Alt-e', which allows you to continue playing after dying.
 
 ## Classes
 GnollHack features the same classes as NetHack. They are often called _roles_.
@@ -212,7 +212,7 @@ You can fire missiles in GnollHack to 8 basic directions. You need to wield a la
 * Use 'Q' to put your arrows or bolts into a quiver.
 * Use 'f' to fire a missile from your quiver.
 * You get to-hit penalties depending on the range that you fire the missile.
-* You cannot hit monsters in a melee range with a ranged weapon. There is a to-hit penalty of up to -20 for doing that.
+* You cannot hit monsters in melee range with a ranged weapon. There is a to-hit penalty of up to -20 for doing that.
 
 ### Ranged Combat with Throwing Weapons
 
@@ -220,7 +220,7 @@ You can throw items in GnollHack to 8 basic directions. The throwing distance of
 
 * Use 't' to throw a throwing weapon in your inventory.
 * You get to-hit penalties depending on the distance you throw the weapon.
-* You cannot hit monsters in a melee range with a throwing weapon. There is a to-hit penalty of up to -20 for doing that.
+* You cannot hit monsters in melee range with a throwing weapon. There is a to-hit penalty of up to -20 for doing that.
 
 ### Polearms
 
@@ -233,7 +233,7 @@ Polearms are a rare class of weapons that can hit 2 squares away from the player
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
 
-Most corpses become rotten very fast, which means that you should eat them immediately after you have killed the monsters. If you eat a rotten or tainted corpse, you will become deathly sick and be about to die within some turns. If this happens, you can pray to your god (Alt-p) to heal you.
+Most corpses become rotten very fast, which means that you should eat them immediately after you have killed the monsters. If you eat a rotten or tainted corpse, you will become deathly sick and die within a few turns. If this happens, you can pray to your god (Alt-p) to heal you.
 
 * Eating normal animals, such as jackals and sewer rats is safe.
 * Some creatures are poisonous to eat, such as kobolds. You need to have poison resistance to eat them.
