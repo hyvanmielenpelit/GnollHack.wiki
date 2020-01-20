@@ -1,0 +1,1 @@
+![Text-based graphics](https://images.gnollhack.com/wiki/tty-guide.png)
