@@ -153,6 +153,8 @@ GnollHack, like NetHack, has 3 alignments to choose from, even though all alignm
 * **Kick**: k (useful for breaking doors, breaking locks in chests, and for martial arts kicking as a monk)
 * **Options**: O
 * **Chat**: C
+* **Go down stairs**: >
+* **Go up stairs**: <
 
 ## Basic Movement
 You normally use the **number pad** for movement.
