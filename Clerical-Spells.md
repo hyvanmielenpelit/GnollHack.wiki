@@ -35,6 +35,7 @@
 ## Level 4
 
 * Heavenly Warrior
+* Prayer
 * Remove Curse
 
 ## Level 5
@@ -61,4 +62,4 @@
 
 ## Level 10
 
-* Prayer
+* Absolution
