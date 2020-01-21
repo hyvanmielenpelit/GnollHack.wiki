@@ -31,8 +31,26 @@
 
 ## Level 4
 
+* Haste Other
 * Mass Slow
 * Teleport Away
+
+## Level 5
+
+* Circle of Teleportation
+* Controlled Teleport
+
+## Level 6
+
+* Level Teleport
+
+## Level 7
+
+* Portal
+
+## Level 8
+
+* Controlled Level Teleport
 
 ## Level 9
 
