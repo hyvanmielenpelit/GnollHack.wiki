@@ -13,6 +13,10 @@
 * Priest: Expert
 * Ranger: Basic
 
+## Minor Cantrips
+
+* Minor Healing
+
 ## Major Cantrips
 
 * Cure Blindness
