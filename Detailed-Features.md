@@ -2,6 +2,7 @@
 * Based on NetHack 3.6.2.
 * 32-bit and 64-bit. Both environments work.
 * Windows binaries only at the moment — macOS and Linux are upcoming, though.
+* No graphical user interface — it will be coming later.
 
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
