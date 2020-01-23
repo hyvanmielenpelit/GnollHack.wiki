@@ -30,7 +30,7 @@ See [[Detailed Features]] for more information.
 [[Quick Guide to Text-Based User Interface]] — Quick look to the basic of the traditional text-based user interface, also called TTY or ASCII graphics.
 
 ## Discussion Forum
-[GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/)
+[GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
 ## Beta Test Information
-[[Beta Test Information Page|Beta Test]]
+[[Beta Test Information Page|Beta Test]] — Here you can find information about what to test and how to report bugs.
