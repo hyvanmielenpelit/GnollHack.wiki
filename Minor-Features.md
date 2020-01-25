@@ -1,6 +1,7 @@
 ## General
 * Players can become slowed, which reduces their speed to 2/3 of their base speed (usually to 8) and negates the fast and very fast intrinsics and extrinsics. So, one's speed can end up being reduced from 20 (very fast) to 8, which is effectively -60% to speed.
 * Using 'Shift + Direction' to run no longer enters known traps.
+* Finding secret doors with bad luck (-3 or lower) is now actually possible.
 
 ## Role Changes
 
