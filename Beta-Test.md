@@ -1,5 +1,5 @@
 ## Beta Test Information
-* Only Windows and Linux supported.
+* Windows and Linux supported.
 * Only the TTY interface is available. A graphical user interface has not yet been made.
 * Game has been tested well only in the beginning levels. At lower levels there can be bugs. We need to catch and kill them.
 * Higher level spells have not been thoroughly tested.
