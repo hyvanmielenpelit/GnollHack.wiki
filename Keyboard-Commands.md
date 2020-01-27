@@ -37,7 +37,7 @@ Most of them are valid for GnollHack as well, except for what is reported below.
 * **Abilities**: A
 * **Break item**: Ctrl-b
 * **Commands list**: Alt-c
-* **Dig**: Ctrl-d (useful in garden rooms for finding roots)
+* **Dig**: Alt-g (useful in garden rooms for finding roots)
 * **Character statistics**: Alt-y
 * **Mix (prepare) spells**: X
 * **Examine item**: Alt-x
