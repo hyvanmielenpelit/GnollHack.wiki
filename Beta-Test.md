@@ -22,4 +22,4 @@ Beta testers are asked to test the balance of the game.
 1. Take a screenshot of the problem.
    * In Windows 10, you can use 'Windows Key + Shift + s' and then select a window capture. Then click on the GnollHack window.
    * In previous Windows versions, you can use the Snipping Tool.
-2. [Make an issue](https://github.com/hyvanmielenpelit/GnollHack/issues) and copy-paste the screenshot to the issue along with a description what happened.
+2. [Make an issue](https://github.com/hyvanmielenpelit/GnollHack/issues) and copy-paste the screenshot to the issue along with a description what happened. Remember to use a label, such as "**Windows 32-bit**" to note on which system the bug occurred.
