@@ -22,6 +22,6 @@ Beta testers are asked to test the balance of the game.
 1. Take a screenshot of the problem.
    * In Windows 10, you can use 'Windows Key + Shift + s' and then select a window capture. Then click on the GnollHack window.
    * In previous Windows versions, you can use the Snipping Tool.
-2. [Make an issue](https://github.com/hyvanmielenpelit/GnollHack/issues) or make a post on our [discussion forum].(https://community.soundmindgames.com/forums/gnollhack.18/)
+2. [Make an issue](https://github.com/hyvanmielenpelit/GnollHack/issues) or make a post on our [discussion forum](https://community.soundmindgames.com/forums/gnollhack.18/).
    * Copy-paste the screenshot and add a description of what happened.
    * Remember to use a label (GitHub) or thread prefic (discussion forum), such as "**Windows 32-bit**" to note on which system the bug occurred. If you do not know whether your GnollHack is running as 32-bit or 64-bit program, you can check [this article](https://community.soundmindgames.com/threads/how-to-check-if-you-are-running-a-32-bit-or-64-bit-application.36/).
