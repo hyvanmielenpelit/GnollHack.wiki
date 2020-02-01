@@ -172,7 +172,7 @@ If your keyboard lacks a number pad, you can use the **arrow keys** for movement
 * Use 'T' or 'Alt-t' to take off armor
 * Use 'P' to put on items, such as rings
 * Use 'R' to remove items, such as rings
-* Use ',' to pick up items
+* Use ',' (comma) to pick up items
 * Use 'd' or 'D' to drop items
 * Use 'Alt-x' to check item stats
 * Use 'x' to change between readied weapon/armor sets
