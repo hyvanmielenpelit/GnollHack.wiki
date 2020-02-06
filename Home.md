@@ -29,6 +29,13 @@ See [[Detailed Features]] for more information.
 
 [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
 
+## Public Servers
+You can play GnollHack on public servers through SSH:
+* `ssh play@server.gnollhack.com` (US Ohio)
+* `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
+
+Windows user should use [PuTTY](https://www.putty.org/).
+
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
