@@ -34,7 +34,7 @@ You can play GnollHack on public servers through SSH:
 * `ssh play@server.gnollhack.com` (US Ohio)
 * `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
 
-Windows user should use [PuTTY](https://www.putty.org/).
+Windows user should use [PuTTY](https://www.putty.org/). Linux and macOS users should use the terminal.
 
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
