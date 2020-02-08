@@ -36,6 +36,8 @@ In addition to [downloading the desktop version](https://github.com/hyvanmielenp
 
 Windows user should use [PuTTY](https://www.putty.org/). Linux and macOS users should use the terminal.
 
+Public servers do not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring Putty for IBM Graphics]] easily.
+
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
