@@ -9,7 +9,7 @@ You need to set Window → Translation → Remote Character Set to "CP437".
 
 ![Normal SSH](https://images.gnollhack.com/wiki/IBMGraphicsWithPuTTY/PuTTYWindowTranslation.png)
 
-## 2. In GnollHack Options (O), set "symset" to "IBM Graphics"
+## 2. In GnollHack Options (O), set "symset" to "IBMgraphics"
 
 ![Normal SSH](https://images.gnollhack.com/wiki/IBMGraphicsWithPuTTY/ServerOptions1.png)
 
