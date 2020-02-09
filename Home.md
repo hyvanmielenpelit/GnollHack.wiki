@@ -38,7 +38,7 @@ https://github.com/hyvanmielenpelit/GnollHack/releases
 3. Click GnollHack.exe to play.
 
 ## Public Servers
-In addition to [downloading the desktop version](https://github.com/hyvanmielenpelit/GnollHack/releases), you can play GnollHack on public servers through SSH:
+You can play GnollHack on public servers through SSH (especially if you are using macOS or Linux):
 * `ssh play@server.gnollhack.com` (US Ohio)
 * `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
 
