@@ -30,7 +30,12 @@ See [[Detailed Features]] for more information.
 [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
 
 ## Download
+You can download the latest Windows binaries using the following link:
 https://github.com/hyvanmielenpelit/GnollHack/releases
+
+1. Download the **zip file** attached to the latest release.
+2. Unzip it to a folder on your computer.
+3. Click GnollHack.exe to play.
 
 ## Public Servers
 In addition to [downloading the desktop version](https://github.com/hyvanmielenpelit/GnollHack/releases), you can play GnollHack on public servers through SSH:
