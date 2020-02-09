@@ -24,5 +24,4 @@ Beta testers are asked to test the balance of the game.
    * In previous Windows versions, you can use the Snipping Tool.
 2. [Make an issue on GitHub](https://github.com/hyvanmielenpelit/GnollHack/issues) or [make a post on our discussion forum](https://community.soundmindgames.com/forums/gnollhack.18/).
    * Copy-paste the screenshot and add a description of what happened.
-   * Remember to use a **label** (GitHub) or a **thread prefix** (discussion forum), such as "**Windows 32-bit**" to note on which system the bug occurred. If you do not know whether GnollHack is running as a 32-bit or 64-bit program, you can check [this article](https://community.soundmindgames.com/threads/how-to-check-if-you-are-running-a-32-bit-or-64-bit-application.36/).
-   * On the discussion forum, there are premade threads for reporting bugs, and thus you can post your bug in one of these threads.
+   * Remember to use a **label** (GitHub) or a **thread prefix** (discussion forum), such as "**Windows 32-bit**" to note on which system the bug occurred. If you do not know whether GnollHack is running as a 32-bit or 64-bit program, you can check [this article](https://community.soundmindgames.com/threads/how-to-check-if-you-are-running-a-32-bit-or-64-bit-application.36/). If you are using SSH this is unnecessary, but you can still label this with a SSH label.
