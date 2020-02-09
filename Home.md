@@ -36,7 +36,7 @@ In addition to [downloading the desktop version](https://github.com/hyvanmielenp
 
 Windows user should use [PuTTY](https://www.putty.org/). Linux and macOS users should use the terminal.
 
-SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. Linux users can also make IBMgraphics to work on their systems by following [these instructions](https://nethackwiki.com/wiki/IBMgraphics).
+SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. macOS and Linux users can also make IBMgraphics to work on their systems by following [these instructions](https://nethackwiki.com/wiki/IBMgraphics).
 
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
