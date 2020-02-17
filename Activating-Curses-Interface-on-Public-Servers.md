@@ -3,10 +3,12 @@ First, you need to set the **remote chatacter set** to CP437 on your SSH Client.
 
 ## 2. Increase the size of the SSH window to 110x32
 Next, you need to increase the size of the SSH terminal window. Let's make it 110x32. Below is an example how to do it in PuTTY:
+
 ![SSH Window Size](https://images.gnollhack.com/wiki/Curses/putty-window-size.png)
 
 ## 3. Set the options on Public Servers
 First login to the public server. In your starting screen, select 'o' Edit options.
+
 ![Server Options](https://images.gnollhack.com/wiki/Curses/server-options.png)
 
 Then add the following lines at the end of the configuration file:
@@ -25,6 +27,7 @@ Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 
 ## 4. It works
 Now play the game.
+
 ![Curses Works](https://images.gnollhack.com/wiki/Curses/curses-works.png)
 
 And also the arrow keys work for movement!
