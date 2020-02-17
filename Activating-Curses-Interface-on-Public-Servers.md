@@ -6,7 +6,7 @@ Next, you need to increase the size of the SSH terminal window. Let's make it 11
 
 ![SSH Window Size](https://images.gnollhack.com/wiki/Curses/putty-window-size.png)
 
-## 3. Set the options on Public Servers
+## 3. Modify the Options on the Public Server
 First login to the public server. In your starting screen, select 'o' Edit options.
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/server-options.png)
