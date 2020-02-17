@@ -46,6 +46,8 @@ Windows user should use [PuTTY](https://www.putty.org/). Linux and macOS users s
 
 SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. macOS and Linux users can also make IBM graphics work on their systems by following [these instructions](https://nethackwiki.com/wiki/IBMgraphics).
 
+If you do not have a numberpad on your keyboard, you might be in problems since, arrow keys do not work on public servers by default. However, you can [[activate Curses Interface|Activating Curses Interface on Public Servers]] — an alternative interface for GnollHack — which supports movement by arrow keys.
+
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
