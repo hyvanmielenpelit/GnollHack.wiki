@@ -1,4 +1,4 @@
-Curses interface is an alternative user interface in GnollHack. It also supports arrow keys for movement on public servers.
+Curses interface is an alternative user interface for GnollHack. It also supports arrow keys for movement on public servers.
 
 ## 1. Set Remote Character Set to CP437 in the SSH client
 First, you need to set the **remote chatacter set** to CP437 on your SSH Client. If you are using PuTTY, you can set Window → Translation → Remote Character Set to "CP437".
