@@ -9,10 +9,12 @@ First, you need to set the **remote chatacter set** to CP437 on your SSH Client.
 
 If you are using the terminal on macOS or Linux, you can follow [these instructions](https://nethackwiki.com/wiki/IBMgraphics).
 
-## 2. Increase the size of the SSH window to 110x32
+## 2. Increase the size of the SSH window to at least 110x32
 Next, you need to increase the size of the SSH terminal window. Let's make it 110x32. Below is an example how to do it in PuTTY:
 
 ![SSH Window Size](https://images.gnollhack.com/wiki/Curses/putty-window-size.png)
+
+You can also use higher numbers according to your liking, for example, 120x34, or even more, whatever can fit on your screen.
 
 ## 3. Modify the Options on the Public Server
 First, login to the public server. After you have logged in, select 'o' Edit options in your starting screen.
@@ -30,6 +32,8 @@ OPTIONS=petattr:i
 OPTIONS=guicolor
 OPTIONS=perm_invent
 ```
+
+If you use higher column and row count, please adjust `term_cols` and `term_rows` accordinly.
 
 Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 
