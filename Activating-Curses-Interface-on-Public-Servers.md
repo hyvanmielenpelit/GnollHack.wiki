@@ -33,7 +33,7 @@ OPTIONS=guicolor
 OPTIONS=perm_invent
 ```
 
-If you use higher column and row count, please adjust `term_cols` and `term_rows` accordinly.
+If you use higher column and row counts, please adjust `term_cols` and `term_rows` accordingly.
 
 Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 
