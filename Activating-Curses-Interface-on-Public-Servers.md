@@ -16,7 +16,20 @@ Next, you need to increase the size of the SSH terminal window. Let's make it 11
 
 You can also use higher numbers according to your liking, for example, 120x34, or even more, whatever can fit on your screen.
 
-## 3. Modify the Options on the Public Server
+
+## 3. Adjust the terminal font
+Finally, you can adjust the terminal font and its size to fit your needs. Consolas is a nice font and it works well with 10, 12, and 16 pixels sizes. Below is an example of it using font size 16:
+
+![Terminal Font Size](https://images.gnollhack.com/wiki/Curses/curses-font.png)
+
+
+## 4. Save settings
+Next, save the session settings.
+
+![Save Settings](https://images.gnollhack.com/wiki/Curses/curses-font.png)
+
+
+## 5. Modify the Options on the Public Server
 First, login to the public server. After you have logged in, select 'o' Edit options in your starting screen.
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/server-options.png)
@@ -37,7 +50,8 @@ If you use higher column and row counts, please adjust `term_cols` and `term_row
 
 Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 
-## 4. It works
+
+## 6. It works
 Now play the game.
 
 ![Curses Works](https://images.gnollhack.com/wiki/Curses/curses-works.png)
