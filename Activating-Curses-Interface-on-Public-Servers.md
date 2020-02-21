@@ -18,19 +18,21 @@ You can also use higher numbers according to your liking, for example, 120x34, o
 
 
 ## 3. Adjust the terminal font
-Next, you can adjust the terminal font and its size to fit your needs. Consolas is a good choice for a font and it works well with 10, 12, and 16 pixels sizes. Below is an example of it using font size 16:
+Next, you can adjust the terminal font and its size to fit your needs. **Consolas** is a good choice for a font and it works well with 10, 12, and 16 pixels sizes. Below is an example of it using font size 16:
 
-![Terminal Font Size](https://images.gnollhack.com/wiki/Curses/curses-font.png)
+![Terminal Font Size](https://images.gnollhack.com/wiki/Curses/curses-font-1.png)
+
+![Terminal Font Size 2](https://images.gnollhack.com/wiki/Curses/curses-font-2.png)
 
 
 ## 4. Save settings
-Next, save the session settings.
+Next, save the session settings. Here's an example how to do it with PuTTY:
 
-![Save Settings](https://images.gnollhack.com/wiki/Curses/curses-font.png)
+![Save Settings](https://images.gnollhack.com/wiki/Curses/curses-save-settings-2.png)
 
 
 ## 5. Modify the Options on the Public Server
-First, login to the public server. After you have logged in, select 'o' Edit options in your starting screen.
+Login to the public server. After you have logged in, select 'o' Edit options in your starting screen.
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/server-options.png)
 
@@ -54,6 +56,6 @@ Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 ## 6. It works
 Now play the game.
 
-![Curses Works](https://images.gnollhack.com/wiki/Curses/curses-works.png)
+![Curses Works](https://images.gnollhack.com/wiki/Curses/curses-works2.png)
 
 And also the arrow keys work for movement!
