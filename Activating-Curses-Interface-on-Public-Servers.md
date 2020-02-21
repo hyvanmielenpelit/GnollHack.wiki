@@ -18,7 +18,7 @@ You can also use higher numbers according to your liking, for example, 120x34, o
 
 
 ## 3. Adjust the terminal font
-Next, you can adjust the terminal font and its size to fit your needs. **Consolas** is a good choice for a font and it works well with 10, 12, and 16 pixels sizes. In PuTTY, you can set the font size in Window → Appearance. Below is an example of this using the font size 16:
+Next, you can adjust the terminal font and its size to fit your needs. **Consolas** is a good choice for a font and it works well with 10, 12, and 16-point sizes. In PuTTY, you can set the font size in Window → Appearance. Below is an example of this using the font size 16:
 
 ![Terminal Font Size](https://images.gnollhack.com/wiki/Curses/putty-font-1b.png)
 
