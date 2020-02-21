@@ -20,15 +20,15 @@ You can also use higher numbers according to your liking, for example, 120x34, o
 ## 3. Adjust the terminal font
 Next, you can adjust the terminal font and its size to fit your needs. **Consolas** is a good choice for a font and it works well with 10, 12, and 16 pixels sizes. Below is an example of it using font size 16:
 
-![Terminal Font Size](https://images.gnollhack.com/wiki/Curses/curses-font-1.png)
+![Terminal Font Size](https://images.gnollhack.com/wiki/Curses/putty-font-1.png)
 
-![Terminal Font Size 2](https://images.gnollhack.com/wiki/Curses/curses-font-2.png)
+![Terminal Font Size 2](https://images.gnollhack.com/wiki/Curses/putty-font-2.png)
 
 
 ## 4. Save settings
 Next, save the session settings. Here's an example how to do it with PuTTY:
 
-![Save Settings](https://images.gnollhack.com/wiki/Curses/curses-save-settings-2.png)
+![Save Settings](https://images.gnollhack.com/wiki/Curses/putty-save-settings-2.png)
 
 
 ## 5. Modify the Options on the Public Server
