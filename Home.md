@@ -42,7 +42,7 @@ You can play GnollHack on public servers through SSH (especially if you are usin
 * `ssh play@server.gnollhack.com` (US Ohio)
 * `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
 
-Windows user should use [PuTTY](https://www.putty.org/). Linux and macOS users should use the terminal.
+We recommend using [PuTTY](https://www.putty.org/) as the SSH client.
 
 SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. PuTTY is available for Windows, macOS, and Linux.
 
