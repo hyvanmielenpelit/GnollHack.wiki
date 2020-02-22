@@ -46,7 +46,7 @@ We recommend using [PuTTY](https://www.putty.org/) as the SSH client. PuTTY is a
 
 ### Solving some common problems while playing on SSH
 
-**1. Archaic TTY graphics.** SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. 
+**1. Archaic TTY graphics.** SSH to public servers does not support IBM Graphics by default, but you can get them [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily.
 
 **2. No numberpad.** If you do not have a numberpad on your keyboard, you might be in problems, since _arrow keys do not work on public servers by default_. However, you can [[activate Curses Interface|Activating Curses Interface on Public Servers]] — an alternative interface for GnollHack — which supports movement by arrow keys.
 
