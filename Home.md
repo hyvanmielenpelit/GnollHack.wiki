@@ -42,11 +42,13 @@ You can play GnollHack on public servers through SSH (especially if you are usin
 * `ssh play@server.gnollhack.com` (US Ohio)
 * `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
 
-We recommend using [PuTTY](https://www.putty.org/) as the SSH client.
+We recommend using [PuTTY](https://www.putty.org/) as the SSH client. PuTTY is available for Windows, macOS, and Linux.
 
-SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. PuTTY is available for Windows, macOS, and Linux.
+### Solving some common problems while playing on SSH
 
-If you do not have a numberpad on your keyboard, you might be in problems, since **arrow keys do not work on public servers by default**. However, you can [[activate Curses Interface|Activating Curses Interface on Public Servers]] — an alternative interface for GnollHack — which supports movement by arrow keys.
+**1. Archaic TTY graphics.** SSH to public servers does not support IBM Graphics (Normal Windows ASCII Interface) by default, but you can get it [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily. 
+
+**2. No numberpad.** If you do not have a numberpad on your keyboard, you might be in problems, since **arrow keys do not work on public servers by default**. However, you can [[activate Curses Interface|Activating Curses Interface on Public Servers]] — an alternative interface for GnollHack — which supports movement by arrow keys.
 
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
