@@ -44,7 +44,7 @@ You can play GnollHack on public servers through SSH (especially if you are usin
 
 We recommend using [PuTTY](https://www.putty.org/) as the SSH client. PuTTY is available for Windows, macOS, and Linux.
 
-### Solving some common problems while playing on SSH
+### Solving Some Common Problems While Playing on Public Servers
 
 **1. Archaic TTY graphics.** SSH to public servers does not support IBM Graphics by default, but you can get them [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily.
 
