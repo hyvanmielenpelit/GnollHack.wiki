@@ -100,7 +100,7 @@
 * 'Alt-c' is now a commands menu.
 * Spell mixing is 'X'.
 * Spell management is 'Alt-z'. This includes a long spell description.
-* Examine items is 'Alt-x'. It gives out all information about the item.
+* Examine items is 'Alt-x'. It gives out all information about the item. You can access examine also through inventory 'i' command.
 * 'Ctrl-p' gives out a list of 20 last messages instead of only 1, by default.
 * If you cannot type $ on your keyboard, you can type ''' (apostrophe) instead.
 
