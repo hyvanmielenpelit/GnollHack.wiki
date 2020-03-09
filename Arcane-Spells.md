@@ -10,6 +10,7 @@
 * Knight: Skilled
 * Monk: Basic
 * Samurai: Basic
+* Tourist: Basic
 * Valkyrie: Basic
 * Wizard: Expert
 
