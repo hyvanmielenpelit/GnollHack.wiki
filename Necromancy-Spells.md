@@ -5,6 +5,7 @@
 ## Maximum Skill Level for Roles
 
 * Priest: Expert
+* Tourist: Basic
 * Wizard: Skilled
 
 ## Major Cantrips
