@@ -11,6 +11,7 @@
 * Monk: Expert
 * Priest: Expert
 * Ranger: Basic
+* Tourist: Basic
 * Wizard: Skilled
 
 ## Major Cantrips
