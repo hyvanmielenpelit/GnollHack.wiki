@@ -3,7 +3,6 @@
 * Healer: Skilled
 * Monk: Basic
 * Priest: Basic
-* Tourist: Basic
 
 ## Maximum Skill Level for Roles
 
@@ -13,6 +12,7 @@
 * Monk: Expert
 * Priest: Expert
 * Ranger: Basic
+* Tourist: Basic
 
 ## Minor Cantrips
 
