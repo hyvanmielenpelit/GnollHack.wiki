@@ -8,6 +8,7 @@
 * Caveman: Skilled
 * Monk: Basic
 * Rogue: Skilled
+* Tourist: Basic
 * Wizard: Expert
 
 ## Minor Cantrips
