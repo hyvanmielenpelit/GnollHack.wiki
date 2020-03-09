@@ -9,6 +9,7 @@
 * Monk: Skilled
 * Priest: Expert
 * Samurai: Skilled
+* Tourist: Basic
 
 ## Minor Cantrips
 
