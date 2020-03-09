@@ -8,7 +8,7 @@
 * Monk: Expert
 * Rogue: Skilled
 * Ranger: Basic
-* Tourist: Skilled
+* Tourist: Expert
 * Valkyrie: Basic
 * Wizard: Expert
 
