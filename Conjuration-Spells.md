@@ -6,6 +6,7 @@
 
 * Priest: Skilled
 * Ranger: Expert
+* Tourist: Basic
 * Wizard: Expert
 
 ## Minor Cantrips
