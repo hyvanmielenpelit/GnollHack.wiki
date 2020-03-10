@@ -50,6 +50,7 @@ The human race has no special abilities but can be of any class and any alignmen
 Dwarves are always _lawful_ and they restricted to the following classes:
 * Archaeologist
 * Caveman
+* Knight
 * Valkyrie
 
 Dwarves have _infravision_ and their attribute maximums are as follows:
