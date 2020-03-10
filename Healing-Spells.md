@@ -29,6 +29,7 @@
 ## Level 2
 
 * Cure Sickness
+* Restore Ability
 
 ## Level 3
 
@@ -41,7 +42,6 @@
 ## Level 5
 
 * Greater Healing
-* Restore Ability
 
 ## Level 7
 
