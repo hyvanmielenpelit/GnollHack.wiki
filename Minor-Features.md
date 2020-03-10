@@ -19,11 +19,18 @@
 
 ## Item Changes
 
-### Armors
+### Armor
 * Gauntlets of Power have been renamed Gauntlets of Ogre Power and they give 18/** strength.
 * Dragon scale mails are now much heavier and give a big spell casting penalty.
 * Crystal plate mail gives reflection.
 * Bronze plate mail gives a huge bonus to MC.
+
+### Weapons
+* Spears can be applied to hit targets 2 squares away, if you have at least Basic skill level
+  * Basic hits range of SQRT(4)
+  * Skilled hits range of SQRT(5)
+  * Expert hits range of SQRT(8)
+  * Unlike polearms, spears can be used in the melee range as well
 
 ### Artifacts
 * Magic Mirror of Merlin does not give double spell damage anymore. It was too overpowered.
