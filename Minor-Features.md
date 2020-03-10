@@ -11,6 +11,7 @@
 
 ### Knight
 * Knight cannot jump anymore. Sorry, there goes the chess reference.
+* Dwarf can be a knight now
 
 ### Wizard
 
@@ -34,6 +35,10 @@
 
 ### Scrolls
 * Added scrolls of protect weapon and protect armor, which do the same as reading an enchant weapon/armor scroll confused.
+
+### Food
+* Eating a Cloudberry restores lost ability scores
+* Eating a Fig cures from sickness
 
 
 ## Monster Changes
