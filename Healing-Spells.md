@@ -45,4 +45,8 @@
 
 ## Level 7
 
+* Prodigious Healing
+
+## Level 9
+
 * Full Healing
