@@ -1,6 +1,6 @@
 ## Build
 * Based on NetHack 3.6.2.
-* 32-bit and 64-bit. Both environments work.
+* 64-bit.
 * Windows binaries.
 * Linux supported — users must download the source and compile on their Linux machines.
 * macOS not yet supported.
