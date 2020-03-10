@@ -27,7 +27,7 @@
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new character page (Alt-y).
 * Players and monsters regenerate hit points at the rate of `MaxHP/300` per turn. Regeneration doubles that.
-* Players regenerate mana at the rate of `MaxMana/450` per turn. Replenishment doubles that.
+* Players regenerate mana at the rate of `MaxMana/900` per turn. Replenishment doubles that.
 * Players and monsters generally have more hit points and deal more damage than in NetHack.
 * Players and monsters can have higher AC than in NetHack, because Dexterity increases one's AC.
 * Attributes, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl-y' for exact information.
