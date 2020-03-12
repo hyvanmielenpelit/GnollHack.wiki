@@ -47,6 +47,9 @@
 * Eating a Cloudberry restores lost ability scores
 * Eating a Fig cures from sickness
 
+### Tools
+* Unicorn horn has now charges
+
 
 ## Monster Changes
 * Dragon hatchlings have a chance to drop dragon scales.
