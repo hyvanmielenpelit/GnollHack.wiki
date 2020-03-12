@@ -55,7 +55,7 @@ Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 
 
 ## 6. It works
-Now play the game.
+Now play the game. The below image is taken with `OPTIONS=windowborder:2`:
 
 ![Curses Works](https://images.gnollhack.com/wiki/Curses/curses-works2.png)
 
