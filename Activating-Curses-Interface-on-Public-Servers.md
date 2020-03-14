@@ -46,7 +46,7 @@ OPTIONS=popup_dialog
 OPTIONS=petattr:i
 OPTIONS=guicolor
 OPTIONS=perm_invent
-OPTIONS=windowborders:0
+OPTIONS=windowborders:2
 ```
 
 If you use higher column and row counts, please adjust `term_cols` and `term_rows` accordingly.
@@ -75,7 +75,7 @@ OPTIONS=symset:IBMgraphics
 OPTIONS=popup_dialog
 OPTIONS=term_cols:120
 OPTIONS=term_rows:34
-OPTIONS=windowborders:2
+OPTIONS=windowborders:0
 OPTIONS=petattr:i
 OPTIONS=guicolor
 OPTIONS=perm_invent
