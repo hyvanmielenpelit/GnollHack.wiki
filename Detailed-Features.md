@@ -23,6 +23,7 @@
   * Nymphs and avocados give charisma (and no teleportiis anymore).
 * There is a warning prompt, when you try to enter a water square.
 * There is a warning prompt, when you try to put a bag into a bag.
+* There is a warning prompt if you try to enter a known trap.
 * Polymorph, polymorph traps, and polymorphing monsters (such as chameleons) always polymorph into in-difficulty forms.
 * Polymorph control has been also nerfed. You cannot polymorph into out-of-difficulty forms.
 * Gold and alignment are not shown on the status bar. You can check your gold by checking your inventory, and you can find your alignment in the new character page (Alt-y).
