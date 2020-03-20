@@ -62,7 +62,11 @@ Now play the game. The below image is taken with `OPTIONS=windowborders:2`:
 And also the arrow keys work for movement!
 
 ## 7. Refine Options
-Finally, let's add all useful options. Here's a very good full options file for the Curses Interface, which uses terminal size of `120x34` as well as `windowborders:0` and `statuslines:3`:
+Finally, let's add all useful options. Here's a very good full options file for the Curses Interface, which uses
+
+- terminal size of `120x34`
+- `windowborders:0`
+- `statuslines:3`
 
 ```
 # This is an example gnollhackrc file. You should edit this to suit the needs
