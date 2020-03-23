@@ -128,6 +128,7 @@
 * Polearms now hit all adjacent squares (i.e., range of SQRT(8)) on all skill levels.
 * Thrown weapons and fired missiles, such as darts and arrows, break only at 1/20 chance, when uncursed. When blessed, they do not break at all.
 * You can move items directly from a container to another.
+* Unicorn horns have charges and cannot cure attribute point damage.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
