@@ -61,7 +61,8 @@ Now play the game. The below image is taken with `OPTIONS=windowborders:2`:
 
 And also the arrow keys work for movement!
 
-## 7. Refine Options
+
+## 7. Add All Options
 Finally, let's add all useful options.
 
 1. Log in to the server and edit options.
