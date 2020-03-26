@@ -14,7 +14,7 @@ Next, you need to increase the size of the SSH terminal window. Let's make it 11
 
 ![SSH Window Size](https://images.gnollhack.com/wiki/Curses/putty-window-size.png)
 
-You can also use higher numbers according to your liking, for example, 120x34, or even more, whatever can fit on your screen.
+You can also use higher numbers according to your liking, for example, 120x34, or even more, whatever can fit on your screen. The Curses interface can adjust dynamically to your terminal size.
 
 
 ## 3. Adjust the terminal font
@@ -46,8 +46,6 @@ OPTIONS=guicolor
 OPTIONS=perm_invent
 OPTIONS=windowborders:2
 ```
-
-If you use higher column and row counts, please adjust `term_cols` and `term_rows` accordingly.
 
 Use Ctrl-O to save the file and Ctrl-X to exit the editor.
 
