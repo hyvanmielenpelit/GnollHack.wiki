@@ -175,6 +175,7 @@ OPTIONS=hilite_status:condition/sleep/red&inverse
 OPTIONS=hilite_status:characteristics/up/green/down/red
 ```
 
-### Now Everything Works Even Better!
+
+## 8. Now Everything Works Even Better
 
 ![All options in the Curses interface](https://images.gnollhack.com/wiki/Curses/curses-all-options.png)
