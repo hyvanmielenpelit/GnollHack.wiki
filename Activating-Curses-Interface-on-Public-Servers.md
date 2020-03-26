@@ -178,4 +178,4 @@ OPTIONS=hilite_status:characteristics/up/green/down/red
 
 ## 8. Now Everything Works Even Better
 
-![All options in the Curses interface](https://images.gnollhack.com/wiki/Curses/curses-all-options.png)
+![All options in the Curses interface](https://images.gnollhack.com/wiki/Curses/curses-all-options2.png)
