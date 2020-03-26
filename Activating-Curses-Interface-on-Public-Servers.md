@@ -62,14 +62,15 @@ Now play the game. The below image is taken with `OPTIONS=windowborders:2`:
 And also the arrow keys work for movement!
 
 ## 7. Refine Options
-Finally, let's add all useful options. Log in to the server and edit options. Then,
+Finally, let's add all useful options.
 
-1. Press Alt–A to mark the beginning of the document.
-2. Scroll down to the end of the document by pressing Page Down and Down Arrow as necessary.
-3. Press Ctrl-K to cut all text.
-4. Copy the options file contents below to your clipboard.
-5. Paste it to your SSH client by right-clicking (works in PuTTY, at least).
-6. Save with Ctrl-O, then exit with Ctrl-X.
+1. Log in to the server and edit options.
+2. Press Alt–A to mark the beginning of the document.
+3. Scroll down to the end of the document by pressing Page Down and Down Arrow as necessary.
+4. Press Ctrl-K to cut all text.
+5. Copy the options file contents below to your clipboard.
+6. Paste it to your SSH client by right-clicking (works in PuTTY, at least).
+7. Save with Ctrl-O, then exit with Ctrl-X.
 
 Here's a very good full options file for the Curses Interface, which uses
 
