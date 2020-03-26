@@ -40,8 +40,6 @@ Then add the following lines at the end of the configuration file:
 ```
 OPTIONS=windowtype:curses
 OPTIONS=IBMgraphics
-OPTIONS=term_cols:110
-OPTIONS=term_rows:32
 OPTIONS=popup_dialog
 OPTIONS=petattr:i
 OPTIONS=guicolor
@@ -77,7 +75,6 @@ Finally, let's add all useful options.
 
 Here's a very good full options file for the Curses Interface, which uses
 
-- terminal size of `120x34`
 - `windowborders:0`
 - `statuslines:3`
 
@@ -90,8 +87,6 @@ Here's a very good full options file for the Curses Interface, which uses
 OPTIONS=windowtype:curses
 OPTIONS=symset:IBMgraphics
 OPTIONS=popup_dialog
-OPTIONS=term_cols:120
-OPTIONS=term_rows:34
 OPTIONS=windowborders:0
 OPTIONS=petattr:i
 OPTIONS=guicolor
