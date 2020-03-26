@@ -62,7 +62,16 @@ Now play the game. The below image is taken with `OPTIONS=windowborders:2`:
 And also the arrow keys work for movement!
 
 ## 7. Refine Options
-Finally, let's add all useful options. Here's a very good full options file for the Curses Interface, which uses
+Finally, let's add all useful options. Log in to the server and edit options. Then,
+
+1. Press Alt–A to mark the beginning of the document.
+2. Scroll down to the end of the document by pressing Page Down and Down Arrow as necessary.
+3. Press Ctrl-K to cut all text.
+4. Copy the options file contents below to your clipboard.
+5. Paste it to your SSH client by right-clicking (works in PuTTY, at least).
+6. Save with Ctrl-O, then exit with Ctrl-X.
+
+Here's a very good full options file for the Curses Interface, which uses
 
 - terminal size of `120x34`
 - `windowborders:0`
