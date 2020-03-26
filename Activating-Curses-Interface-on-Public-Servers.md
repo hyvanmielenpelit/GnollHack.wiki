@@ -72,6 +72,8 @@ Finally, let's add all useful options.
 6. Paste it to your SSH client by right-clicking (works in PuTTY, at least).
 7. Save with Ctrl-O, then exit with Ctrl-X.
 
+### Full Options File
+
 Here's a very good full options file for the Curses Interface, which uses
 
 - terminal size of `120x34`
