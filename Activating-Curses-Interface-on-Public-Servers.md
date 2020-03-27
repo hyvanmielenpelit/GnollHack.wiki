@@ -1,6 +1,11 @@
-Curses interface is an alternative user interface for GnollHack. It also supports arrow keys for movement on public servers.
+Curses interface is an alternative user interface for GnollHack, which
 
-This is a guide how to get it working on public servers using an SSH client.
+- Adds multiple info text lines, wherefore you do not need to press enter continuously to ger rid off long messages.
+- Supports arrow keys for movement on public servers.
+- Adds a support for permanent inventory on the right hand side of the screen.
+- Adds a support for popup dialogs.
+
+This is a guide how to get it working on public servers using an SSH client (PuTTY).
 
 ## 1. Set Remote Character Set to CP437 in the SSH client
 First, you need to set the **remote chatacter set** to CP437 on your SSH Client. If you are using PuTTY, you can set Window → Translation → Remote Character Set to "CP437".
