@@ -41,7 +41,7 @@ Login to the public server. After you have logged in, select 'd' to set defaults
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
 
-Then, click 'c' to set options to Curses interface defaults:
+Then, select 'c' to set the options to the Curses interface defaults:
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
 
