@@ -32,150 +32,17 @@ Next, save the session settings. Here's an example how to do it with PuTTY:
 
 
 ## 5. Modify the Options on the Public Server
-Login to the public server. After you have logged in, select 'o' Edit options in your starting screen.
+Login to the public server. After you have logged in, select 'd' to set defaults:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/server-options.png)
+![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
 
-Then add the following lines at the end of the configuration file:
-```
-OPTIONS=windowtype:curses
-OPTIONS=IBMgraphics
-OPTIONS=popup_dialog
-OPTIONS=petattr:i
-OPTIONS=guicolor
-OPTIONS=perm_invent
-OPTIONS=windowborders:2
-```
+Then, click 'c' to set options to Curses interface defaults:
 
-Use Ctrl-O to save the file and Ctrl-X to exit the editor.
+![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
 
 
-## 6. It works
-Now play the game. The below image is taken with `OPTIONS=windowborders:2`:
+## 6. Everything Works
 
-![Curses Works](https://images.gnollhack.com/wiki/Curses/curses-works2.png)
-
-And also the arrow keys work for movement!
-
-
-## 7. Add All Options
-Finally, let's add all useful options.
-
-1. Log in to the server and edit options.
-2. Press Alt–A to mark the beginning of the document.
-3. Scroll down to the end of the document by pressing Page Down and Down Arrow as necessary.
-4. Press Ctrl-K to cut all text.
-5. Copy the options file contents below to your clipboard.
-6. Paste it to your SSH client by right-clicking (works in PuTTY, at least).
-7. Save with Ctrl-O, then exit with Ctrl-X.
-
-### Full Options File
-
-Here's a very good full options file for the Curses Interface, which uses
-
-- `windowborders:0`
-- `statuslines:3`
-
-```
-# This is an example gnollhackrc file. You should edit this to suit the needs
-# of your personal GnollHack build and add some reasonable default options
-# for your users.
-
-# Curses Interface Options
-OPTIONS=windowtype:curses
-OPTIONS=symset:IBMgraphics
-OPTIONS=popup_dialog
-OPTIONS=windowborders:0
-OPTIONS=petattr:i
-OPTIONS=guicolor
-OPTIONS=perm_invent
-
-# General Options
-OPTIONS=noshowexp,showscore,time,color,!autopickup
-OPTIONS=autodig,fruit:slime mold,boulder:0
-OPTIONS=number_pad:2,altmeta,force_invmenu,hilite_pet
-OPTIONS=lit_corridor,statuslines:3
-
-# Highlight menu lines with different colors. You need to define the colors
-# with MENUCOLOR lines.
-#  Toggle menucolor use on or off
-OPTIONS=menucolors
-# Define color used for a certain menu line. Format is
-#    MENUCOLOR="regular expression"=color
-# or
-#    MENUCOLOR="regular expression"=color&attribute
-#  Show all blessed items in green
-MENUCOLOR=" blessed " = green
-#  Show all holy water in green
-MENUCOLOR=" holy water" = green
-#  Show all cursed items in red
-MENUCOLOR=" cursed " = red
-#  Show all unholy water in red
-MENUCOLOR=" unholy water" = red
-#  Show all cursed worn items in orange and underlined
-MENUCOLOR=" cursed .* (being worn)" = orange&underline
-#  Show all cooling down items in black
-MENUCOLOR="(cooling down)" = black
-#  Show all forgotten spells in black
-MENUCOLOR="(You cannot recall this spell)" = black
-#  Show all spells that do not have any components in black
-MENUCOLOR="(Not required)" = black
-
-# Status hilites
-OPTIONS=statushilites
-# HP
-OPTIONS=hitpointbar
-OPTIONS=hilite_status:hitpoints/100%/gray&normal
-OPTIONS=hilite_status:hitpoints/<100%/green&normal
-OPTIONS=hilite_status:hitpoints/<66%/yellow&normal
-OPTIONS=hilite_status:hitpoints/<50%/orange&normal
-OPTIONS=hilite_status:hitpoints/<33%/red&bold
-OPTIONS=hilite_status:hitpoints/<15%/red&inverse
-
-## Pw
-OPTIONS=hilite_status:power/100%/gray&normal
-OPTIONS=hilite_status:power/<100%/green&normal
-OPTIONS=hilite_status:power/<66%/yellow&normal
-OPTIONS=hilite_status:power/<50%/orange&normal
-OPTIONS=hilite_status:power/<33%/red&bold
-
-## Carry
-OPTIONS=hilite_status:cap/burdened/yellow/stressed/orange/strained/red&bold/overtaxed/red&inverse/overloaded/red&inverse&blink
-
-## Hunger
-OPTIONS=hilite_status:hunger/satiated/yellow/hungry/orange/weak/red&bold/fainting/red&inverse/fainted/red&inverse&blink
-
-## Skill
-OPTIONS=hilite_status:skill-availability/skill/green
- 
-## Skill
-OPTIONS=hilite_status:two-weapon-fighting/2weap/yellow
-
-## Mental
-OPTIONS=hilite_status:condition/hallu/yellow
-OPTIONS=hilite_status:condition/conf/orange
-OPTIONS=hilite_status:condition/stun/red&bold
-OPTIONS=hilite_status:condition/slow/yellow
-OPTIONS=hilite_status:condition/fear/yellow
-OPTIONS=hilite_status:condition/cancl/yellow
-OPTIONS=hilite_status:condition/silent/yellow
-OPTIONS=hilite_status:condition/blind/yellow
-
-## Health
-OPTIONS=hilite_status:condition/termill/red&inverse
-OPTIONS=hilite_status:condition/foodpois/red&inverse
-OPTIONS=hilite_status:condition/slime/red&inverse
-OPTIONS=hilite_status:condition/stone/red&inverse
-OPTIONS=hilite_status:condition/suffoc/red&inverse
-OPTIONS=hilite_status:condition/strngl/red&inverse
-OPTIONS=hilite_status:condition/paral/red&inverse
-OPTIONS=hilite_status:condition/sleep/red&inverse
-
-# St, Dx, Co, In, Wi, Ch
-OPTIONS=hilite_status:characteristics/up/green/down/red
-```
-
-
-## 8. Now Everything Works Even Better
+Now, the arrow keys work for movement and everything looks pretty!
 
 ![All options in the Curses interface](https://images.gnollhack.com/wiki/Curses/curses-all-options2.png)
