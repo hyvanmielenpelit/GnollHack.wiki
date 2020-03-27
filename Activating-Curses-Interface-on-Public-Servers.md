@@ -1,6 +1,6 @@
 Curses interface is an alternative user interface for GnollHack, which
 
-- Adds multiple info text lines, wherefore you do not need to press enter continuously to ger rid off long messages.
+- Adds multiple info text lines, and thus there is no need anymore to press enter continuously to get rid off long messages.
 - Supports arrow keys for movement on public servers.
 - Adds a support for permanent inventory on the right hand side of the screen.
 - Adds a support for popup dialogs.
