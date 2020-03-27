@@ -48,6 +48,6 @@ Then, select 'c' to set the options to the Curses interface defaults:
 
 ## 6. Everything Works
 
-Now, the arrow keys work for movement and everything looks pretty!
+Now, you can play the game and the arrow keys work for movement and everything looks pretty!
 
 ![All options in the Curses interface](https://images.gnollhack.com/wiki/Curses/curses-all-options2.png)
