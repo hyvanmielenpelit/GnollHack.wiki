@@ -31,7 +31,7 @@ Next, save the session settings. Here's an example how to do it with PuTTY:
 ![Save Settings](https://images.gnollhack.com/wiki/Curses/putty-save-settings-2.png)
 
 
-## 5. Modify the Options on the Public Server
+## 5. Set the Options to Curses interface defaults on the Public Server
 Login to the public server. After you have logged in, select 'd' to set defaults:
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
