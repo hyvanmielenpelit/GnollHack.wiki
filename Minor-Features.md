@@ -71,7 +71,7 @@ The fighter gains only half strength bonus.
 
 * **Unskilled**: -1 to hit, +0 to damage
 * **Basic** (1 skill slot  to upgrade): +0 to hit, +1 to damage
-* **Skilled** (1 skill slots to upgrade): +1 to hit, +2 to damage
+* **Skilled** (1 skill slot to upgrade): +1 to hit, +2 to damage
 * **Expert** (2 skill slots to upgrade): +2 to hit, +3 to damage
 
 ### Martial Arts
