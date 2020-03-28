@@ -89,7 +89,7 @@
 * Revised spell school skills.
 * There is now a Disarm Traps skill, which you can improve.
 * Untrapping traps grants items. Magical traps usually give out wands.
-* Martial arts is now a prestige skill that you can improve after you have reached Expert in Bare Handed Combat. It requires 4, 5, 6, 7, and 8 skill point slots at Basic, Skilled, Expert, Master, and Grand Master levels, respectively.
+* Martial arts is now a prestige skill that you can improve after you have reached Expert in Bare Handed Combat. It requires 2, 3, 3, 4, and 4 skill point slots at Basic, Skilled, Expert, Master, and Grand Master levels, respectively.
 * The game shows when you have unused skill points in the status bar.
 
 ## Commands
