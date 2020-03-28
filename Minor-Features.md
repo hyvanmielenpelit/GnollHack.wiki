@@ -71,15 +71,15 @@ Half Strength Bonus
 
 * **Unskilled**: 
 * **Basic** (1 skill slot  to upgrade): 
-* **Skilled** (2 skill slots to upgrade): 
-* **Expert** (3 skill slots to upgrade):
+* **Skilled** (1 skill slots to upgrade): 
+* **Expert** (2 skill slots to upgrade):
 
 ### Martial Arts
 
 Full Strength Bonus
 
-* **Basic** (4 skill slots to upgrade): 0% Second Strike
-* **Skilled** (5 skill slots to upgrade): 25% Second Strike
-* **Expert** (6 skill slots to upgrade): 50% Second Strike
-* **Master** (7 skill slots to upgrade): 75% Second Strike
-* **Grand Master** (8 skill slots to upgrade): 100% Second Strike
+* **Basic** (2 skill slots to upgrade): 0% Second Strike
+* **Skilled** (3 skill slots to upgrade): 25% Second Strike
+* **Expert** (3 skill slots to upgrade): 50% Second Strike
+* **Master** (4 skill slots to upgrade): 75% Second Strike
+* **Grand Master** (4 skill slots to upgrade): 100% Second Strike
