@@ -76,6 +76,8 @@ The fighter gains only half strength bonus.
 
 ### Martial Arts
 
+Martial arts is a prestige skill that you can increase once you are Expert in Bare Handed Combat.
+
 The fighter gains full strength bonus, when you are at least Basic in Martial Arts. Additionally, the following bonuses apply on top of what you get from bare handed combat:
 
 * **Basic** (2 skill slots to upgrade): +1 to hit, +1 to damage, 0% chance of a second strike
