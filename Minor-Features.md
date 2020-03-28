@@ -83,3 +83,12 @@ Full Strength Bonus
 * **Expert** (3 skill slots to upgrade): 50% Second Strike
 * **Master** (4 skill slots to upgrade): 75% Second Strike
 * **Grand Master** (4 skill slots to upgrade): 100% Second Strike
+
+
+## Options
+
+- `tellexp`: True/False if the game tells you experience from kills. Default: true.
+- `prefer_fast_move`: True/False to swap g and G as well as m and M. Default: false.
+- `classic_statue_symbol`: Whether the game shows 3.4.3 statue symbol instead of 3.6.0 statues. Default: false.
+- `metric_system`: Whether to use metric system for weights or not. Default: false.
+- `show_weight_summary`: Whether the game shows the weight summary at the end of the inventory. Default: true.
