@@ -65,24 +65,24 @@ You can disarm traps with the Disarm Traps skill. You can use it through the abi
 * **Skilled**: 5/6 chance to disarm an unmagical trap and 2/3 chance to disarm a magical trap.
 * **Expert**: 11/12 chance to disarm an unmagical trap and 5/6 chance to disarm a magical trap.
 
-### Bare-Handed Combat
+### Bare Handed Combat
 
-Half Strength Bonus
+The fighter gains only half strength bonus.
 
-* **Unskilled**: 
-* **Basic** (1 skill slot  to upgrade): 
-* **Skilled** (1 skill slots to upgrade): 
-* **Expert** (2 skill slots to upgrade):
+* **Unskilled**: -1 to hit, +0 to damage
+* **Basic** (1 skill slot  to upgrade): +0 to hit, +1 to damage
+* **Skilled** (1 skill slots to upgrade): +1 to hit, +2 to damage
+* **Expert** (2 skill slots to upgrade): +2 to hit, +3 to damage
 
 ### Martial Arts
 
-Full Strength Bonus
+The fighter gains full strength bonus, when you are at least Basic in Martial Arts. Additionally, the following bonuses apply on top of what you get from bare handed combat:
 
-* **Basic** (2 skill slots to upgrade): 0% Second Strike
-* **Skilled** (3 skill slots to upgrade): 25% Second Strike
-* **Expert** (3 skill slots to upgrade): 50% Second Strike
-* **Master** (4 skill slots to upgrade): 75% Second Strike
-* **Grand Master** (4 skill slots to upgrade): 100% Second Strike
+* **Basic** (2 skill slots to upgrade): +1 to hit, +1 to damage, 0% chance of a second strike
+* **Skilled** (3 skill slots to upgrade): +2 to hit, +2 to damage, 25% chance of a second strike
+* **Expert** (3 skill slots to upgrade): +3 to hit, +3 to damage, 50% chance of a second strike
+* **Master** (4 skill slots to upgrade): +4 to hit, +4 to damage, 75% chance of a second strike
+* **Grand Master** (4 skill slots to upgrade): +5 to hit, +5 to damage, 100% chance of a second strike
 
 
 ## Options
