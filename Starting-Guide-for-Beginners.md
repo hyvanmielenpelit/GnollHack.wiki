@@ -234,7 +234,7 @@ Polearms are a rare class of weapons that can hit 2 squares away from the player
 
 ### Two weapon fighting
 
-You can start striking with both your right and left hand by 'Ctrl-x'. A yellow '2Weap'-sign will appear on your status row to indicate that your in the two weapon fighting mode. To stop two weapon fighting, press 'Ctrl-X' again. In two weapon fighting, you can hit with the weapons in your both hands (and even a shield if it is in your left hand), but you receive a significant penalty to hit and damage to do so, unless you are particularly proficient in the two weapon fighting skill.
+You can start striking with both your right and left hand by 'Ctrl-x'. A yellow '2Weap'-sign will appear on your status row to indicate that your in the two weapon fighting mode. To stop two weapon fighting, press 'Ctrl-X' again. In two weapon fighting, you can hit with the weapons in your both hands (and even a shield if it is in your left hand), but you receive a significant penalty to hit and damage in doing so, unless you are particularly proficient in the two weapon fighting skill.
 
 
 ## Eating
