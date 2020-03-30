@@ -43,6 +43,6 @@ https://obsproject.com/fi/download
 
 ## Tutorials
 
-There are some tutorials here:
+Here are a few step-by-step live streaming tutorials, with which you should get to live streaming easily:
 
 https://community.soundmindgames.com/threads/live-streaming-tutorials.47/
