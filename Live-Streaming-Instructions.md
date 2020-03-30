@@ -40,3 +40,9 @@ https://streamlabs.com/streamlabs-obs
 For all other platforms (macOS and Linux), we recommend using OBS Studio:
 
 https://obsproject.com/fi/download
+
+## Tutorials
+
+There are some tutorials here:
+
+https://community.soundmindgames.com/threads/live-streaming-tutorials.47/
