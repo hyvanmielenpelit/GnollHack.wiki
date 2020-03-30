@@ -232,6 +232,10 @@ Polearms are a rare class of weapons that can hit 2 squares away from the player
 * You can apply 'a' a polearm to hit with it two squares away.
 * This is a safe way to kill some monsters that have dangerous melee attacks, such as sea creatures.
 
+### Two weapon fighting
+
+You can start striking with both your right and left hand by 'Ctrl-x'. A yellow '2Weap'-sign will appear on your status row to indicate that your in the two weapon fighting mode. To stop two weapon fighting, press 'Ctrl-X' again. In two weapon fighting, you can hit with the weapons in your both hands (or if you wield a shield, bashing with it), but you receive a significant penalty to hit and damage to do so, unless you are particularly proficient in the two weapon fighting skill.
+
 
 ## Eating
 In GnollHack as well as in NetHack, you become hungry over time. You should eat the corpses of the monsters you slay, unless you are a monk, who is vegetarian. However, some corpses are not safe to eat.
