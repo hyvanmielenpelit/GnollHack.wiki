@@ -50,6 +50,10 @@ We recommend using [PuTTY](https://www.putty.org/) as the SSH client. PuTTY is a
 
 **2. No numberpad.** If you do not have a numberpad on your keyboard, you might be in problems, since _arrow keys do not work on public servers by default_. However, you can [[activate Curses Interface|Activating Curses Interface on Public Servers]] — an alternative interface for GnollHack — which supports movement by arrow keys.
 
+## Live Streaming Instructions
+
+[[Live Streaming Instructions]] — If you want to live stream your GnollHack Tournament games, we have gathered some instructions on this page.
+
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
