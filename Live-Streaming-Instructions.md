@@ -25,19 +25,19 @@ You must **Enable DVR** in the additional settings of your stream so that YouTub
 
 ## Twitch Studio
 
-We recommend using Twitch Studio for streaming to Twitch on Windows operating system:
+We recommend using **Twitch Studio** for streaming to **Twitch on Windows** operating system:
 
 https://www.twitch.tv/broadcast/studio
 
 ## Streamlabs OBS
 
-We recommend using Streamlabs OBS for streaming to YouTube on Windows operating system:
+We recommend using **Streamlabs OBS** for streaming to **YouTube on Windows** operating system:
 
 https://streamlabs.com/streamlabs-obs
 
 ## OBS Studio
 
-For all other platforms (macOS and Linux), we recommend using OBS Studio:
+For all other platforms (macOS and Linux), we recommend using **OBS Studio**:
 
 https://obsproject.com/fi/download
 
