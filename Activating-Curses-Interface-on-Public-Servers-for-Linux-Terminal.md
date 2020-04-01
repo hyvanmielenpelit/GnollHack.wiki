@@ -5,7 +5,7 @@ Curses interface is an alternative user interface for GnollHack, which
 - Adds a support for permanent inventory on the right hand side of the screen.
 - Adds a support for popup dialogs.
 
-This is a guide how to get it working on public servers using an SSH client (PuTTY). **This guide works only for Ubuntu Linux Terminal**.
+This is a guide how to get it working on public servers using **Ubuntu Linux Terminal** for SSH.
 
 ## 1. Increase the size of the SSH window to 120x33 or so.
 Increase the size of your terminal to 120x33 or so by dragging its border.
