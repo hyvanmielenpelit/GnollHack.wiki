@@ -5,7 +5,7 @@ Curses interface is an alternative user interface for GnollHack, which
 - Adds a support for permanent inventory on the right hand side of the screen.
 - Adds a support for popup dialogs.
 
-This is a guide how to get it working on public servers using an SSH client (PuTTY).
+This is a guide how to get it working on public servers using an SSH client (PuTTY). **This guide works only for Windows**.
 
 ## 1. Set Remote Character Set to CP437 in the SSH client
 First, you need to set the **remote chatacter set** to CP437 on your SSH Client. If you are using PuTTY, you can set Window → Translation → Remote Character Set to "CP437".
