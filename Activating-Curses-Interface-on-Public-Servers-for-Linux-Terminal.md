@@ -11,11 +11,11 @@ This is a guide how to get it working on public servers using **Ubuntu Linux Ter
 Increase the size of your terminal to 120x33 or so by dragging its border.
 
 ## 2. Set the Options to Curses interface defaults on the Public Server
-Login to the public server using the `ssh` command. After you have logged in, select 'd' to set defaults:
+Login to the public server using the `ssh` command. After you have logged in, select 'd' to set defaults (don't mind that the screenshot is from Windows):
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
 
-Then, select 'c' to set the options to the Curses interface defaults:
+Then, select 'c' to set the options to the Curses interface defaults (don't mind that the screenshot is from Windows):
 
 ![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
 
