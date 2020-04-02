@@ -60,5 +60,8 @@ We recommend that you activate also the **Curses interface**. Here are instructi
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
+## Discord Server
+[GnollHack Discord Server](https://discord.gg/qgz4JQm) — Chat about GnollHack
+
 ## Beta Test Information
 [[Beta Test Information Page|Beta Test]] — Here you can find information about what to test and how to report bugs.
