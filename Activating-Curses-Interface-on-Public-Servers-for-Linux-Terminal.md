@@ -24,7 +24,7 @@ Next, edit options by pressing 'o' in the main menu and change `symset` to `curs
 
 `OPTIONS=curses`
 
-![Set symset to curses in options](https://images.gnollhack.com/wiki/Curses/curses-linux-symset-default.png)
+![Set symset to curses in options](https://images.gnollhack.com/wiki/Curses/curses-linux-symset-curses.png)
 
 ## 4. Everything Works
 
