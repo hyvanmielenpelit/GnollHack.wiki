@@ -20,11 +20,11 @@ Then, select 'c' to set the options to the Curses interface defaults (don't mind
 ![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
 
 ## 3. Modify symset to default in Options
-Next, edit options by pressing 'o' in the main menu and change `symset` to `curses`. It is set to `IBMgraphics` by default. So change it to:
+Next, edit options by pressing 'o' in the main menu and change `symset` to `default`. It is set to `IBMgraphics` by default. So change it to:
 
-`OPTIONS=curses`
+`OPTIONS=default`
 
-![Set symset to curses in options](https://images.gnollhack.com/wiki/Curses/curses-linux-symset-curses.png)
+![Set symset to curses in options](https://images.gnollhack.com/wiki/Curses/curses-linux-symset-default.png)
 
 ## 4. Everything Works
 
