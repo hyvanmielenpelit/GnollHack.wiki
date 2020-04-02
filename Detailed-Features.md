@@ -34,6 +34,7 @@
 * Attributes, like strength and dexterity, give out different amount of bonuses than in vanilla NetHack. Check 'Ctrl-y' for exact information.
 * Exchanging weapons with 'x' has been greatly improved. You can wield a one-handed weapon and a shield in one set and a two-handed weapon in a second set, and it works great.
 * Two-weaponing has been greatly improved. It does not use the second readied set weapon anymore. It is toggled by 'Ctrl-x'.
+* New rune word: Gilthoniel, which prevents monsters from picking up items or looting containers in the square that is protected by it.
 
 ## Player Character
 * Experience level cap increased to 36.
