@@ -38,11 +38,13 @@ https://github.com/hyvanmielenpelit/GnollHack/releases
 3. Click GnollHack.exe to play.
 
 ## Public Servers
-You can play GnollHack on public servers through SSH (especially if you are using macOS or Linux):
-* `ssh play@server.gnollhack.com` (US Ohio)
-* `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
+You can play GnollHack on public servers through SSH:
+* `play@server.gnollhack.com` (Ohio, USA)
+* `play@eu-server.gnollhack.com` (Frankfurt, Germany)
+* `play@au-server.gnollhack.com` (Sydney, Australia)
+* `play@kr-server.gnollhack.com` (Seoul, South Korea)
 
-You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal ssh command.
+You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
 
 We recommend that you activate also the Curses interface. Here are instructions for the following operating systems:
 
