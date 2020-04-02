@@ -49,8 +49,8 @@ You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On mac
 We recommend that you activate also the **Curses interface**. Here are instructions for the following operating systems:
 
 - [[Windows|Activating Curses Interface on Public Servers]]
-- [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
 - [[macOS|Activating Curses Interface on Public Servers for macOS Terminal]]
+- [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
 
 
 ## Live Streaming Instructions
