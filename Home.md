@@ -46,7 +46,7 @@ You can play GnollHack on public servers through SSH:
 
 You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
 
-We recommend that you activate also the Curses interface. Here are instructions for the following operating systems:
+We recommend that you activate also the **Curses interface**. Here are instructions for the following operating systems:
 
 - [[Windows|Activating Curses Interface on Public Servers]]
 - [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
