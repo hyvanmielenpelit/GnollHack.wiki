@@ -32,3 +32,11 @@ Now, you can play the game and the arrow keys work for movement and everything l
 
 ![It works on Linux](https://images.gnollhack.com/wiki/Curses/curses-linux-works.png)
 
+
+## 5. Solving a Rendering Problem
+
+If your terminal does not render the Curses interface correctly, you need to update your Linux installation and the Terminal app to latest version. Things are working at least on **GNOME Terminal 3.28.2 using VTE version 0.52.2**.
+
+Alternatively, you can set your TERM variable to `gnome`, `gnome-256color` or `xterm-color` before starting an SSH connection. You can do it like this in the Terminal prompt:
+
+`TERM=gnome`
