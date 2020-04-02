@@ -42,13 +42,14 @@ You can play GnollHack on public servers through SSH (especially if you are usin
 * `ssh play@server.gnollhack.com` (US Ohio)
 * `ssh play@eu-server.gnollhack.com` (EU Frankfurt)
 
-We recommend using [PuTTY](https://www.putty.org/) as the SSH client. PuTTY is available for Windows, macOS, and Linux.
+You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal ssh command.
 
-### Solving Some Common Problems While Playing on Public Servers
+We recommend that you activate also the Curses interface. Here are instructions for the following operating systems:
 
-**1. Archaic TTY graphics.** SSH to public servers does not support IBM Graphics by default, but you can get them [[working with PuTTY|Configuring PuTTY for IBM Graphics]] easily.
+- [[Windows|Activating Curses Interface on Public Servers]]
+- [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
+- [[macOS|Activating Curses Interface on Public Servers for macOS Terminal]]
 
-**2. No numberpad.** If you do not have a numberpad on your keyboard, you might be in problems, since _arrow keys do not work on public servers by default_. However, you can [[activate Curses Interface|Activating Curses Interface on Public Servers]] — an alternative interface for GnollHack — which supports movement by arrow keys.
 
 ## Live Streaming Instructions
 
