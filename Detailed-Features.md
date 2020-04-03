@@ -141,6 +141,7 @@
 * The number of items generated in the dungeon has been greatly increased compared to NetHack.
 * Higher level monsters appear quicker in GnollHack than in NetHack. The maximum difficulty level of a randomly generated monster is now equal to `2 * dungeon_level + character_level`.
 * Fountains are safer to drink from. Bad effects happen only on lower dungeon levels.
+* There are also several different fountain types, including a fountain of poison, a fountain of healing, a fountain of mana, and a fountain of power. The old fountain is renamed magic fountain.
 
 ## Spells
 * 14 different spell levels: Minor cantrip, major cantrip, and levels 1–12.
