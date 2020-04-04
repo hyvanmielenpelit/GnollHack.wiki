@@ -15,7 +15,7 @@ You need to have an up-to-date PuTTY, when connecting GnollHack public servers, 
 You can check PuTTY version by clicking About in the configutation screen.
 
 ## 2. Set Remote Character Set to CP437 in the SSH client
-First, you need to set the **remote chatacter set** to CP437 on your SSH Client. If you are using PuTTY, you can set Window → Translation → Remote Character Set to "CP437".
+Set the **remote chatacter set** to `CP437` on your SSH Client. If you are using PuTTY, you can set Window → Translation → Remote Character Set to "CP437".
 
 ![Normal SSH](https://images.gnollhack.com/wiki/IBMGraphicsWithPuTTY/PuTTYWindowTranslation.png)
 
