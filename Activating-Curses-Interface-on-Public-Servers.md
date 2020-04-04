@@ -8,7 +8,7 @@ Curses interface is an alternative user interface for GnollHack, which
 This is a guide how to get it working on public servers using an SSH client (PuTTY). **This guide works only for Windows**.
 
 ## 1. Download Latest Putty (version 0.73 or later)
-You need to have an up-to-date PuTTY, when connecting GnollHack public servers, or the Curses interface does not work correctly.
+You need to have an up-to-date PuTTY, when connecting to GnollHack public servers, or the Curses interface does not work correctly.
 
 **PuTTY version `0.73`** or later will do.
 
