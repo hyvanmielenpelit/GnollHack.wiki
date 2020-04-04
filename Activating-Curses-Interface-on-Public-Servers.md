@@ -14,7 +14,7 @@ https://www.putty.org/
 
 **PuTTY version `0.73`** or later will do.
 
-You can check PuTTY version by clicking About in the configutation screen.
+You can check the version of your PuTTY by clicking About in the configutation screen.
 
 ## 2. Set Remote Character Set to CP437 in the SSH client
 Set the **remote chatacter set** to `CP437` on your SSH Client. If you are using PuTTY, you can set Window → Translation → Remote Character Set to "CP437".
