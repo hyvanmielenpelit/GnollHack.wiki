@@ -10,6 +10,8 @@ This is a guide how to get it working on public servers using an SSH client (PuT
 ## 1. Download Latest PuTTY (version 0.73 or later)
 You need to have an up-to-date PuTTY, when connecting to GnollHack public servers, or the Curses interface does not work correctly.
 
+https://www.putty.org/
+
 **PuTTY version `0.73`** or later will do.
 
 You can check PuTTY version by clicking About in the configutation screen.
