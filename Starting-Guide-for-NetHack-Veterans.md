@@ -63,4 +63,4 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 ## Items
 
 - Some mushrooms are poisonous. Be careful when you eat them.
-- Please sure to learn what new items that you encounter do.
+- Please sure to learn what new items do. Use Alt-x for examining them, or use 'i' + item letter.
