@@ -39,7 +39,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 ## New Command Behaviours
 
 - You can examine an item in your inventory by opening the inventory 'i' and then clicking its letter.
-
+- Exchange weapons 'x' is greatly improved. It does not cost a turn to use and can be used to switch to your alternate weapon. Combined with Alt-h (switch handedness) you can control if you switch both weapon and shield at the same time, or only the right-hand weapon.
 
 ## Improved Ranged Combat
 
