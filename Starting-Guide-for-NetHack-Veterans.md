@@ -54,6 +54,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - Many characters can now cast spells. Spell casting is much more important for many roles in GnollHack.
 - Remember to use spells and mix them, when you have reagents.
+- You can use armors that give low spell casting penalty, if you want to cast spells.
 
 
 ## Changed Dungeon Behaviours
@@ -65,3 +66,6 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - Some mushrooms are poisonous. Be careful when you eat them.
 - Please sure to learn what new items do. Use Alt-x for examining them, or use 'i' + item letter.
+- Items now also give MC, which is used to resist special attacks. MC from different items stacks.
+- Items give also a spell casting penalty (or sometimes bonus). Heavier armor may give more penalty than light armor.
+- Magic resistance does not give death resistance anymore.
