@@ -1,6 +1,6 @@
 GnollHack works in many ways differently than NetHack and therefore you might need to adjust your gameplay habits accordingly.
 
-## Game difficulty
+## Game Difficulty
 
 - You should probably start playing with Very Easy or Easy difficulty, because changed gameplay mechanics make it so that you do not play optimally at start.
 - The same things that are overpowered in NetHack may not be overpowered in GnollHack anymore.
