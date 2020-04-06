@@ -45,6 +45,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - You should remember to use ranged weapons more often than in NetHack. Bows and crossbows work very fine in GnollHack.
 - You cannot hit with fired missiles or thrown weapons in a melee range.
+- You are supposed to use ranged weapons first, and then when the monsters gets into a melee range, change your weapons into melee weapons with 'x'.
 - Polearms are better.
 - Spears can hit 2 squares away with apply, but you need to be at least Basic in Spear to do so.
 
