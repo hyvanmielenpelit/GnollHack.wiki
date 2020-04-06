@@ -48,7 +48,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Spears can hit 2 squares away with apply, but you need to be at least Basic in Spear to do so.
 
 
-# Improved Spell Casting
+## Improved Spell Casting
 
 - Many characters can now cast spells. Spell casting is much more important for many roles in GnollHack.
 - Remember to use spells and mix them, when you have reagents.
