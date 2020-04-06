@@ -17,25 +17,21 @@ macOS does not have up-to-date `xterm` support, and therefore you probably need 
 `TERM=xterm-color`
 
 ## 3. Set the Options to Curses interface defaults on the Public Server
-Login to the public server using the `ssh` command. After you have logged in, select 'd' to set defaults (don't mind that the screenshot is from Windows):
+Login to the public server using the `ssh` command in the Terminal app. After you have logged in, select a game to play, and then select 'd' to go to the default options menu:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
+![Game Menu](https://images.gnollhack.com/wiki/Curses/interface2/gamemenu-red.png)
 
-Then, select 'c' to set the options to the Curses interface defaults (don't mind that the screenshot is from Windows):
+Then, select 'c' to go to the Curses interface defaults menu:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
+![Defaults Menu](https://images.gnollhack.com/wiki/Curses/interface2/defaults-menu-red.png)
 
-## 4. Modify symset to default in Options
-Next, edit options by pressing 'o' in the main menu and change `symset` to `default` (or `curses`; they are the same). It is set to `IBMgraphics` by default. So change it to:
+Finally, select 's' to set the defaults to ones that work with the `ssh` command (OpenSSH):
 
-`OPTIONS=default`
+![Defaults Menu](https://images.gnollhack.com/wiki/Curses/interface2/curses-defaults-menu-red-ssh.png)
 
-![Set symset to curses in options](https://images.gnollhack.com/wiki/Curses/curses-linux-symset-default.png)
 
-## 5. Everything Works
+## 4. Everything Works
 
 Now, you can play the game and the arrow keys work for movement and everything looks pretty!
 
 ![It works on macOS](https://images.gnollhack.com/wiki/Curses/curses-linux-works.png)
-
-
