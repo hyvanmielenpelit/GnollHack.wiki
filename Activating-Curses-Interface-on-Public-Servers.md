@@ -46,13 +46,17 @@ Next, save the session settings. Here's an example how to do it with PuTTY:
 
 
 ## 6. Set the Options to Curses interface defaults on the Public Server
-Login to the public server. After you have logged in, select 'd' to set defaults:
+Login to the public server. After you have logged in, select a game to play, and then select 'd' to set the defaults:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
+![Game Menu](https://images.gnollhack.com/wiki/Curses/interface2/gamemenu-red.png)
 
-Then, select 'c' to set the options to the Curses interface defaults:
+Then, select 'c' to the Curses interface defaults:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
+![Defaults Menu](https://images.gnollhack.com/wiki/Curses/interface2/defaults-menu-red.png)
+
+Finally, select 'p' to set the options to Curses interface defaults, which work with PuTTY:
+
+![Curses Defaults Menu](https://images.gnollhack.com/wiki/Curses/interface2/curses-defaults-menu-red-putty.png)
 
 
 ## 7. Everything Works
