@@ -1,5 +1,13 @@
 GnollHack works in many ways differently than NetHack and therefore you might need to adjust your gameplay habits accordingly.
 
+## General Advice
+
+- Meleeing may not be the best fighting option anymore. Please mind using ranged combat and spell casting.
+- Chat with different NPCs and monsters.
+- Learn what new items do. Do not ignore them. They may be crucial for your survival.
+- Use Very Easy and Easy difficulties to learn the game. When you are familiar with it, move to the Normal difficulty.
+
+
 ## Game Difficulty
 
 - You should probably start playing with Very Easy or Easy difficulty, because changed gameplay mechanics make it so that you do not play optimally at start.
@@ -10,7 +18,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - Save: Alt-s
 - Enhance: S
-- Explore Mode: Alt-e
+- Explore mode: Alt-e
 - Take off many: Alt-t
 - Two weapon fighting: Ctrl-x
 - Chat: C
@@ -19,7 +27,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 ## New Command Keys
 
 - Examine items: Alt-x
-- Mix (Prepare) Spells: X
+- Mix (prepare) spells: X
 - Abilities: A
 - Character description (including alignment): Alt-y
 - Switch handedness: Alt-h
@@ -42,7 +50,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 # Improved Spell Casting
 
-- Many characters can now cast spells.
+- Many characters can now cast spells. Spell casting is much more important for many roles in GnollHack.
 - Remember to use spells and mix them, when you have reagents.
 
 
