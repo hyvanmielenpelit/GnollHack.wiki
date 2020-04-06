@@ -11,29 +11,27 @@ This is a guide how to get it working on public servers using **Ubuntu Linux Ter
 Increase the size of your terminal to 120x33 or so by dragging its border.
 
 ## 2. Set the Options to Curses interface defaults on the Public Server
-Login to the public server using the `ssh` command. After you have logged in, select 'd' to set defaults (don't mind that the screenshot is from Windows):
+Login to the public server using the `ssh` command. After you have logged in, select a game to play, and then select 'd' to go to the default options menu:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-red.png)
+![Game Menu](https://images.gnollhack.com/wiki/Curses/interface2/gamemenu-red.png)
 
-Then, select 'c' to set the options to the Curses interface defaults (don't mind that the screenshot is from Windows):
+Then, select 'c' to go to the Curses interface defaults menu:
 
-![Server Options](https://images.gnollhack.com/wiki/Curses/curses-defaults-2-red.png)
+![Defaults Menu](https://images.gnollhack.com/wiki/Curses/interface2/defaults-menu-red.png)
 
-## 3. Modify symset to default in Options
-Next, edit options by pressing 'o' in the main menu and change `symset` to `default` (or `curses`; they are the same). It is set to `IBMgraphics` by default. So change it to:
+Finally, select 's' to set the defaults to ones that work with the `ssh` command (OpenSSH):
 
-`OPTIONS=default`
+![Defaults Menu](https://images.gnollhack.com/wiki/Curses/interface2/curses-defaults-menu-red-ssh.png)
 
-![Set symset to curses in options](https://images.gnollhack.com/wiki/Curses/curses-linux-symset-default.png)
 
-## 4. Everything Works
+## 3. Everything Works
 
 Now, you can play the game and the arrow keys work for movement and everything looks pretty!
 
 ![It works on Linux](https://images.gnollhack.com/wiki/Curses/curses-linux-works.png)
 
 
-## 5. Solving a Rendering Problem
+## 4. Solving a Rendering Problem
 
 If your terminal does not render the Curses interface correctly, you need to update your Linux installation and the Terminal app to the latest version. Things are working at least on **GNOME Terminal 3.28.2 using VTE version 0.52.2**. You can check your terminal version in Help → About in the menu.
 
