@@ -4,7 +4,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - Meleeing may not be the best fighting option anymore. Please mind using ranged combat and spell casting.
 - Chat with different NPCs and monsters.
-- Learn what new items do. Do not ignore them. They may be crucial for your survival.
+- Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 - Use Very Easy and Easy difficulties to learn the game. When you are familiar with it, move to the Normal difficulty.
 
 
