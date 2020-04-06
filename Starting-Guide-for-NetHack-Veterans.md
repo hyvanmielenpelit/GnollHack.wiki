@@ -45,7 +45,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - You should remember to use ranged weapons more often than in NetHack. Bows and crossbows work very fine in NetHack.
 - You cannot hit with fired missiles or thrown weapons in a melee range.
 - Polearms are better.
-- Spears can hit 2 squares away with apply.
+- Spears can hit 2 squares away with apply, but you need to be at least Basic in Spear to do so.
 
 
 # Improved Spell Casting
