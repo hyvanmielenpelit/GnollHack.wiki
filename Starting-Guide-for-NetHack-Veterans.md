@@ -69,3 +69,4 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Items now also give MC, which is used to resist special attacks. MC from different items stacks.
 - Items give also a spell casting penalty (or sometimes bonus). Heavier armor may give more penalty than light armor.
 - Magic resistance does not give death resistance anymore.
+- Many old useless items have been buffed. Check what they do with Alt-x.
