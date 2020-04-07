@@ -1,5 +1,6 @@
 GnollHack works in many ways differently than NetHack and therefore you might need to adjust your gameplay habits accordingly.
 
+
 ## General Advice
 
 - Meleeing may not be the best fighting option anymore. Please mind using ranged combat and spell casting.
@@ -41,6 +42,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - You can examine an item in your inventory by opening the inventory 'i' and then clicking its letter.
 - Exchange weapons 'x' is greatly improved. It does not cost a turn to use and can be used to switch to your alternate weapon. Combined with Alt-h (switch handedness) you can control if you switch both weapon and shield at the same time, or only the right-hand weapon.
 
+
 ## Improved Ranged Combat
 
 - You should remember to use ranged weapons more often than in NetHack. Bows and crossbows work very fine in GnollHack.
@@ -70,3 +72,10 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Items give also a spell casting penalty (or sometimes bonus). Heavier armor may give more penalty than light armor.
 - Magic resistance does not give death resistance anymore.
 - Many old useless items have been buffed. Check what they do with Alt-x.
+
+
+## Shops
+
+- Pets cannot steal anymore from shops, but you gain more money, so just buy stuff!
+- You will find lots of expensive spell books on your journey. If you do not need them, when you find them, consider selling them and buying something useful for you.
+- Shopkeepers can identify items for you. General store keepers can identify all item types and restricted item type shop keepers can identify items types which they sell.
