@@ -72,6 +72,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Items give also a spell casting penalty (or sometimes bonus). Heavier armor may give more penalty than light armor.
 - Magic resistance does not give death resistance anymore.
 - Many old useless items have been buffed. Check what they do with Alt-x.
+- Touchstone works even when uncursed to identify gems.
 
 
 ## Shops
@@ -79,3 +80,4 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Pets cannot steal anymore from shops, but you gain more money, so just buy stuff!
 - You will find lots of expensive spell books on your journey. If you do not need them, when you find them, consider selling them and buying something useful for you.
 - Shopkeepers can identify items for you. General store keepers can identify all item types and restricted item type shop keepers can identify items types which they sell.
+- Your pets cannot anymore steal from shops but instead there is more money in the game, with which you can buy stuff.
