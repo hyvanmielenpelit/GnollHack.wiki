@@ -30,6 +30,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - Examine items: Alt-x
 - Mix (prepare) spells: X
+- Manage spells: Alt-z
 - Abilities: A
 - Character description (including alignment): Alt-y
 - Switch handedness: Alt-h
