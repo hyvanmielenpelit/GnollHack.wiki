@@ -71,7 +71,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Many old useless items have been buffed. Check what they do with Alt-x.
 - Touchstone works even when uncursed to identify gems.
 - Robes are a new item slot, which does not stack with the body armor. The game will choose the one with better AC and MC. However, you can wear both to utilize their magical properties, such as reflection.
-
+- You can dual-wield artifacts.
 
 ## Shops
 
