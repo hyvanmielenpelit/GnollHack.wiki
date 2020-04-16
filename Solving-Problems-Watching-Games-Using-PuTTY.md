@@ -4,7 +4,7 @@ When you are using PuTTY configured for Curses Interface to view games, you can 
 
 ![Lines as letters](https://images.gnollhack.com/wiki/WatchingGames/lines-as-letters.png)
 
-The problem is that the player is using some old TERM, and you need to configure PuTTY for the same terminal string. In PuTTY configuration, You can try to set Connection → Data → Terminal Details → Terminal-type string to `xterm-color`. 
+The problem is that the player is using some old terminal-type string in his or her SSH client, and you need to configure PuTTY for the same (or similar) terminal-type string. In PuTTY configuration, You can try to set Connection → Data → Terminal Details → Terminal-type string to `xterm-color`. 
 
 ![Terminal-type string as xterm-color](https://images.gnollhack.com/wiki/WatchingGames/putty-xterm-color.png)
 
