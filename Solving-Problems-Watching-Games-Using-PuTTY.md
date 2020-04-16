@@ -1,4 +1,4 @@
-When you are using PuTTY configured for Curses Interface to view games, you can run into following problems.
+When you are using PuTTY configured for Curses Interface to view games on the Windows operating system, you can run into following problems:
 
 ## 1. Lines look like l, q, k , x, m, and j.
 
