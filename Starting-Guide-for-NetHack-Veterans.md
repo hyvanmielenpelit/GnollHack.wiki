@@ -56,6 +56,11 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Generally, a priest can cast spells with armor on but a wizard cannot.
 
 
+## Player Character
+
+- Changes in attributes reflect immediately in Hit Points and Mana Points. This means that if you find an item that increases your Constitution, you will immediately gain extra hit points.
+
+
 ## Changed Dungeon Behaviours
 
 - Fountains can be several types now. You should test the fountain type by dipping a potion into it and see what happens.
