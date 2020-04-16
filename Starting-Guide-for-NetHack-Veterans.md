@@ -17,6 +17,8 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Two weapon fighting: Ctrl-x
 - Chat: C
 
+You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for that before.
+
 
 ## New Command Keys
 
