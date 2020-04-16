@@ -6,14 +6,6 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Meleeing may not be the best fighting option anymore. Please mind using ranged combat and spell casting.
 - Chat with different NPCs and monsters.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
-- Use Very Easy and Easy difficulties to learn the game. When you are familiar with it, move to the Normal difficulty.
-
-
-## Game Difficulty
-
-- You should probably start playing with **Very Easy** or **Easy** difficulty, because changed gameplay mechanics make it so that you do not play optimally at start.
-- The same things that are overpowered in NetHack may not be overpowered in GnollHack anymore.
-- It takes time to learn new things in the game and play optimally.
 
 
 ## Changed Command Keys
@@ -74,6 +66,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Magic resistance does not give death resistance anymore.
 - Many old useless items have been buffed. Check what they do with Alt-x.
 - Touchstone works even when uncursed to identify gems.
+- Robes are a new item slot, which does not stack with the body armor. The game will choose the one with better AC and MC. However, you can wear both to utilize their magical properties, such as reflection.
 
 
 ## Shops
