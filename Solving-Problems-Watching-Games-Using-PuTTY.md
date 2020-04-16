@@ -1,0 +1,14 @@
+When you are using PuTTY configured for Curses Interface to view games, you can run into following problems.
+
+## 1. Lines look like l, q, k , x, m, and j.
+
+![Lines as letters](https://images.gnollhack.com/wiki/WatchingGames/lines-as-letters.png)
+
+The problem is that the player is using some old TERM, and you need to configure PuTTY for the same terminal string. In PuTTY configuration, You can try to set Connection → Data → Terminal Details → Terminal-type string to `xterm-color`. 
+
+![Terminal-type string as xterm-color](https://images.gnollhack.com/wiki/WatchingGames/putty-xterm-color.png)
+
+When you log into the server again, you may see the game look like this:
+
+![Game watching works with terminal-type string set to xterm-color](https://images.gnollhack.com/wiki/WatchingGames/putty-xterm-color-game-works.png)
+
