@@ -57,6 +57,7 @@ We recommend that you activate also the **Curses interface**. Here are instructi
 - [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
 
 ### Solving Problems Watching Games
+You can watch games on public servers, but sometimes they do not look right, depending on the settings what the player is using. Here, you can find instructions how to make games look right.
 - [[Solving Problems Watching Games Using PuTTY]]
 
 ## Live Streaming Instructions
