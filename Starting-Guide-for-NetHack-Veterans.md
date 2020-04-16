@@ -59,7 +59,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 ## Player Character
 
 - Changes in attributes reflect immediately in Hit Points and Mana Points. This means that if you find an item that increases your Constitution, you will immediately gain extra hit points.
-
+- Attribute training system has been removed. You gain abilities by eating corpses in a similar way as you ate giants in NetHack to gain strength. Ogres give constitution, nymphs charisma (and no teleportiis), and so on. Also some fruits, such as banana, give attribute points, so please be sure to check what fruits do with Alt-x.
 
 ## Changed Dungeon Behaviours
 
