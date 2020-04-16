@@ -86,5 +86,5 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 
 ## Monsters
 
-- High level priests, such as the high priest in the sanctum, can cast the Touch of Death. Remember that Magic Resistance does not protect you from this spell anymore. You need death resistance for it, which you can get from some items and from some role intrinsics.
+- High level priests, such as the high priest in the sanctum, can cast the Touch of Death. Remember that Magic Resistance does not protect you from this spell anymore. You need Death Resistance for it, which you can get from some items and from some role intrinsics.
 - Cockatrice corpse has been nerfed so that when you hit with it, it needs to pass MC to take effect.
