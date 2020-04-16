@@ -1,11 +1,15 @@
 ## Spell Schools
-* [[Abjuration Spells]]
-* [[Arcane Spells]]
-* [[Clerical Spells]]
-* [[Conjuration Spells]]
-* [[Divination Spells]]
-* [[Enchantment Spells]]
-* [[Healing Spells]]
-* [[Movement Spells]]
-* [[Necromancy Spells]]
-* [[Transmutation Spells]]
+* [[Abjuration Spells]] (Non-somatic)
+* [[Arcane Spells]] (Somatic)
+* [[Clerical Spells]] (Non-somatic)
+* [[Conjuration Spells]] (Somatic)
+* [[Divination Spells]] (Non-somatic)
+* [[Enchantment Spells]] (Somatic)
+* [[Healing Spells]] (Non-somatic)
+* [[Movement Spells]] (Somatic)
+* [[Necromancy Spells]] (Non-somatic)
+* [[Transmutation Spells]] (Somatic)
+
+## Schools by Somatic
+* 5 non-somatic schools
+* 5 somatic schools 
