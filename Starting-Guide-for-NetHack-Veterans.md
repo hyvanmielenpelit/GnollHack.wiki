@@ -22,7 +22,8 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 - Examine items: Alt-x
 - Mix (prepare) spells: X
-- Manage spells: Alt-z
+- Spell descriptions: Alt-z
+- Manage spells: +
 - Abilities: A
 - Character description (including alignment): Alt-y
 - Switch handedness: Alt-h
@@ -47,9 +48,10 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 ## Improved Spell Casting
 
-- Many characters can now cast spells. Spell casting is much more important for many roles in GnollHack.
-- Remember to use spells and mix them, when you have reagents.
-- You can use armors that give low spell casting penalty, if you want to cast spells.
+- There are more spells in GnollHack than in NetHack.
+- Most spells need to be prepared with material components. Each preparation gives a number of castings for that spell.
+- Spells with a somatic component suffer penalties from armor use.
+- Generally, a priest can cast spells with armor on but a wizard cannot.
 
 
 ## Changed Dungeon Behaviours
