@@ -80,6 +80,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - You can dual-wield artifacts.
 - Dragon Scale Mails incur a penalty on spell casting and are heavier than before, so they do not suit for a wizard very well.
 - Crystal Plate Mail gives now reflection and is suitable as a body armor for the wizard.
+- Figurines have been removed from the game.
 
 
 ## Shops
