@@ -77,3 +77,8 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - You will find lots of expensive spell books on your journey. If you do not need them, when you find them, consider selling them and buying something useful for you.
 - Shopkeepers can identify items for you. General store keepers can identify all item types and restricted item type shop keepers can identify items types which they sell.
 - Your pets cannot anymore steal from shops but instead there is more money in the game, with which you can buy stuff.
+
+
+## Monsters
+
+- High level priests, such as the high priest in the sanctum, can cast the Touch of Death. Remember that Magic Resistance does not protect you from this spell anymore. You need death resistance for it, which you can get from some items and from some role intrinsics.
