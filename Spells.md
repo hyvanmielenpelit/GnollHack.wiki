@@ -11,5 +11,5 @@
 * [[Transmutation Spells]] (Somatic)
 
 ## Schools by Somatic
-* 5 non-somatic schools
-* 5 somatic schools 
+* 5 non-somatic schools (can use armor while casting spells)
+* 5 somatic schools (armor hinders casting spells)
