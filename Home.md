@@ -46,14 +46,18 @@ You can play GnollHack on public servers through SSH:
 * `play@au-server.gnollhack.com` (Sydney, Australia)
 * `play@kr-server.gnollhack.com` (Seoul, South Korea)
 
+### SSH Clients
 You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
 
+### Curses Interface
 We recommend that you activate also the **Curses interface**. Here are instructions for the following operating systems:
 
 - [[Windows|Activating Curses Interface on Public Servers]]
 - [[macOS|Activating Curses Interface on Public Servers for macOS Terminal]]
 - [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
 
+### Solving Problems Watching Games
+- [[Solving Problems Watching Games Using PuTTY]]
 
 ## Live Streaming Instructions
 
