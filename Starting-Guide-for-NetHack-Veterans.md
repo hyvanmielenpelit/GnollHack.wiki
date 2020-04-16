@@ -72,6 +72,9 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Touchstone works even when uncursed to identify gems.
 - Robes are a new item slot, which does not stack with the body armor. The game will choose the one with better AC and MC. However, you can wear both to utilize their magical properties, such as reflection.
 - You can dual-wield artifacts.
+- Dragon Scale Mails incur a penalty on spell casting and are heavier than before, so they do not suit for a wizard very well.
+- Crystal Plate Mail gives now reflection and is suitable as a body armor for the wizard.
+
 
 ## Shops
 
