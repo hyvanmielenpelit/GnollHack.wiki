@@ -33,7 +33,9 @@
   * Unlike polearms, spears can be used in the melee range as well
 
 ### Artifacts
-* Magic Mirror of Merlin does not give double spell damage anymore. It was too overpowered.
+* Magic Mirror has been replaced with Rhongomyniad, an artifact lance.
+* Cleaver's arc attack does not hit peaceful and tame creatures.
+* Stormbringer does not hit tame creatures.
 
 ### Gems
 * Touchstone does not need to be blessed to identify gems. Yes, it's really good now!
