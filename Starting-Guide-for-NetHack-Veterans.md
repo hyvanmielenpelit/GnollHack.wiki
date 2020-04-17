@@ -83,6 +83,8 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Crystal Plate Mail gives now reflection and is suitable as a body armor for the wizard.
 - Figurines have been removed from the game.
 - Missiles, such as arrows, break very rarely. Uncursed missiles break at a 5% chance and blessed missiles do not break at all.
+- Cleaver is safer to use. Its arc attack does not hit peaceful and tame monsters.
+- Stormbringer does not hit tame creatures.
 
 
 ## Shops
