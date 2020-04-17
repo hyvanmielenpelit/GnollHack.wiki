@@ -153,8 +153,8 @@
 * Spells do not scale anymore with experience level or magic skill level. Sorry, no more super-powered magic missiles.
 * Skill levels in spell schools reduce mana required to cast spells.
 * Spells cannot be forgotten over time.
-* You can remove spells from the spell list through 'Alt-z'.
-* You can hotkey spells with 'Alt-z'.
+* You can remove spells from the spell list through '+'.
+* You can hotkey spells with '+'.
 * Spellbooks crumble to dust when read successfully.
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
 
