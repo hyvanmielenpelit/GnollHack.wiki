@@ -82,6 +82,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Dragon Scale Mails incur a penalty on spell casting and are heavier than before, so they do not suit for a wizard very well.
 - Crystal Plate Mail gives now reflection and is suitable as a body armor for the wizard.
 - Figurines have been removed from the game.
+- Missiles, such as arrows, break very rarely. Uncursed missiles break at 5% chance and blessed missiles do not break at all.
 
 
 ## Shops
