@@ -33,7 +33,7 @@
   * Unlike polearms, spears can be used in the melee range as well
 
 ### Artifacts
-* Magic Mirror has been replaced with Rhongomyniad, an artifact lance.
+* Magic Mirror of Merlin has been replaced with Rhongomyniad, an artifact lance of King Arthur.
 * Cleaver's arc attack does not hit peaceful and tame creatures.
 * Stormbringer does not hit tame creatures.
 
