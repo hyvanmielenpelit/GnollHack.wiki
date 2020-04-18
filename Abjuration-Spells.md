@@ -16,7 +16,6 @@
 
 ## Major Cantrips
 
-* Protection from Life Draining
 * Protection from Lycanthropy
 
 ## Level 1
@@ -39,6 +38,7 @@
 * Forbid Summoning
 * Protection from Curses
 * Protection from Death Magic
+* Protection from Life Draining
 
 ## Level 4
 
