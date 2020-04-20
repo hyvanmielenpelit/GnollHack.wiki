@@ -22,7 +22,7 @@
 - Healing Spells: Unskilled/Basic (NS)
 - Divination Spells: Basic/Expert (NS)
 - Abjuration Spells: Unskilled/Basic (NS)
-- Transmutation Spells: Unskilled/Basic (NS)
+- Transmutation Spells: Unskilled/Basic (S)
 
 ### Barbarian
 None
