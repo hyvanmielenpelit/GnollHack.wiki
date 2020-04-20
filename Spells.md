@@ -86,8 +86,16 @@ None
 None
 
 ### Tourist
-- **All schools:** Unskilled/Basic
-- **Except Movement:** Unskilled/Expert (S)
+- Arcane: Unskilled/Basic (S)
+- Clerical: Unskilled/Basic (NS)
+- Healing: Unskilled/Basic (NS)
+- Divination: Unskilled/Skilled (NS)
+- Abjuration: Unskilled/Basic (NS)
+- Movement: Unskilled/Expert (S)
+- Transmutation: Unskilled/Basic (S)
+- Enchantment: Unskilled/Basic (S)
+- Conjuration: Unskilled/Basic (S)
+- Nature: Unskilled/Basic (S)
 
 ### Valkyrie
 None
