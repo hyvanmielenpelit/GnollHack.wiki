@@ -28,10 +28,9 @@
 None
 
 ### Caveman
-- Transmutation: Unskilled/Skilled (S)
+- Nature: Basic/Expert (NS)
 
 ### Healer
-- Clerical: Unskilled/Basic (NS)
 - Healing: Skilled/Expert (NS)
 - Abjuration: Basic/Skilled (NS)
 
@@ -43,7 +42,7 @@ None
 
 ### Monk
 - Clerical: Basic/Skilled (NS)
-- Healing: Basic/Expert (NS)
+- Healing: Basic/Skilled (NS)
 - Divination: Unskilled/Basic (NS)
 - Abjuration: Basic/Expert (NS)
 - Movement: Basic/Expert (S)
