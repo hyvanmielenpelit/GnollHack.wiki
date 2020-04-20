@@ -82,3 +82,20 @@ None
 - Conjuration: Unskilled/Skilled
 - Nature: Basic/Expert
 
+### Samurai
+None
+
+### Tourist
+- **All schools:** Unskilled/Basic
+- **Except Movement:** Unskilled/Expert
+
+### Valkyrie
+None
+
+### Wizard
+- Arcane: Basic/Expert
+- Divination: Unskilled/Expert
+- Movement: Unskilled/Expert
+- Transmutation: Basic/Expert
+- Enchantment: Basic/Expert
+- Conjuration: Unskilled/Expert
