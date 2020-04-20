@@ -49,53 +49,53 @@ None
 - Movement: Basic/Expert (S)
 
 ### Priest (Lawful)
-- Clerical: Basic/Expert
-- Healing: Basic/Expert
-- Divination: Unskilled/Expert
-- Abjuration: Unskilled/Expert
-- Celestial: Basic/Expert
+- Clerical: Basic/Expert (NS)
+- Healing: Basic/Expert (NS)
+- Divination: Unskilled/Expert (NS)
+- Abjuration: Unskilled/Expert (NS)
+- Celestial: Basic/Expert (NS)
 
 ### Priest (Neutral)
-- Clerical: Basic/Expert
-- Healing: Basic/Expert
-- Divination: Unskilled/Expert
-- Abjuration: Unskilled/Expert
-- Nature: Basic/Expert
+- Clerical: Basic/Expert (NS)
+- Healing: Basic/Expert (NS)
+- Divination: Unskilled/Expert (NS)
+- Abjuration: Unskilled/Expert (NS)
+- Nature: Basic/Expert (NS)
 
 ### Priest (Chaotic)
-- Clerical: Basic/Expert
-- Healing: Basic/Expert
-- Divination: Unskilled/Expert
-- Abjuration: Unskilled/Expert
-- Necromancy: Basic/Expert
+- Clerical: Basic/Expert (NS)
+- Healing: Basic/Expert (NS)
+- Divination: Unskilled/Expert (NS)
+- Abjuration: Unskilled/Expert (NS)
+- Necromancy: Basic/Expert (NS)
 
 ### Rogue
-- Divination: Unskilled/Basic
-- Movement: Unskilled/Basic
-- Transmutation: Unskilled Basic
+- Divination: Unskilled/Basic (NS)
+- Movement: Unskilled/Basic (S)
+- Transmutation: Unskilled Basic (S)
 
 ### Ranger
-- Healing: Unskilled/Basic
-- Divination: Unskilled/Expert
-- Abjuration: Unskilled/Basic
-- Movement: Unskilled/Basic
-- Conjuration: Unskilled/Skilled
-- Nature: Basic/Expert
+- Healing: Unskilled/Basic (NS)
+- Divination: Unskilled/Expert (NS)
+- Abjuration: Unskilled/Basic (NS)
+- Movement: Unskilled/Basic (S)
+- Conjuration: Unskilled/Skilled (S)
+- Nature: Basic/Expert (NS)
 
 ### Samurai
 None
 
 ### Tourist
 - **All schools:** Unskilled/Basic
-- **Except Movement:** Unskilled/Expert
+- **Except Movement:** Unskilled/Expert (S)
 
 ### Valkyrie
 None
 
 ### Wizard
-- Arcane: Basic/Expert
-- Divination: Unskilled/Expert
-- Movement: Unskilled/Expert
-- Transmutation: Basic/Expert
-- Enchantment: Basic/Expert
-- Conjuration: Unskilled/Expert
+- Arcane: Basic/Expert (S)
+- Divination: Unskilled/Expert (NS)
+- Movement: Unskilled/Expert (S)
+- Transmutation: Basic/Expert (S)
+- Enchantment: Basic/Expert (S)
+- Conjuration: Unskilled/Expert (S)
