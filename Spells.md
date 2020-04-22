@@ -71,7 +71,7 @@ None
 ### Rogue
 - Divination: Unskilled/Basic (NS)
 - Movement: Unskilled/Basic (S)
-- Transmutation: Unskilled Basic (S)
+- Transmutation: Unskilled/Basic (S)
 
 ### Ranger
 - Abjuration: Unskilled/Basic (NS)
