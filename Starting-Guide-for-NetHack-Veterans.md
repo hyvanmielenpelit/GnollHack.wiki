@@ -66,7 +66,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Fountains can be several types now. You should test the fountain type by dipping a potion into it and see what happens.
 - Sinks can be used to dilute potions.
 - Disarming traps yields items. Disarming magical traps yields magical items, usually wands.
-
+- You can engrave a new rune word 'Gilthoniel' to protect your items. Monsters cannot pick up items or loot containers in squares protected by this rune word.
 
 ## Items
 
