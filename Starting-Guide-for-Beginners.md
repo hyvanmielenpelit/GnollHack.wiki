@@ -215,7 +215,8 @@ You can fire missiles in GnollHack to 8 basic directions. You need to wield a la
 * Use 'Q' to put your arrows or bolts into a quiver.
 * Use 'f' to fire a missile from your quiver.
 * You get to-hit penalties depending on the range that you fire the missile.
-* You cannot hit monsters in melee range with a ranged weapon. There is a to-hit penalty of up to -20 for doing that.
+* You cannot hit monsters in melee range with a ranged weapon. There is a to-hit penalty of up to -30 for doing that.
+* You autopickup fired missiles by default, to ease the burden of recollecting your ammo.
 
 ### Ranged Combat with Throwing Weapons
 
@@ -224,7 +225,7 @@ You can throw items in GnollHack to 8 basic directions. The throwing distance of
 * Use 't' to throw a throwing weapon in your inventory.
 * You get to-hit penalties depending on the distance you throw the weapon.
 * You cannot hit monsters in melee range with a throwing weapon. There is a to-hit penalty of up to -30 for doing that.
-* The game will autopickup fire missiles by default, to ease the burden of recollection your ammo.
+* You autopickup thrown weapons by default, to ease the burden of recollecting your ammo.
 
 ### Polearms
 
