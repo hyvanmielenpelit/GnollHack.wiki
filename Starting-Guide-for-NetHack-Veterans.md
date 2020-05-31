@@ -99,3 +99,4 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - High level priests, such as the high priest in the sanctum, can cast the Touch of Death. Remember that Magic Resistance does not protect you from this spell anymore. You need Death Resistance for it, which you can get from some items and from some role intrinsics.
 - High level mage casters, such as Wizard of Yendor, cannot cast Touch of Death anymore. So you do not need Death Resistance against them.
 - Cockatrice corpse has been nerfed so that when you hit with it, it needs to pass MC to take effect.
+- Covetousness has been removed from all monsters except Wizard of Yendor, so many boss monsters are easier than before. However, they may have new abilities and more hit points than before to make up the loss.
