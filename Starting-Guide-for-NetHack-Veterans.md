@@ -7,6 +7,8 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Chat with your pet, different NPCs, and peaceful monsters.
 - Shopkeepers and the oracle can identify items for you for a fee.
 - Peaceful priests can bless and curse items for a fee.
+- Do not spend your gold only on divine protection. Use it also for identification, blessing items, and buying items from the shops.
+- Sell expensive but useless items such as spellbooks, if you are a non-spell casting class.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 
 ## Options
