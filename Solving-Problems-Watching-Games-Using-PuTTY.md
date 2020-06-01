@@ -1,6 +1,14 @@
 When you are using PuTTY configured for Curses Interface to view games on the Windows operating system, you can run into following problems:
 
-## 1. Lines look like l, q, k , x, m, and j.
+## 1. Lines look like l, q, k , x, m, and j (Solution 1)
+
+![Lines as letters](https://images.gnollhack.com/wiki/WatchingGames/watch-problem-3.png)
+
+The problem may be that you are using UTF-8 as your remote character set while the player is using CP437. Just change your remote character set in Window → Translation to CP437:
+
+![Solution 1 to lines look like l, q, k, x, m, and j](https://images.gnollhack.com/wiki/WatchingGames/watch-problem-3-solution.png) 
+
+## 2. Lines look like l, q, k, x, m, and j (Solution 2)
 
 ![Lines as letters](https://images.gnollhack.com/wiki/WatchingGames/lines-as-letters.png)
 
@@ -12,7 +20,8 @@ When you log into the server again, you may see the game look like this:
 
 ![Game watching works with terminal-type string set to xterm-color](https://images.gnollhack.com/wiki/WatchingGames/putty-xterm-color-game-works.png)
 
-## 2. All the characters on screen look wrong
+
+## 3. All the characters on screen look wrong
 
 ![All the characters on screen look wrong](https://images.gnollhack.com/wiki/WatchingGames/watch-problem-2.png)
 
