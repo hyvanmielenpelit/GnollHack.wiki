@@ -55,6 +55,13 @@ We recommend that you activate also the **Curses interface**. Here are instructi
 - [[macOS|Activating Curses Interface on Public Servers for macOS Terminal]]
 - [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
 
+### Options
+You should play GnollHack with at least 4 status lines. If you are using the Curses interface, we recommend setting the following in your options file:
+
+`OPTIONS=autostatuslines,statuslines:4`
+
+This will enable automatic adjustment of status lines for you, with a minimum of 4 status lines.
+
 ### Watching Games
 You can watch games on public servers live by clicking 'w' in the main menu. After that you can select a game, if there are any, and finally you can press 'r' to resize the terminal. When you want to quit watching the game, press 'q'.
 
