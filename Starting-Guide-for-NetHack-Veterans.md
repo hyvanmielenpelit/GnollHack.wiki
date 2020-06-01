@@ -6,7 +6,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Meleeing may not be the best fighting option anymore. Please mind using ranged combat and spell casting.
 - Chat with different NPCs and monsters.
 - Shopkeepers and the oracle can identify items for you for a fee.
-- Priests can bless and curse items.
+- Peaceful priests can bless and curse items for a fee.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 
 ## Options
