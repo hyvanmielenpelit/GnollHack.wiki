@@ -7,6 +7,13 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Chat with different NPCs and monsters.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 
+## Options
+
+You should be playing GnollHack with **at least 4 status lines**. If you are using the curses interface, we recommend setting the following in your options file:
+
+`OPTIONS=autostatuslines,statuslines:4`
+
+This will enable automatic adjustment of status lines for you, with a minimum of 4 status lines.
 
 ## Changed Command Keys
 
