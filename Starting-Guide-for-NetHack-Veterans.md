@@ -100,6 +100,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - You can apply wands on items using 'a'.
 - Gold is heavy in GnollHack unless you find a bag of treasure hauling.
 - Blessed scroll of identify can no longer identify the whole inventory.
+- There's a new cursed gray stone named jinxstone. So you need to have a pet to identify all the cursed stones. Kicking is not enough.
 
 
 ## Shops
