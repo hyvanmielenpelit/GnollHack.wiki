@@ -38,7 +38,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Switch handedness: Alt-h
 - Dig: Ctrl-g
 - Commands menu: Alt-c
-
+- Yell for pets to come: Y
 
 ## New Command Behaviours
 
