@@ -79,9 +79,9 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 
 ## Items
 
-- You can put items directly to your bag, no matter whether they are on the ground, in a chest, or in another bag in your inventory. You can also drop items directly from your bag onto the ground. Use these features to speed up your gameplay.
-  - use apply bag and then 'd' to drop items directly from the bag
-  - use apply bag and then 'p' to pick up items from the ground and put them directly in the bag
+- You can put items directly to your bag, no matter whether they are on the ground, in a chest, or in another bag in your inventory. You can also drop items directly from your bag onto the ground. Use these features to speed up your gameplay. For example:
+  - use apply bag 'a' and then 'd' to drop items directly from the bag
+  - use apply bag 'a' and then 'p' to pick up items from the ground and put them directly into the bag
 - Some mushrooms are poisonous. Be careful when you eat them.
 - Please sure to learn what new items do. Use Alt-x for examining them, or use 'i' + item letter.
 - Items now also give MC, which is used to resist special attacks. MC from different items stacks.
