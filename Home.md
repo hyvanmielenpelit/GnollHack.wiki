@@ -62,6 +62,8 @@ You should play GnollHack with at least 4 status lines. If you are using the Cur
 
 This will enable automatic adjustment of status lines for you, with a minimum of 4 status lines.
 
+_The default GnollHack Curses Interface Options files have these settings set correctly._
+
 ### Watching Games
 You can watch games on public servers live by clicking 'w' in the main menu. After that you can select a game, if there are any, and finally you can press 'r' to resize the terminal. When you want to quit watching the game, press 'q'.
 
