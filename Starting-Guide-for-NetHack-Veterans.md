@@ -99,6 +99,8 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Unicorn horns have now charges, but have 100% chance to work.
 - You can apply wands on items using 'a'.
 - Gold is heavy in GnollHack unless you find a bag of treasure hauling.
+- Blessed scroll of identify can no longer identify the whole inventory.
+
 
 ## Shops
 
