@@ -52,6 +52,9 @@
 ### Tools
 * Unicorn horn has now charges
 
+### Rings
+* Ring of Sustain Ability will protect from amnesia caused by mind flayers
+
 
 ## Monster Changes
 * Dragon hatchlings have a chance to drop dragon scales.
