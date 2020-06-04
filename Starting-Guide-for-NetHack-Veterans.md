@@ -10,6 +10,8 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Do not spend your gold only on divine protection. Use it also for identification, blessing items, and buying items in the shops.
 - Sell expensive but useless items such as spellbooks, if you are a non-spell casting class.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
+- Remember to get death resistance against some instadeath attacks. Magic resistance won't protect you from these anymore.
+
 
 ## Options
 
