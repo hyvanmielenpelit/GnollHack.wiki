@@ -84,11 +84,11 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - You can put items directly to your bag, no matter whether they are on the ground, in a chest, or in another bag in your inventory. You can also drop items directly from your bag onto the ground. Use these features to speed up your gameplay. For example:
   - use apply bag 'a' and then 'd' to drop items directly from the bag
   - use apply bag 'a' and then 'p' to pick up items from the ground and put them directly into the bag
+- Magic resistance does not give death resistance anymore. A good way to acquire extrinsic death resistance is, for example, by wearing a **gown of the arch-bishops**, **ring of life protection**, or an **amulet vs death magic**.
 - Some mushrooms are poisonous. Be careful when you eat them.
 - Please sure to learn what new items do. Use Alt-x for examining them, or use 'i' + item letter.
 - Items now also give MC, which is used to resist special attacks. MC from different items stacks.
 - Items give also a spell casting penalty (or sometimes bonus). Heavier armor may give more penalty than light armor.
-- Magic resistance does not give death resistance anymore.
 - Many old useless items have been buffed. Check what they do with Alt-x.
 - Touchstone works even when uncursed to identify gems.
 - Robes are a new item slot, which does not stack with the body armor. The game will choose the one with better AC and MC. However, you can wear both to utilize their magical properties, such as reflection.
