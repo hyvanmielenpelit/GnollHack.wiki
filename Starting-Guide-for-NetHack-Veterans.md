@@ -12,7 +12,9 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 - Remember to get death resistance against some instadeath attacks. Magic resistance won't protect you from these anymore.
 - You can wear a body armor, a robe, and a cloak at the same time.
-- Learn to use new container commands, such as (1) 'd' drop items from a bag and (2) 'p' pick up items and put them directly into the bag.
+- Learn to use new container commands, such as:
+  - 'd' drop items from the bag directly onto the ground
+  - 'p' pick up items on the ground and put them directly into the bag.
 
 
 ## Options
