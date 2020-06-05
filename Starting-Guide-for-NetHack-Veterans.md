@@ -8,7 +8,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Shopkeepers and the oracle can identify items for you for a fee.
 - Peaceful priests can bless and curse items for a fee.
 - Do not spend your gold only on divine protection. Use it also for identification, blessing items, and buying items in the shops.
-- Sell expensive but useless items such as spellbooks, if you are a non-spell casting class.
+- Sell expensive but useless items such as spellbooks, if you are a non-spell casting class. You can use low-level spells, though.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 - Remember to get death resistance against some instadeath attacks. Magic resistance won't protect you from these anymore.
 - You can wear a body armor, a robe, and a cloak at the same time.
