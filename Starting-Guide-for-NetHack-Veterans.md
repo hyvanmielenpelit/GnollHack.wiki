@@ -15,8 +15,8 @@ Some of the most important things to keep in mind:
 - Remember to get death resistance against some instadeath attacks. Magic resistance won't protect you from these anymore.
 - You can wear a body armor, a robe, and a cloak at the same time.
 - Learn to use new container commands, such as:
-  - 'd' drop items from the bag directly onto the ground
-  - 'p' pick up items on the ground and put them directly into the bag.
+  - '**d**': drop items from the bag directly onto the ground.
+  - '**p**': pick up items on the ground and put them directly into the bag.
 
 
 ## Options
