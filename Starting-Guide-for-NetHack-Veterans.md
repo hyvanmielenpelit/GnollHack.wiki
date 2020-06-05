@@ -3,6 +3,8 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 
 ## General Advice
 
+Some of the most important things to keep in mind:
+
 - Meleeing may not be the best fighting option anymore. Please mind using ranged combat and spell casting.
 - Chat with your pet, different NPCs, and peaceful monsters.
 - Shopkeepers and the oracle can identify items for you for a fee.
