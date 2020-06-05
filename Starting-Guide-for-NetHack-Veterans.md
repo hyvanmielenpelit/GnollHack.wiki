@@ -11,6 +11,7 @@ GnollHack works in many ways differently than NetHack and therefore you might ne
 - Sell expensive but useless items such as spellbooks, if you are a non-spell casting class.
 - Learn what new items do. Do not ignore them. They may be crucial for your survival. Use Alt-x to view them, or use 'i' + item letter.
 - Remember to get death resistance against some instadeath attacks. Magic resistance won't protect you from these anymore.
+- You can wear a body armor, a robe, and a cloak at the same time.
 
 
 ## Options
