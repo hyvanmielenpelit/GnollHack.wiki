@@ -37,7 +37,7 @@ See [[Detailed Features]] for more information.
 3. Click GnollHackW.exe to play.
 
 
-## Support Us
+## Sponsor Development
 <a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
 
 
