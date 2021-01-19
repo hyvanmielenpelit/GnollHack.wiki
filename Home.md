@@ -38,7 +38,7 @@ See [[Detailed Features]] for more information.
 
 
 ## Support Us
-<a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/support-us-button.png"></a>
+<a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
 
 
 ## Getting Started
