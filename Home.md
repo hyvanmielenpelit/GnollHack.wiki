@@ -24,6 +24,16 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 See [[Detailed Features]] for more information.
 
 
+## Download
+<a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button.png"></a>
+
+
+## Installation Instructions
+1. Download the **zip file** attached to the latest release.
+2. Unzip it to a folder on your computer.
+3. Click GnollHackW.exe to play.
+
+
 ## Getting Started
 [[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
 
@@ -32,14 +42,6 @@ See [[Detailed Features]] for more information.
 [[Keyboard Commands]] — See this guide for the basic keyboard command information as well as to familiarize yourself with what commands are different from NetHack. Good for pros and beginners alike.
 
 [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
-
-## Download
-You can download the latest Windows binaries using the following link:
-https://github.com/hyvanmielenpelit/GnollHack/releases
-
-1. Download the **zip file** attached to the latest release.
-2. Unzip it to a folder on your computer.
-3. Click GnollHack.exe to play.
 
 ## Public Servers
 You can play GnollHack on public servers through SSH:
