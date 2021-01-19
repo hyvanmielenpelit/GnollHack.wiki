@@ -25,8 +25,9 @@ See [[Detailed Features]] for more information.
 
 
 ## Download
-<a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button.png"></a>
-
+<a href="https://github.com/hyvanmielenpelit/GnollHack/releases/download/4.0.23/GnollHack-4023-GHR.zip"><img src="https://images.gnollhack.com/wiki/download-button.png"></a>
+<br />
+(or visit https://github.com/hyvanmielenpelit/GnollHack/releases)
 
 ## Installation Instructions
 1. Download the **zip file** attached to the latest release.
