@@ -37,6 +37,10 @@ See [[Detailed Features]] for more information.
 3. Click GnollHackW.exe to play.
 
 
+## Support Us
+<a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/support-us-button.png"></a>
+
+
 ## Getting Started
 [[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
 
