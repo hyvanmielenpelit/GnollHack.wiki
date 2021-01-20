@@ -22,7 +22,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 ## Advanced Sound System
 * **Many sounds** - About 700 game sounds.
-* **Spatial sounds** - Sound volume depends on distance and obstancles between the sound souce and  
+* **Spatial sounds** - Sound volume depends on distance and obstancles between the sound souce and the player.
 * **Movable sound sources** - Support for movable sound sources, such as buzzing by killer bees.
 * **Professional middleware** - Sounds played using FMOD, a sound system used also in games like World of Warcraft.
 * **Internal sound sets** - Internal sound set code allowing for complex interactions, such as footsteps based on worn boots and floor material.
