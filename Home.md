@@ -3,7 +3,18 @@
 
 A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
-## Main Features
+## Highlights
+* **Improved Graphical Interface** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other in the same square.
+* **Professional Sound System** - About 700 game sounds that use FMOD, a profession sound system also used in games like World of Warcraft.
+* **Game-play improvements** - A new magic system, new wearable slots, new weapon quality classes, and a huge number of quality-of-life improvements.
+
+## Improved Graphical Interface
+* Several layers (background, items, monsters, effects) drawable at the same square
+* Animations
+* Dedicated graphics for all player character types
+* Monsters spanning overs multiple squares.
+
+## Main Game Play Features
 * **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
 * **Over a hundred new spells** — Cast brand new high-level spells such as Wish, Time Stop, Disintegrate, Power Word Kill, and Black Blade of Disaster. See all of them [[here|Spells]].
 * **Improved item and artifact system**. Wield the Sword of Holy Vengeance, wear an orichalcum full plate mail, shoot with a repeating crossbow, and feel the power of Yeenoghu's triple-headed flail or the Wand of Orcus. Or attempt to find the hobbit carrying the One Ring. There are over two hundred new items on the top of over hundred new spellbooks!
