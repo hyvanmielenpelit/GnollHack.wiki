@@ -18,7 +18,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Missile graphics** - Thrown and fired missile tiles are rotated to face the correct direction.
 * **Artifact graphics** - Dedicated graphics for all artifacts.
 * **Special effects** - Special effect graphics for spells, summoning, and teleportation.
-* **Linked tile drawing** - Dedicated drawing system for linked tiles such as leash between player and leashed monster. Also, support for drawing tethered aklys, a chain for iron ball, and a long worm.
+* **Linked tile drawing** - Dedicated drawing system for linked tiles such as leash between the player and the leashed monster. Also, support for drawing tethered aklys, a chain for iron ball, and a long worm.
 
 ## Advanced Sound System
 * **Large sound set** - About 700 game sounds.
