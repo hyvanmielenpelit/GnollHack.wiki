@@ -21,7 +21,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Linked tile drawing** - Dedicated drawing system for linked tiles such as leash between player and leashed monster. Also, support for drawing tethered aklys, a chain for iron ball, and a long worm.
 
 ## Advanced Sound System
-* **Many sounds** - About 700 game sounds.
+* **Large sound set** - About 700 game sounds.
 * **Spatial sounds** - Sound volume depends on distance and obstancles between the sound souce and the player.
 * **Movable sound sources** - Support for movable sound sources, such as buzzing by killer bees.
 * **Professional middleware** - Sounds played using FMOD, a sound system used also in games like World of Warcraft.
