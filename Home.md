@@ -15,7 +15,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Dynamic tile update** - Tiles can be updated based on underlying item or monster statistics (such as chest being locked or not). There are also automatic drawing routines for more complicated operations, such as generating endings for walls and drawing weapon rack contents.
 * **16 dungeon tilesets** - Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines and Valley of the Dead.
 * **New outdoor tiles** - Grass and ground to make outdoor maps look better.
-* **Tile variations** - Each tile can have variations, such different tiles for differently aligned altars
+* **Tile variations** - Each dungeon ("cmap") tile can have variations, such different tiles for differently aligned altars.
 * **Condition graphics** - Small graphics drawn on the top of the player and monsters for various statuses, conditions, and buffs. 
 * **Player character graphics** - Dedicated graphics for all player character types.
 * **Female monster graphics** - Dedicated graphics for various female monsters.
