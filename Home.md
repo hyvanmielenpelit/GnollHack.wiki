@@ -12,7 +12,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Tile layers** - Several layers (background, items, monsters, effects) drawable at the same square.
 * **Animations** - Support for both stand animations (like moving fire) and action animations (such as attack with a sword swing). Also explosions, rays, and swallow graphics are animated.
 * **Enlarged tiles** - Monsters, dungeon features (such as trees), and items (e.g., statues of large monsters) spanning overs multiple squares.
-* ** Dynamic tile update** - Tiles can be updated based on underlying item or monster statistics (such as chest being locked or not). There are also automatic drawing routines for more complicated operations, such as generating endings for walls and drawing weapon rack contents.
+* **Dynamic tile update** - Tiles can be updated based on underlying item or monster statistics (such as chest being locked or not). There are also automatic drawing routines for more complicated operations, such as generating endings for walls and drawing weapon rack contents.
 * **16 dungeon tilesets** - Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines and Valley of the Dead.
 * **New outdoor tiles** - Grass and ground to make outdoor maps look better.
 * **Tile variations** - Each tile can be have variations, such different tiles for differently aligned altars
