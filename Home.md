@@ -4,15 +4,23 @@
 A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
 ## Highlights
-* **Improved Graphical Interface** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other in the same square.
-* **Professional Sound System** - About 700 game sounds that use FMOD, a profession sound system also used in games like World of Warcraft.
-* **Game-play improvements** - A new magic system, new wearable slots, new weapon quality classes, and a huge number of quality-of-life improvements.
+* **Improved graphical interface** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other in the same square.
+* **Professional sound system** - About 700 game sounds that are played using FMOD and an internal sound set system
+* **Game play improvements** - A new magic system, new wearable slots, new weapon quality classes, and a huge number of quality-of-life improvements.
 
 ## Improved Graphical Interface
-* Several layers (background, items, monsters, effects) drawable at the same square
-* Animations
-* Dedicated graphics for all player character types
-* Monsters spanning overs multiple squares.
+* **Tile layers** - Several layers (background, items, monsters, effects) drawable at the same square.
+* **Animations** - Support for both stand animations (like moving fire) and action animations (such as attack with a sword swing). Also explosions, rays, and swallow graphics are animated.
+* **Player character graphics** - Dedicated graphics for all player character types.
+* **Enlarged tiles** - Monsters, dungeon features (such as trees), and items (e.g., statues of large monsters) spanning overs multiple squares.
+* **Special effects** - Special effects for spells
+
+## Professional Sound System
+* **Many sounds** - About 700 game sounds.
+* **Spatial sounds** - Sound volume depends on distance and obstancles between the sound souce and  
+* **Movable sound sources** - Support for movable sound sources, such as buzzing by killer bees.
+* **Professional middleware** - Sounds played using FMOD, a sound system used also in games like World of Warcraft.
+* **Internal sound sets** - Internal sound set code allowing for complex interactions, such as footsteps based on worn boots and floor material.
 
 ## Main Game Play Features
 * **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
