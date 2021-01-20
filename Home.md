@@ -6,7 +6,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 ## Highlights
 * **Improved graphical interface** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other in the same square.
 * **Advanced sound system** - About 700 game sounds that are played using FMOD and an internal sound set system
-* **Game play improvements** - A new magic system, new wearable slots, new weapon quality classes, and a huge number of quality-of-life improvements.
+* **Game play improvements** - A new magic system, new wearable slots, new weapon quality classes, in-game information for items, monsters, and player, new status lines showing pet information, and a huge number of quality-of-life improvements.
 
 ## Improved Graphical Interface
 * **Tile layers** - Several layers (background, items, monsters, effects) drawable at the same square.
@@ -34,6 +34,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **New wearable item slots** — You can now also wear a robe over your suit of armor underneath your cloak, as well as one pair of bracers and five miscellaneous magic items, but only one of each type. There are over ten different types of miscellaneous magic items, such as ioun stones that orbit around one's head and belts that feature powerful girdles that may imbue the wearer with giant strength. Minotaurs are very keen on the new nose rings!
 * **Exceptional, elite, celestial, primordial, and infernal weapons** — Exceptional weapons deal double base damage, elite weapons deal triple base damage, and celestial, primordial and infernal weapons deal quadruple base damage. For example, an exceptional two-handed sword deals 4d6 to small creature and 6d6 to large creatures.
 * **Examine items** — Gain all information about items using 'Alt-x'.
+* **New status lines** - Supports up to 8 status lines, of which 5 last ones show pet hit points and conditions.
 * **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn, and you can swap a sword and a shield for a bow.
 * **Improved two-weapon fighting** — Use a main-gauche or a spiked shield in your left hand. Or a sword with a pair of spiked silver gauntlets, striking also with your gloved left hand. You can now also dual-wield artifacts.
 * **Improved skill system** — Consolidated some weapon skills and increased the skill cap to Grand Master for most skills. Weapon skills also increase your chance to score a critical hit (causing double damage).
