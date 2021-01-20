@@ -5,8 +5,8 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 ## Highlights
 * **Improved graphical interface** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other.
-* **Advanced sound system** - About 700 game sounds that are played using FMOD and an internal sound set system.
-* **Game play improvements** - A new magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
+* **Advanced sound system** - Over 700 game sounds that are played using FMOD and an internal sound set system.
+* **Game play improvements** - New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
 
 ## Improved Graphical Interface
 * **Tile layers** - Several layers (background, items, monsters, effects) drawable at the same square.
@@ -25,7 +25,7 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Linked tile drawing** - Dedicated drawing system for linked tiles such as leash between the player and the leashed monster. Also, support for drawing tethered aklys, a chain for iron ball, and a long worm.
 
 ## Advanced Sound System
-* **Large sound set** - About 700 game sounds.
+* **Large sound set** - Over 700 game sounds.
 * **Spatial sounds** - Sound volume depends on the distance and obstacles between the sound source and the player.
 * **Movable sound sources** - Support for movable sound sources, such as buzzing by killer bees.
 * **Professional middleware** - Sounds played using FMOD, a sound system used also in games like World of Warcraft.
