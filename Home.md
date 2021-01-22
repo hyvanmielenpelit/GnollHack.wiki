@@ -5,8 +5,8 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 ## Highlights
 * **Improved graphical interface** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other.
-* **Advanced sound system** - Over 700 game sounds that are played using FMOD and an internal sound set system.
-* **Game play improvements** - New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
+* **Advanced sound system** — Over 700 game sounds that are played using FMOD and an internal sound set system.
+* **Game play improvements** — New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
 
 ## Improved Graphical Interface
 * **Tile layers** - Several layers (background, items, monsters, effects) drawable at the same square.
