@@ -9,27 +9,27 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **Game play improvements** — New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
 
 ## Improved Graphical Interface
-* **Tile layers** - Several layers (background, items, monsters, effects) drawable at the same square.
-* **Animations** - Support for both stand animations (like moving fire) and action animations (such as attack with a sword swing). Also explosions, rays, and swallow graphics are animated.
-* **Enlarged tiles** - Monsters, dungeon features (such as trees), and items (e.g., statues of large monsters) spanning overs multiple squares.
-* **Dynamic tile update** - Tiles can be updated based on underlying item or monster statistics (such as chest being locked or not). There are also automatic drawing routines for more complicated operations, such as generating endings for walls and drawing weapon rack contents.
-* **16 dungeon tilesets** - Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines and Valley of the Dead.
-* **New outdoor tiles** - Grass and ground to make outdoor maps look better.
-* **Tile variations** - Each dungeon ("cmap") tile can have variations, such as dedicated tiles for differently aligned altars.
-* **Condition graphics** - Small graphics drawn on the top of the player and monsters for various statuses, conditions, and buffs. 
-* **Player character graphics** - Dedicated graphics for all player character types.
-* **Female monster graphics** - Dedicated graphics for various female monsters.
-* **Missile graphics** - Thrown and fired missile tiles are rotated to face the correct direction.
-* **Artifact graphics** - Dedicated graphics for all artifacts.
-* **Special effects** - Special effect graphics for spells, summoning, and teleportation.
-* **Linked tile drawing** - Dedicated drawing system for linked tiles such as leash between the player and the leashed monster. Also, support for drawing tethered aklys, a chain for iron ball, and a long worm.
+* **Tile layers** — Several layers (background, items, monsters, effects) drawable at the same square.
+* **Animations** — Support for both stand animations (like moving fire) and action animations (such as attack with a sword swing). Also explosions, rays, and swallow graphics are animated.
+* **Enlarged tiles** — Monsters, dungeon features (such as trees), and items (e.g., statues of large monsters) spanning overs multiple squares.
+* **Dynamic tile update** — Tiles can be updated based on underlying item or monster statistics (such as chest being locked or not). There are also automatic drawing routines for more complicated operations, such as generating endings for walls and drawing weapon rack contents.
+* **16 dungeon tilesets** — Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines and Valley of the Dead.
+* **New outdoor tiles** — Grass and ground to make outdoor maps look better.
+* **Tile variations** — Each dungeon ("cmap") tile can have variations, such as dedicated tiles for differently aligned altars.
+* **Condition graphics** — Small graphics drawn on the top of the player and monsters for various statuses, conditions, and buffs. 
+* **Player character graphics** — Dedicated graphics for all player character types.
+* **Female monster graphics** — Dedicated graphics for various female monsters.
+* **Missile graphics** — Thrown and fired missile tiles are rotated to face the correct direction.
+* **Artifact graphics** — Dedicated graphics for all artifacts.
+* **Special effects** — Special effect graphics for spells, summoning, and teleportation.
+* **Linked tile drawing** — Dedicated drawing system for linked tiles such as leash between the player and the leashed monster. Also, support for drawing tethered aklys, a chain for iron ball, and a long worm.
 
 ## Advanced Sound System
-* **Large sound set** - Over 700 game sounds.
-* **Spatial sounds** - Sound volume depends on the distance and obstacles between the sound source and the player.
-* **Movable sound sources** - Support for movable sound sources, such as buzzing by killer bees.
-* **Professional middleware** - Sounds played using FMOD, a sound system used also in games like World of Warcraft.
-* **Internal sound sets** - Internal sound set code allowing for complex interactions, such as footsteps based on worn boots and floor material.
+* **Large sound set** — Over 700 game sounds.
+* **Spatial sounds** — Sound volume depends on the distance and obstacles between the sound source and the player.
+* **Movable sound sources** — Support for movable sound sources, such as buzzing by killer bees.
+* **Professional middleware** — Sounds played using FMOD, a sound system used also in games like World of Warcraft.
+* **Internal sound sets** — Internal sound set code allowing for complex interactions, such as footsteps based on worn boots and floor material.
 
 ## Main Game Play Features
 * **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
