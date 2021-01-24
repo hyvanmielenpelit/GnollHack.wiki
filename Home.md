@@ -71,7 +71,7 @@ You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonma
 ### macOS and Linux
 Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
 
-## Building Instructions
+## Build Instructions
 ### Linux (ASCII)
 1. Make sure gcc, bison, flex, and libncurses are all installed and up to date.
 2. Create a directory for the GnollHack repository (`mkdir [directory path of your GnollHack repository]`).
