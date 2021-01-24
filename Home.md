@@ -54,19 +54,31 @@ See [[Detailed Features]] for more information.
 
 
 ## Download
-### Windows Binaries (64-bit)
+### Windows Binaries (64-bit) (Graphical and ASCII)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases/download/4.1.0/GnollHack-4100-TechnologyDemo.zip"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 <br />
 (or visit https://github.com/hyvanmielenpelit/GnollHack/releases)
 
-### macOS and Linux
+### macOS and Linux (Graphical)
 You must use an [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the code to Linux and macOS.
 
+### Linux (ASCII)
+Download the sources from GitHub using `git clone https://github.com/hyvanmielenpelit/GnollHack.git`, and compile the using the below installation instructions.
+
 ## Installation Instructions
+### Windows 64-bit (Graphical)
 1. Download the **zip file** attached to the latest release.
 2. Unzip it to a folder on your computer.
 3. Click GnollHackW.exe to play.
 
+### Linux (ASCII)
+1. Make sure gcc, bison, flex, and libncurses are all installed and up to date.
+2. Move into your GnollHack repository with `cd [directory path of GnollHack repository]`
+3. Make setup.sh readable and executable with `sudo chmod a+rx ./sys/unix/setup.sh`.
+4. Run setup.sh with `sudo ./sys/unix/setup.sh ./sys/unix/hints/linux-debug` to create a makefile in the main GnollHack directory.
+5. Compile GnollHack with `sudo make install -B`. This compiles GnollHack into /gnh directory (under the root directory).
+6. Finally, `cd /gnh` and type `sudo chmod -R a+rw *` to have all necessary read and write permissions.
+7. You should be now able to play GnollHack by typing `./gnollhack`.
 
 ## Sponsor Development
 <a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
