@@ -60,7 +60,7 @@ See [[Detailed Features]] for more information.
 (or visit https://github.com/hyvanmielenpelit/GnollHack/releases)
 
 ### macOS and Linux (Graphical)
-You must use an [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the code to Linux and macOS.
+You must use an [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the graphical user interface code to Linux and macOS.
 
 ### Linux (ASCII)
 Download the sources from GitHub using `git clone https://github.com/hyvanmielenpelit/GnollHack.git`, and compile GnollHack using the below installation instructions.
