@@ -84,14 +84,14 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 9. You should be now able to play GnollHack by typing `./gnollhack`.
 
 ### Windows (ASCII)
-(Note the graphical version does not compile without the png tilemap and FMOD sound banks, which are not part of the repository.)
+(Note that the graphical version does not compile without the png tilemap and FMOD sound banks, which are not part of the repository.)
 1. Make sure Visual Studio 2019 is installed and up to date.
 2. Start Visual Studio and go to File->Clone Repository... In "Repository location" text box, write `git clone https://github.com/hyvanmielenpelit/GnollHack.git` and in "Path" text box, write the the directory of your GnollHack repository. (If it is several levels beneath an existing directory, you may want to create this directory in advance.)
 3. Click "Clone" to download the sources from GitHub.
 4. Open GnollHack.sln from [directory path of your GnollHack repository]/sys/win32/vc2017 in Visual Studio
 5. In Solution Explorer, click on GnollHack solution and open property page. Go to Configuration Properties/Configuration tab. In Build column, untick GnollHackW and GnollHackXW from being built, unless you have the requisite tilemap and FMOD sound banks.
 6. Build the GnollHack using Run Code Analysis on Solution.
-7. You should now find GnollHack.exe at [directory path of your GnollHack repository]\bin\Debug\x64. Double-click on it to play.
+7. You should now be able to find GnollHack.exe at [directory path of your GnollHack repository]\bin\Debug\x64. Double-click on it to play.
 
 ## Sponsor Development
 <a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
