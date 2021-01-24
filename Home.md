@@ -63,7 +63,7 @@ See [[Detailed Features]] for more information.
 You must use an [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the code to Linux and macOS.
 
 ### Linux (ASCII)
-Download the sources from GitHub using `git clone https://github.com/hyvanmielenpelit/GnollHack.git`, and compile the using the below installation instructions.
+Download the sources from GitHub using `git clone https://github.com/hyvanmielenpelit/GnollHack.git`, and compile GnollHack using the below installation instructions.
 
 ## Installation Instructions
 ### Windows 64-bit (Graphical)
