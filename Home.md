@@ -5,15 +5,8 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 ## Highlights
 * **[[Improved Graphical Interface]]** — Large 64x96 tiles with support for animations and displaying several tiles on the top of each other.
-* **Advanced sound system** — Over 700 game sounds that are played using FMOD and an internal sound set system.
+* **[[Advanced Sound System]]** — Over 700 game sounds that are played using FMOD and an internal sound set system.
 * **Gameplay improvements** — New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
-
-## Advanced Sound System
-* **Large sound set** — Over 700 game sounds.
-* **Spatial sounds** — Sound volume depends on the distance and obstacles between the sound source and the player.
-* **Movable sound sources** — Support for movable sound sources, such as buzzing by killer bees.
-* **Professional middleware** — Sounds played using FMOD, a sound system used also in games like World of Warcraft.
-* **Internal sound sets** — Internal sound set code allowing for complex interactions, such as footsteps based on worn boots and floor material.
 
 ## Main Gameplay Features
 * **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
