@@ -8,25 +8,6 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **[[Advanced Sound System]]** — Over 700 game sounds that are played using FMOD and an internal sound set system.
 * **Gameplay improvements** — New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
 
-## Main Gameplay Features
-* **A new spell system** — Use 'X' to mix spells, 'Z' to cast them, and 'Alt-z' to view their statistics and manage them. Most spells now use material components that need to be mixed in advance. Many spell components belong to a new reagents item class.
-* **Over a hundred new spells** — Cast brand new high-level spells such as Wish, Time Stop, Disintegrate, Power Word Kill, and Black Blade of Disaster. See all of them [[here|Spells]].
-* **Improved item and artifact system**. Wield the Sword of Holy Vengeance, wear an orichalcum full plate mail, shoot with a repeating crossbow, and feel the power of Yeenoghu's triple-headed flail or the Wand of Orcus. Or attempt to find the hobbit carrying the One Ring. There are over two hundred new items on the top of over hundred new spellbooks!
-* **New wearable item slots** — You can now also wear a robe over your suit of armor underneath your cloak, as well as one pair of bracers and five miscellaneous magic items, but only one of each type. There are over ten different types of miscellaneous magic items, such as ioun stones that orbit around one's head and belts that feature powerful girdles that may imbue the wearer with giant strength. Minotaurs are very keen on the new nose rings!
-* **Exceptional, elite, celestial, primordial, and infernal weapons** — Exceptional weapons deal double base damage, elite weapons deal triple base damage, and celestial, primordial and infernal weapons deal quadruple base damage. For example, an exceptional two-handed sword deals 4d6 to small creature and 6d6 to large creatures.
-* **In-game item and monster information** — Gain all information about items by selecting them in the inventory (or pressing 'Alt-x'). Inspect monster statistics using wand of probing.
-* **New status lines** - Supports up to 8 status lines, of which 5 last ones show pet hit points and conditions.
-* **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn, and you can swap a sword and a shield for a bow.
-* **Improved two-weapon fighting** — Use a main-gauche or a spiked shield in your left hand. Or a sword with a pair of spiked silver gauntlets, striking also with your gloved left hand. You can now also dual-wield artifacts.
-* **Improved skill system** — Consolidated some weapon skills and increased the skill cap to Grand Master for most skills. Weapon skills also increase your chance to score a critical hit (causing double damage).
-* **Over a hundred new monsters**, such as the Otyugh and the Dracolich! Fight against improved enemies such as the marilith, a demoness that can now wield 6 different weapons and constrict you to death with her snake-like body.
-* **Encounter system** — The game can generate encounters that have any mix of monsters. The difficulty of the encounter is always kept in balance!
-* **Balanced all monsters** — No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
-* **Improved messaging** — The game reports damage caused by an attack, monster difficulty levels, item weights, the weight summary of inventory items, encumbrance levels, as well as experience gained from kills.
-* **Improved chat system** — You can now talk to pets and monsters. For example, you can ask peaceful monsters to join your party, angered Mine Town guards to drop the charge for a fee, a priest to heal you, and a shopkeeper to identify your unknown items. Peaceful monsters are also more personal, with many of them having proper names that you can find out if you have a discussion with them.
-* **5 Difficulty levels**, ranging from very easy to very hard.
-* And of course, **Gnoll as a new race** — Gnolls can smell the freshness of food items and have their race-specific starting items. The more evil members of their kin worship demon lord Yeenoghu as their patron god. Woof! Sorry, Gnome, you have been removed as a race.
-
 See [[Detailed Features]] for more information.
 
 
