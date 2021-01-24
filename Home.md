@@ -88,7 +88,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 1. Make sure Visual Studio 2019 is installed and up to date.
 2. Start Visual Studio and go to File->Clone Repository... In "Repository location" text box, write `git clone https://github.com/hyvanmielenpelit/GnollHack.git` and in "Path" text box, write the the directory of your GnollHack repository. (If it is several levels beneath an existing directory, you may want to create this directory in advance.)
 3. Click "Clone" to download the sources from GitHub.
-4. Open GnollHack.sln from [directory path of your GnollHack repository]/sys/win32/vc2017 in Visual Studio
+4. Open GnollHack.sln from [directory path of your GnollHack repository]/sys/win32/vs2017 in Visual Studio
 5. In Solution Explorer, right-click on GnollHack solution and select Properties at the end of the pop-up menu. This opens a window entitled "Solution 'GnollHack' Property Pages". In the list box on the left, select Configuration Properties/Configuration. A table of projects in the solution should appear. In Build column, untick GnollHackW and GnollHackXW from being built, unless you have the requisite tilemap and FMOD sound banks.
 6. Build the GnollHack using Build->Run Code Analysis on Solution.
 7. You should now be able to find GnollHack.exe at [directory path of your GnollHack repository]\bin\Debug\x64. Double-click on it to play.
