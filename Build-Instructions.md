@@ -1,4 +1,4 @@
-# Linux (ASCII)
+## Linux (ASCII)
 1. Make sure gcc, bison, flex, and libncurses are all installed and up to date.
 2. Create a directory for the GnollHack repository (`mkdir [directory path of your GnollHack repository]`).
 3. Move into your GnollHack repository with `cd [directory path of GnollHack repository]`.
@@ -9,7 +9,7 @@
 8. Finally, `cd /gnh` and type `sudo chmod -R a+rw *` to have all necessary read and write permissions.
 9. You should be now able to play GnollHack by typing `./gnollhack`.
 
-# Windows (ASCII)
+## Windows (ASCII)
 (Note that the graphical version does not compile without the png tilemap and FMOD sound banks, which are not part of the repository.)
 1. Make sure Visual Studio 2019 is installed and up to date.
 2. Start Visual Studio and go to File->Clone Repository... In "Repository location" text box, write `git clone https://github.com/hyvanmielenpelit/GnollHack.git` and in "Path" text box, write the the directory of your GnollHack repository. (If it is several levels beneath an existing directory, you may want to create this directory in advance.)
