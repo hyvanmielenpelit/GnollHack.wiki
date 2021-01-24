@@ -54,7 +54,7 @@ See [[Detailed Features]] for more information.
 
 
 ## Download
-### Windows Binaries (64-bit) (Graphical and ASCII)
+### Windows Binaries (64-bit)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases/download/4.1.0/GnollHack-4100-TechnologyDemo.zip"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 <br />
 (or visit https://github.com/hyvanmielenpelit/GnollHack/releases)
