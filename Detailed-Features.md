@@ -4,7 +4,7 @@
 * Windows binaries.
 * Linux supported — users must download the source and compile on their Linux machines.
 * macOS not yet supported.
-* No graphical user interface — it will be coming later.
+* Graphical user interface available for Windows 64-bit.
 
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
