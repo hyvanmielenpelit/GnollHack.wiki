@@ -60,7 +60,7 @@ See [[Detailed Features]] for more information.
 (or visit https://github.com/hyvanmielenpelit/GnollHack/releases)
 
 ### macOS and Linux
-You must use an [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the graphical user interface code to Linux and macOS.
+You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the graphical user interface code to Linux and macOS.
 
 ## Installation Instructions
 ### Windows 64-bit
