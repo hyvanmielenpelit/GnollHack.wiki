@@ -158,7 +158,7 @@ GnollHack, like NetHack, has 3 alignments to choose from, even though all alignm
 * **Go up stairs**: <
 * **Repeat an action multiple times**: n + (number) + (command) (e.g. n + 20 + s to search 20 times)
 * **Wait**: . (period)
-* **Yell for pets to come:** Y
+* **Yell for pets to come:** Ctrl-y
 
 ## Basic Movement
 You normally use the **number pad** for movement.
