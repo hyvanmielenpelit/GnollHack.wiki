@@ -36,7 +36,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 <a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
 
 
-## Getting Started
+## Tutorials
 [[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
 
 [[Starting Guide for NetHack Veterans]] — How to play GnollHack, if you already know NetHack.
