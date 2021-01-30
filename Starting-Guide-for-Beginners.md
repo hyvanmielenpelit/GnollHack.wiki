@@ -145,6 +145,7 @@ GnollHack, like NetHack, has 3 alignments to choose from, even though all alignm
 * **Quit**: Alt-q
 * **What is**: /
 * **Help**: ?
+* **Abilities and stats**: A
 * **Commands menu**: Alt-c
 * **Next message**: Enter
 * **Previous messages**: Ctrl-p
