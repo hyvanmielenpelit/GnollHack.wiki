@@ -9,11 +9,13 @@
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 5 Difficulty levels:
-  * **Very easy:** Monsters deal 79% of normal damage and you deal 159% normal damage.
-  * **Easy:** Monsters deal 89% of normal damage and you deal 126% normal damage.
-  * **Normal:** Monsters and you deal normal damage.
-  * **Hard:** Monsters deal 112% of normal damage and you deal 79% of normal damage.
-  * **Very Hard:** Monsters deal 126% of normal damage and you deal 63% of normal damage.
+  * **Very easy:** Monsters deal 25% of normal damage and you deal 252% normal damage.
+  * **Easy:** Monsters deal 35% of normal damage and you deal 200% normal damage.
+  * **Medium:** Monsters deal 50% of normal damage and you deal 159% normal damage.
+  * **Hard:** Monsters deal 71% of normal damage and you deal 126% of normal damage.
+  * **Expert:** Monsters and you deal normal damage.
+  * **Master:** Monsters deal 141% of normal damage and you deal 79% of normal damage.
+  * **Grand master:** Monsters deal 200% of normal damage and you deal 63% of normal damage.
 * Removed the attribute training system. Instead, you gain attributes by eating corpses and some fruits (a vegetarian option).
   * Giants and spinach give strength.
   * Snakes, monkeys, and bananas give dexterity.
