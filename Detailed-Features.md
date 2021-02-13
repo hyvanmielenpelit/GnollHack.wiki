@@ -13,7 +13,7 @@
   * **Easy:** Monsters deal 35% of normal damage and you deal 200% normal damage.
   * **Medium:** Monsters deal 50% of normal damage and you deal 159% normal damage.
   * **Hard:** Monsters deal 71% of normal damage and you deal 126% of normal damage.
-  * **Expert:** Monsters and you deal normal damage.
+  * **Expert:** Monsters and you deal normal damage. _(This is the same difficulty as in NetHack.)_
   * **Master:** Monsters deal 141% of normal damage and you deal 79% of normal damage.
   * **Grand master:** Monsters deal 200% of normal damage and you deal 63% of normal damage.
 * Removed the attribute training system. Instead, you gain attributes by eating corpses and some fruits (a vegetarian option).
