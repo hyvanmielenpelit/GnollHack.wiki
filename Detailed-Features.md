@@ -39,7 +39,7 @@
 * New rune word: Gilthoniel, which prevents monsters from picking up items or looting containers in the square that is protected by it.
 
 ## Player Character
-* Experience level cap increased to 36.
+* Experience level cap increased to 50.
 * It requires only 1,000,000 experience points to reach level 30, compared to 100,000,000 in NetHack.
 * Characters can carry more than before.
 * Changes in Constitution immediately reflect in your maximum hit points.
