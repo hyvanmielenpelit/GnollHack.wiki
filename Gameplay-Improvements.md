@@ -13,5 +13,5 @@
 * **Balanced all monsters** — No more out-of-difficulty encounters such as a group of soldier ants or a winged gargoyle!
 * **Improved messaging** — The game reports damage caused by an attack, monster difficulty levels, item weights, the weight summary of inventory items, encumbrance levels, as well as experience gained from kills.
 * **Improved chat system** — You can now talk to pets and monsters. For example, you can ask peaceful monsters to join your party, angered Mine Town guards to drop the charge for a fee, a priest to heal you, and a shopkeeper to identify your unknown items. Peaceful monsters are also more personal, with many of them having proper names that you can find out if you have a discussion with them.
-* **5 Difficulty levels**, ranging from very easy to very hard.
+* **7 Difficulty levels**, ranging from very easy to grand master.
 * And of course, **Gnoll as a new race** — Gnolls can smell the freshness of food items and have their race-specific starting items. The more evil members of their kin worship demon lord Yeenoghu as their patron god. Woof! Sorry, Gnome, you have been removed as a race.
