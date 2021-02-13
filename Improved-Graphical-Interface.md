@@ -1,4 +1,4 @@
-![GnollHack Graphical User Interface](https://images.gnollhack.com/wiki/screenshot1b.png)
+![GnollHack Graphical User Interface](https://images.gnollhack.com/wiki/screenshot1c.png)
 
 * **Tile layers** — Several layers (background, items, monsters, effects) drawable at the same square.
 * **Animations** — Support for both stand animations (like moving fire) and action animations (such as attack with a sword swing). Also explosions, rays, and swallow graphics are animated.
