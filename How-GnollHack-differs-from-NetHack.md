@@ -8,3 +8,4 @@
 * You have plenty of identification items and services available, which means that you can identify your items easily. In NetHack, players often have to resort to price-id'ing or hope that a blessed scroll of identify identifies the whole inventory by chance.
 * You have plenty of information about item statistics.
 * Magic is resource-based.
+* Ranged combat works better.
