@@ -8,14 +8,12 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 * **[[Advanced Sound System]]** — Over 700 game sounds that are played using FMOD and an internal sound set system.
 * **[[Gameplay Improvements]]** — New magic system, new wearable slots, new weapon quality classes, in-game information for items and monsters, new status lines showing pet information, and a huge number of quality-of-life improvements.
 
-See [[Detailed Features]] for more information.
+See [[Detailed Features]] for more information. You may also want to read [[How GnollHack differs from NetHack]].
 
 
 ## Download
 ### Windows Binaries (64-bit)
-<a href="https://github.com/hyvanmielenpelit/GnollHack/releases/download/4.1.0/GnollHack-4100-TechnologyDemo.zip"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
-<br />
-(or visit https://github.com/hyvanmielenpelit/GnollHack/releases)
+<a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 
 ### macOS and Linux
 You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the graphical user interface code to Linux and macOS.
