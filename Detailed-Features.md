@@ -8,7 +8,7 @@
 
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
-* 7 Difficulty levels (starting in version 4.1.1):
+* 7 Difficulty levels (starting in version 4.1.0):
   * **Very easy:** Monsters deal 25% of normal damage and you deal 252% normal damage.
   * **Easy:** Monsters deal 35% of normal damage and you deal 200% normal damage.
   * **Medium:** Monsters deal 50% of normal damage and you deal 159% normal damage.
