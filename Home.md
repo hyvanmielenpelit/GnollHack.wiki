@@ -85,6 +85,3 @@ Sometimes the games you watch do not look right, depending on the settings what 
 
 ## Discord Server
 [GnollHack Discord Server](https://discord.gg/qgz4JQm) — Chat about GnollHack
-
-## Beta Test Information
-[[Beta Test Information Page|Beta Test]] — Here you can find information about what to test and how to report bugs.
