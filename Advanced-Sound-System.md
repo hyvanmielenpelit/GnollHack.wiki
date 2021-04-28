@@ -1,4 +1,4 @@
-* **Large sound set** — Over 700 game sounds.
+* **Large sound set** — Over 1100 game sounds.
 * **Spatial sounds** — Sound volume depends on the distance and obstacles between the sound source and the player.
 * **Movable sound sources** — Support for movable sound sources, such as buzzing by killer bees.
 * **Professional middleware** — Sounds played using FMOD, a sound system used also in games like World of Warcraft.
