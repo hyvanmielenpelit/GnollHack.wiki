@@ -1,6 +1,6 @@
 ![GnollHack Graphical User Interface](https://images.gnollhack.com/wiki/screenshot1c.png)
 
-* **16 dungeon tilesets** — Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines, Valley of the Dead, and Gehennom.
+* **Several dungeon tilesets** — Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines, Valley of the Dead, and Gehennom.
 * **Tile layers** — Several layers (background, items, monsters, effects) drawable at the same square.
 * **Animations** — Support for both stand animations (like moving fire) and action animations (such as attack with a sword swing). Also explosions, rays, and swallow graphics are animated.
 * **Enlarged tiles** — Monsters, dungeon features (such as trees), and items (e.g., statues of large monsters) spanning overs multiple squares.
