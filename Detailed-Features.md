@@ -66,7 +66,7 @@
 * Demons summon other demons more seldomly.
 * Some letter changes. Gnomes are now in 'g', lesser undead in 'z', and greater undead in 'Z'. Zruty is now in 'Y'.
 * New monster class Gnoll 'G'. Includes Gnolls and Flinds.
-* For copyright reasons, there are now tentacled ones, gazers, and underworld hulks instead of mind flayers, beholders, or umber hulks.
+* For copyright reasons, there are now tentacled ones, gazers, and underworld hulks instead of mind flayers, beholders, and umber hulks.
 
 
 ## Pets
