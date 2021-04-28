@@ -151,7 +151,7 @@
 ## Spells
 * 14 different spell levels: Minor cantrip, major cantrip, and levels 1–12.
 * Most spells have now a material component, which is required to mix (prepare) the spell.
-* Each mixing gives out a number of castings, ranging from 1–50 across spells.
+* Each mixing gives out a number of castings, ranging from 1–100 across spells.
 * Spells can also have a cooldown, which needs to pass before the spell can be cast again.
 * Spells use an attribute to cast the spell: Intelligence, Wisdom, Charisma, or any combination of them.
 * New spell casting chance system.
