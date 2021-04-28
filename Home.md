@@ -46,7 +46,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
 
 ## Public Servers
-You can play GnollHack on public servers through SSH:
+You can play the ASCII version of GnollHack on public servers through SSH:
 * `play@server.gnollhack.com` (Ohio, USA)
 * `play@eu-server.gnollhack.com` (Frankfurt, Germany)
 * `play@au-server.gnollhack.com` (Sydney, Australia)
