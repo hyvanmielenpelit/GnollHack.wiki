@@ -7,6 +7,7 @@
 * **All item commands accessible from inventory menu** — All item commands accessible from inventory by selecting the item. An easy way to learn new item commands, or access ones that are behind difficult or inaccessible (such as meta on some platforms) item commands.
 * **In-game item and monster information** — Gain all information about items by selecting them in the inventory (or pressing 'Alt-x'). Inspect monster statistics using wand of probing.
 * **New status lines** - Supports up to 8 status lines, of which 5 last ones show pet hit points and conditions.
+* **New status line items** - Movement speed and score (SCORE_ON_BOTL has been enabled) now show up on the status lines.
 * **Improved ranged combat** — Launchers, such as bows and slings, add their damage to the fired missile. Also, changing weapons with 'x' does not require a turn, and you can swap a sword and a shield for a bow.
 * **Improved two-weapon fighting** — Use a main-gauche or a spiked shield in your left hand. Or a sword with a pair of spiked silver gauntlets, striking also with your gloved left hand. You can now also dual-wield artifacts.
 * **Improved skill system** — Consolidated some weapon skills and increased the skill cap to Grand Master for most skills. Weapon skills also increase your chance to score a critical hit (causing double damage).
