@@ -43,7 +43,7 @@ Most of them are valid for GnollHack as well, except for what is reported below.
 * **Examine item**: Alt-x
 * **Manage spells**: Alt-z
 * **Spell menu**: +
-* **Yell for pets to come:** Y
+* **Yell for pets to come:** Ctrl-y
 
 ## Command Behaviours Changed in GnollHack
 * **Apply wand (a + wand)**: Does not break the wand but applies the effect of the wand to an item.
