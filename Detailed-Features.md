@@ -70,6 +70,7 @@
 
 ## Pets
 * Pets now have a pathing algorithm (the same as in travel). No more pets stuck on the other side of the map.
+* Pet hit points and other statistics are now shown on status lines 4-8.
 * You can command pets to stay put. Useful, when you do not want them to eat corpses.
 * You can give items to your pet and tell it to wear or undress them.
 * You can tell your pet to drop its items.
