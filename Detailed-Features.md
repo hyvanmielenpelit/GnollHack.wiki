@@ -118,6 +118,9 @@
 * All roles start with a bag. Rogues start with a bag of treasure hauling and wizards with a bag of wizardry. Other roles start with a normal bag or backpack.
 
 ## Items
+* Mythic affix item property system — Non-magical weapons and armor can be generated with special properties, such as demon slaying or fire resistance.
+* Weapon quality classes — Weapons can now be normal, exceptional, elite, or one of celestial, primordial, or infernal. Exceptional weapons cause double base damage, elite triple, and celestial, primordial, and infernal quadruple damage.
+* Weapons can also be elemental enchanted much in the same way as they can be poisoned. Elemental enchantment may wear of during use.
 * New item slot 'Robe' — You can wear Robe over your armor and under your cloak. It does not stack with your armor, but the game will pick the AC of the body armor or the robe, whichever is better. Likewise for MC.
 * You can fire-enchant, lightning-enchant, and cold-enchant items to do more damage on hit. They work similarly to poison.
 * You can apply wands to items to enchant them, or to disenchant them with the wand of cancellation.
