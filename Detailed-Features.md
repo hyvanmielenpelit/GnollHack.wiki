@@ -16,7 +16,6 @@
   * **Expert:** Monsters and you deal normal damage. _(This is the same difficulty as in NetHack.)_
   * **Master:** Monsters deal 141% of normal damage and you deal 79% of normal damage.
   * **Grand master:** Monsters deal 200% of normal damage and you deal 63% of normal damage.
-* Removed the attribute training system. Instead, you gain attributes by eating corpses and some fruits (a vegetarian option).
 * The chosen difficulty will show in the status bar before the dungeon level as a letter:
   * **Very Easy**: E
   * **Easy**: e
@@ -25,7 +24,7 @@
   * **Expert**: x
   * **Master**: m
   * **Grand Master**: M
-
+* Removed the attribute training system. Instead, you gain attributes by eating corpses and some fruits (a vegetarian option).
   * Giants and spinach give strength.
   * Snakes, monkeys, and bananas give dexterity.
   * Ogres and pomegranates give constitution.
