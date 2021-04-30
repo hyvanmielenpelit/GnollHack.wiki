@@ -17,6 +17,15 @@
   * **Master:** Monsters deal 141% of normal damage and you deal 79% of normal damage.
   * **Grand master:** Monsters deal 200% of normal damage and you deal 63% of normal damage.
 * Removed the attribute training system. Instead, you gain attributes by eating corpses and some fruits (a vegetarian option).
+* The chosen difficulty will show in the status bar before the dungeon level as a letter:
+  * **Very Easy**: E
+  * **Easy**: e
+  * **Medium**: No letter _(or d in the finished game lists on public servers)_
+  * **Hard**: h
+  * **Expert**: x
+  * **Master**: m
+  * **Grand Master**: M
+
   * Giants and spinach give strength.
   * Snakes, monkeys, and bananas give dexterity.
   * Ogres and pomegranates give constitution.
