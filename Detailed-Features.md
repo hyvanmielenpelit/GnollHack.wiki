@@ -19,7 +19,7 @@
 * The chosen difficulty will show in the status bar before the dungeon level as a letter:
   * **Very Easy**: E
   * **Easy**: e
-  * **Medium**: No letter _(or d in the finished game lists on public servers)_
+  * **Medium**: a
   * **Hard**: h
   * **Expert**: x
   * **Master**: m
