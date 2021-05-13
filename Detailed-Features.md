@@ -146,7 +146,13 @@
 * Thrown weapons and fired missiles, such as darts and arrows, break only at 1/20 chance, when uncursed. When blessed, they do not break at all.
 * You can move items directly from a container to another.
 * Unicorn horns have charges and cannot cure attribute point damage. However, they work now 100% of time. An uncursed unicorn horn always cures 1 condition and a blessed one 2 conditions.
-- Conflict has been nerfed so that items with conflict are no longer permanent but have charges.
+* Conflict has been nerfed so that items with conflict are no longer permanent but have charges.
+  * Ring of Conflict is now an artifact with charges
+  * There's a new item: scroll of conflict (single-use conflict)
+  * There's a new horn: horn of chaos that gives conflict as a debuff to nearby monsters
+* Magic resistance has been nerfed.
+  * It does not give immunity to death attacks; there are separate items that give death resistance such as amulet vs death magic and ring of protection from undeath.
+  * It does not give shielding from magic missiles and striking; there are separate items that give magic missile resistance, such has bracers of magic missile resistance.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
