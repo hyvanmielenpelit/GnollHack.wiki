@@ -11,7 +11,7 @@
 * 7 Difficulty levels:
   * **Very easy:** Monsters deal 25% of normal damage and you deal 252% normal damage.
   * **Easy:** Monsters deal 35% of normal damage and you deal 200% normal damage.
-  * **Medium:** Monsters deal 50% of normal damage and you deal 159% normal damage.
+  * **Average:** Monsters deal 50% of normal damage and you deal 159% normal damage.
   * **Hard:** Monsters deal 71% of normal damage and you deal 126% of normal damage.
   * **Expert:** Monsters and you deal normal damage. _(This is the same difficulty as in NetHack.)_
   * **Master:** Monsters deal 141% of normal damage and you deal 79% of normal damage.
@@ -19,7 +19,7 @@
 * The chosen difficulty will show in the status bar before the dungeon level as a letter:
   * **Very Easy**: E
   * **Easy**: e
-  * **Medium**: a
+  * **Average**: a
   * **Hard**: h
   * **Expert**: x
   * **Master**: m
