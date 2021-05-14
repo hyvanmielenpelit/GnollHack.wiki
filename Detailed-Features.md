@@ -77,6 +77,9 @@
 * Some letter changes. Gnomes are now in 'g', lesser undead in 'z', and greater undead in 'Z'. Zruty is now in 'Y'.
 * New monster class Gnoll 'G'. Includes Gnolls and Flinds.
 * For copyright reasons, there are now tentacled ones, gazers, and underworld hulks instead of mind flayers, beholders, and umber hulks.
+* Mage spell casters cannot cast Touch of Death anymore. This includes Wizard of Yendor.
+* High Priest class clerical spell casters can cast Touch of Death. Magic resistance does not help against it anymore. You need death resistance. So, please remember to acquire it before engaging combat with any high priest class monsters, such as Greater Mummy High Priest.
+* Death resistance is also required against Death's touch of death.
 
 
 ## Pets
