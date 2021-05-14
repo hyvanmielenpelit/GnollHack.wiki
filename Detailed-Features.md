@@ -57,6 +57,7 @@
 * Monsters have attributes like the player character (Strength, Dexterity, etc.).
 * Summon nasties monster spell has been heavily nerfed. Sorry liches.
 * Covetousness has been removed from monsters, except for Wizard of Yendor.
+* The covetousness of the Wizard of Yendor has been nerfed so that he does no regenerate hit points so fast. He also cannot steal quest artifacts anymore. He steals only the Amulet of Yendor.
 * Monsters are more intelligent than before and can use more different kinds of items.
 * Cockatrice is more dangerous, petrifying you on a successful hit, if it passes MC.
 * Cockatrice corpse is less dangerous, needing to pass MC to petrify a monster.
