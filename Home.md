@@ -88,7 +88,7 @@ Sometimes the games you watch do not look right, depending on the settings what 
 
 ### Unicode Support
 
-You can set `OPTIONS=symset:UnicodeGraphics` in the options file to enable Unicode support in GnollHack. You must use TTY interface. Curses interface does not support Unicode at the moment.
+You can set `OPTIONS=symset:UnicodeGraphics` in the options file to enable Unicode support in GnollHack. You must use TTY interface for playing. Curses interface does not support Unicode at the moment. This allows you to use UTF8 encoding in your terminal. This can be helpful when your terminal does not support CP437.
 
 
 ## Discussion Forum
