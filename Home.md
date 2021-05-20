@@ -85,9 +85,11 @@ You can watch games on public servers live by clicking 'w' in the main menu. Aft
 Sometimes the games you watch do not look right, depending on the settings what the player is using. Here, you can find instructions how to make games look right.
 - [[Solving Problems Watching Games Using PuTTY]] (Windows)
 
-## Live Streaming Instructions
 
-[[Live Streaming Instructions]] — If you want to live stream your GnollHack Tournament games, we have gathered some instructions on this page.
+### Unicode Support
+
+You can set `OPTIONS=symset:UnicodeGraphics` in the options file to enable Unicode support in GnollHack. You must use TTY interface. Curses interface does not support Unicode at the moment.
+
 
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
