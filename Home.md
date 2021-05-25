@@ -38,13 +38,6 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * **Master** — You are a GnollHack professional
 * **Grand Master** — You are a GnollHack professional looking for ultimate challenge
 
-## Build Instructions
-[[Build Instructions]] — Find out how to build GnollHack from source.
-
-## Sponsor Development
-<a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
-
-
 ## Tutorials
 [[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
 
@@ -56,6 +49,12 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 ## Public Servers
 [[Public Servers]] — You can play the text version of GnollHack on public Servers over SSH.
+
+## Build Instructions
+[[Build Instructions]] — Find out how to build GnollHack from source.
+
+## Sponsor Development
+<a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
 
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
