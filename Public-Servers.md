@@ -13,7 +13,7 @@ We recommend that you activate also the **Curses interface**. Here are instructi
 - [[macOS|Activating Curses Interface on Public Servers for macOS Terminal]]
 - [[Linux|Activating Curses Interface on Public Servers for Linux Terminal]]
 
-### Options
+## Options
 You should play GnollHack with at least 4 status lines. If you are using the Curses interface, we recommend setting the following in your options file:
 
 `OPTIONS=autostatuslines,statuslines:4`
