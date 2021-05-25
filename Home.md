@@ -91,6 +91,11 @@ Sometimes the games you watch do not look right, depending on the settings what 
 You can set `OPTIONS=symset:UnicodeGraphics` in the options file to enable Unicode support in GnollHack. You must use TTY interface for playing. Curses interface does not support Unicode at the moment. This allows you to use UTF-8 encoding in your terminal. This can be helpful when your terminal does not support CP437.
 
 
+### Arrow key support for TTY
+
+If you want to use arrow keys while playing with TTY graphics (especially using UnicodeGraphics), you can set `enablettyarrowkeys` in the options file or activate it through Options (O). This has a drawback that you need to press ESC twice to register the ESC key. Luckily, you need to do it seldom in GnollHack.
+
+
 ## Discussion Forum
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
