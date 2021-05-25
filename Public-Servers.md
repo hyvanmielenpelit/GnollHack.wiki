@@ -30,7 +30,7 @@ You can set `OPTIONS=symset:UnicodeGraphics` in the options file to enable Unico
 
 ## Arrow key support for TTY
 
-If you want to use arrow keys while playing with TTY graphics (especially using UnicodeGraphics), you can set `enablettyarrowkeys` in the options file or activate it through Options (O). This has a drawback that you need to press ESC twice to register the ESC key. Luckily, you need to do it seldom in GnollHack.
+If you want to use arrow keys while playing with TTY graphics (especially using UnicodeGraphics), you can set `OPTIONS=enablettyarrowkeys` in the options file or activate it through Options (O). This has a drawback that you need to press ESC twice to register the ESC key. Luckily, you need to do it seldom in GnollHack.
 
 
 ## Watching Games
