@@ -159,6 +159,7 @@
   * It does not give immunity to death attacks; there are separate items that give death resistance such as amulet vs death magic and ring of protection from undeath.
   * It does not give shielding from magic missiles and striking; there are separate items that give magic missile resistance, such has bracers of magic missile resistance.
   * It does not reduce elemental damage to half.
+* Wand of Polymorph has been nerfed. A blessed/uncursed/cursed wand of polymorph can now affect 7/4/1 items per use.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
