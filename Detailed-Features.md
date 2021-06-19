@@ -46,6 +46,7 @@
 * Two-weaponing has been greatly improved. It does not use the second readied set weapon anymore. It is toggled by 'Ctrl-x'.
 * New rune word: Gilthoniel, which prevents monsters from picking up items or looting containers in the square that is protected by it. Gilthoniel does not work in Gehennom.
 * New rune word: Morgoth, which does the same as Gilthoniel but works in Gehennom.
+* You can use containers even when you wield a cursed two-handed weapon.
 
 ## Player Character
 * Experience level cap increased to 50.
