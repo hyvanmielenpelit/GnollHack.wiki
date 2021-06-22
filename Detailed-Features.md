@@ -197,7 +197,7 @@
   * Ascending (= winning the game)
   * Conducts (ascensions only)
   * Turn count (ascensions only; lower is better)
-  * Difficulty level (harder the difficulty is the more score it gives)
+  * Difficulty level (harder difficulties give more score)
 * Compared to NetHack, you don't gain score from:
   * Gold
   * Gems
