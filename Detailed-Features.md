@@ -191,13 +191,13 @@
 
 ## Scoring
 * GnollHack has its own scoring system
-* You get score for:
+* You get score from:
   * delving deeper into the dungeon
   * achievements
   * ascending (= winning the game)
   * conducts (ascensions only)
   * turn count (ascensions only; lower is better)
-  * difficulty level (harder gives more score)
+  * difficulty level (harder the difficulty is, the more score it gives)
 * Compared to NetHack, you don't gain score from:
   * Gold
   * Gems
