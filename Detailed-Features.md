@@ -203,6 +203,6 @@
   * Gems
   * Artifacts
   * Amulets
-
+* The scoring system is designed in a way that your current score can be displayed at any time in the status bar.
 
 The rest of the changes can be found in [[Minor Features]].
