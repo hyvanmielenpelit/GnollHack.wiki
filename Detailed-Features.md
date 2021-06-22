@@ -189,4 +189,20 @@
 * Spellbooks crumble to dust when read successfully.
 * Spellbooks are less dangerous to read – they do not paralyze you when the reading fails.
 
+## Scoring
+* GnollHack has its own scoring system
+* You get score for:
+  * delving deeper into the dungeon
+  * achievements
+  * ascending (= winning the game)
+  * conducts (ascensions only)
+  * turn count (ascensions only; lower is better)
+  * difficulty level (harder gives more score)
+* Compared to NetHack, you don't gain score from:
+  * Gold
+  * Gems
+  * Artifacts
+  * Amulets
+
+
 The rest of the changes can be found in [[Minor Features]].
