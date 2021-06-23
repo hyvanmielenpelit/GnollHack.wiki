@@ -284,6 +284,10 @@ Each spell has a chance to succeed or to fail. This depends on several factors, 
 
 Some spells allow you to choose a direction. You can use the same keys as for movement, and additionally you can use '.' to target yourself.
 
+You usually need at least Basic skill in magic school to cast spells of that school. It is useless to learn spells of schools that are restricted to you. Therefore, a wizard has little reason to learn priest spells and vice versa. Also, fighter-type classes that have no access to any of the magic schools have little reason to learn any spell, except may be some cantrips.
+
+Spells range in levels from C, c, 0-12. C is major cantrip and is equal to level 0 and c is minor cantrip and is equal to level -1.
+
 
 ## Skill Basics
 You gain 1 skill slot every experience level you get. You can spend the skill slots in available skills, which you can find by pressing 'S'. However, you cannot spend skill slots in skills that have not had enough training. Therefore, you need to train the skills before you can level them up. You train weapon skills by successfully hitting with an appropriate weapon, and you train magic skills by successfully casting appropriate spells. When your training in a skill exceeds a certain level, you can level it up, granted that you have enough unspent skill slots. Leveling up skills costs the following (except for Martial Arts):
