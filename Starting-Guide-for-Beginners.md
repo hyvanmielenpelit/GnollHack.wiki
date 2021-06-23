@@ -286,7 +286,7 @@ Some spells allow you to choose a direction. You can use the same keys as for mo
 
 You usually need at least Basic skill in magic school to cast spells of that school. It is useless to learn spells of schools that are restricted to you. Therefore, a wizard has little reason to learn priest spells and vice versa. Also, fighter-type classes that have no access to any of the magic schools have little reason to learn any spell, except may be some cantrips.
 
-Spells range in levels from C, c, 0-12. C is major cantrip and is equal to level 0 and c is minor cantrip and is equal to level -1.
+Spells range in levels from c, C, 1–12. C is major cantrip and is equal to level 0 and c is minor cantrip and is equal to level -1.
 
 
 ## Skill Basics
