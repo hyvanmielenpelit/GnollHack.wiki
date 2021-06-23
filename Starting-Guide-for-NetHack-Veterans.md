@@ -74,7 +74,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Most spells need to be prepared with material components. Each preparation gives a number of castings for that spell.
 - Spells with a somatic component suffer penalties from armor use.
 - Generally, a priest can cast spells with armor on but a wizard cannot.
-
+- You usually need at least Basic skill in a magic school to cast spells of that school. It's useless to learn spells of schools that are restricted to you.
 
 ## Player Character
 
