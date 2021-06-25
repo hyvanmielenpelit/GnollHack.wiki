@@ -181,8 +181,12 @@
 * Each mixing gives out a number of castings, ranging from 1–100 across spells.
 * Spells can also have a cooldown, which needs to pass before the spell can be cast again.
 * Spells use an attribute to cast the spell: Intelligence, Wisdom, Charisma, or any combination of them.
-* New spell casting chance system.
-* Spells do not scale anymore with experience level or magic skill level. Sorry, no more super-powered magic missiles.
+* New spell casting chance system
+  * +80% per magic school level
+  * -60% per spell level
+  * + spell casting bonus from items (such as magical staves and other magical items) — they do not work on restricted schools
+  * - spell casting penalty from armor (somatic spells only)
+  * +15% per stat point (INT, WIS or CHA)
 * Skill levels in spell schools reduce mana required to cast spells.
 * Spells cannot be forgotten over time.
 * You can remove spells from the spell list through '+'.
