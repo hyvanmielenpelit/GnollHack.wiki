@@ -184,8 +184,8 @@
 * New spell casting chance system
   * +80% per magic school level
   * -60% per spell level
-  * + spell casting bonus from items (such as magical staves and other magical items) — they do not work on restricted schools
-  * - spell casting penalty from armor (somatic spells only)
+  * `+` spell casting bonus from items (such as magical staves and other magical items) — they do not work on restricted schools
+  * `-` spell casting penalty from armor (somatic spells only)
   * +15% per stat point (INT, WIS or CHA)
 * Skill levels in spell schools reduce mana required to cast spells.
 * Spells cannot be forgotten over time.
