@@ -5,7 +5,7 @@ The Hardfought servers require you to setup your own configuration file, even th
 
 ## Setting the default editor to rnano
 
-Before editing the configuration file, we recommend that you set the editor to `rnano`. You do this by going to **j) Manage options** and then pressing **c) Change editor**.
+Before editing the configuration file, we recommend that you set the editor to `rnano`. You do this by going to **j) Manage settings** and then pressing **c) Change editor**. Then, select **n) rnano**.
 
 ## Curses Interface
 
