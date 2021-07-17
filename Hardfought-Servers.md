@@ -3,7 +3,8 @@ GnollHack is also available on Hardfought servers. You can play there over SSH:
 
 The Hardfought servers require you to setup your own configuration file, even though we have provided a good starting template.
 
-Hardfought recommends to use `xterm-256color` terminal type string, but the default `xterm` also works to some extent.
+
+
 
 ## Curses Interface
 
@@ -41,3 +42,9 @@ You should play GnollHack with at least 4 status lines. We recommend setting the
 `OPTIONS=autostatuslines,statuslines:4`
 
 This will enable automatic adjustment of status lines for you, with a minimum of 4 status lines.
+
+## Terminal-type string
+
+Hardfought recommends to use `xterm-256color` terminal-type string, but the default `xterm` also works to some extent.
+
+This terminal-type string is found under `Connection → Data` in PuTTY.
