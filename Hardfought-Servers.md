@@ -24,8 +24,8 @@ Additionally, you need to use **CP437 code page** in your SSH client.
 ## TTY Interface
 
 Alternatively, you can stick with the TTY interface. You can either use:
-* `OPTIONS=symset:IBMgraphics` with *CP437 code page*, or
-* `OPTIONS=symset:UnicodeGraphics` with UTF-8 code page
+* `OPTIONS=symset:IBMgraphics` with **CP437 code page**, or
+* `OPTIONS=symset:UnicodeGraphics` with **UTF-8 code page**
 
 The former gives you the default GnollHack experience and can be used, when your SSH client supports CP437. The latter works when your SSH client does not support CP437.
 
