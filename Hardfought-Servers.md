@@ -17,7 +17,7 @@ OPTIONS=guicolor
 OPTIONS=perm_invent
 ```
 
-Please note that IBMgraphics and DECgraphics do not work on Hardfought serves. You need to use `symset:default`, which defaults to `symset:curses`.
+Please note that IBMgraphics and DECgraphics do not work on Hardfought servers. You need to use `symset:default`, which defaults to `symset:curses`.
 
 Additionally, you need to use **CP437 code page** in your SSH client.
 
