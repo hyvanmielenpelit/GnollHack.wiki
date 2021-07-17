@@ -3,9 +3,6 @@ You can play the ASCII version of GnollHack on our proprietary public servers th
 * `play@eu-server.gnollhack.com` (Frankfurt, Germany)
 * `play@au-server.gnollhack.com` (Sydney, Australia)
 
-## SSH Clients
-You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
-
 ## Curses Interface
 We recommend that you activate also the **Curses interface**. Here are instructions for the following operating systems:
 
