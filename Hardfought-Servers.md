@@ -23,6 +23,8 @@ Please note that IBMgraphics and DECgraphics do not work on Hardfought servers. 
 
 Additionally, you need to use **CP437 code page** in your SSH client. This setting is found under **Window → Translation** named as **Remote Character Set** in PuTTY.
 
+The recommended terminal size is something like 150 x 40, or whatever fits on your screen.
+
 ## TTY Interface
 
 Alternatively, you can stick with the TTY interface. You can either use:
@@ -30,6 +32,8 @@ Alternatively, you can stick with the TTY interface. You can either use:
 * `OPTIONS=symset:UnicodeGraphics` with **UTF-8 code page**
 
 The former gives you the default GnollHack experience and can be used, when your SSH client supports CP437. The latter works when your SSH client does not support CP437. (Code pages are found under **Window → Translation** named as **Remote Character Set** in PuTTY.)
+
+The recommended terminal size is 80 x 26.
 
 Also, please note that TTY does not support movement by arrow keys by default. If your keyboard lacks a number pad and you want to use arrow keys for movement, you need to set the following in the configuration file:
 
