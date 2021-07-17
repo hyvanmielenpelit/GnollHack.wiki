@@ -48,4 +48,4 @@ This will enable automatic adjustment of status lines for you, with a minimum of
 
 Hardfought recommends to use `xterm-256color` terminal-type string, but the default `xterm` also works to some extent.
 
-The terminal-type string is found under **Connection → Data** in PuTTY and it must be set before establishing a connection
+The terminal-type string is found under **Connection → Data** in PuTTY and it must be set before establishing a connection.
