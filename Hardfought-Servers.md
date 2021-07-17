@@ -20,7 +20,7 @@ OPTIONS=perm_invent
 
 Please note that IBMgraphics and DECgraphics do not work on Hardfought servers. You need to use `symset:default`, which defaults to `symset:curses`.
 
-Additionally, you need to use **CP437 code page** in your SSH client. (This setting is found under **Window → Translation** named as **Remote Character Set** in PuTTY.
+Additionally, you need to use **CP437 code page** in your SSH client. This setting is found under **Window → Translation** named as **Remote Character Set** in PuTTY.
 
 ## TTY Interface
 
