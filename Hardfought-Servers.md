@@ -3,8 +3,9 @@ GnollHack is also available on Hardfought servers. You can play there over SSH:
 
 The Hardfought servers require you to setup your own configuration file, even though we have provided a good starting template.
 
+## Setting the default editor to `rnano`
 
-
+Before editing the configuration file, we recommend that you set the editor to `rnano`. You do this by going to **j) Manage options** and then pressing **c) Change editor**.
 
 ## Curses Interface
 
