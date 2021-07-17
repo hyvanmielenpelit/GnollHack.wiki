@@ -1,4 +1,4 @@
-You can play the ASCII version of GnollHack on public servers through SSH:
+You can play the ASCII version of GnollHack on our proprietary public servers through SSH:
 * `play@server.gnollhack.com` (Ohio, USA)
 * `play@eu-server.gnollhack.com` (Frankfurt, Germany)
 * `play@au-server.gnollhack.com` (Sydney, Australia)
