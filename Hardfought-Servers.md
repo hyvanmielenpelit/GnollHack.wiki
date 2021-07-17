@@ -1,0 +1,36 @@
+GnollHack is also available on Hardfought servers. You can play there over SSH:
+* nethack@hardfought.com (port 22)
+
+The Hardfought servers require you to setup your own configuration file, even though we have provided a good starting template.
+
+Hardfought recommends to use `xterm-256color` terminal type string, but the default `xterm` also works to some extent.
+
+## Curses Interface
+
+We recommend to use Curses Interface. The following options in the configuration file are necessary:
+
+```
+OPTIONS=windowtype:curses
+OPTIONS=symset:default
+OPTIONS=popup_dialog
+OPTIONS=guicolor
+OPTIONS=perm_invent
+```
+
+Please note that IBMgraphics and DECgraphics do not work on Hardfought. You need to use `symset:default`, which defaults to `symset:curses`.
+
+Additionally, you need to use **CP437 code page** in your SSH client.
+
+## TTY Interface
+
+Alternatively, you can stick with the TTY interface. You can either use:
+* `OPTIONS=symset:IBMgraphics` with *CP437 code page*, or
+* `OPTIONS=symset:UnicodeGraphics` with UTF-8 code page
+
+The former gives you the default GnollHack experience and can be used, when your SSH client supports CP437. The latter works when your SSH client does not support CP437.
+
+Also, please note that TTY does not support movement by arrow keys by default. If your keyboard lacks number pad and you want to use arrow keys for movement, you need to set the following in the configuration file:
+
+`OPTIONS=enablettyarrowkeys`
+
+This will allow you to move with arrow keys, but has the disadvantage of requiring you to press ESC twice to register the ESC key.
