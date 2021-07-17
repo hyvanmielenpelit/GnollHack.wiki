@@ -31,7 +31,7 @@ Alternatively, you can stick with the TTY interface. You can either use:
 
 The former gives you the default GnollHack experience and can be used, when your SSH client supports CP437. The latter works when your SSH client does not support CP437. (Code pages are found under **Window → Translation** named as **Remote Character Set** in PuTTY.)
 
-Also, please note that TTY does not support movement by arrow keys by default. If your keyboard lacks number pad and you want to use arrow keys for movement, you need to set the following in the configuration file:
+Also, please note that TTY does not support movement by arrow keys by default. If your keyboard lacks a number pad and you want to use arrow keys for movement, you need to set the following in the configuration file:
 
 `OPTIONS=enablettyarrowkeys`
 
