@@ -56,7 +56,7 @@ You can play the text version of GnollHack on public servers over SSH. Two types
 * [[Hardfought Servers]] — GnollHack is also available on Hardfought servers, which host most NetHack variants.
 
 ### SSH Clients
-You need an SSH client to connect to the servers. You can use [PuTTY](https://www.putty.org/) as the SSH client on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
+You need an SSH client to connect to the servers. You can use [PuTTY](https://www.putty.org/) on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
 
 ## Build Instructions
 [[Build Instructions]] — Find out how to build GnollHack from source.
