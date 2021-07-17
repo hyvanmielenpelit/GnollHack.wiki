@@ -1,5 +1,5 @@
 GnollHack is also available on Hardfought servers. You can play there over SSH:
-* nethack@hardfought.com (port 22)
+* nethack@hardfought.org (port 22)
 
 The Hardfought servers require you to setup your own configuration file, even though we have provided a good starting template.
 
