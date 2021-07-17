@@ -51,8 +51,9 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 [[Frequently Asked Questions]] — Check solutions to common problems.
 
 ## Public Servers
-* **[[Public Servers]]** — You can play the text version of GnollHack on public Servers over SSH.
-* **[[Hardfought Servers]]** — GnollHack is also hosted on Hardfought servers.
+You can play the text version of GnollHack on public servers. Two types of servers are available:
+* **[[GnollHack Servers]]** — We have proprietary GnollHack servers for a streamlined online play experience.
+* **[[Hardfought Servers]]** — GnollHack is also hosted on Hardfought servers, which host most NetHack variants.
 
 ## Build Instructions
 [[Build Instructions]] — Find out how to build GnollHack from source.
