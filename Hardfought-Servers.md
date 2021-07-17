@@ -9,7 +9,7 @@ Before editing the configuration file, we recommend that you set the editor to `
 
 ## Curses Interface
 
-We recommend to use Curses Interface. The following options in the configuration file are necessary:
+We recommend to use the Curses Interface. The following options in the configuration file are necessary:
 
 ```
 OPTIONS=windowtype:curses
