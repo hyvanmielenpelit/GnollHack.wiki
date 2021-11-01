@@ -69,3 +69,6 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 
 ## Discord Server
 [GnollHack Discord Server](https://discord.gg/qgz4JQm) — Chat about GnollHack
+
+## Privacy Policy
+* [[GnollHack Android App Privacy Policy]]
