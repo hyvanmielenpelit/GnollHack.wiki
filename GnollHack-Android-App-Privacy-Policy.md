@@ -1,0 +1,1 @@
+GnollHack Android app does not collect sensitive user or device data.
