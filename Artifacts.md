@@ -36,11 +36,11 @@ GnollHack has the following artifacts:
 
 ## Non-wishable artifacts
 * Excalibur — Given by the lady of the lake.
-* Luck Blade — Can be invoked for wishing.
+* Luck Blade — Can be invoked for wishing. Cannot be recharged.
 * Wand of Orcus — Replaces the wand of death that Orcus normally has. Can be invoked for a death ray.
 * Triple-Headed Flail of Yeenaghu — Carried by Yeenaghu.
 * The Ruling Ring of Yendor — Can be carried by halflings.
-* The Ring of Three Wishes – Must be worn and then it can be invoked for wishing.
+* The Ring of Three Wishes – Must be worn and then it can be invoked for wishing. Cannot be recharged.
 * The Gauntlets of Yin and Yang – Artifact gauntlets for a monk from crowning.
 * The Prime Codex — Prize for defeating Primus.
 
