@@ -1,8 +1,9 @@
 GnollHack has the following artifacts:
-* Excalibur
-* Stormbringer — It does not have bloodlust (or bloodlust does not do anything)
+
+## Wishable artifacts
+* Stormbringer — It does not have bloodlust (or bloodlust does not do anything).
 * Mjollnir
-* Cleaver — The arc attack does not hit peaceful monsters
+* Cleaver — The arc attack does not hit peaceful monsters.
 * Grimtooth
 * Orcrist
 * Sting
@@ -18,9 +19,6 @@ GnollHack has the following artifacts:
 * Trollsbane
 * Crossbow of the Gnoll Lords
 * Howling Flail
-* Luck Blade — Can be invoked for wishing.
-* Wand of Orcus — Replaces the wand of death that Orcus normally has. Can be invoked for a death ray.
-* Triple-Headed Flail of Yeenaghu
 * Rhongomyniad
 * Vorpal Blade
 * Snickersnee
@@ -29,14 +27,24 @@ GnollHack has the following artifacts:
 * The Katana of Masamune
 * The Kusanagi
 * The Mace of Saint Cuthbert
-* The Ruling Ring of Yendor — Can be carried by halflings.
-* The Ring of Three Wishes – Must be worn and then it can be invoked for wishing.
+* The Holy Grail
+* The Ark of the Covenant
+* The Gladstone — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
 * The Serpent Ring of Set
 * The Ring of Conflict — The ring of conflict is now an artifact with charges.
 * The Rod of Disjunction — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
-* The Gauntlets of Yin and Yang – Artifact gauntlets for a monk.
-* The Holy Grail
+
+## Non-wishable artifacts
+* Excalibur — Given by the lady of the lake.
+* Luck Blade — Can be invoked for wishing.
+* Wand of Orcus — Replaces the wand of death that Orcus normally has. Can be invoked for a death ray.
+* Triple-Headed Flail of Yeenaghu — Carried by Yeenaghu.
+* The Ruling Ring of Yendor — Can be carried by halflings.
+* The Ring of Three Wishes – Must be worn and then it can be invoked for wishing.
+* The Gauntlets of Yin and Yang – Artifact gauntlets for a monk from crowning.
 * The Prime Codex — Prize for defeating Primus.
+
+## Quest artifacts
 * The Orb of Detection — Archaeologist Quest Artifact
 * The Heart of Ahriman — Barbarian Quest Artifact
 * The Sceptre of Might — Caveman Quest Artifact
@@ -49,5 +57,4 @@ GnollHack has the following artifacts:
 * The Tsurugi of Muramasa — Samurai Quest Artifact
 * The Platinum Yendorian Express Card — Tourist Quest Artifact
 * The Orb of Fate — Valkyrie Quest Artifact
-* The Ark of the Covenant
-* The Gladstone — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
+* The Eye of the Aethiopica — Wizard Quest Artifact
