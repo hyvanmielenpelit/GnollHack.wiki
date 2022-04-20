@@ -49,6 +49,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 ## Frequently Asked Questions
 [[Frequently Asked Questions]] — Check solutions to common problems.
+[[Artifacts]] — GnollHack artifacts.
 
 ## Public Servers
 You can play the text version of GnollHack on public servers over SSH. Two types of servers are available:
