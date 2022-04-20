@@ -47,7 +47,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
 
-## Frequently Asked Questions
+## Information
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 * [[Artifacts]] — GnollHack artifacts.
 
