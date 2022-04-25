@@ -108,20 +108,6 @@
 * Martial arts is now a prestige skill that you can improve after you have reached Expert in Bare Handed Combat. It requires 2, 3, 3, 4, and 4 skill point slots at Basic, Skilled, Expert, Master, and Grand Master levels, respectively.
 * The game shows when you have unused skill points in the status bar.
 
-## Commands
-* Skills are now under 'S' instead of 'Alt-e' or #enhance.
-* Saving is now 'Alt-s' instead of 'S'.
-* New character description page 'Alt-y'.
-* New ability menu in 'A'. You can use this to ride and untrap. Take off many is now 'Alt-t'.
-* Chatting is now 'C' instead of 'Alt-c'.
-* 'Alt-c' is now a commands menu.
-* Spell mixing is 'X'.
-* Spell management is 'Alt-z'. This includes a long spell description.
-* Examine items is 'Alt-x'. It gives out all information about the item. You can access examine also through inventory 'i' command.
-* 'Ctrl-p' gives out a list of 20 last messages instead of only 1, by default.
-* If you cannot type $ on your keyboard, you can type ''' (apostrophe) instead.
-* Look command '/' is now accessible also through 'L'.
-
 ## Roles
 * Monk is heavily improved — He can even do martial art kicks using 'k'. The boots of kicking are now very useful for him.
 * Most roles have revised intrinsics per level.
