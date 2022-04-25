@@ -37,11 +37,11 @@ You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonma
 Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
 
 ## Choosing the Right Difficulty Level
-* **Standard** — You are new to GnollHack, NetHack, and roguelikes in general
-* **Experienced** — You are new to GnollHack but have some experience with other roguelikes
-* **Adept** — You are new to GnollHack but you have some experience with NetHack
-* **Veteran** — You have some experience with GnollHack or you have lots of experience with NetHack
-* **Expert** – You have lots of experience with GnollHack or you are a NetHack professional
+* **Standard** — You are new to GnollHack
+* **Experienced** — You have some experience with GnollHack
+* **Adept** — You are averagely experienced in GnollHack
+* **Veteran** — You have lots of experience with GnollHack
+* **Expert** – You are expert at GnollHack
 * **Master** — You are a GnollHack professional
 * **Grand Master** — You are a GnollHack professional looking for ultimate challenge
 
