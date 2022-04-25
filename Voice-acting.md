@@ -4,5 +4,6 @@
 * Shopkeepers
 * Wizard of Yendor
 * Angels and demons: Maledictions and insults
-
-With many more to come!
+* Quests
+* NPCs
+* Player Characters
