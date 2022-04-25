@@ -19,6 +19,8 @@ See [[Detailed Features]] for more information. You may also want to read [[How 
 
 <a href='https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="120" /></a>
 
+Google Play and the Google Play logo are trademarks of Google LLC.
+
 ### Windows Binaries (64-bit)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 
