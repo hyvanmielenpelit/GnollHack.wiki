@@ -44,7 +44,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * **Grand Master** — You are a GnollHack professional looking for ultimate challenge
 
 ## Tutorials
-[[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
+[[Starting Guide for Beginners]] (for Keyboard-based versions) — Familiarize yourself with the basics of GnollHack.
 
 [[Starting Guide for NetHack Veterans]] — How to play GnollHack, if you already know NetHack.
 
