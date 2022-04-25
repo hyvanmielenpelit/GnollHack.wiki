@@ -1,10 +1,9 @@
 ## Build
-* Based on NetHack 3.6.2.
-* 64-bit.
-* Windows binaries.
-* Linux supported — users must download the source and compile on their Linux machines.
-* macOS not yet supported.
-* Graphical user interface available for Windows 64-bit.
+* Based on NetHack 3.6.2
+* 64-bit
+* New touch-based graphical UI available for Android and iOS (coming soon)
+* Old keyboard-based graphical UI available for Windows 64-bit
+* Text-based UI available for Linux (desktop and public servers)
 
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
