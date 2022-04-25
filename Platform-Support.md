@@ -1,9 +1,9 @@
-## Touch-based mobile graphical UI (NEW!)
+## Touch-based mobile GUI _(new)_
 * Android (coming soon)
 * iOS (coming soon)
 
-## Keyboard-based dektop UI (Old)
+## Keyboard-based desktop GUI _(old)_
 * Windows
 
-## Text-based traditional UI
+## Text-based traditional UI _(very old)_
 * Linux (desktop and public servers)
