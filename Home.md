@@ -4,7 +4,7 @@
 A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
 ## Highlights
-* **[[Improved Graphical Interface]]** — Large 64x96 tiles with many advanced features.
+* **[[Improved Graphical Interface]]** — Large 64x96 tiles with many advanced features. Monsters can be up to 192x192 pixels in size.
 * **[[Animations]]** — All characters have attack and kick animations, and spellcasters have also spell casting animations. Spell effects and traps have been animated.
 * **[[Advanced Sound System]]** — Over 1100 game sounds that are played using FMOD and an internal sound set system.
 * **[[Voice Acting]]** — Voice acting for various game characters and relevant game events.
