@@ -76,7 +76,7 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
 ## Discord Server
-[GnollHack Discord Server](https://discord.gg/qgz4JQm) — Chat about GnollHack
+[GnollHack Discord Server](https://discord.gg/cQuExnzUQy) — Chat about GnollHack
 
 ## Privacy Policy
 * [[GnollHack Android App Privacy Policy]]
