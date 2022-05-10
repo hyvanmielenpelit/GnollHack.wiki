@@ -1,5 +1,5 @@
 ## Touch-based mobile GUI _(new)_
-* Android (coming soon)
+* Android
 * iOS (coming soon)
 
 ## Keyboard-based desktop GUI _(old)_
