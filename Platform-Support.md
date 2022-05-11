@@ -7,5 +7,7 @@
 ## Keyboard-based desktop GUI _(old)_
 * Windows
 
+![GnollHack Windows Screenshot](https://images.gnollhack.com/windows/windows-screenshot1.png)
+
 ## Text-based traditional UI _(very old)_
 * Linux (desktop and public servers)
