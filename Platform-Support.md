@@ -11,3 +11,5 @@
 
 ## Text-based traditional UI _(very old)_
 * Linux (desktop and public servers)
+
+![GnollHack Linux Screenshot](https://images.gnollhack.com/linux/linux-screenshot1.png)
