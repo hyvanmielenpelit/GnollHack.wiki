@@ -80,3 +80,4 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 
 ## Privacy Policy
 * [[GnollHack Android App Privacy Policy]]
+* [[GnollHack iOS App Privacy Policy]]
