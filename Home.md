@@ -22,7 +22,7 @@ See [[Detailed Features]] for more information. You may also want to read [[How 
 Google Play and the Google Play logo are trademarks of Google LLC.
 
 ### iOS
-<a href="https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack"><img alt="Get it on Google Play" src="https://images.gnollhack.com/ios/available-on-testflight-badge.png" height="90" /></a>
+<a href="https://testflight.apple.com/join/FI7LuppZ"><img alt="Get it on Google Play" src="https://images.gnollhack.com/ios/available-on-testflight-badge.png" height="90" /></a>
 
 TestFlight is Apple's app for beta testing iOS apps.
 
