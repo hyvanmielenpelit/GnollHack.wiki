@@ -1,6 +1,7 @@
 ## Touch-based mobile GUI _(new)_
 * Android
 * iOS
+* Requires 3 GB RAM
 
 ![GnollHack Android Screenshot](https://images.gnollhack.com/android/android-screenshot1-w360.png)
 
