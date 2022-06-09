@@ -1,5 +1,5 @@
-## Fully Supported iPads and iPhones
-GnollHack fully supports iPads and iPhones with **3 GB or more RAM**.
+## Fully Supported iPhones and iPads
+GnollHack fully supports iPhones and iPads with **3 GB or more RAM**.
 - **iPad**: 7th gen (2019) or later
 - **iPad Air**: 3rd gen (2019) or later
 - **iPad Mini**: 5th gen (2019) or later
