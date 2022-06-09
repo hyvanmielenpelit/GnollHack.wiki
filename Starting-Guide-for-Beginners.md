@@ -65,7 +65,7 @@ Most dwarves that you encounter on your quest are peaceful to you.
 
 
 ### Elf
-Elves are always _chaotic_ and they are restricted to the following classes:
+Elves are always _neutral_ and they are restricted to the following classes:
 * Priest
 * Ranger
 * Wizard
