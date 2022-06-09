@@ -121,13 +121,14 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 
 - Pets cannot steal anymore from shops, but you gain more money, so just buy stuff!
 - You will find lots of expensive spell books on your journey. If you do not need them, when you find them, consider selling them and buying something useful for you.
-- Shopkeepers can identify items for you. General store keepers can identify all item types and restricted item type shop keepers can identify items types which they sell.
+- Shopkeepers can identify items for you. General store keepers can identify all item types and shopkeepers in restricted-item-type shops can identify items types which they sell.
+- Smiths, geologists, and artificers can identify some item types as well. Additionally, geologist can buy gems and artificers can buy spellbooks.
 
 
 ## Monsters
 
-- High level priests, such as the high priest in the sanctum, can cast the Touch of Death. Remember that Magic Resistance does not protect you from this spell anymore. You need Death Resistance for it, which you can get from some items and from some role intrinsics.
+- High level priests, such as the high priest in the sanctum, can cast the Touch of Death. Remember that Magic Resistance does not protect you from this spell anymore. You need Death Resistance for it, which you can get from some items.
 - High level mage casters, such as Wizard of Yendor, cannot cast Touch of Death anymore. So you do not need Death Resistance against them.
 - Cockatrice corpse has been nerfed so that when you hit with it, it needs to pass MC to take effect.
-- Covetousness has been removed from all monsters except Wizard of Yendor, and therefore many boss monsters are easier than before. However, they may have new abilities and more hit points than before to make up the loss.
-- You can hire peaceful monsters to your party. Especially, if you have high charisma, this can be a good way to acquire a powerful pet. You can also hire low-level monsters for identification of cursed items.
+- Covetousness has been removed from all monsters except Wizard of Yendor and high-level liches, and therefore many boss monsters are easier than before. However, they may have new abilities and more hit points than before to make up the loss.
+- You can hire peaceful monsters to your party. Especially, if you have high charisma, this can be a good way to acquire a powerful pet.
