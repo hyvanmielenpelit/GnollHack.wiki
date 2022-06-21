@@ -144,6 +144,8 @@
   * It does not reduce elemental damage to half.
 * Wand of Polymorph has been nerfed. A blessed/uncursed/cursed wand of polymorph can now affect 7/4/1 items per use.
 * You can search for traps in a chest by standing in the same square where the chest is and pressing search 's'.
+* You can use items even if you have a cursed two-handed weapon.
+* You cannot choke on food that adds 50 or less nutrition.
 
 ## Dungeon
 * Your starting room has an altar of your god and your stash, which contains an axe (if you do not have a starting axe), 2 scrolls (one of which is a scroll of identify), and a random food item.
