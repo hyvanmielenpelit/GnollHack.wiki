@@ -28,7 +28,7 @@ TestFlight is Apple's app for beta testing iOS apps.
 
 Requires 3 GB RAM but may work with 2 GB RAM. View [[supported iPhones and iPads]].
 
-Please [[activate Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
+Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
 
 ### Windows Binaries (64-bit)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
