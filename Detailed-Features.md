@@ -1,7 +1,3 @@
-## Build
-* Based on NetHack 3.6.2
-* 64-bit
-
 ## General
 * New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 7 Difficulty levels:
