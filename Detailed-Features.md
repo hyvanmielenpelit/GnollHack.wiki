@@ -1,5 +1,5 @@
 ## General
-* New MC system — MC ranges now from 0–20, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
+* New MC system — MC ranges now from 0–25, giving you a chance to resist special attacks, such as level drain. MC from different items also stacks.
 * 7 Difficulty levels:
   * **Standard:** Combat difficulty 10% — Monsters deal 25% of normal damage and you deal 252% normal damage.
   * **Experienced:** Combat difficulty 18% — Monsters deal 35% of normal damage and you deal 200% normal damage.
