@@ -76,6 +76,7 @@ You can disarm traps with the Disarm Traps skill. You can use it through the abi
 * **Expert**: 11/12 chance to disarm an unmagical trap and 5/6 chance to disarm a magical trap.
 
 ### Bare Handed Combat
+***(Out of date)***
 
 The fighter gains only half strength bonus.
 
@@ -85,6 +86,7 @@ The fighter gains only half strength bonus.
 * **Expert** (2 skill slots to upgrade): +2 to hit, +3 to damage
 
 ### Martial Arts
+***(Out of date)***
 
 Martial arts is a prestige skill that you can increase once you are Expert in Bare Handed Combat.
 
