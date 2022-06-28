@@ -3,7 +3,7 @@
 * Using 'Shift + Direction' to run no longer enters known traps.
 * Finding secret doors with bad luck (-3 or lower) is now actually possible.
 
-## Difficulty Levels - Minor Effect
+## Difficulty Levels — Minor Effects
 * On easier difficulty levels (under Veteran), you start with a greater number of **scrolls of identify** (4/3/2 on Standard/Experienced/Adept). 
 * On easier difficulty levels (especially Standard), **manuals** appear in the game, which describe some of the game mechanics.
 * The elven bard has a greater chance of appearing in the game on easier difficulty levels (she tells about Elbereth).
