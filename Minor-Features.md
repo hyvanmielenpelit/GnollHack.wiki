@@ -7,7 +7,7 @@
 * On easier difficulty levels (under Veteran), you start with a greater number of **scrolls of identify** (4/3/2 on Standard/Experienced/Adept). 
 * On easier difficulty levels (especially Standard), **manuals** appear in the game, which describe some of the game mechanics.
 * The elven bard has a greater chance of appearing in the game on easier difficulty levels (she tells about Elbereth).
-* The characters may get a starting *wand of probing** on easier difficulty levels (it can also reveal corpse statistics in GnollHack).
+* The characters may get a starting **wand of probing** on easier difficulty levels (it can also reveal corpse statistics in GnollHack).
 
 ## Role Changes
 
