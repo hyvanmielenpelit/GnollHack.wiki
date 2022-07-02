@@ -1,5 +1,5 @@
 ## Android System Requirements
-- RAM: 3 GB
+- RAM: 3 GB or more
 - Storage space: 1 GB (including space required by updates and in-game files)
 - Processor:
   - Qualcomm: Snapdragon 660 or better
