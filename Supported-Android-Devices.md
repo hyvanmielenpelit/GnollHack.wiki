@@ -12,7 +12,9 @@ With these processors, the game runs at at least 60 FPS in the zoomed-in mode. T
 ## Android Phones
 GnollHack has been tested to work on the following Android phones:
 - Samsung Galaxy S10e (2019): 6 GB RAM, Exynos 9820
-- Samsung Galaxy A52s 5G (2021): 6 GB RAM, Qualcomm Snapdragon 778g 5G
+- Google Pixel 3a (2019): 3.5–4 GB RAM, Qualcomm Snapdragon 670
+- Google Pixel 4a (2020): 6 GB RAM, Qualcomm Snapdragon 730G
+- Samsung Galaxy A52s 5G (2021): 6 GB RAM, Qualcomm Snapdragon 778G 5G
 
 ## Android Tablets
 GnollHack has been tested to work on the following Android tablets:
