@@ -1,0 +1,22 @@
+## Android System Requirements
+- RAM: 3 GB RAM
+- Storage Space: 1 GB
+- Processor:
+  - Qualcomm: Snapdragon 660 or better
+  - Exynos: 9611 or better
+  - MediaTek: Helio G80, Helio P70, Helio X30 or Dimensity 700 or better *(untested)*
+  - Unisoc: T618 or better
+
+## Android Phones
+GnollHack has been tested to work on the following Android phones:
+- Samsung Galaxy S10e (2019): 6 GB RAM, Exynos 9820
+- Samsung Galaxy A52s 5G (2021): 6 GB RAM, Qualcomm Snapdragon 778g 5G
+
+The game runs at at least 60 FPS in the zoomed in mode.
+
+## Android Tablets
+GnollHack has been tested to work on the following Android tablets:
+- Samsung Galaxy Tab S6 Lite (2020): 4 GB RAM, Exynos 9611
+- Samsung Galaxy Tab A8 (2021): 4 GB RAM, Unisoc Tiger T618
+
+The game runs at at least 60 FPS in the zoomed in mode.
