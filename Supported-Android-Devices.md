@@ -5,7 +5,7 @@
   - Qualcomm: Snapdragon 660 or better
   - Exynos: 9611 or better
   - MediaTek: Helio G80, Helio P70, Helio X30 or Dimensity 700 or better *(untested)*
-  - Unisoc: T618 or better
+  - Unisoc: Tiger T618 or better
 
 With these processors, the game runs at at least 60 FPS in the zoomed-in mode. The game works also with slower processors, but may not run at 60 FPS in the zoomed-in mode.
 
