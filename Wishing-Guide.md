@@ -5,4 +5,4 @@
 
 ## Mythic and Legendary Items
 - **Mythic item (one prefix or suffix power):** 100% chance to get
-- **Legendary item (one prefix and one suffix power):** ??% chance to get
+- **Legendary item (one prefix and one suffix power):** 33% chance to get, if you have positive luck
