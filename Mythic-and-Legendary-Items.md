@@ -5,7 +5,9 @@
   - Non-magical hats
   - Non-magical shields
   - Non-magical and semi-magical body armor (including crystal plate mail, orichalcum full plate mail, etc.)
-  - Non-magical weapons
+  - Non-magical melee weapons
+  - Non-magical thrown weapons
+  - Non-magical ammunition
 
 ## Weapons
 ### Prefixes
