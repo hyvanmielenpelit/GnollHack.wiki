@@ -68,6 +68,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 ## Information
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 * [[Artifacts]] — GnollHack artifacts.
+* [[Mythic and Legendary Items]] – Everything about mythic and legendary items.
 
 ## Public Servers
 You can play the text version of GnollHack on public servers over SSH. Two types of servers are available:
