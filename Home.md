@@ -68,8 +68,9 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 ## Information
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 * [[Artifacts]] — GnollHack artifacts.
-* [[Mythic and Legendary Items]] – Everything about mythic and legendary items.
-* [[Wishing Guide]] – Wishing rules for new items in GnollHack.
+* [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
+* [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
+* [[Wishing Guide]] — Wishing rules for new items in GnollHack.
 
 ## Public Servers
 You can play the text version of GnollHack on public servers over SSH. Two types of servers are available:
