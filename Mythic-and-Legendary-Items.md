@@ -48,7 +48,7 @@
 - **Hallowed:** Curse resistance
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
 - **Hyperborean:** +25% max mana
-- **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix)*
+- **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix on legendary items)*
 - **Stygian:** Death and drain resistance
 - **Witch king's:** +25% max hit points, +25% max mana
 
@@ -61,7 +61,7 @@
 - **of lightness:** 1/3 weight
 - **of providence:** Confers luck
 - **of shock resistance:** Shock immunity
-- **of sorcery:** Sets the spell casting penalty to 0% *(cannot appear with the Sorcerer's prefix)*
+- **of sorcery:** Sets the spell casting penalty to 0% *(cannot appear with the Sorcerer's prefix on legendary items)*
 
 ## Notes
 - **Cyclopean**, **Olympian**, and **Jotunheimian** prefixes stack with the weapon quality modifiers (exceptional, elite, celestial/primordial/infernal) in a linear fashion. These prefixes add +2 to the *base damage multiplier* while the quality modifiers add +1/+2/+3 to the *base damage multiplier*. Thus, a Cyclopean elite weapon deals 5x base damage (1+2+2=5).
