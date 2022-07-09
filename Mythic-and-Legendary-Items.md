@@ -60,3 +60,6 @@
 - **of providence:** Confers luck
 - **of shock resistance:** Shock immunity
 - **of sorcery:** Sets the spell casting penalty to 0%- 
+
+## Notes
+- Cyclopean, Olympian, and Jotunheimian stack with the weapon quality (Exceptional, Elite, Celestial/Primordial/Infernal) in a linear fashion. These prefixes add +2 to base damage multiplier while the quality modifiers add +1/+2/+3 to base damage modifier. Thus, a Cyclopean elite weapon deals 5x base damage (1+2+2=5).
