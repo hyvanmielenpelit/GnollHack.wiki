@@ -1,4 +1,4 @@
-In GnollHack, some weapons can have quality modifiers. The quality modifiers increase the weapons base damage.
+In GnollHack, a weapon can have a quality modifier. The quality modifier increases the weapon's base damage.
 - **Exceptional** weapons have 2x base damage
 - **Elite** weapons have 3x base damage
 - **Celestial/Primordial/Infernal** weaons have 4x base damage but can be used only by lawful/neutral/chaotic beings, respectively.
