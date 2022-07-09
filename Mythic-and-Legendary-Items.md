@@ -4,17 +4,54 @@
 
 ## Weapons
 ### Prefixes
-- Cyclopean: Triple base damage and can be enchanted 50% more than normal.
+- Asgardian: +25% max hit points
+- Cyclopean: Triple base damage and can be enchanted 50% more than normal
+- Hallowed: Curse resistance
+- Hyperborean: +25% max mana
+- Jotunheimian: Triple base damage and can be enchanted 50% more than normal, life draining
+- Olympian: Triple base damage and can be enchanted 50% more than normal, curse resistance, cannot be cursed
 - Radiant: Acts as a light source
+- Stygian: Drains a level
 - Vampiric: Restores 2d6 hit points on hit
-
+- Witch king's: Level drain, +25% max hit points, +25% max mana
 
 ### Suffixes
-- 
+- of banishment: Triple damage against undead and demons
+- of cockatrice slaying: Triple damage against cockatrices
+- of defense: Enchantment provides AC and MC bonus
+- of demon slaying: Triple damage against demons
+- of disruption: Triple damage against undead
+- of dragon slaing: Triple damage against dragons
+- of free action: Confers free action
+- of giant slaying: Triple damage against giants
+- of providence: Confers luck
+- of lychantrope slaying: Triple damage against lycanthropes, lycanthropy resistance
+- of ogre slaying: Triple damage against ogres
+- of reach: Has extended range
+- of returning: Returns to hand after being thrown
+- of sharpness: Has 15% chance of dealing damage equal to 15% of max HP
+- of speed: Very fast speed
+- of the Last Alliance: Triple damage against orcs, ogres, giants, and trolls, and prevents troll revival
+- of troll slaying: Triple damage against trolls, prevents troll revival
+- of wounding: Causes permanent damage equal to 1d4 + enchantment
 
 ## Armor
 ### Prefixes
-- Herculean: Strength 18/** + Enchantment bonus
+- Atlantean: Mana regeneration
+- Elysian: Hit point regeneration
+- Hallowed: Curse resistance
+- Herculean: Strength 18/** + Enchantment bonus *(Body armor only)*
+- Sorcerer's: Sets the spell casting penalty to 0%
+- Stygian: Death and drain resistance
+- Witch king's: +25% max hit points, +25% max mana
 
 ### Suffixes
-- 
+- of cold resistance: Cold immunity
+- of elemental protection: Fire, cold, and shock immunity
+- of eyes: Searching and see invisible
+- of fire resistance: Fire immunity
+- of free action: Confers free action
+- of lightness: 1/3 weight
+- of providence: Confers luck
+- of shock resistance: Shock immunity
+- of sorcery: Sets the spell casting penalty to 0%- 
