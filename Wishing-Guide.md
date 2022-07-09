@@ -4,5 +4,5 @@
 - **Celestial/Primordial/Infernal:** 25% chance to get
 
 ## Mythic and Legendary Items
-- Mythic Item (One Mythic Affixes): 100% chance to get
-- Legendary Item (Two Mythic Affixes): ??% chance to get
+- **Mythic Item (One Mythic Affixes):** 100% chance to get
+- **Legendary Item (Two Mythic Affixes):** ??% chance to get
