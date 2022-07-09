@@ -42,10 +42,12 @@
 
 ## Armor
 ### Prefixes
+- **Asgardian:** +25% max hit points
 - **Atlantean:** Mana regeneration
 - **Elysian:** Hit point regeneration
 - **Hallowed:** Curse resistance
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
+- **Hyperborean:** +25% max mana
 - **Sorcerer's:** Sets the spell casting penalty to 0%
 - **Stygian:** Death and drain resistance
 - **Witch king's:** +25% max hit points, +25% max mana
