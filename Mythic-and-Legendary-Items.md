@@ -32,7 +32,7 @@
 - **of providence:** Confers luck
 - **of lycanthrope slaying:** Triple damage against lycanthropes, lycanthropy resistance
 - **of ogre slaying:** Triple damage against ogres
-- **of reach:** Has extended range
+- **of reach:** Has extended range *(polearms, spears, and lances only)*
 - **of returning:** Returns to hand after being thrown *(thrown weapons only)*
 - **of sharpness:** Has 15% chance of dealing damage equal to 15% of max HP
 - **of speed:** Very fast speed
