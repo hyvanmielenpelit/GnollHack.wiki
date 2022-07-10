@@ -19,7 +19,7 @@
 - **Olympian:** Triple base damage and can be enchanted 50% more than normal, curse resistance, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
-- **Vampiric:** Restores 2d6 hit points on hit
+- **Vampiric:** Restores 2d6 + Enchantment bonus hit points on hit
 - **Witch king's:** Level drain, +25% max hit points, +25% max mana
 
 ### Suffixes
