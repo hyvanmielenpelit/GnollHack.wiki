@@ -30,3 +30,6 @@
 3. Intelligent
 4. Monster aggravation when carried
 5. Confers bad luck when carried
+
+## Notes
+May be carried by halflings.
