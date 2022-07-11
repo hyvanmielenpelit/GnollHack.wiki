@@ -1,7 +1,7 @@
 GnollHack has the following artifacts:
 
 ## Wishable artifacts
-* Stormbringer — It does not have bloodlust (or bloodlust does not do anything).
+* [[Stormbringer]] — It does not have bloodlust (or bloodlust does not do anything).
 * Mjollnir
 * Cleaver — The arc attack does not hit peaceful monsters.
 * Grimtooth
