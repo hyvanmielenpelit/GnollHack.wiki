@@ -10,7 +10,7 @@
 - **Quality:**      Infernal (quadruple base damage)
 - **Base damage - Small:**    4d6+4 (avg 18.0)
 - **Base damage - Large:**    8d4 (avg 20.0)
-- **To hit bonus: -2**
+- **To hit bonus:** -2
 - **Safe enchantable level:** +10 or below
 
 ## Artifact properties
