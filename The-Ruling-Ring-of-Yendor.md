@@ -32,4 +32,6 @@
 5. Confers bad luck when carried
 
 ## Notes
+While carrying the Ruling Ring of Yendor, there is a chance that a wraith-type monster is generated with a +25% higher than normal difficulty.
+
 May be carried by halflings.
