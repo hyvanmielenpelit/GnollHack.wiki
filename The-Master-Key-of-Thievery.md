@@ -4,7 +4,7 @@
 - **Base value:**             3500 gold
 - **Material:**               Iron
 
-##Conferred powers
+## Conferred powers
 1. Enhanced untrapping when carried
 
 ## Powers are conferred only to
