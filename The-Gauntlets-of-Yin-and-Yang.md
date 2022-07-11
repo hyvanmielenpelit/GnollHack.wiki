@@ -33,3 +33,6 @@
     * Has to be worn for invocation
     * May drain energy upon invocation
     * Repowers over 1000 rounds
+
+## Notes
+The Gauntlets of Yin and Yang is Monk's crowning gift.
