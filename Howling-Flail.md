@@ -22,7 +22,7 @@
 1. Indestructible
 
 ## Artifact properties
-1. Alignment is chaotic
+1. Alignment is unaligned
 2. Artifact is associated with gnolls
 3. Artifact damage type is physical damage
 4. Artifact to-hit bonus is 1d5
