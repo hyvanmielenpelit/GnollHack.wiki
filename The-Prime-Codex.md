@@ -14,3 +14,6 @@
 3. Half spell damage when carried
 4. Half physical damage when carried
 5. Teleport control when carried
+
+## Notes
+The Prime Codex is a prize for defeating Primus.
