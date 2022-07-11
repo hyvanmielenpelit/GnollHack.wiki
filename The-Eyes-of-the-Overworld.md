@@ -1,8 +1,8 @@
 ## Miscellaneous item: Pair of eyeglasses - Quest Artifact
 
-Weight:                 0.2 lbs
-Base value:             2500 gold
-Material:               Glass
+- **Weight:**                 0.2 lbs
+- **Base value:**             2500 gold
+- **Material:**               Glass
 
 ## Conferred powers
 1. Enhanced vision when worn
