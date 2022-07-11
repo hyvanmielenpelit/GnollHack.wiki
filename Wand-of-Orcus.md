@@ -12,7 +12,6 @@
 - **To hit bonus:**           +1
 - **Maximum charges:**        7
 - **Recharging type:**        Rechargeable up to seven times
-- **Enchantment status:**     +0 (+0 to hit and damage)
 - **Safe enchantable level:** +10 or below
 
 ## Conferred powers
