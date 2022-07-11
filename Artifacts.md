@@ -28,7 +28,7 @@ GnollHack has the following artifacts:
 * [[The Katana of Masamune]]
 * [[The Kusanagi]]
 * [[The Mace of Saint Cuthbert]]
-* [[The Holy Grail]]
+* [[The Holy Grail]] — Archaeologist crowning gift.
 * [[The Serpent Ring of Set]]
 * [[The Ring of Conflict]] — The ring of conflict is now an artifact with charges.
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
