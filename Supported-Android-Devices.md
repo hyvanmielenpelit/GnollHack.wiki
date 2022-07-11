@@ -20,4 +20,4 @@ GnollHack has been tested to work on the following Android phones:
 ## Android Tablets
 GnollHack has been tested to work on the following Android tablets:
 - **Samsung Galaxy Tab S6 Lite (2020):** 4 GB RAM, Exynos 9611
-- **Samsung Galaxy Tab A8 (2021):** 4 GB RAM, Unisoc Tiger T618
+- **Samsung Galaxy Tab A8 (2021):** 3.5–4 GB, Unisoc Tiger T618
