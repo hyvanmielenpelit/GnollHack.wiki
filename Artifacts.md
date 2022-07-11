@@ -1,41 +1,41 @@
 GnollHack has the following artifacts:
 
 ## Wishable artifacts
-* [[Stormbringer]] — It does not have bloodlust (or bloodlust does not do anything).
-* [[Mournblade]] — Twin blade to Stormbringer
-* [[Mjollnir]]
 * [[Cleaver]] — The arc attack does not hit peaceful monsters.
-* [[Grimtooth]]
-* [[Orcrist]]
-* [[Sting]]
-* [[Magicbane]]
-* [[Frost Brand]]
-* [[Fire Brand]]
-* [[Dragonbane]]
-* [[Demonbane]]
-* [[Werebane]]
-* [[Grayswandir]]
-* [[Giantslayer]]
-* [[Ogresmasher]]
-* [[Trollsbane]]
 * [[Crossbow of the Gnoll Lords]]
+* [[Demonbane]]
+* [[Dragonbane]]
+* [[Excalibur]] — Given by the lady of the lake.
+* [[Fire Brand]]
+* [[Frost Brand]]
+* [[Giantslayer]]
+* [[Grayswandir]]
+* [[Grimtooth]]
 * [[Howling Flail]]
+* [[Magicbane]]
+* [[Mjollnir]]
+* [[Mournblade]] — Twin blade to Stormbringer
+* [[Ogresmasher]]
+* [[Orcrist]]
 * [[Rhongomyniad]] — Knight crowning gift along with a tame ki-rin.
-* [[Vorpal Blade]]
 * [[Snickersnee]]
+* [[Staff-Sling of the Ancients]]
+* [[Sting]]
+* [[Stormbringer]] — It does not have bloodlust (or bloodlust does not do anything).
 * [[Sunsword]]
 * [[The Emerald Sword]]
+* [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
+* [[The Holy Grail]] — Archaeologist crowning gift.
 * [[The Katana of Masamune]]
 * [[The Kusanagi]]
 * [[The Mace of Saint Cuthbert]]
-* [[The Holy Grail]] — Archaeologist crowning gift.
-* [[The Serpent Ring of Set]]
 * [[The Ring of Conflict]] — The ring of conflict is now an artifact with charges.
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
-* [[Excalibur]] — Given by the lady of the lake.
 * [[The Ruling Ring of Yendor]] — Can be carried by halflings.
-* [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
-* [[Staff-Sling of the Ancients]]
+* [[The Serpent Ring of Set]]
+* [[Trollsbane]]
+* [[Vorpal Blade]]
+* [[Werebane]]
 
 ## Non-wishable artifacts
 * [[Luck Blade]] — Can be invoked for wishing. Cannot be recharged.
