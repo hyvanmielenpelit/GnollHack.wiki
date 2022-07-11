@@ -32,9 +32,9 @@ GnollHack has the following artifacts:
 * [[The Serpent Ring of Set]]
 * [[The Ring of Conflict]] — The ring of conflict is now an artifact with charges.
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
+* [[Excalibur]] — Given by the lady of the lake.
 
 ## Non-wishable artifacts
-* [[Excalibur]] — Given by the lady of the lake.
 * [[Luck Blade]] — Can be invoked for wishing. Cannot be recharged.
 * [[Wand of Orcus]] — Replaces the wand of death that Orcus normally has. Can be invoked for a death ray.
 * [[Triple-Headed Flail of Yeenaghu]] — Carried by Yeenaghu.
