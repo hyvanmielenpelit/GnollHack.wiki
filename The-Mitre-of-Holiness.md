@@ -1,4 +1,4 @@
-## Armor: Helm - Quest Artifact
+## Armor: Helm of brilliance - Quest Artifact
 
 - **Weight:** 3.1 lbs
 - **Base value:**             2000 gold
