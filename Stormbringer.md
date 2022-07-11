@@ -25,3 +25,6 @@
   8. Double enchantment and artifact bonuses if wielded with another runesword
   9. Death resistance when wielded
   10. Drain resistance when wielded
+
+## Notes
+- Artifact powers are doubled, if dual-wielding [[Mournblade]] with Stormbringer.
