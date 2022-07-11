@@ -20,7 +20,7 @@ GnollHack has the following artifacts:
 * [[Trollsbane]]
 * [[Crossbow of the Gnoll Lords]]
 * [[Howling Flail]]
-* [[Rhongomyniad]]
+* [[Rhongomyniad]] — Knight crowning gift along with a tame ki-rin.
 * [[Vorpal Blade]]
 * [[Snickersnee]]
 * [[Sunsword]]
