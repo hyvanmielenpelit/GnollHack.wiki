@@ -35,6 +35,7 @@ GnollHack has the following artifacts:
 * [[Excalibur]] — Given by the lady of the lake.
 * [[The Ruling Ring of Yendor]] — Can be carried by halflings.
 * [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
+* [[Staff-Sling of the Ancients]]
 
 ## Non-wishable artifacts
 * [[Luck Blade]] — Can be invoked for wishing. Cannot be recharged.
