@@ -29,7 +29,6 @@ GnollHack has the following artifacts:
 * [[The Kusanagi]]
 * [[The Mace of Saint Cuthbert]]
 * [[The Holy Grail]]
-* [[The Ark of the Covenant]]
 * [[The Serpent Ring of Set]]
 * [[The Ring of Conflict]] — The ring of conflict is now an artifact with charges.
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
@@ -44,6 +43,7 @@ GnollHack has the following artifacts:
 * [[The Gauntlets of Yin and Yang]] – Artifact gauntlets for a monk from crowning.
 * [[The Prime Codex]] — Prize for defeating Primus.
 * [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
+* [[The Ark of the Covenant]]
 
 ## Quest artifacts
 * [[The Orb of Detection]] — Archaeologist Quest Artifact
