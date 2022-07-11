@@ -34,6 +34,7 @@ GnollHack has the following artifacts:
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
 * [[Excalibur]] — Given by the lady of the lake.
 * [[The Ruling Ring of Yendor]] — Can be carried by halflings.
+* [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
 
 ## Non-wishable artifacts
 * [[Luck Blade]] — Can be invoked for wishing. Cannot be recharged.
@@ -42,7 +43,6 @@ GnollHack has the following artifacts:
 * [[The Ring of Three Wishes]] – Must be worn and then it can be invoked for wishing. Cannot be recharged.
 * [[The Gauntlets of Yin and Yang]] – Artifact gauntlets for a monk from crowning.
 * [[The Prime Codex]] — Prize for defeating Primus.
-* [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
 * [[The Ark of the Covenant]]
 
 ## Quest artifacts
