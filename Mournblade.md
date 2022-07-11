@@ -9,7 +9,7 @@
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    6d4 (avg 15.0)
 - **Base damage - Large:**    3d6+3 (avg 13.5)
-- Safe enchantable level: +10 or below
+- **Safe enchantable level:** +10 or below
 
 ## Artifact properties
 1. Alignment is chaotic
