@@ -15,3 +15,6 @@
 
 ## Description
 Heals a target for 1000 hit points and 500 mana
+
+## Notes
+The Holy Grail is the Archaeologist crowning gift.
