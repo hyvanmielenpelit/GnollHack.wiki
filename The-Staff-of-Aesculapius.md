@@ -30,3 +30,6 @@
 5. Intelligent
 6. Drains life levels on hit
 7. Regeneration when wielded
+
+## Notes
+The Staff of Aesculapius is Healer Quest Artifact.
