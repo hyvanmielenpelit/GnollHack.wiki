@@ -20,3 +20,6 @@
 5. Artifact deals triple normal damage
 6. Full magic missile resistance when wielded
 7. Curse resistance when carried
+
+## Notes
+Rhongomyniad is a Knight crowning gift along with a tame ki-rin.
