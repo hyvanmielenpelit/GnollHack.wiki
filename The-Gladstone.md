@@ -21,4 +21,4 @@
     * Repowers over 300 rounds
 
 ## Notes
-Gladstone is found in the last level of Gnomish Mines, known as Mine's End.
+Gladstone is found on the last level of Gnomish Mines, known as Mine's End.
