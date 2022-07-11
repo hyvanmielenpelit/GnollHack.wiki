@@ -5,7 +5,7 @@ GnollHack has the following artifacts:
 * [[Mournblade]] — Twin blade to Stormbringer
 * [[Mjollnir]]
 * [[Cleaver]] — The arc attack does not hit peaceful monsters.
-* [[Grimtooth]
+* [[Grimtooth]]
 * [[Orcrist]]
 * [[Sting]]
 * [[Magicbane]]
