@@ -33,12 +33,12 @@ GnollHack has the following artifacts:
 * [[The Ring of Conflict]] — The ring of conflict is now an artifact with charges.
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
 * [[Excalibur]] — Given by the lady of the lake.
+* [[The Ruling Ring of Yendor]] — Can be carried by halflings.
 
 ## Non-wishable artifacts
 * [[Luck Blade]] — Can be invoked for wishing. Cannot be recharged.
 * [[Wand of Orcus]] — Replaces the wand of death that Orcus normally has. Can be invoked for a death ray.
 * [[Triple-Headed Flail of Yeenaghu]] — Carried by Yeenaghu.
-* [[The Ruling Ring of Yendor]] — Can be carried by halflings.
 * [[The Ring of Three Wishes]] – Must be worn and then it can be invoked for wishing. Cannot be recharged.
 * [[The Gauntlets of Yin and Yang]] – Artifact gauntlets for a monk from crowning.
 * [[The Prime Codex]] — Prize for defeating Primus.
