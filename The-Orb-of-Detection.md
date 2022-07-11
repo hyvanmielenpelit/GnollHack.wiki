@@ -14,3 +14,6 @@
     * Effect is switchable on and off
 4. Intelligent
 5. Magic resistance when carried
+
+## Notes
+The Orb of Detection is Archaeologist Quest Artifact.
