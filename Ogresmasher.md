@@ -1,4 +1,4 @@
-Melee Weapon: Hammer - Artifact
+## Melee Weapon: Hammer - Artifact
 
 - **Weight:**                 3.1 lbs
 - **Base value:**             500 gold
