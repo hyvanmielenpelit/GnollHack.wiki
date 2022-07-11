@@ -19,3 +19,4 @@
 5. Flash resistance when wielded
 6. Angers demons on sight
 7. Attack bonus applies to undead and demons
+8. Shines magical light
