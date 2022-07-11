@@ -1,4 +1,4 @@
-Melee Weapon: Broadsword - Artifact
+## Melee Weapon: Broadsword - Artifact
 
 - Weight:                 3.4 lbs
 - Base value:             8000 gold
@@ -13,7 +13,8 @@ Melee Weapon: Broadsword - Artifact
 - Safe enchantable level: +10 or below
 - Blessing status:        Uncursed
 - Identification status:  Fully known
-- Artifact properties:
+
+## Artifact properties
   1. Alignment is chaotic
   2. Artifact damage type is life draining damage
   3. Artifact to-hit bonus is 1d5
