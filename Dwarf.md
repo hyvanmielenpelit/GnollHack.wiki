@@ -16,6 +16,9 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Allowed Alignments
+- [[Lawful]]
+
 ## Character Classes
 - [[Archaeologist]]
 - [[Caveman]]
