@@ -39,7 +39,7 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
   * **Bow:** Unskilled/Expert      
   * **Crossbow:** Unskilled/Expert      
   * **Dagger:** Unskilled/Expert
-  * **Flail:** Grand Master
+  * **Flail:** Unskilled/Grand Master
   * **Polearm:** Unskilled/Grand Master
   * **Spear:** Basic/Grand Master
   * **Sword:** Basic/Grand Master
