@@ -2,3 +2,4 @@
 * [Discord Server](https://discord.gg/cQuExnzUQy)
 * [[Artifacts]]
 * [[Character Classes]]
+* [[Races]]
