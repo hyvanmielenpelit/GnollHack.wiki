@@ -1,0 +1,30 @@
+## Description
+Orcs start with poison resistance and do not suffer penalty for cannibalism. However, they have reduced mental attribute scores.
+
+## Attribute Score Changes
+- -2 to Intelligence
+- -2 to Wisdom
+- -2 to Charisma
+
+## Maximum Attribute Scores
+- **Strength:** 18/50
+- **Dexterity:** 18
+- **Constitution:** 18
+- **Intelligence:** 16
+- **Wisdom:** 16
+- **Charisma:** 16
+
+## Racial Traits
+- Can practice cannibalism
+- Poison resistance
+- Reduced nutrition from elven waybread
+- Infravision
+
+## Allowed Alignments
+- [[Chaotic]]
+
+## Character Classes
+- [[Barbarian]]
+- [[Ranger]]
+- [[Rogue]]
+- [[Wizard]]
