@@ -12,8 +12,10 @@ Heavely armored melee warrior, adept at riding.
 ## Allowed Alignments
 - [[Lawful]]
 
-## Character traits:
-- Alignment penalty if attacks disadvantaged monsters 
+## Class Traits
+- Knight's code of honor
+    - Alignment penalty if attacks disadvantaged monsters
+    - Alignment penalty if eats food satiated (gluttony)
 
 ## Intrinsics
 ### Level 7
