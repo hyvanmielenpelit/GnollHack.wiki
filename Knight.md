@@ -12,6 +12,9 @@ Heavely armored melee warrior, adept at riding.
 ## Allowed Alignments
 - [[Lawful]]
 
+## Character traits:
+- Alignment penalty if attacks disadvantaged monsters 
+
 ## Intrinsics
 ### Level 7
 - Speed
