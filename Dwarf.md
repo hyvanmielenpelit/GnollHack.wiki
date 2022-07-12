@@ -20,6 +20,7 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 - Double digging speed
 - Increased nutrition from cram ration
 - Infravision
+- Dwarves may be peaceful to you
 
 ## Allowed Alignments
 - [[Lawful]]
