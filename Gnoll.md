@@ -1,0 +1,34 @@
+## Description
+Gnolls are a versatile race, which can smell the rottenness of food items. They are also immune to lycanthropy.
+
+## Attribute Score Changes
+- +1 to Dexterity
+- +1 to Constitution
+- -2 to Intelligence
+- -2 to Wisdom
+- -2 to Charisma
+
+## Maximum Attribute Scores
+- **Strength:** 18/**
+- **Dexterity:** 19
+- **Constitution:** 19
+- **Intelligence:** 16
+- **Wisdom:** 16
+- **Charisma:** 16
+
+## Race Traits
+- Immune to lycanthropy
+- Can smell rotten food
+- Can smell underground roots
+
+## Allowed Alignments
+- [[Neutral]]
+- [[Chaotic]]
+
+## Character Classes
+- [[Barbarian]]
+- [[Caveman]]
+- [[Healer]]
+- [[Priest]]
+- [[Ranger]]
+- [[Rogue]]
