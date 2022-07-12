@@ -14,7 +14,7 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 
 ## Character Traits
 - Can throw Mjollnir at 18/** strength or higher
-- Mjollnir returns to hand after thrown with a 100% chance
+- Mjollnir returns to hand after having been thrown with a 100% chance
 
 ## Intrinsics
 ### Level 1
