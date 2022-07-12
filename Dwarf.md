@@ -16,6 +16,11 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Racial Traits
+- Double digging speed
+- Increased nutrition from cram ration
+- Infravision
+
 ## Allowed Alignments
 - [[Lawful]]
 
