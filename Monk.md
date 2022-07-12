@@ -13,7 +13,7 @@ Martial artist, adept at several spells.
 - [[Neutral]]
 - [[Chaotic]]
 
-## Character traits                                          
+## Class Traits                                          
 1. Vegetarianism
 2. AC and MC bonus if without weapon, shield, and suit
 3. No staggering blow when wearing a shield or suit
