@@ -19,6 +19,7 @@ Orcs start with poison resistance and do not suffer penalty for cannibalism. How
 - Poison resistance
 - Reduced nutrition from elven waybread
 - Infravision
+- Orcs, goblins, and ogres may be peaceful to you
 
 ## Allowed Alignments
 - [[Chaotic]]
