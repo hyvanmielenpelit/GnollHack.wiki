@@ -45,5 +45,5 @@ Starting skills / Maximum skill levels for Neutral Human Healer.
   * **Enchantment spell:** Basic/Grand Master
   * **Healing spell:** Skilled/Grand Master
 
-## Non-Combat Skills                                
+### Non-Combat Skills                                
   * **Disarm trap:** Unskilled/Skilled
