@@ -4,6 +4,7 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 ## Allowed Races
 - [[Human]]
 - [[Dwarf]]
+- [[Gnoll]]
 
 ## Allowed Genders
 - Male
