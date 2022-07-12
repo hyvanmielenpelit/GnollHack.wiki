@@ -46,7 +46,7 @@ Starting skills / Maximum skill levels for Chaotic Human Rogue.
 ### Spell Casting Skills 
 - **Divination spell:** Unskilled/Expert 
 - **Movement spell:** Unskilled/Expert 
-- **Transmutation spell:* Unskilled/Expert
+- **Transmutation spell:** Unskilled/Expert
 
 ### Non-Combat Skills 
 - **Disarm trap:** Basic/Grand Master
