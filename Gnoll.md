@@ -1,5 +1,5 @@
 ## Description
-Gnolls are a versatile race, which can smell the rottenness of food items. They are also immune to lycanthropy.
+Gnolls are a versatile race who can smell the rottenness of food items. They are also immune to lycanthropy.
 
 ## Attribute Score Changes
 - +1 to Dexterity
