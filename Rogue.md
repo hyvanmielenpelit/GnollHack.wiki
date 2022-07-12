@@ -13,7 +13,7 @@ Versatile warrior, adept at melee and ranged combat and at disarming traps.
 ## Allowed Alignments
 - [[Chaotic]]
 
-## Character traits
+## Class Traits
 - Can backstab fleeing monsters
 
 ## Intrinsics
