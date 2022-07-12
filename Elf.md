@@ -18,6 +18,7 @@ Elves are highly intelligent but physically fragile race. This makes them excell
 ## Racial Traits
 - Increased nutrition from elven waybread
 - Infravision
+- Elves may be peaceful to you
 
 ## Racial Intrinsics
 ### Level 3
