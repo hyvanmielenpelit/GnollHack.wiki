@@ -4,3 +4,7 @@ Lawful is generally thought to be the good alignment. You suffer penalty for com
 ## Alignment Traits
 - Loses telepathy and luck if commits a murder of always peaceful monsters
 - Lawful creatures may be peaceful to you
+
+## Allowed Races
+- [[Human]]
+- [[Dwarf]]
