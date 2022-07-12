@@ -1,0 +1,48 @@
+## Description
+Strong warrior that starts with a club and a sling. The caveman has also a random beneficial amulet in the start.
+
+## Allowed Races
+- [[Human]]
+- [[Dwarf]]
+
+## Allowed Genders
+- Male
+- Female
+
+## Allowed Alignments
+- [[Lawful]]
+- [[Neutral]]
+
+## Intrinsics
+### Level 1
+- Stealth
+- Speed
+
+### Level 10
+- Searching
+
+## Skills
+Starting skills / Maximum skill levels for Lawful Human Caveman. 
+
+### Combat Skills                                    
+  * **Bare handed combat:** Basic/Master      
+  * **Wand:** Unskilled/Expert      
+
+### Weapon Skills                                    
+  * **Axe:** Unskilled/Expert      
+  * **Bludgeoning weapon:** Skilled/Grand Master
+  * **Bow:** Unskilled/Skilled
+  * **Dagger:** Unskilled/Expert      
+  * **Flail:** Unskilled/Grand Master
+  * **Pick-axe:** Unskilled/Master
+  * **Polearm:** Unskilled/Basic       
+  * **Quarterstaff:** Basic/Grand Master
+  * **Sling:** Basic/Grand Master
+  * **Spear:** Basic/Grand Master
+  * **Thrown weapon:** Basic/Master      
+
+### Spell Casting Skills                             
+  * **Nature spell:** Basic/Master
+
+### Non-Combat Skills                                
+  * **Disarm trap:** Unskilled/Basic       
