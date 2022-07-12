@@ -14,7 +14,7 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 - [[Lawful]]
 - [[Neutral]]
 
-## Character traits
+## Class Traits
 - Can practice cannibalism 
 
 ## Intrinsics
