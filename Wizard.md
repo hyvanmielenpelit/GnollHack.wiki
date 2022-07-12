@@ -1,5 +1,5 @@
 ## Description
-Strong melee warrior with poison resistance.
+Powerful spell caster who can specialize in many spell schools.
 
 ## Allowed Races
 - [[Human]]
