@@ -6,7 +6,6 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 - [[Dwarf]]
 
 ## Allowed Genders
-- Male
 - Female
 
 ## Allowed Alignments
