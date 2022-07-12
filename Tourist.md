@@ -11,7 +11,7 @@ Versatile traveller that can specialize in almost every combat and magic skill.
 ## Allowed Alignments
 - [[Neutral]]
 
-## Character Traits
+## Class Traits
 - Worse prices in shops below level 15
 
 ## Intrinsics
