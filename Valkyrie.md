@@ -29,7 +29,7 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 - 50% shock resistance
 
 ## Skills
-Starting skills / Maximum skill levels for Chaotic Human Barbarian. 
+Starting skills / Maximum skill levels for Lawful Human Valkyrie. 
 
 ### Combat Skills 
 - **Bare handed combat:** Basic/Grand Master
