@@ -11,8 +11,9 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 ## Allowed Alignments
 - [[Lawful]]
 
-## Character traits
+## Class Traits
 - Starts with a faithful dog
+- Some item names are in Japanese
 
 ## Intrinsics
 ### Level 1
