@@ -15,6 +15,17 @@ Elves are highly intelligent but physically fragile race. This makes them excell
 - **Wisdom:** 20
 - **Charisma:** 18
 
+## Racial Traits
+- Increased nutrition from elven waybread
+- Infravision
+
+## Racial Intrinsics
+### Level 3
+- Sleep resistance
+
+### Level 6
+- Free action
+
 ## Allowed Alignments
 - [[Neutral]]
 
