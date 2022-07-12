@@ -15,7 +15,7 @@ Armored clerical spell caster, who automatically identifies the beautitude of it
 - [[Neutral]]
 - [[Chaotic]]
 
-## Character traits
+## Class Traits
 1. Sees the beatitude of all objects
 2. Can pray twice as often as normal
 
