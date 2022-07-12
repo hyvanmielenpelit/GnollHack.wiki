@@ -69,6 +69,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
 * [[Races]] — Learn about races in GnollHack.
+* [[Alignments]] — Learn about alignments in GnollHack.
 * [[Artifacts]] — GnollHack artifacts.
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
