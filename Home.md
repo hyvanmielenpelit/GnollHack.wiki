@@ -66,7 +66,6 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
 
 ## Information
-* [[Frequently Asked Questions]] — Check solutions to common problems.
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
 * [[Races]] — Learn about races in GnollHack.
 * [[Alignments]] — Learn about alignments in GnollHack.
@@ -74,6 +73,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
+* [[Frequently Asked Questions]] — Check solutions to common problems.
 
 ## Public Servers
 You can play the text version of GnollHack on public servers over SSH. Two types of servers are available:
