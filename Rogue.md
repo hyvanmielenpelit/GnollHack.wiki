@@ -1,5 +1,5 @@
 ## Description
-Versatile warrior, somewhat adept at melee and ranged combat and at disarming traps.
+Versatile warrior, adept at melee and ranged combat and at disarming traps.
 
 ## Allowed Races
 - [[Human]]
