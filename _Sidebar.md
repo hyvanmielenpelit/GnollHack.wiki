@@ -3,3 +3,4 @@
 * [[Artifacts]]
 * [[Character Classes]]
 * [[Races]]
+* [[Alignments]]
