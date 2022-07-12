@@ -40,7 +40,7 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
   * **Thrown weapon:** Unskilled/Master      
   * **Whip:** Basic/Grand Master
 
-## Spell Casting Skills                              
+### Spell Casting Skills                              
   * **Abjuration spell:** Unskilled/Master      
   * **Arcane spell:** Unskilled/Expert      
   * **Divination spell:** Basic/Master      
@@ -48,6 +48,6 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
   * **Necromancy spell:** Unskilled/Master      
   * **Transmutation spell:** Unskilled/Master      
 
-## Non-Combat Skills                                 
+### Non-Combat Skills                                 
   * **Disarm trap:** Unskilled/Master      
   * **Riding:** Unskilled/Master      
