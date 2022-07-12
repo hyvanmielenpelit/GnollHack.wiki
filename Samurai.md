@@ -22,7 +22,7 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 - Stealth
 
 ## Skills
-Starting skills / Maximum skill levels for Chaotic Human Barbarian. 
+Starting skills / Maximum skill levels for Lawful Human Samurai. 
 
 ### Combat Skills 
 - **Bare handed combat:** Basic/Grand Master
