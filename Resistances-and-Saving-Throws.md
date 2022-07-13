@@ -91,6 +91,3 @@ Blessed items with mind-affecting effects, such a blessed scroll of taming or a 
 ## 6. Reflection
 
 Reflection gives a complete immunity to ray attacks, such as most wands and dragon breath. The rays reflect back to the caster.
-
-## Notes
-- Cancellation bypasses monsters' magic
