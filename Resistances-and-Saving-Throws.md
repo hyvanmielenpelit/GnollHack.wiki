@@ -4,12 +4,16 @@ GnollHack has six kinds of resistances to magical attacks:
 2. Partial Resistances
 3. Magic Resistance
 4. Magic Cancellation
-5. Wisdom-based Saving Throw
+5. Wisdom-Based Saving Throw
 6. Reflection
 
-These resistances work similarly for players and monsters with small diffences.
+These resistances work similarly for players and monsters with small differences.
 
-### 1. Full Resistances
+Generally, *Magic Resistance* and *Reflection* are considered most important to get for a player. However, *poison resistance*, *sleep resistance*, *free action*, and *death resistance* are generally very important as well, because they can shield you from some insta-death attacks and situations. Additionally, *drain resistance* is important against some level-draining undead.
+
+Full elemental resistances are also useful against some item-destruction effects (such as shocking sphere) but are generally not considered as must-haves.
+
+## 1. Full Resistances
 - **Death Resistance** — Immunity to death attacks
 - **Disintegration Resistance** — Immunity to disintegration attacks
 - **Drain Resistance** — Immunity to level drain attacks
@@ -23,13 +27,13 @@ These resistances work similarly for players and monsters with small diffences.
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
 - **Sleep Resistance** — Immunity to sleep attack
 
-### 2. Partial Resistances
+## 2. Partial Resistances
 - **50% or 75% Cold Resistance** — Reduces cold damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from cold attacks
 - **50% or 75% Fire Resistance** — Reduces fire damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from fire attacks
 - **50% or 75% Magic Missile Resistance** — Reduces magic missile and striking damage by 50% or 75%
 - **50% or 75% Shock Resistance** — Reduces lightning damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from lightning attacks
 
-### 3. Magic Resistance
+## 3. Magic Resistance
 Magic Resistance is a very important to get in GnollHack, preferably before dungeon level 8, when polymoprh traps start to appear. It protects you from the following things:
 - Polymorph traps
 - Energy drain traps
@@ -47,7 +51,7 @@ If a player gets Magic Resistance from an item, it has always a 100% chance to w
 
 However, monsters' Magic Resistance has a percentage chance to work. The magic resistance is listed in the monsters' stats.
 
-### 4. Magic Cancellation
+## 4. Magic Cancellation
 Magic Cancellation protects you from *magical or semi-magical touch attacks*. You get Magic Cancellation (MC) from armor. Contrary to NetHack, it stacks and the effect is on the scale 0–25, which gives you a % chance to resist magical or semi-magical touch attacks. The chance is listed in the status bar. MC protects you from:
 - Lycanthropy
 - Nymph stealing attacks (but nymphs' attack gives a big penalty to MC, so it has a bigger than normal chance to work)
@@ -60,7 +64,7 @@ Monster attacks can incur a bonus or penalty to MC depending on the monster diff
 
 Magic Cancellation does *not* protect you from the intelligence drain of tentacled ones. Instead, you need a helmet to block 90% of these attacks. Additionally, you can wear a *nose-ring of cerebral safe-guarding* or a *ring of sustain ability*, to become immune to the intelligence drain attacks.
 
-### 5. Wisdom-Based Saving Throw
+## 5. Wisdom-Based Saving Throw
 Contrary to NetHack, charm, sleep, and other mind-affecting spells and effects, such as fear, do not check against the magic resistance of monsters in GnollHack. Instead, monsters need to make a wisdom-based saving throw to resist the effect. The chance of resisting is equal to:
 
 `-30% + 5% x Wisdom`
@@ -71,6 +75,6 @@ Spells cast with the Skilled or higher spell school skill incur -15% penalty to 
 
 Blessed items with mind-affecting effects, such a blessed scroll of taming or a blessed wand of sleep, incur a -25% penalty to the wisdom-based saving throw. Similarly, cursed items with mind-affecting effects – if there is no separate cursed effect – such as is the case with a cursed wand of sleep, incur a +25% bonus to the wisdom-based saving throw.
 
-### 6. Reflection
+## 6. Reflection
 
 Reflection gives a complete immunity to ray attacks, such as most wands and dragon breath. The rays reflect back to the caster.
