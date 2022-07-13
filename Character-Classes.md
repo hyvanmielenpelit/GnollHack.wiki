@@ -6,7 +6,7 @@ In GnollHack, you can choose one of the following 13 character classes:
 * [[Healer]] — Rich physician, adept at healing spells
 * [[Knight]] — Heavely armored melee warrior, adept at riding
 * [[Monk]] — Martial artist, adept at several spells
-* [[Priest]] — Armored clerical spell caster, who automatically identifies the blessedness of items
+* [[Priest]] — Armored clerical spell caster, who automatically identifies the beautitude of items
 * [[Ranger]] — Potent archer, adept at ranged combat
 * [[Rogue]] — Versatile warrior, adept at melee and ranged combat and at disarming traps
 * [[Samurai]] — Strong Japanese warrior adept at both melee and ranged combat
