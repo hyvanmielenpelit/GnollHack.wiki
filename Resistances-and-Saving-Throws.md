@@ -20,8 +20,8 @@ Full elemental resistances are also useful against some item-destruction effects
 - **Free Action** — Immunity to paralysis attacks
 - **Full Cold Resistance** — Immunity to cold attacks, also protects equipment from cold attacks
 - **Full Fire Resistance** — Immunity to fire attacks, also protects equipment from fire attacks
-- **Full Shock Resistance** — Immunity to lightning attacks, also protects equipment from lightning attacks
 - **Full Magic Missile Resistance** — Immunity to magic missiles and striking
+- **Full Shock Resistance** — Immunity to lightning attacks, also protects equipment from lightning attacks
 - **Petrification Resistance** — Immunity to petrification attacks
 - **Poison Resistance** — Immunity to poison attacks
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
