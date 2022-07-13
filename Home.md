@@ -73,7 +73,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
-- [[Monster Resistances]] — Learn about how monster resistances work in GnollHack.
+* [[Monster Resistances]] — Learn about how monster resistances work in GnollHack.
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 
 ## Public Servers
