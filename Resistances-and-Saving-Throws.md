@@ -11,7 +11,7 @@ These resistances work similarly for players and monsters with small differences
 
 Generally, *Magic Resistance* and *Reflection* are considered most important to get for a player. However, *poison resistance*, *sleep resistance*, *free action*, and *death resistance* are generally very important as well, because they can shield you from some insta-death attacks and situations. Additionally, *drain resistance* is important against some level-draining undead.
 
-Full elemental resistances are also useful against some item-destruction effects (such as shocking sphere) but are generally not considered as must-haves.
+Full elemental resistances are also useful against some item-destruction effects (such as shocking spheres) but are generally not considered as must-haves.
 
 ## 1. Full Resistances
 - **Death Resistance** — Immunity to death attacks
