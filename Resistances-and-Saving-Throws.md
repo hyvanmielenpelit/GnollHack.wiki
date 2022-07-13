@@ -25,7 +25,7 @@ Full elemental resistances are also useful against some item-destruction effects
 - **Petrification Resistance** — Immunity to petrification attacks
 - **Poison Resistance** — Immunity to poison attacks
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
-- **Sleep Resistance** — Immunity to sleep attack
+- **Sleep Resistance** — Immunity to sleep attacks
 
 ## 2. Partial Resistances
 - **50% or 75% Cold Resistance** — Reduces cold damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from cold attacks
