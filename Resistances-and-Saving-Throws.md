@@ -38,6 +38,7 @@ Magic Resistance is a very important to get in GnollHack, preferably before dung
 - Polymorph traps
 - Energy drain traps
 - Monster spells
+- Cancellation *(unique monsters only but see below)*
 
 However, contrary to NetHack, it does not protect from:
 - **Death attacks** — such as the Finger of Death spell, or the wand of death
@@ -50,6 +51,17 @@ However, contrary to NetHack, it does not protect from:
 If a player gets Magic Resistance from an item, it has always a 100% chance to work.
 
 However, monsters' Magic Resistance has a percentage chance to work. The magic resistance is listed in the monsters' stats.
+
+### Note on Cancellation attacks
+**Cancellation attacks** have the following effects:
+- They prevent players and monsters from using *spells* and *wands*. 
+- If you zap a *wand of cancellation* at yourself or at items, it will set items' beautitude to Uncursed, set the enchantment to +0, make most potions into water, blank scrolls and spellbooks, and set items' charges to 0.
+- Putting a *wand of cancellation* into a *bag of holding* will destroy the bag.
+
+They can be resisted as follows:
+- **Cancellation spell or effect** against a normal monster bypasses magic resistance and has a 100% chance to work. However, unique monsters are still shielded from cancellation by magic resistance.
+- **Disjunction spell or effect** bypasses every monster's magic resistance, including unique ones, and thus has always a 100% chance to work.
+- **Cancellation attacks against a player**, such as the gaze attack of a gazer, bypass magic resistance and have a 100% chance to work.
 
 ## 4. Magic Cancellation
 Magic Cancellation protects you from *magical or semi-magical touch attacks*. You get Magic Cancellation (MC) from armor. Contrary to NetHack, it stacks and the effect is on the scale 0–25, which gives you a % chance to resist magical or semi-magical touch attacks. The chance is listed in the status bar. MC protects you from:
@@ -78,3 +90,6 @@ Blessed items with mind-affecting effects, such a blessed scroll of taming or a 
 ## 6. Reflection
 
 Reflection gives a complete immunity to ray attacks, such as most wands and dragon breath. The rays reflect back to the caster.
+
+## Notes
+- Cancellation bypasses monsters' magic
