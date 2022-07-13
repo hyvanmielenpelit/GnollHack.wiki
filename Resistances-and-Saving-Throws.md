@@ -55,7 +55,7 @@ However, monsters' Magic Resistance has a percentage chance to work. The magic r
 ### Note on Cancellation Attacks
 **Cancellation attacks** have the following effects:
 - They prevent players and monsters from using *spells* and *wands*. 
-- If you zap a *wand of cancellation* at yourself or at items, it will set items' beautitude to Uncursed, set the enchantment to +0, make most potions into water, blank scrolls and spellbooks, and set items' charges to 0.
+- If you zap a *wand of cancellation* or a *cancellation spell* at yourself or at items, it will set items' beautitude to Uncursed, set the enchantment to +0, make most potions into water, blank scrolls and spellbooks, and set items' charges to 0.
 - Putting a *wand of cancellation* into a *bag of holding* will destroy the bag.
 
 They can be resisted as follows:
