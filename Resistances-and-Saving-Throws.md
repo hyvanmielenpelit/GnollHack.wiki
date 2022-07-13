@@ -9,10 +9,6 @@ GnollHack has six kinds of resistances to magical attacks:
 
 These resistances work similarly for players and monsters with small differences.
 
-Generally, *Magic Resistance* and *Reflection* are considered most important to get for a player. However, *poison resistance*, *sleep resistance*, *free action*, and *death resistance* are generally very important as well, because they can shield you from some insta-death attacks and situations. Additionally, *drain resistance* is important against some level-draining undead.
-
-Full elemental resistances are also useful against some item-destruction effects (such as shocking spheres) but are generally not considered as must-haves.
-
 ## 1. Full Resistances
 - **Death Resistance** — Immunity to death attacks
 - **Disintegration Resistance** — Immunity to disintegration attacks
@@ -93,3 +89,9 @@ Blessed items with mind-affecting effects, such a blessed scroll of taming or a 
 ## 6. Reflection
 
 Reflection gives a complete immunity to ray attacks, such as most wands and dragon breath. The rays reflect back to the caster.
+
+## Advice on Getting Resistances
+
+Generally, *Magic Resistance* and *Reflection* are considered most important to get for a player. However, *poison resistance*, *sleep resistance*, *free action*, and *death resistance* are generally very important as well, because they can shield you from some insta-death attacks and situations. Additionally, *drain resistance* is important against some level-draining undead.
+
+Full elemental resistances are also useful against some item-destruction effects (such as shocking spheres) but are generally not considered as must-haves.
