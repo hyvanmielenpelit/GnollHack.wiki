@@ -43,9 +43,9 @@ However, contrary to NetHack, it does not protect from:
 - **Death attacks** — such as the Finger of Death spell, or the wand of death
     - You need *Death Resistance* to be safe from death attacks
 - **Magic missiles** — such as the Magic Missile spell, or the wand of magic missile
-    - You need *Magic Missile Resistance* to be immune to magic missiles
+    - You need *Full Magic Missile Resistance* to be immune to magic missiles
 - **Striking** — such as the Force Bolt spell or the wand of striking
-    - You need *Magic Missile Resistance* to be immune to striking
+    - You need *Full Magic Missile Resistance* to be immune to striking
 
 If a player gets Magic Resistance from an item, it has always a 100% chance to work.
 
