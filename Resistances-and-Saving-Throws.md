@@ -69,8 +69,8 @@ Thus, a monster with Wisdom 10 has a 20% chance of resisting and a monster with 
 
 Spells cast with the Skilled or higher spell school skill incur -15% penalty to the wisdom-based saving throw per skill level above Basic.
 
-Blessed items with mind-affecting effects, such a blessed scroll of taming or a blessed wand of sleep, incur a -25% penalty to the wisdom-based saving throw. Similarly, cursed items with mind-affecting effects – if there is no separate cursed effect – such as is the case with a cursed wand of sleep, incure +25% bonus to the wisdom-based saving throw.
+Blessed items with mind-affecting effects, such a blessed scroll of taming or a blessed wand of sleep, incur a -25% penalty to the wisdom-based saving throw. Similarly, cursed items with mind-affecting effects – if there is no separate cursed effect – such as is the case with a cursed wand of sleep, incur a +25% bonus to the wisdom-based saving throw.
 
 ### 6. Reflection
 
-Reflection gives a complete immunity to ray attacks, such as most wands. The rays reflect back to the caster.
+Reflection gives a complete immunity to ray attacks, such as most wands and dragon breath. The rays reflect back to the caster.
