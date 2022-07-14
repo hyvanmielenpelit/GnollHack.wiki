@@ -37,6 +37,8 @@ Magic Resistance is a very important to get in GnollHack, preferably before dung
 - Monster spells
 - Cancellation *(unique monsters only but see below)*
 
+### Nerfs to Magic Resistance
+
 However, contrary to NetHack, it does not protect from:
 - **Death attacks** — such as the Finger of Death spell, or the wand of death
     - You need *Death Resistance* to be safe from death attacks
@@ -47,11 +49,13 @@ However, contrary to NetHack, it does not protect from:
 - **Curses** — Magic Resistance used to halve the effect of incoming curses but it does not do it anymore
     - You need *Curse Resistance* to be immune to cursing
 
+### Chance to Work
+
 If a player gets Magic Resistance from an item, it has always a 100% chance to work.
 
 However, monsters' Magic Resistance has a percentage chance to work. The magic resistance is listed in the monsters' stats.
 
-### Note on Cancellation Attacks
+### Cancellation Attacks and Magic Resistance
 **Cancellation attacks** prevent players and monsters from using *spells* and *wands*. 
 
 They can be resisted as follows:
