@@ -115,7 +115,7 @@ Monster attacks can incur a bonus or penalty to MC depending on the monster diff
 
 ### Magic Cancellation from Enchantments
 
-When you enchant an armor, you get +1 MC for every +3 enchantment. Therefore, it is very useful to enchant armor to at least +3. The same rule applies to divine protection that you can buy from a priest NPC.
+When you enchant an armor, you get +1 MC for every +3 enchantment. Therefore, it is very useful to enchant armor to at least +3. The same rule applies to divine protection that you can buy from a priest NPC (by making a major contribution to the temple).
 
 ### Intelligence Drain Attacks
 Magic Cancellation does *not* protect you from the **intelligence drain attacks of tentacled ones**. Instead, you need a helmet to block 90% of these attacks. Additionally, you can wear a *nose ring of cerebral safeguarding* or a *ring of sustain ability* to become immune to the intelligence drain attacks.
