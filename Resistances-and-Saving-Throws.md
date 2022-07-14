@@ -71,6 +71,7 @@ Additionally, it is good to remember the following things about cancellation:
 
 ## 4. Magic Cancellation
 Magic Cancellation protects you from *magical or semi-magical touch attacks*. You get Magic Cancellation (MC) from armor. Contrary to NetHack, it stacks and the effect is on the scale 0–25, which gives you a % chance to resist magical or semi-magical touch attacks. The chance is listed in the status bar. MC protects you from:
+- Life drain attacks (which drain an experience level)
 - Lycanthropy
 - Nymph stealing attacks (but nymphs' attack gives a big penalty to MC, so it has a bigger than normal chance to work)
 - Mummy rot
