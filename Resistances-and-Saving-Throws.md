@@ -39,7 +39,7 @@ Magic Resistance is a very important to get in GnollHack, preferably before dung
 
 ### Nerfs to Magic Resistance
 
-However, contrary to NetHack, it does not protect from:
+Contrary to NetHack, it does not protect from:
 - **Death attacks** — such as the Finger of Death spell, or the wand of death
     - You need *Death Resistance* to be safe from death attacks
 - **Magic missiles** — such as the Magic Missile spell, or the wand of magic missile
