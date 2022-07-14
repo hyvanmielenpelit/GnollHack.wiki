@@ -80,7 +80,7 @@ Magic Cancellation protects you from *magical or semi-magical touch attacks*. Yo
 
 Monster attacks can incur a bonus or penalty to MC depending on the monster difficulty. Attacks of higher level monsters usually incur more penalty to MC than those of lower level monsters.
 
-### Note on Intelligence Drain Attacks
+### Intelligence Drain Attacks
 Magic Cancellation does *not* protect you from the *intelligence drain of tentacled ones*. Instead, you need a helmet to block 90% of these attacks. Additionally, you can wear a *nose-ring of cerebral safe-guarding* or a *ring of sustain ability*, to become immune to the intelligence drain attacks.
 
 ## 5. Wisdom-Based Saving Throw
