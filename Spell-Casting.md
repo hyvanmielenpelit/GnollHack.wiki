@@ -62,7 +62,7 @@ You prepare spells by using the **Mix** command.
 You see the number of remaining castings in both Cast and Mix menu.
 
 ## Casting Spells
-You cast the spells using the **Cast** command. Spells have
+You cast spells using the **Cast** command. Spells have:
 1. Mana Cost
 2. Success chance *(see above)*
 3. Casting Time
