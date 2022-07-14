@@ -10,6 +10,7 @@ GnollHack has six kinds of resistances to magical attacks:
 These resistances work similarly for players and monsters with small differences.
 
 ## 1. Full Resistances
+- **Curse Resistance** — Immunity to cursing of items in the inventory
 - **Death Resistance** — Immunity to death attacks
 - **Disintegration Resistance** — Immunity to disintegration attacks
 - **Drain Resistance** — Immunity to level drain attacks
@@ -44,6 +45,7 @@ However, contrary to NetHack, it does not protect from:
 - **Striking** — such as the Force Bolt spell or the wand of striking
     - You need *Full Magic Missile Resistance* to be immune to striking
 - **Curses** — Magic Resistance used to halve the effect of incoming curses but it does not do it anymore
+    - You need *Curse Resistance* to be immune to cursing
 
 If a player gets Magic Resistance from an item, it has always a 100% chance to work.
 
