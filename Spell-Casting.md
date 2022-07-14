@@ -93,7 +93,7 @@ You learn spells from:
 - Priest NPCs
 - Artificer NPCs
 
-When learning a spell from spell book, the following things apply:
+When learning a spell from a spell book, the following rules apply:
 - Reading a **blessed spell book** gives you a 100% chance to learn the spell.
 - Reading a **uncursed spell book** gives you a percentage chance to learn the spell, depending on your level and your skill level in the appropriate school.
 - Reading a **cursed spell book** always fails and gives you a negative effect.
