@@ -80,7 +80,7 @@ You get mana from:
 Mana regenerates over time at the rate of `Max_Mana/640` per turn. Energy regeneration from items doubles the rate.
 
 ### Casting Time
-Spells usually take 0 or 1 turns to cast. Most spells require 1 round, but healing spells that restore lost hit points do not consume a turn to cast.
+Spells usually take 0 or 1 turns to cast. Most spells require 1 turn, but healing spells that restore lost hit points do not consume a turn to cast.
 
 ### Cooldown
 Spells can also have a cooldown, which prevents the spell being cast again before the cooldown has expired. For example, healing spells that restore lost hit points have a 2-turn cooldown.
