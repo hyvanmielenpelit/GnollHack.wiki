@@ -27,7 +27,7 @@ Spells in a particular spell school get a **bonus to the spell casting success c
 - Wisdom (Wis)
 - Charisma (Cha)
 
-Most spell schools use more than one attribute, and in that case they use the highest of the attributes.
+Most spell schools use more than one attribute, and in that case they use the highest of the attributes. The attributes used by each spell school are listed above.
 
 ## Spell Casting Success Chance
 Each spell has a chance to cast it successfully. It depends on the following factors:
