@@ -1,0 +1,60 @@
+## Spell Levels
+Spells have 14 different levels:
+- Minor cantrip, noted with the letter "c", equals to level -1
+- Major cantrip, noted with the letter "C", equals to level 0
+- Levels 1–12
+
+## Spell Schools
+Spells can belong to one of the following spell schools:
+
+- **Abjuration:** Int/Wis
+- **Arcane:** Int 
+- **Celestial:** **Wis/Cha**
+- **Clerical:** Wis/Cha
+- **Conjuration:** Int/Cha
+- **Divination:** Int/Wis/Cha (Any)
+- **Enchantment:** Int/Cha
+- **Healing:** Wis
+- **Movement:** Int/Wis
+- **Nature:** Wis/Cha
+- **Necromancy:** Wis/Cha
+- **Transmutation:** Int/Wis/Cha (Any)
+
+Spells in a particular spell school get spell casting chance bonus from one of the mental attributes:
+- Intelligence (Int)
+- Wisdom (Wis)
+- Charisma (Cha)
+
+Most spell schools can use more than one attribute and in that case they use the higher of the attributes listed above.
+
+## Spell Casting Success Chance
+Each spell has a chance to cast it successfully. It depends on the following factors:
+1. **Spell level:** -60% per each spell level
+2. **Skill level in appropriate spell school**: +80% per skill level above Unskilled
+3. **Character level:** +0.25%/+0.5%/+0.75%/+1%/+1.25%/+1.5% per character level when one has Unskilled/Basic/Skilled/Expert/Master/Grand Master skill in the appropriate spell school
+4. **Attribute score:** +15% x Highest appropriate attribute score
+5. **Armor penalty:** -X% from armor spell casting penalty *for somatic spells only (see below)*
+6. **Item spell casting bonus:** +X% from items that give bonus to spell casting
+
+The whole spell casting success formula is as follows:
+
+```
+-130%
++ -60% x Spell_Level
++ 80% x Skill_Level
++ (Skill_Level + 1) x Character_Level x 0.25%
++ 15% x Highest_Appropriate_Attribute
+- Armor_Penalty_For_Somatic_Spells_Only
++ Item_Spell_Casting_Bonus
+```
+
+## Spell Components
+Spells can have 3 types of components:
+- **Verbal component** — Most spells require speaking magic words. If you are strangled or drowning, you cannot cast spells with a verbal component.
+- **Somatic component** — If a spell has a somatic component, you get penalty to spell casting success chance for wearing heavy armor. Usually, wizard spells have a somatic component while priest spells do not have it.
+- **Material component**  — Most spells require you to prepare (mix) them by using their material components. You do this by using the Mix command.
+
+## Preparing/mixing Spells
+Most spells have one or more material components. When you mix the spells, you get a **number of castings** for that spell.
+
+You prepare spells by using the Mix command.
