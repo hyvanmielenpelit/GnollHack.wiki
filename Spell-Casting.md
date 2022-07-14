@@ -88,5 +88,5 @@ Using the **Spell** menu, you can:
 - Forget spells
 
 ## Notes
-- Spell books crumble to dust when read
-- You cannot forget spells over time like in NetHack
+- Spell books crumble to dust when read.
+- You cannot forget spells over time like in NetHack.
