@@ -108,3 +108,4 @@ Using the **Spell** menu, you can:
 ## Notes
 - Spell books crumble to dust when read.
 - You cannot forget spells over time like in NetHack.
+- If you are *cancelled*, you cannot cast spells or use wands.
