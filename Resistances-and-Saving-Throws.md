@@ -43,6 +43,7 @@ However, contrary to NetHack, it does not protect from:
     - You need *Full Magic Missile Resistance* to be immune to magic missiles
 - **Striking** — such as the Force Bolt spell or the wand of striking
     - You need *Full Magic Missile Resistance* to be immune to striking
+- **Curses** — Magic Resistance used to halve the effect of incoming curses but it does not do it anymore
 
 If a player gets Magic Resistance from an item, it has always a 100% chance to work.
 
