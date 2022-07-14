@@ -57,4 +57,6 @@ Spells can have 3 types of components:
 ## Preparing/mixing Spells
 Most spells have one or more material components. When you mix the spells, you get a **number of castings** for that spell.
 
-You prepare spells by using the Mix command.
+You prepare spells by using the **Mix** command.
+
+You see the number of remaining castings in both Cast and Mix menu.
