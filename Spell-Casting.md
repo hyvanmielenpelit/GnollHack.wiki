@@ -80,7 +80,7 @@ When learning a spell from spell book, the following things apply:
 
 NPCs ask you for a fee, but you learn the spell with a 100% chance.
 
-## Reordering spells
+## Managing Spells
 Using the **Spell** menu, you can:
 - Reorder spells
 - Sort spells
