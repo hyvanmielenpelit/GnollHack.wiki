@@ -61,10 +61,28 @@ You prepare spells by using the **Mix** command.
 
 You see the number of remaining castings in both Cast and Mix menu.
 
-## Casting Time
+## Casting Spells
+You cast the spells using the **Cast** command. Spells have
+1. Mana Cost
+2. Success chance *(see above)*
+3. Casting Time
+4. Cooldown
+5. Number of castings *(from mixing, see above)*
+
+### Mana Cost
+Spells cost mana (energy) to cast.
+
+You get mana from:
+- **Intelligence or Wisdom** — Higher of Int/Wis is used to calculate your mana pool.
+- **Experience Level** — You gain more mana as you level up.
+- **Items** — Some items increase your mana pool.
+
+Mana regenerates over time at the rate of `Max_Mana/640` per turn. Energy regeneration from items doubles the rate.
+
+### Casting Time
 Spells usually take 0 or 1 turns to cast. Most spells require 1 round, but healing spells that restore lost hit points do not consume a turn to cast.
 
-## Cooldown
+### Cooldown
 Spells can also have a cooldown, which prevents the spell being cast again before the cooldown has expired. For example, healing spells that restore lost hit points have a 2-turn cooldown.
 
 ## Learning spells
