@@ -31,7 +31,7 @@ These resistances work similarly for players and monsters with small differences
 - **50% or 75% Shock Resistance** — Reduces lightning damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from lightning attacks
 
 ## 3. Magic Resistance
-Magic Resistance is a very important to get in GnollHack, preferably before dungeon level 8, when polymoprh traps start to appear. It protects you from the following things:
+Magic Resistance is very important to get in GnollHack, preferably before dungeon level 8, when polymoprh traps start to appear. It protects you from the following things:
 - Polymorph traps
 - Anti-magic traps
 - Monster spells
