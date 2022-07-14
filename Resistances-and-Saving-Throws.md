@@ -75,10 +75,46 @@ Magic Cancellation protects you from *magical or semi-magical touch attacks*. Yo
 - Nymph stealing attacks (but nymphs' attack gives a big penalty to MC, so it has a bigger than normal chance to work)
 - Mummy rot
 - Paralysis attacks
+- Petrification touch attacks
 - Seduce
 - Terminal illness attacks
 
+### Magic Cancellation Chance
+The Magic Cancellation formula is the following
+- **0:** 0%
+- **1:** 10%
+- **2:** 20%
+- **3:** 30%
+- **4:** 40%
+- **5:** 50%
+- **6:** 55%
+- **7:** 60%
+- **8:** 65%
+- **9:** 70%
+- **10:** 75%
+- **11:** 80%
+- **12:** 82%
+- **13:** 84%
+- **14:** 86%
+- **15:** 88%
+- **16:** 90%
+- **17:** 91%
+- **18:** 92%
+- **19:** 93%
+- **20:** 94%
+- **21:** 95%
+- **22:** 96%
+- **23:** 97%
+- **24:** 98%
+- **25 and above:** 99%
+
+### Modifiers to Magic Cancellation
+
 Monster attacks can incur a bonus or penalty to MC depending on the monster difficulty. Attacks of higher level monsters usually incur more penalty to MC than those of lower level monsters.
+
+### Magic Cancellation from Enchantments
+
+When you enchant an armor, you get +1 MC for every +3 enchantment. Therefore, it is very useful to enchant armor to at least +3. The same rule applies to divine protection that you can buy from a priest NPC.
 
 ### Intelligence Drain Attacks
 Magic Cancellation does *not* protect you from the **intelligence drain attacks of tentacled ones**. Instead, you need a helmet to block 90% of these attacks. Additionally, you can wear a *nose ring of cerebral safeguarding* or a *ring of sustain ability* to become immune to the intelligence drain attacks.
