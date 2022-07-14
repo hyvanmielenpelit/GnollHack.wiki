@@ -36,7 +36,7 @@ Magic Resistance is a very important to get in GnollHack, preferably before dung
 - Anti-magic traps
 - Monster spells
 
-Additionally, unique monsters are shielded from *cancellation* spells and effects by Magic Resistance *(see below)*.
+Additionally, unique monsters are shielded from *cancellation spells and effects* by Magic Resistance *(see below)*.
 
 ### Nerfs to Magic Resistance
 
