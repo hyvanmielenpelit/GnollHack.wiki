@@ -54,9 +54,15 @@ Spells can have 3 types of components:
 - **Somatic component** — If a spell has a somatic component, you get penalty to spell casting success chance for wearing heavy armor. Usually, wizard spells have a somatic component while priest spells do not have it.
 - **Material component**  — Most spells require you to prepare (mix) them by using their material components. You do this by using the Mix command.
 
-## Preparing/mixing Spells
+## Preparing/Mixing Spells
 Most spells have one or more material components. When you mix the spells, you get a **number of castings** for that spell.
 
 You prepare spells by using the **Mix** command.
 
 You see the number of remaining castings in both Cast and Mix menu.
+
+## Casting Time
+Spells usually take 0 or 1 turns to cast. Most spells require 1 round, but healing spells that restore lost hit points do not consume a turn to cast.
+
+## Cooldown
+Spells can also have a cooldown, which prevents the spell being cast again before the cooldown has expired. For example, healing spells that restore lost hit points have a 2-turn cooldown.
