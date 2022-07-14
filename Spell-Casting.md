@@ -1,7 +1,7 @@
 ## Spell Levels
 Spells have 14 different levels:
-- Minor cantrip, noted with the letter "c", equals to level -1
-- Major cantrip, noted with the letter "C", equals to level 0
+- Minor cantrip, denoted with the letter "c", equals to level -1
+- Major cantrip, denoted with the letter "C", equals to level 0
 - Levels 1–12
 
 ## Spell Schools
