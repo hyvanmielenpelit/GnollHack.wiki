@@ -66,3 +66,27 @@ Spells usually take 0 or 1 turns to cast. Most spells require 1 round, but heali
 
 ## Cooldown
 Spells can also have a cooldown, which prevents the spell being cast again before the cooldown has expired. For example, healing spells that restore lost hit points have a 2-turn cooldown.
+
+## Learning spells
+You learn spells from:
+- Spell books
+- Priest NPCs
+- Artificer NPCs
+
+When learning a spell from spell book, the following things apply:
+- Reading a **blessed spell book** gives you a 100% chance to learn the spell.
+- Reading a **uncursed spell book** gives you a percentage chance to learn the spell, depending on your level and your skill level in the appropriate school.
+- Reading a **cursed spell book** always fails and gives you a negative effect.
+
+NPCs ask you for a fee, but you learn the spell with a 100% chance.
+
+## Reordering spells
+Using the **Spell** menu, you can:
+- Reorder spells
+- Sort spells
+- Make shortcuts to spells, assigning them to the number keys (0–9)
+- Forget spells
+
+## Notes
+- Spell books crumble to dust when read
+- You cannot forget spells over time like in NetHack
