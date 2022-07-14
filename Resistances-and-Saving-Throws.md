@@ -80,7 +80,7 @@ Magic Cancellation protects you from *magical or semi-magical touch attacks*. Yo
 - Terminal illness attacks
 
 ### Magic Cancellation Chance
-The Magic Cancellation formula is the following
+The Magic Cancellation formula is the following:
 - **0:** 0%
 - **1:** 10%
 - **2:** 20%
