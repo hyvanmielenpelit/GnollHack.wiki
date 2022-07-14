@@ -40,7 +40,7 @@ Additionally, unique monsters are shielded from *cancellation spells and effects
 
 ### Nerfs to Magic Resistance
 
-Contrary to NetHack, it does not protect from:
+Contrary to NetHack, Magic Resistance does not protect you from:
 - **Death attacks** — such as the Finger of Death spell, or the wand of death
     - You need *Death Resistance* to be safe from death attacks
 - **Magic missiles** — such as the Magic Missile spell, or the wand of magic missile
