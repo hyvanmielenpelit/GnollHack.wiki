@@ -9,7 +9,7 @@ Spells can belong to one of the following spell schools:
 
 - **Abjuration:** Int/Wis
 - **Arcane:** Int 
-- **Celestial:** **Wis/Cha**
+- **Celestial:** Wis/Cha
 - **Clerical:** Wis/Cha
 - **Conjuration:** Int/Cha
 - **Divination:** Int/Wis/Cha (Any)
