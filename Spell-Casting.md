@@ -22,7 +22,7 @@ Spells can belong to one of the following spell schools:
 
 ### Attribute Bonus to Spell Casting Success Chance
 
-Spells in a particular spell school get a **bonus to the spell casting success chance** from one of the mental attributes:
+Spells in a particular spell school get a **bonus to the spell casting success chance** *(see below)* from one of the mental attributes:
 - Intelligence (Int)
 - Wisdom (Wis)
 - Charisma (Cha)
