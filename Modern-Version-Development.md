@@ -16,7 +16,7 @@
 
 ## Devices
 ### Development Devices
-- Windows laptop (Intel 11800H processor, 32 GB RAM)
+- Windows laptop (Intel i7-11800H processor, 32 GB RAM)
 - MacBook Pro (M1 processor, 16 GB RAM)
 
 ### Test Devices
