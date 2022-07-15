@@ -62,7 +62,7 @@ However, there were some problems that had to be solved because Xamarin.Forms wa
 3. Google Play Store accepts normally apps with a *maximum size of 150 MB*. But GnollHack was around 500 MB, because we had so many voice overs. There was a thing called *Play Asset Delivery*, which allowed you to add *up to 2 GB of assets* to your app, but it was not implemented for Xamarin. With some help from one Microsoft developer, we were able to create a system that created the required asset packs using *Windows Subsystem for Linux* and included them into our project.
 
 ### Multi-Threaded (Parallel) Programming
-Making GnollHack work on Android was not a simple task. We had to run the UI and the GnollHack C library in different threads, which meant that the whole application was multi-threaded. We had to use *parallel programming* and make sure that everything was thread-safe and that there were no deadlocks in the game. Luckily, C# has *async, await and lock keywords*, *Task classes*, and *Concurrent collections*, which help you to manage multi-threading pretty well.
+Making GnollHack work on Android was not a simple task. We had to run the UI and the GnollHack C library in different threads, which meant that the whole application was multi-threaded. We had to use *parallel programming* and make sure that everything was thread-safe and that there were no deadlocks in the game. Luckily, C# has *async, await and lock keywords*, *Task classes*, and *concurrent collections*, which help you to manage multi-threading pretty well.
 
 ### UI Graphics
 We had to draw about 100 UI button graphics (256 x 256 PNGs) for GnollHack, which we subcontracted from one talented lady on Fiverr. Other simpler graphics, we either got for free from the Internet or drew by ourselves.
