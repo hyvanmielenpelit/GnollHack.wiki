@@ -3,7 +3,7 @@
 ## Technologies
 
 - **[Xamarin.Forms](https://dotnet.microsoft.com/en-us/apps/xamarin/xamarin-forms)** — UI library and cross-platform development framework.
-- **[SkiaSharp](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/graphics/skiasharp/)** — Game rendering.
+- **[SkiaSharp](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/graphics/skiasharp/)** — Game rendering with the Skia graphics library using C#.
 - **[FMOD Studio](https://www.fmod.com/)** — Sound middleware and editor, used to play all sounds in GnollHack.
 - **[Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/about)** — Used to build assets for Google Play Store as well as some other minor tasks.
 - **[TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler)** — Compiles the GnollHack tileset from individual PNG files.
