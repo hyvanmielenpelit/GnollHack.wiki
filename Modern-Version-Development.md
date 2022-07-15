@@ -14,7 +14,12 @@
 - **Xcode** — Used for iOS development on a paired Mac.
 - **Visual Studio Code** — Used for Linux development on an Ubuntu virtual machine.
 
-## Debugging and Testing
+## Devices
+### Development Devices
+- Windows laptop (32 GB RAM)
+- MacBook Pro M1 (16 GB RAM)
+
+### Test Devices
 GnollHack is tested on real devices during development:
 - Android phone
 - Android tablet
