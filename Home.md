@@ -92,11 +92,9 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 ## Sponsor Development
 <a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
 
-## Discussion Forum
-[GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
-
-## Discord Server
-[GnollHack Discord Server](https://discord.gg/cQuExnzUQy) — Chat about GnollHack
+## Community
+* [GnollHack Discord Server](https://discord.gg/cQuExnzUQy) — Chat about GnollHack
+* [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
 
 ## Privacy Policy
 * [[GnollHack Android App Privacy Policy]]
