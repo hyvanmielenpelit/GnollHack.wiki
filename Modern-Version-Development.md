@@ -26,3 +26,33 @@ GnollHack is tested on real devices during development:
 - iPad
 
 They are connected to the computer through a USB cable.
+
+## History
+### Requirements
+When we began developing the mobile version of GnollHack, we had some requirements:
+1. The development had to be done inside *Visual Studio* so that we can build GnollHack from source.
+2. It had to be *cross-platform*, supporting both Android and iOS.
+3. The chosen techonolgies had to be *future-proof*, preferably supported by a big company.
+4. It should be possible to use *FMOD* as sound middleware.
+5. The chosen technologies should have a *UI control library* to quickly create modern mobile UIs.
+6. The chosen technologies should be performant enough to draw the screen with at least 30–40 FPS.
+7. It should be possible to call GnollHack C library to run the game.
+
+### Searching for the Right Technologies
+In the beginning of the development, it took us a great deal of work to find correct technologies. There were usually a few problems:
+- It could not run inside an editor, such as Unity or Godot, because we wanted to use Visual Studio exclusively.
+- Many technologies did not support well Android and iOS development (especially C and C++ based ones).
+- Most technologies did not have a modern UI control library suitable for game development. Usually, you had to code controls yourself. It was something we did not want to do.
+- Using FMOD as sound middleware was not possible with many technologies.
+
+### Xamarin.Forms and SkiaSharp
+After a long search of about 6 months, we came upon *Xamarin.Forms* and *SkiaSharp*. They satisfied our requirements:
+1. Xamarin development was done inside Visual Studio.
+2. Xamarin.Forms allowed you to create both Android and iOS applications with the same code base, sharing about 95% of code.
+3. At the time of us choosing the technology, Xamarin.Forms was well established and Microsoft was creating a new version of it called .NET MAUI (Multi-platform App User Interface), which meant that Xamarin.Forms would be future-proof in the form of .NET MAUI.
+4. Luckily, FMOD had full integration with Unity, which used Mono and C#, just like Xamarin.Forms did. With some help from MonoGame community efforts, we were able to piggy-pack the FMOD Unity integration and get FMOD working first on Android and later on iOS. Without FMOD Unity integration, it would not have been possible.
+5. Xamarin.Forms had full UI control library and more. It had also classes to access many native features, such as file sharing. These helped us immensely to create advanced functionality to GnollHack. I would even say that developing games on an app platform, such as Xamarin, enhances the game functionality greatly. This especially true when you code the graphics engine yourself. For 3D games, which need advanced graphics functionality, this is of course not good, and in that case, Unity or similar technology is probably much better.
+6. SkiaSharp was able to draw GnollHack's main screen at about *30 FPS using the CPU* and *60 FPS using the GPU*, even on low-end devices. Using the GPU did not require us to write any new code, since SKCanvasView and SKGLView have the same APIs.
+7. Xamarin is based on Mono and .NET, which happen to have pretty good interoperability functionalities with C and C++. We were able to marshal all C objects into C# classes and thus get information from GnollHack C library to C# and vice versa. This might not be possible with other languages, if their C/C++ interoperability functionalities would be lacking. Even using .NET and C#, we came upon one NotImplementedException in interop classes, but we were able to devise a workaround.
+
+### Some Troubles
