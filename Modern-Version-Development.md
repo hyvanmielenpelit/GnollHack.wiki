@@ -6,7 +6,7 @@
 - **[SkiaSharp](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/graphics/skiasharp/)** — Game rendering.
 - **[FMOD Studio](https://www.fmod.com/)** — Sound middleware and editor, used to play all sounds in GnollHack.
 - **[Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/about)** — Used to build assets for Android and iOS.
-- **[TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler)** — Compiles GnollHack tileset from individual PNG files.
+- **[TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler)** — Compiles the GnollHack tileset from individual PNG files.
 
 ## IDEs
 - **[Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/)** — Used for development for all platforms.
