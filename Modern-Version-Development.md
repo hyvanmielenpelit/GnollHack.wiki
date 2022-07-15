@@ -13,3 +13,11 @@
 - **Visual Studio for Mac 2022** — Used for iOS development on a paired Mac.
 - **Xcode** — Used for iOS development on a paired Mac.
 - **Visual Studio Code** — Used for Linux development on an Ubuntu virtual machine.
+
+## Debugging and Testing
+GnollHack is tested on real devices during development:
+- Android phone
+- Android tablet
+- iPad
+
+They are connected to the computer throgh an USB cable.
