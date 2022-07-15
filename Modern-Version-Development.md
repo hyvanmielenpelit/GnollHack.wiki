@@ -55,8 +55,8 @@ After a long search of about 6 months, we came upon *Xamarin.Forms* and *SkiaSha
 6. SkiaSharp was able to draw GnollHack's main screen at about *30 FPS using the CPU* and *60 FPS using the GPU*, even on low-end devices. Using the GPU did not require us to write any new code, since SKCanvasView and SKGLView have the same APIs.
 7. Xamarin is based on Mono and .NET, which happen to have pretty good interoperability functionalities with C and C++. We were able to marshal all C objects into C# classes and thus get information from the GnollHack C library to C# and vice versa. This might not have been be possible with other languages, if their C/C++ interoperability functionalities would be lacking. Even using .NET and C#, we came upon one NotImplementedException in interop classes, but we were able to devise a workaround.
 
-### Some Additional Boon from Using Xamarin
-Using Xamarin.Form and SkiaSharp allowed us to do things that are many times lacking in other games:
+### Some Additional Boons from Using Xamarin
+Using Xamarin.Forms allowed us to do things that are many times lacking in other games:
 - The game would automatically support both portrait and landscape modes.
 - We could easily share files (such as crash reports) using Xamarin.Essentials.
 - We had access to preferences and device functionality, which allowed us to create settings for our app with ease.
