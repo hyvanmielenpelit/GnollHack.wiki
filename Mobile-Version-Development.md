@@ -75,7 +75,7 @@ However, there were some problems that had to be solved because Xamarin.Forms wa
 Making GnollHack work on Android was not a simple task. We had to run the UI and the GnollHack C library in different threads, which meant that the whole application was multi-threaded. We had to use *parallel programming* and make sure that everything was thread-safe and that there were no deadlocks in the game. Luckily, C# has *async, await and lock keywords*, *Task classes*, and *concurrent collections*, which help you to manage multi-threading pretty well.
 
 ### UI Graphics
-We had to draw about 100 UI button graphics (256 x 256 PNGs) for GnollHack, which we subcontracted from one talented lady on Fiverr. Other simpler graphics, we either got for free from the Internet or drew by ourselves.
+We had to draw about 100 UI button graphics (256 x 256 PNGs) for GnollHack, which we subcontracted from one talented lady on Fiverr. Other simpler graphics we either got for free from the Internet or drew by ourselves.
 
 ### Getting Things Ready
 It took us quite exactly *one year* to create the completely new touch-based UI, including drawing all UI graphics. We first launched the Android version on April 30, 2022. After doing some hot fixes to the Android version, we started looking at the iOS version on May 21, 2022. However, the iOS development started truly on May 25, 2022 after Visual Studio for Mac 2022 launched on the previous day. The iOS version was ready on June 6, 2022. So, it took us only *about 2 weeks* to create the iOS version, after the Android version was ready, thanks to Xamarin.
