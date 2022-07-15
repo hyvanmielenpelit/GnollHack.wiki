@@ -9,10 +9,10 @@
 - **[TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler)** — Compiles GnollHack tileset from individual PNG files.
 
 ## IDEs
-- **Visual Studio Community 2022** — Used for development for all platforms.
-- **Visual Studio for Mac 2022** — Used for iOS development on a paired Mac.
-- **Xcode** — Used for iOS development on a paired Mac.
-- **Visual Studio Code** — Used for some minor editing.
+- **[Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/)** — Used for development for all platforms.
+- **[Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/)** — Used for iOS development on a paired Mac.
+- **[Xcode](https://developer.apple.com/xcode/)** — Used for iOS development on a paired Mac.
+- **[Visual Studio Code](https://code.visualstudio.com/)** — Used for some minor editing.
 
 ## Devices
 ### Development Devices
