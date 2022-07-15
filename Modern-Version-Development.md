@@ -36,7 +36,7 @@ When we began developing the mobile version of GnollHack, we had some requiremen
 4. It should be possible to use *FMOD* as sound middleware.
 5. The chosen technologies should have a *UI control library* to quickly create modern mobile UIs.
 6. The chosen technologies should be performant enough to draw the screen with at least 30–40 FPS.
-7. It should be possible to call GnollHack C library to run the game.
+7. It should be possible to call the GnollHack C library to run the game.
 
 ### Searching for the Right Technologies
 In the beginning of the development, it took us a great deal of work to find correct technologies. There were usually a few problems:
