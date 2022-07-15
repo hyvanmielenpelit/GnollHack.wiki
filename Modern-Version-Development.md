@@ -62,7 +62,7 @@ Using Xamarin.Forms allowed us to do things that are many times lacking in other
 - We had access to preferences and device functionality, which allowed us to create settings for our app with ease.
 - We had a text editor control to edit the Options file.
 
-Xamarin uses C#, which is a modern language with many advanced features. We were already familiar with C# over the past 15 years, which meant that we could use our C# and .NET knowledge to develop GnollHack. C# also speeds up your coding quite a lot compared to C, which was excellent for developer productivity.
+Xamarin uses C#, which is a modern language with many advanced features. We were already familiar with C# over the past 15 years, which meant that we could use our C# and .NET knowledge to develop GnollHack. C# also speeds up your coding quite a lot compared to C, which is excellent for developer productivity.
 
 ### Some Troubles
 However, there were some problems that had to be solved because Xamarin.Forms was not created with games in mind.
