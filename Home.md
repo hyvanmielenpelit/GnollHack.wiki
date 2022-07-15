@@ -89,9 +89,6 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 * [[Modern Version Development]] — Find out which technologies were used to develop the modern, touch-based version of GnollHack.
 * [[Build Instructions]] — Find out how to build GnollHack from source.
 
-## Sponsor Development
-<a href="https://soundmindgames.org"><img src="https://images.gnollhack.com/wiki/sponsor-button.png"></a>
-
 ## Community
 * [GnollHack Discord Server](https://discord.gg/cQuExnzUQy) — Chat about GnollHack
 * [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
