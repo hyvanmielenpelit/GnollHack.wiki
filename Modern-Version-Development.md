@@ -68,4 +68,4 @@ Making GnollHack work on Android was not a simple task. We had to run the UI and
 We had to draw about 100 UI button graphics (256 x 256 PNGs) for GnollHack, which we subcontracted from one talented lady on Fiverr. Other simpler graphics, we either got for free from the Internet or drew by ourselves.
 
 ### Getting Things Ready
-It took us quite exactly *one year* to create the completely new touch-based UI, including drawing all UI graphics. We first launched the Android version on 30.4.2022 and later on 6.6.2022 the iOS version. So, it took us only 1 month and 1 week to create the iOS version, when the Android version was ready, thanks to Xamarin.
+It took us quite exactly *one year* to create the completely new touch-based UI, including drawing all UI graphics. We first launched the Android version on April 30, 2022 and later the iOS version on June 6, 2022. So, it took us only 1 month and 1 week to create the iOS version, when the Android version was ready, thanks to Xamarin.
