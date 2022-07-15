@@ -12,7 +12,7 @@
 - **Visual Studio Community 2022** — Used for development for all platforms.
 - **Visual Studio for Mac 2022** — Used for iOS development on a paired Mac.
 - **Xcode** — Used for iOS development on a paired Mac.
-- **Visual Studio Code** — Used for Linux development on an Ubuntu virtual machine.
+- **Visual Studio Code** — Used for some minor editing.
 
 ## Devices
 ### Development Devices
