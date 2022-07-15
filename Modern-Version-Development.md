@@ -1,0 +1,15 @@
+**GnollHack Android** and **GnollHack iOS** are built with the following technologies:
+
+## Technologies
+
+- **[Xamarin.Forms](https://dotnet.microsoft.com/en-us/apps/xamarin/xamarin-forms)** — UI library and cross-platform development.
+- **[SkiaSharp](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/graphics/skiasharp/)** — Game rendering.
+- **[FMOD Studio](https://www.fmod.com/)** — Sound middleware and editor, used to play all sounds in GnollHack.
+- **[Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/about)** — Used to build assets for Android and iOS.
+- **[TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler)** — Compiles GnollHack tileset from individual PNG files.
+
+## IDEs
+- **Visual Studio Community 2022** — Used for development for all platforms.
+- **Visual Studio for Mac 2022** — Used for iOS development on a paired Mac.
+- **Xcode** — Used for iOS development on a paired Mac.
+- **Visual Studio Code** — Used for Linux development on an Ubuntu virtual machine.
