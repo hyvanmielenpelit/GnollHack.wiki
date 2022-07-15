@@ -24,6 +24,7 @@ GnollHack is tested on real devices during development:
 - Android phone
 - Android tablet
 - iPad
+- iPhone
 
 They are connected to the computer through a USB cable.
 
