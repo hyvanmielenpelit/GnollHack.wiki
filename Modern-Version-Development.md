@@ -16,8 +16,8 @@
 
 ## Devices
 ### Development Devices
-- Windows laptop (32 GB RAM)
-- MacBook Pro M1 (16 GB RAM)
+- Windows laptop (Intel 11800H processor, 32 GB RAM)
+- MacBook Pro (M1 processor, 16 GB RAM)
 
 ### Test Devices
 GnollHack is tested on real devices during development:
