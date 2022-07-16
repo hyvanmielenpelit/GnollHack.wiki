@@ -1,2 +1,3 @@
 - [[Sword of holy vengeance]]
+- [[Sword of unholy desecration]]
 - [[Wraithblade]]
