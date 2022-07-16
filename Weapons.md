@@ -18,6 +18,8 @@
 ## Ranged Weapons
 
 In GnollHack, launchers, such as a bow or a crossbow, add their damage and damage bonus to the fired ammunition.
+- Bows and slings add the user's strength bonus to the damage.
+- Crossbows have a fixed bonus, which is added to the damage instead of the strength bonus.
 
 ### Bows
 The following bows fire 1 shot per turn:
