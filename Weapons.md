@@ -45,3 +45,7 @@ The following crossbows fire 1 shot per turn:
 The following crossbows fire 2 shots per turn:
 - [[Repeating crossbow]]
 - [[Repeating heavy crossbow]]
+
+### Slings
+- [[Sling]] — Fires 1 shot per turn.
+- [[Staff-sling]] — Fires up to 2 shots per turn.
