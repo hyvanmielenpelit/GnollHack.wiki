@@ -19,4 +19,4 @@
 ## Notes
 Mind shielding shields from tentacled ones' telepathic attacks.
 
-Players cannot be charmed, wherefore *charm resistance* is more of a story element.
+Players cannot be charmed, wherefore *charm resistance* is more of a story element. The same is true for *visionary ideas*.
