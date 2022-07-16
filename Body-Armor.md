@@ -17,6 +17,8 @@
 All simple body armor can be mythic and legendary. They are mostly unchanged from NetHack, except that they give MC and spell casting penalty. Their stats are not listed in this wiki.
 
 ## Dragon scale mails
+Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty. Thus, they are not a very good choice for a wizard.
+
 - [[Black dragon scale mail]]
 - [[Blue dragon scale mail]]
 - [[Gray dragon scale mail]]
