@@ -10,4 +10,5 @@
 - [[Staff of withering]]
 - [[Sword of holy vengeance]]
 - [[Sword of unholy desecration]]
+- [[Triple-headed flail]]
 - [[Wraithblade]]
