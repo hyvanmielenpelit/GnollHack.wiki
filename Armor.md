@@ -1,3 +1,4 @@
 - [[Helms]]
 - [[Body Armor]]
 - [[Shirts]]
+- [[Cloaks]]
