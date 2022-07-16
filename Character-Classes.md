@@ -4,7 +4,7 @@ In GnollHack, you can choose one of the following 13 character classes:
 * [[Barbarian]] — Strong melee warrior with poison resistance
 * [[Caveman]] — Strong warrior that starts with a club and a sling
 * [[Healer]] — Rich physician, adept at healing spells
-* [[Knight]] — Heavely armored melee warrior, adept at riding
+* [[Knight]] — Heavily armored melee warrior, adept at riding
 * [[Monk]] — Martial artist, adept at several spells
 * [[Priest]] — Armored clerical spell caster, who automatically identifies the beautitude of items
 * [[Ranger]] — Potent archer, adept at ranged combat
