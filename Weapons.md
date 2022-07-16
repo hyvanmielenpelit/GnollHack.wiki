@@ -6,6 +6,7 @@
 - [[Staff of life]]
 - [[Staff of the magi]]
 - [[Staff of thunder and lightning]]
+- [[Staff of withering]]
 - [[Sword of holy vengeance]]
 - [[Sword of unholy desecration]]
 - [[Wraithblade]]
