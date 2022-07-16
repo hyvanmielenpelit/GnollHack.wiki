@@ -1,1 +1,2 @@
+- [[Sword of holy vengeance]]
 - [[Wraithblade]]
