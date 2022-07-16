@@ -12,3 +12,6 @@
 - **Base damage - Large:** 1d6 (avg 3.5)
 - **Safe enchantable level:** +10 or below
 - **Mythic status:** Cannot be mythic
+
+## Notes
+Galadhrim bow adds the user's strength bonus to damage.
