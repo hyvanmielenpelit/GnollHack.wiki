@@ -2,6 +2,7 @@
 - [[Glass sword]]
 - [[Nine lives stealer]]
 - [[Staff of fire]]
+- [[Staff of frost]]
 - [[Staff of the magi]]
 - [[Staff of thunder and lightning]]
 - [[Sword of holy vengeance]]
