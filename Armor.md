@@ -3,3 +3,4 @@
 - [[Shirts]]
 - [[Cloaks]]
 - [[Robes]]
+- [[Bracers]]
