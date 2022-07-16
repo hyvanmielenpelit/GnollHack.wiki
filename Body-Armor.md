@@ -29,7 +29,7 @@ Dragon scale mails are changed from NetHack. They are heavier and incur a spell 
 - [[White dragon scale mail]]
 - [[Yellow dragon scale mail]]
 
-Dragon scale mails cannot be mythic or legendary.
+Dragon scale mails *cannot* be mythic or legendary.
 
 ## Mithril coats
 - [[Dwarvish mithril-coat]]
