@@ -13,7 +13,7 @@
 - **Safe enchantable level:** +10 or below
 - **Mythic status:** Cannot be mythic
 
-## Conferred powers:
+## Conferred powers
 1. Reduces hit points permanently on hit
 
 ## Notes
