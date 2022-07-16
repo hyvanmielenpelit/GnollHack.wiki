@@ -1,3 +1,21 @@
+## Simple body armor
+- Banded mail
+- Chain mail
+- Gnollish bone mail
+- Gnollish leather armor
+- Gnollish studded leather armor
+- Leather armor
+- Leather jacket
+- Orcish chain mail
+- Orcish ring mail
+- Plate mail
+- Ring mail
+- Scale mail
+- Splint mail
+- Studded leather armor
+
+All simple body armor can be mythic and legendary.
+
 ## Dragon scale mails
 - [[Black dragon scale mail]]
 - [[Blue dragon scale mail]]
@@ -8,3 +26,19 @@
 - [[Silver dragon scale mail]]
 - [[White dragon scale mail]]
 - [[Yellow dragon scale mail]]
+
+## Mithril coats
+- [[Dwarvish mithril-coat]]
+- [[Elven mithril-coat]]
+
+## Non-magical body armor
+- [[Bronze plate mail]]
+- [[Field plate mail]]
+- [[Full plate mail]]
+
+## Semi-magical body armor
+- [[Adamantium full plate mail]]
+- [[Crystal plate mail]]
+- [[Mithril full plate mail]]
+- [[Orichalcum full plate mail]]
+
