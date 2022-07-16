@@ -10,5 +10,5 @@
 - **Base damage - Small:** 1d2 (avg 1.5)
 - **Base damage - Large:** 1d2 (avg 1.5)
 - **Fixed damage bonus:** +3 (instead of strength)
-- **Safe enchantable level: **+5 or below
+- **Safe enchantable level:** +5 or below
 - **Mythic status:** Cannot be mythic
