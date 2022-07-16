@@ -31,3 +31,12 @@ The only bow that fires shots faster than 1 shot per turn is:
 
 - [[Galadhrim bow]]
 
+### Crossbows
+The following crossbows fire 1 shot per turn:
+- [[Crossbow]]
+- [[Hand crossbow]]
+- [[Heavy crossbow]]
+
+The following crossbows fire 2 shots per turn:
+- [[Repeating crossbow]]
+- [[Repeating heavy crossbow]]
