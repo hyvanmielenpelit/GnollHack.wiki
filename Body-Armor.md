@@ -27,9 +27,13 @@ All simple body armor can be mythic and legendary.
 - [[White dragon scale mail]]
 - [[Yellow dragon scale mail]]
 
+Dragon scale mails cannot be mythic or legendary.
+
 ## Mithril coats
 - [[Dwarvish mithril-coat]]
 - [[Elven mithril-coat]]
+
+Mithril-coats can be mythic or legendary.
 
 ## Non-magical body armor
 - [[Bronze plate mail]]
