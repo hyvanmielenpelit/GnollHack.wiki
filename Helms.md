@@ -1,12 +1,22 @@
 ## Simple Helms
 - Cotton hood
+- Dented pot
+- Dwarvish iron helm
+- Elven leather helm
+- Fedora
 - Gnollish hood
 - Gnomish felt hat
+- Helmet
+- Leather hat
+- Orcish helm
 - Silk top hat
+
+Simple helms are mostly unchanged from NetHack, except that they may incur a spell casting penalty.
 
 ## Non-Magical Helms
 - [[Royal crown]]
 
 ## Magical Helms
 - [[Crown of rulership]]
+- [[Helm of brilliance]]
 - [[Tinfoil hat of mind shielding]]
