@@ -2,3 +2,4 @@
 - [[Body Armor]]
 - [[Shirts]]
 - [[Cloaks]]
+- [[Robes]]
