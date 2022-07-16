@@ -1,0 +1,10 @@
+## Dragon scale mails
+- [[Black dragon scale mail]]
+- [[Blue dragon scale mail]]
+- [[Gray dragon scale mail]]
+- [[Green dragon scale mail]]
+- [[Orange dragon scale mail]]
+- [[Red dragon scale mail]]
+- [[Silver dragon scale mail]]
+- [[White dragon scale mail]]
+- [[Yellow dragon scale mail]]
