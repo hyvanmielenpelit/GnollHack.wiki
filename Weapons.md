@@ -3,6 +3,7 @@
 - [[Nine lives stealer]]
 - [[Staff of fire]]
 - [[Staff of frost]]
+- [[Staff of life]]
 - [[Staff of the magi]]
 - [[Staff of thunder and lightning]]
 - [[Sword of holy vengeance]]
