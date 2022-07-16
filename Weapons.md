@@ -1,3 +1,4 @@
+- [[Double-headed flail]]
 - [[Flindbar]]
 - [[Glass sword]]
 - [[Nine lives stealer]]
