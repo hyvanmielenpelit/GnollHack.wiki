@@ -1,6 +1,7 @@
 - [[Flindbar]]
 - [[Glass sword]]
 - [[Nine lives stealer]]
+- [[Staff of fire]]
 - [[Staff of the magi]]
 - [[Sword of holy vengeance]]
 - [[Sword of unholy desecration]]
