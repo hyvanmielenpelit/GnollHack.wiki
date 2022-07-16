@@ -12,3 +12,6 @@
 - [[Cloak of magic resistance]]
 - [[Cloak of integrity]]
 - [[Cloak of displacement]]
+
+## Notes
+Cloaks cannot be mythic or legendary.
