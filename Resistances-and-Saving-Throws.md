@@ -20,10 +20,10 @@ These resistances work similarly for players and monsters with small differences
 - **Full Fire Resistance** — Immunity to fire attacks, also protects equipment from fire attacks
 - **Full Magic Missile Resistance** — Immunity to magic missiles and striking
 - **Full Shock Resistance** — Immunity to lightning attacks, also protects equipment from lightning attacks
-- **Petrification Resistance** — Immunity to petrification attacks
 - **Poison Resistance** — Immunity to poison attacks
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
 - **Sleep Resistance** — Immunity to sleep attacks
+- **Stoning Resistance** — Immunity to petrification attacks
 
 ## 2. Partial Resistances
 - **50% or 75% Acid Resistance** — Reduces acid damage by 50% or 75%
