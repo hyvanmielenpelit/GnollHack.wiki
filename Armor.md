@@ -1,13 +1,11 @@
-## Helms
-### Simple Helms
-- Cotton hood
-- Gnollish hood
-- Gnomish felt hat
-- Silk top hat
+- [[Helms]]
+- [[Body Armor]]
 
-### Non-Magical Helms
-- [[Royal crown]]
 
-### Magical Helms
-- [[Crown of rulership]]
-- [[Tinfoil hat of mind shielding]]
+## Body armor
+### Dragon scale mails
+- [[Gray dragon scale mail]]
+- [[Silver dragon scale mail]]
+- [[Red dragon scale mail]]
+- [[White dragon scale mail]]
+- [[orange dragon scale mail]]
