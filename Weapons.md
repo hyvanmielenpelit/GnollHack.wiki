@@ -1,3 +1,4 @@
+- [[Nine lives stealer]]
 - [[Sword of holy vengeance]]
 - [[Sword of unholy desecration]]
 - [[Wraithblade]]
