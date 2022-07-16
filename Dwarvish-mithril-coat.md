@@ -1,3 +1,6 @@
+## Exact Name
+Dwarvish mithril-coat *(with the dash)*
+
 ## Armor: Suit
 
 - **Weight:** 16 lbs
