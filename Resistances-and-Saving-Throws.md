@@ -78,8 +78,8 @@ Magic Cancellation protects you from *magical or semi-magical touch attacks*. Yo
 - Nymph stealing attacks (but nymphs' attack gives a big penalty to MC, so it has a bigger than normal chance to work)
 - Mummy rot
 - Paralysis attacks
-- Petrification touch attacks
 - Seduce
+- Stoning (petrification) touch attacks
 - Terminal illness attacks
 
 ### Magic Cancellation Chance
