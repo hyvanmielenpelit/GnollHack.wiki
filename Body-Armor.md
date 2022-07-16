@@ -14,7 +14,7 @@
 - Splint mail
 - Studded leather armor
 
-All simple body armor can be mythic and legendary.
+All simple body armor can be mythic and legendary. They are mostly unchanged from NetHack, except that they give MC and spell casting penalty. Their stats are not listed in this wiki.
 
 ## Dragon scale mails
 - [[Black dragon scale mail]]
