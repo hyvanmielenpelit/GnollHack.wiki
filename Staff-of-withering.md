@@ -16,3 +16,6 @@
 1. Drain resistance when wielded
 2. Grants +100% bonus to casting unrestricted school spells when wielded
 3. Drains a level on hit
+
+## Notes
+Enchantment increases spell casting success by +5% per enchantment bonus.
