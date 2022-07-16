@@ -17,7 +17,7 @@
 
 ## Ranged Weapons
 ### Bows
-The following bows fire 1 shot per round:
+The following bows fire 1 shot per turn:
 - Bow
 - Short bow
 - Elven long bow
@@ -27,7 +27,7 @@ The following bows fire 1 shot per round:
 
 Normal bows can be safely enchanted at +7 or below. Elven bows can be safely enchanted at +10 or below.
 
-The only normal bow that fires shots faster than 1 shot per is:
+The only bow that fires shots faster than 1 shot per turn is:
 
 - [[Galadhrim bow]]
 
