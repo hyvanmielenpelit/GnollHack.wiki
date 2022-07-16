@@ -15,6 +15,7 @@ These resistances work similarly for players and monsters with small differences
 - **Disintegration Resistance** — Immunity to disintegration attacks
 - **Drain Resistance** — Immunity to level drain attacks
 - **Free Action** — Immunity to paralysis attacks
+- **Full Acid Resistance** — Immunity to acid attacks
 - **Full Cold Resistance** — Immunity to cold attacks, also protects equipment from cold attacks
 - **Full Fire Resistance** — Immunity to fire attacks, also protects equipment from fire attacks
 - **Full Magic Missile Resistance** — Immunity to magic missiles and striking
@@ -25,6 +26,7 @@ These resistances work similarly for players and monsters with small differences
 - **Sleep Resistance** — Immunity to sleep attacks
 
 ## 2. Partial Resistances
+- **50% or 75% Acid Resistance** — Reduces acid damage by 50% or 75%
 - **50% or 75% Cold Resistance** — Reduces cold damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from cold attacks
 - **50% or 75% Fire Resistance** — Reduces fire damage by 50% or 75%, and has a 50% or 75% chance to protect equipment from fire attacks
 - **50% or 75% Magic Missile Resistance** — Reduces magic missile and striking damage by 50% or 75%
