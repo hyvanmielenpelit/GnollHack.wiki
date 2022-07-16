@@ -24,3 +24,6 @@
 1. Cold resistant
 2. Fire resistant
 3. Lightning resistant
+
+## Notes
+Enchantment increases spell casting success by +5% per enchantment bonus.
