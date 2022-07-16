@@ -1,13 +1,13 @@
-## Headgear
-### Simple Headgear
+## Helms
+### Simple Helms
 - Cotton hood
 - Gnollish hood
 - Gnomish felt hat
 - Silk top hat
 
-### Non-Magical Headgear
+### Non-Magical Helms
 - [[Royal crown]]
 
-### Magical Headgear
+### Magical Helms
 - [[Crown of rulership]]
 - [[Tinfoil hat of mind shielding]]
