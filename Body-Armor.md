@@ -40,9 +40,12 @@ Mithril-coats can be mythic or legendary.
 - [[Field plate mail]]
 - [[Full plate mail]]
 
+Non-magical body armor can be mythic or legendary.
+
 ## Semi-magical body armor
 - [[Adamantium full plate mail]]
 - [[Crystal plate mail]]
 - [[Mithril full plate mail]]
 - [[Orichalcum full plate mail]]
 
+Semi-magical body armor can be mythic or legendary.
