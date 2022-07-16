@@ -1,4 +1,4 @@
-## New Items
+## New or Changed Items
 - **[[Amulets]]**
 - **[[Armor]]**
 - **[[Comestibles]]**
