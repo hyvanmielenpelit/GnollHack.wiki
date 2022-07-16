@@ -1,3 +1,4 @@
+- [[Flindbar]]
 - [[Glass sword]]
 - [[Nine lives stealer]]
 - [[Sword of holy vengeance]]
