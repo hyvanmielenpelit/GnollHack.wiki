@@ -17,3 +17,6 @@
 - [[Robe of the archmagi]]
 - [[Robe of splendor]]
 - [[Robe of starry wisdom]]
+
+## Notes
+Robes *cannot* be mythic or legendary.
