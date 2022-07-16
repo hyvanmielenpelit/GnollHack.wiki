@@ -19,4 +19,5 @@ Simple helms are mostly unchanged from NetHack, except that they may incur a spe
 ## Magical Helms
 - [[Crown of rulership]]
 - [[Helm of brilliance]]
+- [[Helm of opposite alignment]]
 - [[Tinfoil hat of mind shielding]]
