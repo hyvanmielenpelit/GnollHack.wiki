@@ -12,3 +12,6 @@
 - **Fixed damage bonus:** +3 (instead of strength)
 - **Safe enchantable level:** +5 or below
 - **Mythic status:** Cannot be mythic
+
+## Notes
+Hand crossbow adds a fixed damage bonus to the fired ammunition instead of the strength bonus.
