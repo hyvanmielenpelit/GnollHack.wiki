@@ -24,7 +24,7 @@ You can wear up to *5 miscellaneous magic items*, but only 1 per miscellaneous m
 - Watch
 - Wings
 
-## New Wearable Armor Slots
+## New Armor Slots
 ### Robe
 Robe is a special armor slot that does not stack with the body armor. Instead, the game compares the AC and MC of both the body armor and the robe and chooses the better stat from the two.
 
