@@ -9,13 +9,10 @@
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    3d6+3 (avg 13.5)
 - **Base damage - Large:**    6d4 (avg 15.0)
-- **Extra damage:**           2d4 (avg 15.0)
+- **Extra damage:**           2d4 (avg 5.0, for eligible wielders)
 - **Safe enchantable level:** +10 or below
 
-## Conferred powers
-1. Raises charisma to 25 when wielded
-
-## Powers are conferred only to
+## Extra damage is conferred only to
 1. Gnolls
 
 ## Item properties
@@ -29,6 +26,6 @@
 5. Artifact damage bonus is 1d10
 6. Taming when invoked
     * May drain experience levels upon invocation
-    * Repowers over 200 rounds
+    * Repowers over 300 rounds
 7. Confers luck when wielded
 8. Raises charisma to 25 when wielded
