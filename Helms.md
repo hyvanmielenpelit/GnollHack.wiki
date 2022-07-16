@@ -12,6 +12,8 @@
 - Silk top hat
 
 Simple helms are mostly unchanged from NetHack, except that they may incur a spell casting penalty.
+- Leather helms: 0% spell casting penalty
+- Metal helms: -30% spell casting penalty
 
 ## Non-Magical Helms
 - [[Royal crown]]
