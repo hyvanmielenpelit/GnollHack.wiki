@@ -16,12 +16,10 @@
 2. Artifact damage type is life draining damage
 3. Artifact to-hit bonus is 1d5
 4. Artifact damage bonus is 1d5
-5. Bloodthirsty *(is disabled)*
-6. Intelligent
-7. Drains life levels on hit
-8. Double enchantment and artifact bonuses if wielded with another runesword
-9. Death resistance when wielded
-10. Drain resistance when wielded
+5. Intelligent
+6. Drains life levels on hit
+7. Double enchantment and artifact bonuses if wielded with another runesword
+8. Drain resistance when wielded
 
 ## Notes
 - Artifact powers are doubled, if dual-wielding [[Stormbringer]] with Mournblade.
