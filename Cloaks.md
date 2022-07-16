@@ -8,7 +8,7 @@
 
 ## Magical Cloaks
 - [[Cloak of protection]]
-- [[cloak of invisibility]]
+- [[Cloak of invisibility]]
 - [[Cloak of magic resistance]]
 - [[Cloak of integrity]]
 - [[Cloak of displacement]]
