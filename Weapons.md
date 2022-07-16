@@ -16,6 +16,9 @@
 - [[Wraithblade]]
 
 ## Ranged Weapons
+
+In GnollHack, launchers, such as a bow or a crossbow, add their damage and damage bonus to the fired ammunition.
+
 ### Bows
 The following bows fire 1 shot per turn:
 - Bow
