@@ -49,3 +49,25 @@ The following crossbows fire 2 shots per turn:
 ### Slings
 - [[Sling]] — Fires 1 shot per turn.
 - [[Staff-sling]] — Fires up to 2 shots per turn.
+
+## Ammunition
+These are mostly unchanged from NetHack, and the new ones don't have any special properties.
+- Arrow
+- Elven arrow
+- Orcish arrow
+- Silver arrow
+- Ya — Japanese arrow
+- Bone arrow
+- Crossbow bolt
+- Gnollish quarrel
+- Silver crossbow bolt
+- Bone quarrel
+- Leaden sling-bullet
+- Iron sling-bullet
+- Silver sling-bullet
+
+## Thrown weapons
+These are mostly unchanged from NetHack.
+- Dart
+- Shuriken
+- Boomerang
