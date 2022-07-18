@@ -11,7 +11,7 @@
 
 ## Conferred powers
 1. Full shock resistance when worn
-2. Very fast speed
+2. Very fast speed when worn
 
 ## Item properties
 1. Lightning resistant
