@@ -35,7 +35,7 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 
 ### Combat Skills                                    
   * **Bare handed combat:** Basic/Expert      
-  * **Two weapon combat:** Unskilled/Master      
+  * **Two weapon combat:** Unskilled/Grand Master      
   * **Shield:** Basic/Grand Master
   * **Wand:** Unskilled/Basic       
 
