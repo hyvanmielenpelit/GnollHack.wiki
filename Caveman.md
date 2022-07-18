@@ -30,6 +30,7 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 
 ### Combat Skills                                    
   * **Bare handed combat:** Basic/Master      
+  * **Shield:** Unskilled/Expert
   * **Wand:** Unskilled/Expert      
 
 ### Weapon Skills                                    
