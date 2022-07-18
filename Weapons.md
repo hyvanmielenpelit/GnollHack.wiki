@@ -1,23 +1,23 @@
 ## Melee Weapons
 ### Simple Melee Weapons
-These are mostly unchanged from NetHack and new ones don't have many special properties.
+These are mostly unchanged from NetHack and new ones don't have many special properties, except 1d20 silver damage.
 - Spear — *See note 1 below*
 - Elven spear — *See note 1 below*
 - Orcish spear — *See note 1 below*
 - Dwarvish spear — *See note 1 below*
-- Silver spear — *See note 1 below*
+- Silver spear — *See note 1 below*, 1d20 silver damage
 - Trident — This is a spear, *see note 1 below*
-- Silver fork — This is a spear, *see note 1 below*
+- Silver fork — This is a spear, *see note 1 below*, 1d20 silver damage
 - Dagger — *See note 2 below*
 - Elven dagger — *See note 2 below*
 - Orcish dagger — *See note 2 below*
 - Bone dagger — *See note 2 below*
-- Silver dagger — *See note 2 below*
+- Silver dagger — *See note 2 below*, 1d20 silver damage
 - Main-gauche — Left-hand dagger, *see note 2 below*
 - Athame — Dagger, can be used for engraving without dulling, can be thrown
 - Scalpel — Dagger, [[healer]] starting weapon
 - Knife – Dagger, *see note 2 below*
-- Silver knife – Dagger, *see note 2 below*
+- Silver knife – Dagger, *see note 2 below*, 1d20 silver damage
 - Stiletto – Dagger, *see note 2 below*
 - Worm tooth — Dagger, can be enchanted to crysknife, *see note 2 below*
 - Crysknife — Dagger, can be enchanted from worm tooth, does not revert back to worm tooth in GnollHack, *see note 2 below*
@@ -29,18 +29,18 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - Orcish short sword
 - Dwarvish short sword
 - Scimitar
-- Silver saber
+- Silver saber — 1d20 silver damage
 - Broadsword
 - Elven broadsword
 - Long sword
-- Silver long sword
+- Silver long sword — 1d20 silver damage
 - Two-handed sword
 - Katana
 - Lance — Lance use the *spear skill*, it can be applied to joust while riding
 - Dwarvish mattock — This is a two-handed pick-axe, it can be applied to cut rock
 - Pick-axe — Can be applied to cut rock
 - Mace
-- Silver mace
+- Silver mace — 1d20 silver damage
 - Morning star — Uses the *flail skill*
 - War hammer
 - Club
@@ -48,7 +48,7 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - Rubber hose
 - Quarterstaff
 - Flail
-- Silver flail
+- Silver flail — 1d20 silver damage
 - Bullwhip — Can be applied to disarm opponents
 
 ### Notes on Simple Melee Weapons
@@ -131,16 +131,16 @@ These are mostly unchanged from NetHack, and the new ones don't have any special
 - Arrow
 - Elven arrow
 - Orcish arrow
-- Silver arrow
+- Silver arrow — 1d20 silver damage
 - Ya — Japanese arrow
 - Bone arrow
 - Crossbow bolt
 - Gnollish quarrel
-- Silver crossbow bolt
+- Silver crossbow bolt — 1d20 silver damage
 - Bone quarrel
 - Leaden sling-bullet
 - Iron sling-bullet
-- Silver sling-bullet
+- Silver sling-bullet — 1d20 silver damage
 
 ## Thrown weapons
 These are mostly unchanged from NetHack.
