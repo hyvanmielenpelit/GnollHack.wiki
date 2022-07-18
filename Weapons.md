@@ -1,5 +1,6 @@
 ## Melee Weapons
-### Old Melee Weapons
+### Simple Melee Weapons
+These are mostly unchanged from NetHack and new ones don't have many special properties.
 - Spear — *See note 1 below*
 - Elven spear — *See note 1 below*
 - Orcish spear — *See note 1 below*
@@ -23,6 +24,38 @@
 - Axe – *See note 3 below*
 - Dwarvish axe – *See note 3 below*
 - Battle-axe – *See note 3 below*
+- Short sword
+- Elven short sword
+- Orcish short sword
+- Dwarvish short sword
+- Scimitar
+- Silver saber
+- Broadsword
+- Elven broadsword
+- Long sword
+- Silver long sword
+- Two-handed sword
+- Katana
+- Lance — Lance use the *spear skill*, it can be applied to joust while riding
+- Dwarvish mattock — This is a two-handed pick-axe, it can be applied to cut rock
+- Pick-axe — Can be applied to cut rock
+- Mace
+- Silver mace
+- Morning star — Uses the *flail skill*
+- War hammer
+- Club
+- Jagged-toothed club
+- Rubber hose
+- Quarterstaff
+- Flail
+- Silver flail
+- Bullwhip — Can be applied to disarm opponents
+- 
+
+### Notes on Old Melee Weapons
+1. **Spears** can be applied to hit targets at 2 or more squares away (depending on the skill level, requires Basic or better skill). The range is *2, SQRT(5), SQRT(8) on Basic/Skilled/Expert*. They also work as a melee weapon.
+2. **Daggers** stack and can also be thrown.
+3. **Axes** can be applied to chop down trees.
 
 ### New Melee Weapons
 - [[Double-headed flail]]
@@ -40,10 +73,24 @@
 - [[Triple-headed flail]]
 - [[Wraithblade]]
 
-### Notes
-1. **Spears** — Spears can be applied to hit targets at 2 or more squares away (depending on the skill level, requires Basic or better skill). The range is *2, SQRT(5), SQRT(8) on Basic/Skilled/Expert*. They also work as a melee weapon.
-2. Stacks, can also be thrown.
-3. Axes can be applied to chop down trees.
+## Polearms
+Polearms can be applied to hit targets *SQRT(8)* squares away. They cannot be used as a melee weapon.
+
+### Simple Polearms
+These polearms are mostly unchanged from NetHack.
+- Partisan
+- Ranseur
+- Spetum
+- Glaive
+- Halberd
+- Bardiche
+- Voulge
+- Fauchard
+- Guisarme
+- Bill-guisarme
+- Ancus
+- Lucern hammer
+- Bec de corbin
 
 ## Ranged Weapons
 
@@ -103,3 +150,4 @@ These are mostly unchanged from NetHack.
 - Boomerang
 - Javelin
 - Throwing axe
+- Aklys
