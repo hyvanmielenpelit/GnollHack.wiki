@@ -12,3 +12,6 @@
 ## Weapon-Gloves
 - [[Spiked gauntlets]]
 - [[Spiked silver gauntlets]]
+
+## Notes
+Gloves *cannot* be mythic or legendary.
