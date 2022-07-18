@@ -11,4 +11,4 @@
 
 ## Conferred powers
 1. Mana pool is increased by 20% when worn
-2. Grants +60% + 5&times;Enchantment bonus to casting all spells when worn
+2. Grants +60% + 5% &times; Enchantment bonus to casting all spells when worn
