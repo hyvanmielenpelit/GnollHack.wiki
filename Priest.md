@@ -39,7 +39,8 @@ Armored clerical spell caster, who automatically identifies the beautitude of it
 Starting skills / Maximum skill levels for Human Priest. 
 
 ### Combat Skills 
-* **Bare handed combat:** Unskilled/Skilled 
+* **Bare handed combat:** Unskilled/Skilled
+* **Shield:** Unskilled/Master
 * **Wand:** Unskilled/Skilled 
 
 ### Weapon Skills 
