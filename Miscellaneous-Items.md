@@ -1,9 +1,29 @@
+## Belts
+- [[Belt of change]]
+- [[Belt of dwarvenkind]]
+- [[Belt of fire giant strength]]
+- [[Belt of fortitude]]
+- [[Belt of frost giant strength]]
+- [[Belt of hill giant strength]]
+- [[Belt of stone giant strength]]
+- [[Belt of storm giant strength]]
+- [[Leather belt]] 
+
 ## Brooches
 
 - [[Brooch of shielding]]
 
 ## Earrings
 - [[Golden earrings]]
+
+## Eyeglasses
+- [[Eyeglasses of awkwardness]]
+- [[Eyeglasses of hallucination]]
+- [[Eyeglasses of see invisible]]
+- [[Goggles of eye protection]]
+- [[Goggles of night]]
+- [[Lenses]]
+- [[Sunglasses]]
 
 ## Headbands
 - [[Headband of intellect]]
@@ -25,8 +45,16 @@
 - [[Ioun stone of sustenance]]
 - [[Ioun stone of wisdom]]
 
+## Masks
+- [[Gnollish leather mask]]
+- [[Beak mask of sickness resistance]]
+
 ## Nose Rings
 - [[Nose ring of bull strength]]
 - [[Nose ring of bullheadedness]]
 - [[Nose ring of cerebral safeguarding]]
 
+## Watch
+- [[Expensive watch]]
+## Wings
+- [[Wings of flying]]
