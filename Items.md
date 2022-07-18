@@ -15,7 +15,7 @@ You will find here the items that are new or changed in GnollHack. Also items th
 - **[[Weapons]]**
 
 ## New Item Categories
-### Miscellaneous Magic Items
+### Miscellaneous Items
 You can wear up to *5 miscellaneous magic items*, but only 1 per miscellaneous magic item slot. The slots are:
 - Belt
 - Brooch
