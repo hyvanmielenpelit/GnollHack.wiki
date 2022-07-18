@@ -51,7 +51,7 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - Silver flail — 1d20 silver damage
 - Bullwhip — Can be applied to disarm opponents
 
-### Notes on Simple Melee Weapons
+#### Notes on Simple Melee Weapons
 1. **Spears** can be applied to hit targets at 2 or more squares away (depending on the skill level, requires Basic or better skill). The range is *2, SQRT(5), SQRT(8) on Basic/Skilled/Expert*. They also work as a melee weapon.
 2. **Daggers** stack and can also be thrown.
 3. **Axes** can be applied to chop down trees.
