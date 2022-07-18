@@ -33,6 +33,7 @@ Starting skills / Maximum skill levels for Neutral Human Tourist.
 ### Combat Skills 
 - **Bare handed combat:** Unskilled/Master 
 - **Two weapon combat:** Unskilled/Master 
+- **Shield:** Unskilled/Expert
 - **Wand:** Unskilled/Expert 
 
 ### Weapon Skills 
