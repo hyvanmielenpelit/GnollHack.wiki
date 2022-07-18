@@ -21,6 +21,7 @@ You can wear up to *5 miscellaneous magic items*, but only 1 per miscellaneous m
 - Brooch
 - Ear rings
 - Eyes
+- Headband
 - Ioun stone
 - Nose ring
 - Watch
