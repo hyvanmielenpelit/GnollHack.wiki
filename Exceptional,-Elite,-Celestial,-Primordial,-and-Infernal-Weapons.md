@@ -7,7 +7,7 @@ For example, a normal long sword deals 1d8 damage to small creatures and 1d12 to
 
 ## Items with Weapon Quality Modifiers
 - Melee weapons
-- Ranged weapons, including launchers
+- Ranged weapons, including launchers, such as bows
 - Thrown weapons
 - Ammunition
 - Polearms
