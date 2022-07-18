@@ -11,6 +11,8 @@
 
 ## Conferred powers
 1. Full cold resistance when worn
+2. Bisection resistance when worn
+3. Energy regeneration when worn
 
 ## Item properties
 1. Cold resistant
