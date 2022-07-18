@@ -6,7 +6,7 @@
 - High boots
 
 ## Semi-Magical Boots
-- Elven boots — Grants stealth- 
+- Elven boots — Grants stealth
 
 ## Magical Boots
 - Speed boots — Grants very fast speed
