@@ -5,3 +5,4 @@
 - [[Robes]]
 - [[Bracers]]
 - [[Shields]]
+- [[Gloves]]
