@@ -6,3 +6,4 @@
 - [[Bracers]]
 - [[Shields]]
 - [[Gloves]]
+- [[Boots]]
