@@ -149,4 +149,4 @@ These are mostly unchanged from NetHack.
 - Boomerang
 - Javelin
 - Throwing axe
-- Aklys
+- Aklys — Returns to hand after being thrown
