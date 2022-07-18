@@ -11,6 +11,8 @@
 
 ## Conferred powers
 1. Full fire resistance when worn
+2. Sliming resistance when worn
+3. Regeneration when worn
 
 ## Item properties
 1. Fire resistant
