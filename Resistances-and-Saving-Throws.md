@@ -138,7 +138,7 @@ Thus, a monster with Wisdom 10 has a 20% chance of resisting and a monster with 
 
 Spells cast with the Skilled or higher spell school skill incur a -15% penalty to the wisdom-based saving throw per skill level above Basic. A spell cast at an Unskilled skill level incurs a +15% bonus to the wisdom-based saving throw.
 
-Blessed items with mind-affecting effects, such a blessed scroll of taming or a blessed wand of sleep, incur a -25% penalty to the wisdom-based saving throw. Similarly, cursed items with mind-affecting effects – if there is no separate cursed effect – such as is the case with a cursed wand of sleep, incur a +25% bonus to the wisdom-based saving throw.
+Blessed items with mind-affecting effects, such a blessed [[scroll of taming]] or a blessed [[wand of sleep]], incur a -25% penalty to the wisdom-based saving throw. Similarly, cursed items with mind-affecting effects – if there is no separate cursed effect – such as is the case with a cursed [[wand of sleep]], incur a +25% bonus to the wisdom-based saving throw.
 
 ## 6. Reflection
 
