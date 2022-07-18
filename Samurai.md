@@ -29,6 +29,7 @@ Starting skills / Maximum skill levels for Lawful Human Samurai.
 - **Bare handed combat:** Basic/Grand Master
 - **Martial arts:** Unskilled/Skilled 
 - **Two weapon combat:** Unskilled/Grand Master
+- **Shield:** Unskilled/Expert
 - **Wand:** Unskilled/Basic 
 
 ### Weapon Skills 
