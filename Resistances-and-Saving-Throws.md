@@ -72,8 +72,8 @@ They can be resisted as follows:
 - **Cancellation attacks against a player**, such as the gaze attack of a gazer, bypass magic resistance and have a 100% chance to work.
 
 Additionally, it is good to remember the following things about cancellation:
-- If you zap a *wand of cancellation* or cast a *cancellation spell* at yourself or at items, it will set items' beautitude to Uncursed, set the enchantment to +0, make most potions into water, blank scrolls and spellbooks, and set items' charges to 0.
-- Putting a *wand of cancellation* into a *bag of holding* will destroy the bag.
+- If you zap a [[wand of cancellation]] or cast a *cancellation spell* at yourself or at items, it will set items' beautitude to Uncursed, set the enchantment to +0, make most potions into water, blank scrolls and spellbooks, and set items' charges to 0.
+- Putting a [[wand of cancellation]] into a [[bag of holding]] will destroy the bag.
 
 
 ## 4. Magic Cancellation
@@ -125,7 +125,7 @@ Monster attacks can incur a bonus or penalty to MC depending on the monster diff
 When you enchant an armor, you get +1 MC for every +3 enchantment. Therefore, it is very useful to enchant armor to at least +3. The same rule applies to divine protection that you can buy from a priest NPC by making a major contribution to the temple.
 
 ### Intelligence Drain Attacks
-Magic Cancellation does *not* protect you from the **intelligence drain attacks of tentacled ones**. Instead, you need a helmet to block 90% of these attacks. Additionally, you can wear a *nose ring of cerebral safeguarding* or a *ring of sustain ability* to become immune to the intelligence drain attacks.
+Magic Cancellation does *not* protect you from the **intelligence drain attacks of tentacled ones**. Instead, you need a helmet to block 90% of these attacks. Additionally, you can wear a [[nose ring of cerebral safeguarding]] or a [[ring of sustain ability]] to become immune to the intelligence drain attacks.
 
 Note that the intelligence drain attacks also cause *amnesia*, which makes you forget items' identification, spells, and the layout of dungeon levels.
 
