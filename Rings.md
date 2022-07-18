@@ -43,4 +43,4 @@
 - [[Ring of X-ray vision]]
 
 ## Notes
-Rings can be enchanted with the *scroll of enchant accessory* or by an *artificer service*.
+Rings can be enchanted with the *[[scroll of enchant accessory]]* or by an *artificer service*.
