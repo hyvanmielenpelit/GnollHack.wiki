@@ -73,7 +73,7 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - [[Wraithblade]]
 
 ## Polearms
-Polearms can be applied to hit targets *SQRT(8)* squares away. They cannot be used as a melee weapon.
+Polearms can be applied to hit targets *SQRT(8)* squares away on all skill levels. They cannot be used as a melee weapon.
 
 ### Simple Polearms
 These polearms are mostly unchanged from NetHack.
