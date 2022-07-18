@@ -30,6 +30,7 @@ Starting skills / Maximum skill levels for Chaotic Human Barbarian.
 ### Combat Skills                                                
   * **Bare handed combat:** Basic/Master
   * **Two weapon combat:** Unskilled/Expert
+  * **Shield:** Unskilled/Expert
 
 ### Weapon Skills                                                
   * **Axe:** Basic/Grand Master
