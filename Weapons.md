@@ -1,5 +1,30 @@
 ## Melee Weapons
+### Old Melee Weapons
+- Spear — *See note 1 below*
+- Elven spear — *See note 1 below*
+- Orcish spear — *See note 1 below*
+- Dwarvish spear — *See note 1 below*
+- Silver spear — *See note 1 below*
+- Trident — This is a spear, *see note 1 below*
+- Silver fork — This is a spear, *see note 1 below*
+- Dagger — *See note 2 below*
+- Elven dagger — *See note 2 below*
+- Orcish dagger — *See note 2 below*
+- Bone dagger — *See note 2 below*
+- Silver dagger — *See note 2 below*
+- Main-gauche — Left-hand dagger, *see note 2 below*
+- Athame — Dagger, can be used for engraving without dulling, can be thrown
+- Scalpel — Dagger, [[healer]] starting weapon
+- Knife – Dagger, *see note 2 below*
+- Silver knife – Dagger, *see note 2 below*
+- Stiletto – Dagger, *see note 2 below*
+- Worm tooth — Dagger, can be enchanted to crysknife, *see note 2 below*
+- Crysknife — Dagger, can be enchanted from worm tooth, does not revert back to worm tooth in GnollHack, *see note 2 below*
+- Axe – *See note 3 below*
+- Dwarvish axe – *See note 3 below*
+- Battle-axe – *See note 3 below*
 
+### New Melee Weapons
 - [[Double-headed flail]]
 - [[Flindbar]]
 - [[Glass sword]]
@@ -14,6 +39,11 @@
 - [[Sword of unholy desecration]]
 - [[Triple-headed flail]]
 - [[Wraithblade]]
+
+### Notes
+1. **Spears** — Spears can be applied to hit targets at 2 or more squares away (depending on the skill level, requires Basic or better skill). The range is *2, SQRT(5), SQRT(8) on Basic/Skilled/Expert*. They also work as a melee weapon.
+2. Stacks, can also be thrown.
+3. Axes can be applied to chop down trees.
 
 ## Ranged Weapons
 
@@ -71,3 +101,5 @@ These are mostly unchanged from NetHack.
 - Dart
 - Shuriken
 - Boomerang
+- Javelin
+- Throwing axe
