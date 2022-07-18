@@ -30,6 +30,9 @@
 - Ring of see invisible — Grants see invisible
 - Ring of protection from shape changers — Reveals shapechangers and prevents them from polymorphing
 
+## Changed Rings
+- [[The Ring of Conflict]] — Ring of conflict is now an artifact with charges
+
 ## New Rings
 - [[Ring of power]]
 - [[Ring of replenishment]]
