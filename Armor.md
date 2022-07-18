@@ -4,3 +4,4 @@
 - [[Cloaks]]
 - [[Robes]]
 - [[Bracers]]
+- [[Shields]]
