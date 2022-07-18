@@ -1,6 +1,6 @@
 You will find here the items that are new or changed in GnollHack. Also items that have new stats will be listed.
 
-## New or Changed Items
+## Item and Their Stats
 - **[[Amulets]]**
 - **[[Armor]]**
 - **[[Comestibles]]**
