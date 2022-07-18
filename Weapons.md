@@ -1,6 +1,6 @@
 ## Melee Weapons
 ### Simple Melee Weapons
-These are mostly unchanged from NetHack and new ones don't have many special properties, except 1d20 silver damage.
+These are mostly unchanged from NetHack and new ones don't have many special properties, except for 1d20 silver damage.
 - Spear — *See note 1 below*
 - Elven spear — *See note 1 below*
 - Orcish spear — *See note 1 below*
@@ -127,7 +127,7 @@ The following crossbows fire 2 shots per turn:
 - [[Staff-sling]] — Fires up to 2 shots per turn.
 
 ## Ammunition
-These are mostly unchanged from NetHack, and the new ones don't have any special properties, except 1d20 silver damage.
+These are mostly unchanged from NetHack, and the new ones don't have any special properties, except for 1d20 silver damage.
 - Arrow
 - Elven arrow
 - Orcish arrow
