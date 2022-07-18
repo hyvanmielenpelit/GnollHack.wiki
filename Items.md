@@ -5,7 +5,7 @@ You will find here the items that are new or changed in GnollHack. Also items th
 - **[[Armor]]**
 - **[[Comestibles]]**
 - **[[Gems and Stones]]**
-- **[[Miscellaneous Magic Items]]**
+- **[[Miscellaneous Items]]**
 - **[[Potions]]**
 - **[[Reagents]]**
 - **[[Rings]]**
