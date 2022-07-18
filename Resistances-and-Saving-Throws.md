@@ -10,9 +10,11 @@ GnollHack has six kinds of resistances to magical attacks:
 These resistances work similarly for players and monsters with small differences.
 
 ## 1. Full Resistances
+- **Bisection Resistance** — Immunity to bisection attacks (namely, [[The Tsurugi of Muramasa]])
 - **Curse Resistance** — Immunity to cursing of items in the inventory
 - **Death Resistance** — Immunity to death attacks
 - **Disintegration Resistance** — Immunity to disintegration attacks
+- **Flash Resistance** — Immunity to blinding attacks
 - **Drain Resistance** — Immunity to level drain attacks
 - **Free Action** — Immunity to paralysis attacks
 - **Full Acid Resistance** — Immunity to acid attacks
@@ -20,9 +22,12 @@ These resistances work similarly for players and monsters with small differences
 - **Full Fire Resistance** — Immunity to fire attacks, also protects equipment from fire attacks
 - **Full Magic Missile Resistance** — Immunity to magic missiles and striking
 - **Full Shock Resistance** — Immunity to lightning attacks, also protects equipment from lightning attacks
+- **Hallucination Resistance** — Immunity to hallucination
+- **Mind Shielding** — Immunity to telepathic attacks of tentacled ones
 - **Poison Resistance** — Immunity to poison attacks
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
 - **Sleep Resistance** — Immunity to sleep attacks
+- **Sliming Resistance** — Immunity to sliming attacks (namely, the green slime)
 - **Stoning Resistance** — Immunity to petrification attacks
 
 ## 2. Partial Resistances
