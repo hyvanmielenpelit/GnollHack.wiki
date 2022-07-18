@@ -33,6 +33,7 @@ Starting skills / Maximum skill levels for Lawful Human Valkyrie.
 ### Combat Skills 
 - **Bare handed combat:** Basic/Grand Master
 - **Two weapon combat:** Basic/Grand Master
+- **Shield:** Basic/Grand Master
 - **Wand:** Unskilled/Basic
 
 ### Weapon Skills 
