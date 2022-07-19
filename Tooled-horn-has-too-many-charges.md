@@ -1,1 +1,0 @@
-Should be max 10, the same as the bugle.
