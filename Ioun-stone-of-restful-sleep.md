@@ -8,4 +8,4 @@
 1. Sleepiness when worn
 
 ## Notes
-Normally generated cursed.
+- Normally generated cursed.
