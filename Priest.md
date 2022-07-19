@@ -42,6 +42,7 @@ Starting skills / Maximum skill levels for Human Priest.
 * **Bare handed combat:** Unskilled/Skilled
 * **Shield:** Unskilled/Master
 * **Wand:** Unskilled/Skilled 
+* **Dodge:** Unskilled/Skilled
 
 ### Weapon Skills 
 * **Bludgeoning weapon:** Basic/Expert 
