@@ -27,6 +27,7 @@ Starting skills / Maximum skill levels for Chaotic Human Wizard.
 ### Combat Skills 
 - **Bare handed combat:** Unskilled/Basic 
 - **Wand:** Basic/Grand Master
+- **Dodge:** Unskilled/Expert
 
 ### Weapon Skills 
 - **Axe:** Unskilled/Basic 
