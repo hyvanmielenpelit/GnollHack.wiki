@@ -1,6 +1,6 @@
 ## Tool: Bag
 
-- **Weight:** 1.1 lbs
+- **Weight:** 0.3 lbs
 - **Base value:** 500 gold
 - **Material:** Silk
 
