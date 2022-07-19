@@ -7,4 +7,4 @@
 - **Breathe duration:** 1d5 rounds
 
 ## Notes
-- Increases speed to 30.
+- Increases speed to 28.
