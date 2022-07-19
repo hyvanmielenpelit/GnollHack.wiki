@@ -28,6 +28,7 @@ Starting skills / Maximum skill levels for Neutral Human Healer.
 ### Combat Skills                                    
   * **Bare handed combat:**  Basic/Basic       
   * **Wand:** Basic/Master      
+  * **Dodge:** Unskilled/Skilled
 
 ### Weapon Skills                                    
   * **Bludgeoning weapon:** Unskilled/Skilled     
