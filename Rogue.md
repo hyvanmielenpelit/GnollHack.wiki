@@ -31,6 +31,7 @@ Starting skills / Maximum skill levels for Chaotic Human Rogue.
 - **Two weapon combat:** Unskilled/Master 
 - **Shield:** Unskilled/Skilled
 - **Wand:** Unskilled/Master 
+- **Dodge:** Basic/Grand Master
 
 ### Weapon Skills 
 - **Bludgeoning weapon:** Unskilled/Expert 
