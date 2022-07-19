@@ -23,8 +23,7 @@
 - Potion of fruit juice
 - Potion of acid
 - Potion of oil
-- Potion of water
-- 
+- Potion of water 
 
 ## New Potions
 - [[Potion of greater speed]]
