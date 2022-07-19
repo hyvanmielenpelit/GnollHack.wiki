@@ -10,3 +10,4 @@ Restores a large amount of hit points
 
 ## Notes
 - A blessed potion increases maximum hit points
+- Also cures ailments
