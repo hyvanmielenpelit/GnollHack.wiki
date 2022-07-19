@@ -20,7 +20,7 @@ Some of the most important things to keep in mind:
   - '**p**': pick up items on the ground and put them directly into the bag.
 
 ## Difficulty
-GnollHack can be more difficulty than NetHack in the end game, and therefore we recommend that you start playing GnollHack in somewhere between the Experienced and Expert difficulties.
+GnollHack is more difficult than NetHack in the end game, and therefore we recommend that you start playing GnollHack in somewhere between the **Experienced and Expert difficulties**.
 - **Experienced difficulty** allows you to play a relatively easy game while learning new mechanics. It can be a right difficulty for many.
 - **Adept difficulty** is probably a bit easier than NetHack, but new mechanics in GnollHack can require time to adjust to to, which may increase the difficulty.
 - **Veteran difficulty** will probably feel somewhat like NetHack
