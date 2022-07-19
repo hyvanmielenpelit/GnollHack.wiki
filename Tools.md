@@ -48,7 +48,7 @@
 - Tin whistle
 - Magic whistle
 - Wooden flute
-- Magic flute
+- [[Magic flute]]
 - [[Brass horn]]
 - [[Tooled horn]]
 - [[Frost horn]]
