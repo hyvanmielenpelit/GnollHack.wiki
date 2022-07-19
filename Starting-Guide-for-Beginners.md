@@ -1,6 +1,9 @@
 GnollHack, like NetHack, is a dungeon-exploration role-playing-game, where you descend to the bottom of the dungeon, gathering items, experience, and new skills while doing so. Your goal is to complete the main quest — to retrieve the Amulet of Yendor from the sanctuary of Moloch and return it to your god. On the way, you will meet many dangerous monsters, such as the Medusa whose mere gaze will turn you to stone, traps, and puzzles, until you have achieved your goal.
 
-Death in GnollHack is permanent, and once dead, you will need to start the game again. However, you can activate an exploration mode by 'Alt-e', which allows you to continue playing after dying.
+Death in GnollHack is permanent, and once dead, you will need to start the game again.
+
+## Difficulty
+We recommend that you start playing GnollHack using the **Standard difficulty**.
 
 ## Classes
 GnollHack features the same classes as NetHack. They are often called _roles_.
