@@ -31,6 +31,7 @@ Starting skills / Maximum skill levels for Neutral Human Ranger.
 ### Combat Skills 
 * **Bare handed combat:** Unskilled/Skilled 
 * **Wand:** Unskilled/Skilled 
+* **Dodge:** Unskilled/Skilled
 
 ### Weapon Skills 
 * **Axe:** Unskilled/Expert 
