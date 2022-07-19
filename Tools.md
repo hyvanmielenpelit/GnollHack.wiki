@@ -60,7 +60,7 @@
 - Bell
 - [[Bugle]]
 - Leather drum
-- Drum of earthquake
+- [[Drum of earthquake]]
 
 ## Digging and Cutting Tools
 - Pick-axe
