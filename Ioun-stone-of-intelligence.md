@@ -8,5 +8,5 @@
 ## Conferred powers
 1. Grants +Enchantment bonus to intelligence when worn
 
-Item properties:
+## Item properties
 1. Consumes nutrition every 20 rounds when worn
