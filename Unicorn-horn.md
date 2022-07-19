@@ -23,4 +23,4 @@ Unicorn horn is known for its powers to cure ailments.
 - When applied, an uncursed unicorn horn cures 1 ailment.
 - When applied, a blessed unicorn horn cures 2 ailments.
 - When applied, a cursed unicorn horn causes 1 ailment.
-- It cannot cure attribute cure losses, petrification, or sliming.
+- It cannot cure attribute score losses, level drain, petrification, or sliming.
