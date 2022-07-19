@@ -12,3 +12,6 @@
 
 ## Description
 An elven non-alcoholic drink.
+
+## Notes
+- Causes confusion
