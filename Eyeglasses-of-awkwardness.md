@@ -6,3 +6,6 @@
 
 ## Conferred powers
 1. Lowers charisma to 3 when worn
+
+## Notes
+Normally generated cursed.
