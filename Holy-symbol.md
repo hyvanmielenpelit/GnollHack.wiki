@@ -13,4 +13,4 @@
 1. Religious symbol that can be applied to turn undead
 
 ## Notes
-- Becomes blessed if you sacrifice a corpse on an altar
+- Becomes blessed if you sacrifice a corpse on an altar.
