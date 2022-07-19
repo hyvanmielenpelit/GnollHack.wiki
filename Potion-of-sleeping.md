@@ -10,4 +10,4 @@
 Causes the drinker to fall asleep.
 
 ## Notes
-- The breathe duration is the same for players and monsters, and it is 3d4 rounds. In NetHack it is 1d5/1d25 rounds for players/monsters. Thus, a thrown potion of sleepiing is much more dangerous for players in GnollHack than it is in NetHack.
+- The breathe duration is the same for players and monsters, and it is 3d4 rounds. In NetHack it is 1d5/1d25 rounds for players/monsters. Thus, a thrown potion of sleeping is much more dangerous for players in GnollHack than it is in NetHack.
