@@ -9,4 +9,4 @@ Reduces the weight of coins, gems, and other treasure to 1/32
 
 ## Notes
 - A blessed bag of treasure hauling reduces the weight of coins, gems, and other treasure to 1/64.
-- A blessed bag of treasure hauling doubles the weight of coins, gems, and other treasure.
+- A cursed bag of treasure hauling doubles the weight of coins, gems, and other treasure.
