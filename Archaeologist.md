@@ -28,6 +28,7 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
   * **Bare handed combat:** Unskilled/Master      
   * **Two weapon combat:** Unskilled/Master      
   * **Wand:** Unskilled/Master      
+  * **Dodge:** Unskilled/Expert
 
 ### Weapon Skills                                     
   * **Bludgeoning weapon:** Unskilled/Master      
