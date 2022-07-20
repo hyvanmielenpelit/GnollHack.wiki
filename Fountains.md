@@ -20,11 +20,11 @@ This the [same fountain as in NetHack](https://nethackwiki.com/wiki/Fountain). H
 
 ### Potion Alchemy
 When dipped into the fountain:
-1. A [[potion of gain energy]] becomes [[potion of extra-healing]].
-2. A [[potion of greater energy]] becomes [[potion of full healing]].
-3. A [[potion of full energy]] becomes [[potion of full healing]].
+1. A [[potion of gain energy]] becomes a [[potion of extra-healing]].
+2. A [[potion of greater energy]] becomes a [[potion of full healing]].
+3. A [[potion of full energy]] becomes a [[potion of full healing]].
 4. Any potion of healing — No change.
-5. Any other potion becomes [[potion of healing]].
+5. Any other potion becomes a [[potion of healing]].
 
 ### Dipping
 No effect
@@ -37,12 +37,12 @@ No effect
 
 ### Potion Alchemy
 
-1. A [[potion of healing]] becomes [[potion of greater mana]].
-2. A [[potion of extra-healing]] becomes [[potion of greater energy]].
-3. A [[potion of greater healing]] becomes [[potion of full energy]].
-4. A [[potion of full healing]] becomes [[potion of full energy]].
+1. A [[potion of healing]] becomes a [[potion of greater mana]].
+2. A [[potion of extra-healing]] becomes a [[potion of greater energy]].
+3. A [[potion of greater healing]] becomes a [[potion of full energy]].
+4. A [[potion of full healing]] becomes a [[potion of full energy]].
 5. Any potion of energy — No change.
-6. Any other potion becomes [[potion of gain energy]].
+6. Any other potion becomes a [[potion of gain energy]].
 
 ### Dipping
 No effect
@@ -57,6 +57,7 @@ No effect
 4. If at max mana, increases maximum mana by 1d3.
 
 ### Potion Alchemy
+Usually, dipping a potion into a fountain of power improves the power of the potion by one level. The effects are as below:
 1. A [[potion of healing]] becomes a [[potion of extra-healing]].
 2. A [[potion of extra-healing]] becomes a [[potion of greater healing]].
 3. A [[potion of greater healing]] becomes a [[potion of full healing]].
@@ -64,9 +65,18 @@ No effect
 5. A [[potion of gain energy]] becomes a [[potion of greater energy]].
 6. A [[potion of greater energy]] becomes a [[potion of full energy]].
 7. A [[potion of full energy]] — No effect.
-8. A [[potion of restore ability]] becomes a [[potion of gain ability]].
-9. Any potion of gain ability— No effect.
-10. Any other potion becomes [[potion of enlightenment]].
+8. A [[potion of lesser rejuvenation]] becomes a [[potion of rejuvenation]].
+9. A [[potion of rejuvenation]] becomes a [[potion of greater rejuvenation]].
+10. A [[potion of greater rejuvenation]] — No effect.
+11. A [[potion of lesser regeneration]] becomes a [[potion of regeneration]].
+12. A [[potion of regeneration]] becomes a [[potion of greater regeneration]].
+13. A [[potion of greater regeneration]] — No effect.
+14. A [[potion of restore ability]] becomes a [[potion of gain ability]].
+15. Any potion of gain ability— No effect.
+16. A [[potion of speed]] becomes a [[potion of greater speed]].
+17. A [[potion of greater speed]] becomes a [[potion of lightning speed]].
+18. A [[potion of lightning speed]] — No effects.
+19. Any other potion becomes [[potion of enlightenment]].
 
 ### Dipping
 Charges the dipped item.
