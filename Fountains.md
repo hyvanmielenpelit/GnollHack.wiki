@@ -76,7 +76,7 @@ Usually, dipping a potion into a fountain of power improves the power of the pot
 16. A [[potion of speed]] becomes a [[potion of greater speed]].
 17. A [[potion of greater speed]] becomes a [[potion of lightning speed]].
 18. A [[potion of lightning speed]] — No effects.
-19. Any other potion becomes [[potion of enlightenment]].
+19. Any other potion becomes a [[potion of enlightenment]].
 
 ### Dipping
 Charges the dipped item.
