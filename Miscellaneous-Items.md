@@ -3,7 +3,7 @@ You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic i
 - Belt
 - Brooch
 - Ear rings
-- Eyes
+- Eyeglasses
 - Headband
 - Ioun stone
 - Mask
