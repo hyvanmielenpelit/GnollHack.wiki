@@ -2,7 +2,7 @@
 
 - **Weight:** 40 lbs
 - **Base value:** 3000 gold
-- **Material:** Glass
+- **Material:** Hard crystal
 - **Base armor class bonus:** -7
 - **Magic cancellation:** +3
 - **Spell casting penalty:** -60% (somatic spells only)
