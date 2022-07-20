@@ -16,3 +16,4 @@ Shoots a disintegration ray that reduces monsters on its way to nothingness.
 
 ## Notes
 - The prize for completing the large circular dungeon.
+- Can be applied to an item to disintegrate it.
