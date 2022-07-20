@@ -27,3 +27,4 @@ Prohibits the target from using magic or magical attacks.
     - Blanks scrolls and spellbooks
     - Makes most potions into water
 - If applied to an item, it does the above effects to that item only.
+- [[The Rod of Disjunction]] is also a wand of cancellation but it affects unique monsters as well.
