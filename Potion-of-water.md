@@ -8,7 +8,7 @@
 ## Notes
 - A blessed potion is called a **potion of holy water**.
 - A cursed potion is called a **potion of unholy water**.
-- Uncursed potions of water can be converted to *holy water* on an altar by dropping them on the altar and praying.
+- Uncursed potions of water can be converted to **potions of holy water** on an altar by dropping them on the altar and praying, if your god is pleased with you.
 
 ### Applications of Holy Water
 - Dipping an item into a potion holy water increases its beautitude by one (i.e. makes an uncursed item blessed or a cursed item uncursed).
