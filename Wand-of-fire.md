@@ -14,3 +14,6 @@
 
 ## Description
 Shoots a ray of fire.
+
+## Notes
+- Can be used to engrave a permanent rune word.
