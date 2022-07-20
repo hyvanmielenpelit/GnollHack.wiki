@@ -17,4 +17,4 @@ Shoots a ray of fire.
 
 ## Notes
 - Can be used to engrave a permanent rune word.
-- Applying a wand of fire to an weapon, makes the weapon *fire-enchanted*.
+- Applying a wand of fire to a weapon, makes the weapon *fire-enchanted*.
