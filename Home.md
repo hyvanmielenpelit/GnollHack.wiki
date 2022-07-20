@@ -76,6 +76,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
 * [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
 * [[Spell Casting]] — Learn about how spell casting works in GnollHack.
+* [[Fountains]] — Learn about new fountain types in GnollHack.
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 
 ## Public Servers
