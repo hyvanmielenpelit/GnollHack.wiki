@@ -1,3 +1,16 @@
+## Miscellaneous Item Slots
+You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic item slot. The slots are:
+- Belt
+- Brooch
+- Ear rings
+- Eyes
+- Headband
+- Ioun stone
+- Mask
+- Nose ring
+- Watch
+- Wings
+
 ## Belts
 - [[Belt of change]]
 - [[Belt of dwarvenkind]]
