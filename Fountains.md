@@ -43,7 +43,7 @@ No effect
 
 ### Potion Alchemy
 
-1. A [[potion of healing]] becomes a [[potion of greater mana]].
+1. A [[potion of healing]] becomes a [[potion of greater energy]].
 2. A [[potion of extra-healing]] becomes a [[potion of greater energy]].
 3. A [[potion of greater healing]] becomes a [[potion of full energy]].
 4. A [[potion of full healing]] becomes a [[potion of full energy]].
