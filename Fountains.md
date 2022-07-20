@@ -24,7 +24,13 @@ When dipped into the fountain:
 2. A [[potion of greater energy]] becomes a [[potion of full healing]].
 3. A [[potion of full energy]] becomes a [[potion of full healing]].
 4. Any potion of healing — No change.
-5. Any other potion becomes a [[potion of healing]].
+5. A [[potion of speed]] becomes a [[potion of extra-healing]].
+6. A [[potion of greater speed]] becomes a [[potion of greater healing]].
+7. A [[potion of lightning speed]] becomes a [[potion of full healing]].
+8. A [[potion of lesser rejuvenation]] becomes a [[potion of extra-healing]].
+9. A [[potion of rejuvenation]] becomes a [[potion of greater healing]].
+10. A [[potion of greater rejuvenation]] becomes a [[potion of full healing]].
+11. Any other potion becomes a [[potion of healing]].
 
 ### Dipping
 No effect
@@ -42,11 +48,16 @@ No effect
 3. A [[potion of greater healing]] becomes a [[potion of full energy]].
 4. A [[potion of full healing]] becomes a [[potion of full energy]].
 5. Any potion of energy — No change.
-6. Any other potion becomes a [[potion of gain energy]].
+6. A [[potion of speed]] becomes a [[potion of greater energy]].
+7. A [[potion of greater speed]] becomes a [[potion of greater energy]].
+8. A [[potion of lightning speed]] becomes a [[potion of full energy]].
+9. A [[potion of lesser rejuvenation]] becomes a [[potion of greater energy]].
+10. A [[potion of rejuvenation]] becomes a [[potion of greater energy]].
+11. A [[potion of greater rejuvenation]] becomes a [[potion of full energy]].
+12. Any other potion becomes a [[potion of gain energy]].
 
 ### Dipping
 No effect
-
 
 ## Fountain of Power
 
