@@ -1,5 +1,5 @@
 ## Gems
-All gems are the same that appear in NetHack:
+Gems are the same as in NetHack:
 - Dilithium crystal
 - Diamond
 - Black pearl
@@ -34,14 +34,14 @@ All gems are the same that appear in NetHack:
 - Worthless piece of green glass
 - Worthless piece of violet glass
 
-## Old Stones
+## Old Gray Stones
 - Luckstone
 - Loadstone
 - [[Touchstone]]
 - [[Flint stone]]
 - Rock
 
-## New Stones
+## New Gray Stones
 - [[Jinxstone]]
 - [[Prayerstone]]
 - [[Stone pebble]]
