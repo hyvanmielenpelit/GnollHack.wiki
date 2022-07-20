@@ -76,6 +76,8 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 
 
 ## Tutorials _(for keyboard-based versions)_
+These tutorials pertain to the text-based (ASCII) and Windows versions of GnollHack. Some information in them, though, is relevant to mobile versions of the game.
+
 [[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
 
 [[Starting Guide for NetHack Veterans]] — How to play GnollHack, if you already know NetHack.
