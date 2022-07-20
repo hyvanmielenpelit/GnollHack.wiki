@@ -83,7 +83,7 @@ Usually, dipping a potion into a fountain of power improves the power of the pot
 12. A [[potion of regeneration]] becomes a [[potion of greater regeneration]].
 13. A [[potion of greater regeneration]] — No effect.
 14. A [[potion of restore ability]] becomes a [[potion of gain ability]].
-15. Any potion of gain ability— No effect.
+15. A [[potion of gain ability]]— No effect.
 16. A [[potion of speed]] becomes a [[potion of greater speed]].
 17. A [[potion of greater speed]] becomes a [[potion of lightning speed]].
 18. A [[potion of lightning speed]] — No effects.
