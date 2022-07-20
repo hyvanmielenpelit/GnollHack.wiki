@@ -56,14 +56,9 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * **Master** — You are a GnollHack professional
 * **Grand Master** — You are a GnollHack professional looking for ultimate challenge
 
-## Tutorials _(for keyboard-based versions)_
-[[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
+If you are new to GnollHack and NetHack, we recommend starting with the **Standard difficulty**.
 
-[[Starting Guide for NetHack Veterans]] — How to play GnollHack, if you already know NetHack.
-
-[[Keyboard Commands]] — See this guide for the basic keyboard command information as well as to familiarize yourself with what commands are different from NetHack. Good for pros and beginners alike.
-
-[[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
+If you are a NetHack veteran but new to GnollHack, we recommend starting with a difficulty between **Experienced** and **Expert**. Easier difficulties allow you to learn new mechanics and mitigate some of the additional hardships that come from not being familiar with them. Even though **Expert difficulty** has unadjusted combat, it can feel more intense than NetHack especially in the late game. Therefore, starting with one of the easier difficulties can be a good choice until you become familiar with the new mechanics in GnollHack.
 
 ## Gameplay Information
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
@@ -78,6 +73,17 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 * [[Spell Casting]] — Learn about how spell casting works in GnollHack.
 * [[Fountains]] — Learn about new fountain types in GnollHack.
 * [[Frequently Asked Questions]] — Check solutions to common problems.
+
+
+## Tutorials _(for keyboard-based versions)_
+[[Starting Guide for Beginners]] — Familiarize yourself with the basics of GnollHack.
+
+[[Starting Guide for NetHack Veterans]] — How to play GnollHack, if you already know NetHack.
+
+[[Keyboard Commands]] — See this guide for the basic keyboard command information as well as to familiarize yourself with what commands are different from NetHack. Good for pros and beginners alike.
+
+[[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
+
 
 ## Public Servers
 You can play the text version of GnollHack on public servers over SSH. Two types of servers are available:
