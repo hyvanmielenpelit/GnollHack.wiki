@@ -3,7 +3,7 @@
 - **Weight:** 0.6 lbs
 - **Base value:** 45 gold
 - **Material:** Stone
-- **Skill:** Sling
+- **Ammunition for:** Sling
 - **Throw distance:** 45'
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
