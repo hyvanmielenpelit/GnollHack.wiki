@@ -106,4 +106,4 @@ Because of the different types of fountains, it is not as easy to dilute potions
 - Use the sink. You can now dip potions into it to dilute them.
 - If you find the fountain of spring water, it has abundance of water to dilute potions and blanking scrolls.
 
-Also, you can buy item blessing from a priest, so you do not need to produce as many potions of water in GnollHack as you need in NetHack.
+Also, you can buy item blessing from a priest, and therefore you do not need to produce as many potions of holy water as you need in NetHack.
