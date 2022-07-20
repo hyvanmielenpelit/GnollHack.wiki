@@ -80,3 +80,6 @@ Usually, dipping a potion into a fountain of power improves the power of the pot
 
 ### Dipping
 Charges the dipped item.
+
+## Dipping for Excalibur
+You can dip a long sword into any fountain except to the fountain of poison, and there's a 1/6 chance that the sword is converted into [[Excalibur]]. This requires, however, that you are lawful and at least experience level 5.
