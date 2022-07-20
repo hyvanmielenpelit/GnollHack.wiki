@@ -13,3 +13,4 @@
 
 ## Notes
 - One such wand is found in Mine Town.
+- Can be used also to traverse to other town locations.
