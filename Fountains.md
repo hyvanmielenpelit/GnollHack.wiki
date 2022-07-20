@@ -81,6 +81,23 @@ Usually, dipping a potion into a fountain of power improves the power of the pot
 ### Dipping
 Charges the dipped item.
 
+## Fountain of Poison
+### Drinking
+You get poisoned.
+
+### Potion Alchemy
+The dipped potions become a [[potion of poison]].
+
+### Dipping
+A dipped weapon becomes poisoned.
+
+## Fountain of Spring Water
+### Drinking
+No effect
+
+### Potion Alchemy and Dipping
+Dilutes the dipped potion. No special effect.
+
 ## Dipping for Excalibur
 You can dip a long sword into any fountain except to the fountain of poison, and there's a 1/6 chance that the sword is converted into [[Excalibur]]. This requires, however, that you are lawful and at least experience level 5.
 
