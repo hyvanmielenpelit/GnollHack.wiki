@@ -2,7 +2,7 @@
 You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic item slot. The slots are:
 - Belt
 - Brooch
-- Ear rings
+- Earrings
 - Eyeglasses
 - Headband
 - Ioun stone
