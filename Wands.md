@@ -40,5 +40,6 @@ These wands appear also in NetHack.
     - [[Wand of cancellation]]
     - [[Wand of cold]]
     - [[Wand of death]]
+    - [[Wand of disintegration]]
     - [[Wand of fire]]
     - [[Wand of lightning]]
