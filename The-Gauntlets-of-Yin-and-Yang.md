@@ -4,9 +4,9 @@
 - **Base value:**             3500 gold
 - **Material:**               Leather
 - **Skill:**                  Armor
-- **Quality:**                Exceptional (double base damage)
-- **Base damage - Small:**    2d2 (avg 3.0)
-- **Base damage - Large:**    2d2 (avg 3.0)
+- **Quality:**                Elite (triple base damage)
+- **Base damage - Small:**    3d2 (avg 4.5)
+- **Base damage - Large:**    3d2 (avg 4.5)
 - **Base armor class bonus:** -1
 - **Magic cancellation:**     +0
 - **Spell casting penalty:**  +0% (somatic spells only)
@@ -31,7 +31,8 @@
 5. Artifact damage bonus is 1d10
 6. Time stop when invoked
     * Has to be worn for invocation
-    * May drain energy upon invocation
+    * Mana cost is 50
+    * Effect duration is 1d50 + 150
     * Repowers over 1000 rounds
 
 ## Notes
