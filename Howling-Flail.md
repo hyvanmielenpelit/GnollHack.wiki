@@ -9,6 +9,8 @@
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    3d6+3 (avg 13.5)
 - **Base damage - Large:**    6d4 (avg 15.0)
+- **Maximum charges:**        7
+- **Recharging:**             Up to seven times
 - **Extra damage:**           2d4 (avg 5.0, for eligible wielders)
 - **Safe enchantable level:** +10 or below
 
@@ -25,7 +27,7 @@
 4. Artifact to-hit bonus is 1d5
 5. Artifact damage bonus is 1d10
 6. Taming when invoked
-    * May drain experience levels upon invocation
+    * Expends one charge
     * Repowers over 300 rounds
 7. Confers luck when wielded
 8. Raises charisma to 25 when wielded
