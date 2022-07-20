@@ -60,7 +60,6 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - [[Double-headed flail]]
 - [[Flindbar]]
 - [[Glass sword]]
-- [[Nine lives stealer]]
 - [[Staff of fire]]
 - [[Staff of frost]]
 - [[Staff of life]]
