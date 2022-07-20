@@ -1,6 +1,6 @@
 ## Old Potions
 - [[Potion of gain ability]]
-- Potion of restore ability
+- [[Potion of restore ability]]
 - [[Potion of confusion]]
 - [[Potion of blindness]]
 - [[Potion of paralysis]]
@@ -9,21 +9,21 @@
 - Potion of hallucination
 - Potion of invisibility
 - Potion of see invisible
-- Potion of healing
-- Potion of extra healing
-- Potion of full healing
+- [[Potion of healing]]
+- [[Potion of extra healing]]
+- [[Potion of full healing]]
 - Potion of gain level
-- Potion of enlightenment
+- [[Potion of enlightenment]]
 - Potion of monster detection
 - Potion of object detection
-- Potion of gain energy
+- [[Potion of gain energy]]
 - [[Potion of sleeping]]
 - Potion of polymorph
 - Potion of sickness
 - Potion of fruit juice
 - Potion of acid
 - Potion of oil
-- Potion of water 
+- [[Potion of water]]
 
 ## New Potions
 - [[Potion of greater speed]]
