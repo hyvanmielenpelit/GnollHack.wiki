@@ -86,7 +86,7 @@ Charges the dipped item.
 You get poisoned.
 
 ### Potion Alchemy
-The dipped potions become a [[potion of poison]].
+A dipped potion becomes a [[potion of poison]].
 
 ### Dipping
 A dipped weapon becomes poisoned.
