@@ -21,7 +21,7 @@ GnollHack has the following artifacts:
 * [[Snickersnee]]
 * [[Staff-Sling of the Ancients]]
 * [[Sting]]
-* [[Stormbringer]] — It does not have bloodlust (or bloodlust does not do anything).
+* [[Stormbringer]] — It does not have bloodlust.
 * [[Sunsword]]
 * [[The Emerald Sword]]
 * [[The Gladstone]] — Replaces the luckstone in Gnomish Mines. It is an artifact luckstone.
@@ -29,6 +29,7 @@ GnollHack has the following artifacts:
 * [[The Katana of Masamune]]
 * [[The Kusanagi]]
 * [[The Mace of Saint Cuthbert]]
+* [[The Nine Lives Stealer]]
 * [[The Ring of Conflict]] — The ring of conflict is now an artifact with charges.
 * [[The Rod of Disjunction]] — This is an artifact wand of cancellation, which can cancel bosses. Cancellation passes Magic Resistance, so it affects bosses with a 100% chance of success.
 * [[The Ruling Ring of Yendor]] — Can be carried by halflings.
