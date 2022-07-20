@@ -14,11 +14,26 @@ These wands appear also in NetHack.
 - [[Wand of polymorph]]
 - [[Wand of cancellation]]
 - Wand of teleportation
+- Wand of opening
+- Wand of locking
+- [[Wand of probing]]
+- Wand of digging
+- [[Wand of magic missile]]
+- [[Wand of fire]]
+- [[Wand of cold]]
+- [[Wand of sleep]]
+- [[Wand of lightning]]
+- [[Wand of death]]
+
 ## New Wands
 - [[Wand of ore detection]]
 - [[Wand of trap detection]]
 - [[Wand of town portal]]
 - [[Wand of identify]]
+- [[Wand of disintegration]]
+- [[Wand of petrification]]
+- [[Wand of resurrection]]
+- [[Wand of evaporation]]
 
 ## Notes
 - Wands can be applied to an item  in inventory to apply a magical effect onto it.
