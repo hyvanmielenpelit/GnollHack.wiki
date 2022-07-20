@@ -55,3 +55,5 @@ All gems are the same that appear in NetHack:
 - [[Nugget of orichalcum ore]]
 - [[Nugget of adamantium ore]]
 - [[Nugget of mithril ore]]
+
+Ores appear in walls and mine carts. Additionally, some spell casting monsters can carry them.
