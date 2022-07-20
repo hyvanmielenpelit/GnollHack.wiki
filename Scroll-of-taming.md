@@ -8,3 +8,6 @@
 
 ## Description
 Tames creatures around the reader.
+
+## Notes
+- A blessed scroll will give -25% penalty to the saving throw.
