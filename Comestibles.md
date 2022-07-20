@@ -18,7 +18,7 @@
 - Candy bar
 - Fortune cookie
 - Pancake
-- Elven waybread
+- Elven waybread — Previously known as lembas waver
 - Cram ration
 - Food ration
 - K-ration
@@ -40,6 +40,7 @@
 - [[Phantomberry]]
 
 ### Mushrooms
+Mushrooms are mostly used as spell components and vegetable food.
 - [[Champignon]]
 - [[Penny bun]]
 - [[Chanterelle]]
@@ -49,5 +50,3 @@
 - [[Healing mushroom]]
 - [[Panther cap]]
 - [[Oracular toadstool]]
-
-### 
