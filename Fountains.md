@@ -7,7 +7,7 @@ There are six types of fountains in GnollHack:
 5. Fountain of poison
 6. Fountain of spring water
 
-You can identify a fountain by dipping a potion into it. The fountain of healing, mana, power, and poison will auto-identify. If the potion dilutes, it can be either a magic fountain or the fountain of spring water.
+You can identify a fountain by dipping a potion into it. A fountain of healing, mana, power, and poison will auto-identify. If the potion dilutes, it can be either a magic fountain or a fountain of spring water.
 
 ## Magic Fountain
 This the [same fountain as in NetHack](https://nethackwiki.com/wiki/Fountain). However, some of the worse effects can happen only on lower dungeon levels.
