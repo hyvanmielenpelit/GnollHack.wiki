@@ -36,7 +36,7 @@ These wands appear also in NetHack.
 - [[Wand of evaporation]]
 
 ## Notes
-- Some wands can be applied to an item  in inventory to apply a magical effect onto it. Such wands are
+- Some wands can be applied to an item  in inventory to apply a magical effect onto it. Such wands are the following:
     - [[Wand of cancellation]]
     - [[Wand of cold]]
     - [[Wand of death]]
