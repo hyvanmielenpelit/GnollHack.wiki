@@ -1,0 +1,72 @@
+## Overview
+There are six types of fountains in GnollHack:
+1. Magic fountain — The fountain from NetHack
+2. Fountain of healing
+3. Fountain of mana
+4. Fountain of power
+5. Fountain of poison
+6. Fountain of spring water
+
+You can identify a fountain by dipping a potion into it. The fountain of healing, mana, power, and poison will auto-identify. If the potion dilutes, it can be either a magic fountain or the fountain of spring water.
+
+## Magic Fountain
+This the [same fountain as in NetHack](https://nethackwiki.com/wiki/Fountain). However, some of the worse effects can happen only on lower dungeon levels.
+
+## Fountain of Healing
+
+### Drinking
+1. If wounded, cures 30–50% of max hit points.
+2. If at max health, increases maximum hit points by 1d3.
+
+### Potion Alchemy
+When dipped into the fountain:
+1. A [[potion of gain energy]] becomes [[potion of extra-healing]].
+2. A [[potion of greater energy]] becomes [[potion of full healing]].
+3. A [[potion of full energy]] becomes [[potion of full healing]].
+4. Any potion of healing — No change.
+5. Any other potion becomes [[potion of healing]].
+
+### Dipping
+No effect
+
+
+## Fountain of Mana
+### Drinking
+1. If at less than max mana, restores mana equal to 30–50% of max mana.
+2. If at max mana, increases maximum mana by 1d3.
+
+### Potion Alchemy
+
+1. A [[potion of healing]] becomes [[potion of greater mana]].
+2. A [[potion of extra-healing]] becomes [[potion of greater energy]].
+3. A [[potion of greater healing]] becomes [[potion of full energy]].
+4. A [[potion of full healing]] becomes [[potion of full energy]].
+5. Any potion of energy — No change.
+6. Any other potion becomes [[potion of gain energy]].
+
+### Dipping
+No effect
+
+
+## Fountain of Power
+
+### Drinking
+1. If wounded, cures 30–50% of max hit points.
+2. If at max health, increases maximum hit points by 1d3.
+3. If at less than max mana, restores mana equal to 30–50% of max mana.
+4. If at max mana, increases maximum mana by 1d3.
+
+### Potion Alchemy
+1. A [[potion of healing]] becomes a [[potion of extra-healing]].
+2. A [[potion of extra-healing]] becomes a [[potion of greater healing]].
+3. A [[potion of greater healing]] becomes a [[potion of full healing]].
+4. A [[potion of full healing]] — No effect.
+5. A [[potion of gain energy]] becomes a [[potion of greater energy]].
+6. A [[potion of greater energy]] becomes a [[potion of full energy]].
+7. A [[potion of full energy]] — No effect.
+8. A [[potion of restore ability]] becomes a [[potion of gain ability]].
+9. Any potion of gain ability— No effect.
+10. Any other potion becomes [[potion of enlightenment]].
+
+### Dipping
+Charges the dipped item.
