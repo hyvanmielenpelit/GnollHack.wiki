@@ -40,7 +40,6 @@ This will enable automatic adjustment of status lines for you, with a minimum of
 
 - Save: Alt-s
 - Enhance: S
-- Explore mode: Alt-e
 - Take off many: Alt-t
 - Two weapon fighting: Ctrl-x
 - Chat: C
