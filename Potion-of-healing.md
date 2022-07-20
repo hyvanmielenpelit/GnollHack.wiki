@@ -10,4 +10,4 @@ Restores a small amount of hit points.
 
 ## Notes
 - A blessed potion cures ailments.
-- Drinking a blessed potion at max health increases max hit points.
+- Drinking a blessed potion at maximum health increases maximum hit points.
