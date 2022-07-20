@@ -24,7 +24,7 @@ GnollHack is more difficult than NetHack in the end game, and therefore we recom
 - **Experienced difficulty** allows you to play a relatively easy game while learning new mechanics. It can be a right difficulty for many.
 - **Adept difficulty** is probably a bit easier than NetHack, but new mechanics in GnollHack can require time to adjust to, which may increase the difficulty.
 - **Veteran difficulty** will probably feel somewhat like NetHack but can be more difficult, if you do not utilize the new mechanics well.
-- **Expert difficutly** will probably feel more intense than NetHack.
+- **Expert difficulty** will probably feel more intense than NetHack.
 
 If you are a NetHack veteran with many ascensions, we do not recommend starting with the **Standard difficulty**, because you will get lots of hints about things you already know. **Master** and **Grand Master difficulties**, on the other hand, require you to know GnollHack really well, or otherwise they can be overwhelming.
 
