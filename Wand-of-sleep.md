@@ -16,4 +16,4 @@ Shoots a sleeping ray that makes monsters on its way to fall a sleep.
 ## Notes
 - A blessed wand causes a -25% penalty to the saving throw.
 - A cursed wand grants a +25% bonus to the saving throw.
-- Wand skill above Unskilled gives -15% penalty to the saving throw per level.
+- Wand skill above Unskilled gives -10% penalty to the saving throw per level.
