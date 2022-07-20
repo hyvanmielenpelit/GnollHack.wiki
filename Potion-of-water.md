@@ -17,3 +17,8 @@
 
 ### Applications of Unholy Water
 - Dipping an item into a potion unholy water decreases its beautitude by one (i.e. makes an uncursed item cursed or a blessed item uncursed).
+
+### Generating potions of water
+Because blessing and cursing items is very useful in GnollHack, players often want to dilute useless potions into potions of water. You can do this using sinks and some [[fountains]].
+
+Also dipping a stack of potions of water into a single potion of holy water will make the whole stack blessed.
