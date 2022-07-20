@@ -24,8 +24,8 @@
 - Ring of slow digestion — Grants removes normal nutrition consumption and protects from monster digestion attacks
 - Ring of teleportation — Grants teleportiis (random teleportation)
 - Ring of teleport control — Grants teleport control
-- Ring of polymorph — Grants polymorphiis (random polymorphing)
-- Ring of polymorph control — Grants polymorph control
+- [[Ring of polymorph]]
+- [[Ring of polymorph control]]
 - Ring of invisibility — Grants invisibility
 - Ring of see invisible — Grants see invisible
 - Ring of protection from shape changers — Reveals shapechangers and prevents them from polymorphing
