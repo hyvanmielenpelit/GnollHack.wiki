@@ -12,7 +12,7 @@
 - [[Carrot]]
 - Slime mold — Name can be changed in options
 
-### People food
+### People Food
 - Lump of royal jelly
 - Cream pie
 - Candy bar
