@@ -102,7 +102,7 @@ Dilutes a dipped potion. No special effect.
 You can dip a long sword into any fountain except to the fountain of poison, and there's a 1/6 chance that the sword is converted into [[Excalibur]]. This requires, however, that you are lawful and at least experience level 5.
 
 ## Diluting Potions
-Because of the different types of fountains, it is not as easy to dilute potions in them as it is in NetHack. However, you can utilize the following methods to dilute your potions:
+Because of the different types of fountains, it is not as easy to dilute potions in GnollHack as it is in NetHack. However, you can utilize the following methods to dilute your potions:
 - Use the sink. You can now dip potions into it to dilute them.
 - If you find the fountain of spring water, it has abundance of water to dilute potions and blanking scrolls.
 
