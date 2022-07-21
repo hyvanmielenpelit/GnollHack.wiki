@@ -1,3 +1,5 @@
+*This page is out of date.*
+
 ## Major Cantrips
 
 * Protection from Lycanthropy
