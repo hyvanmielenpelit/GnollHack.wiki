@@ -1,45 +1,36 @@
-*This page is out of date.*
-
-## Minor Cantrips
-
-* Jumping
+## Minor Cantrip
+- [[Jumping]]
 
 ## Level 1
-
-* Slow Monster
+- [[Slow monster]]
 
 ## Level 2
-
-* Levitation
+- [[Levitation]]
 
 ## Level 3
-
-* Water Walking
-* Haste Self
+- [[Haste self]]
+- [[Water walking]]
 
 ## Level 4
-
-* Haste Other
-* Mass Slow
-* Teleport Away
+- [[Hold monster]]
+- [[Mass slow]]
+- [[Teleport self]]
 
 ## Level 5
-
-* Circle of Teleportation
-* Controlled Teleport
+- [[Haste monster]]
+- [[Level teleport]]
+- [[Teleport monster]]
 
 ## Level 6
-
-* Level Teleport
+- [[Circle of teleportation]]
+- [[Controlled teleport]]
+- [[Mass hold]]
 
 ## Level 7
-
-* Portal
+- [[Portal]]
 
 ## Level 8
+- [[Controlled level teleport]]
 
-* Controlled Level Teleport
-
-## Level 9
-
-* Time Stop
+## Level 10
+- [[Time stop]]
