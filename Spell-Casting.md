@@ -29,6 +29,9 @@ Spells in a particular spell school get a **bonus to the spell casting success c
 
 Most spell schools use more than one attribute, and in that case they use the highest of the attributes. The attributes used by each spell school are listed above.
 
+### Armor Penalty to Spell Casting
+If a spell has a somatic component, using heavy armor incurs a spell casting penalty. If a spell has a somatic component usually depends on which magic school the spell belongs to. This fact is listed in the above list of magic schools.
+
 ## Spell Casting Success Chance
 Each spell has a chance to cast it successfully. It depends on the following factors:
 1. **Spell level:** -60% per each spell level
