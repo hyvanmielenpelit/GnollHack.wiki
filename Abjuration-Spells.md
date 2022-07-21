@@ -1,55 +1,42 @@
-*This page is out of date.*
-
-## Major Cantrips
-
-* Protection from Lycanthropy
+## Major Cantrip
+- [[Protection from lycanthropy]]
 
 ## Level 1
-
-* Mage Armor
-* Protection from Acid
-* Protection from Poison
-* Shield
+- [[Lower magic resistance]]
+- [[Protection from acid]]
+- [[Protection from poison]]
+- [[Shield]]
 
 ## Level 2
-
-* Protection
-* Protection from Fire
-* Protection from Lightning
-* Protectoin from Cold
+- [[Protection from fire]]
+- [[Protection from lightning]]
+- [[Protection from cold]]
 
 ## Level 3
-
-* Barkskin
-* Forbid Summoning
-* Protection from Curses
-* Protection from Death Magic
-* Protection from Life Draining
+- [[Anti-magic shell]]
+- [[Diminish magic resistance]]
+- [[Reflection]]
 
 ## Level 4
-
-* Lower Magic Resistance
-* Protection from Disintegration
-* Protection from Sickness
-* Stoneskin
+- [[Protection from death magic]]
+- [[Protection from life draining]]
+- [[Protection from sickness]]
 
 ## Level 5
-
-* Protection from Petrification
+- [[Abolish magic resistance]]
+- [[Protection from petrification]]
 
 ## Level 6
-
-* Reflection
+- [[Forbid summoning]]
+- [[Silence]]
 
 ## Level 7
-
-* Anti-Magic Shell
-
-## Level 8
-
-* Globe of Invulnerability
-* Negate Magic Resistance
+- [[Cancellation]]
+- [[Negate magic resistance]]
+- [[Protection from disintegration]]
 
 ## Level 9
+- [[Globe of invulnerability]]
 
-* Divine Intervention
+## Level 10
+- [[Disjunction]]
