@@ -1,15 +1,4 @@
-## Starting Skill for Roles
-
-* Wizard: Basic
-
-## Maximum Skill Level for Roles
-
-* Archaeologist: Basic
-* Caveman: Skilled
-* Monk: Basic
-* Rogue: Skilled
-* Tourist: Basic
-* Wizard: Expert
+*This page is out of date.*
 
 ## Minor Cantrips
 
