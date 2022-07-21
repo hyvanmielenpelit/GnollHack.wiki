@@ -1,19 +1,3 @@
-## Starting Skill for Roles
-
-* Wizard: Basic
-
-## Maximum Skill Level for Roles
-
-* Archaeologist: Basic
-* Barbarian: Basic
-* Caveman: Basic
-* Knight: Skilled
-* Monk: Basic
-* Samurai: Basic
-* Tourist: Basic
-* Valkyrie: Basic
-* Wizard: Expert
-
 ## Minor Cantrips
 
 * Magic Arrow
