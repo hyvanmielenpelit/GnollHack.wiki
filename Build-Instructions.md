@@ -23,6 +23,6 @@
 1. Clone the repository following the steps provided above for the ASCII version (steps 1–4).
 2. Copy the latest tile maps *(not included in the repository)* to the `win\win32` directory.
 3. Copy the latest sound banks *(not included in the repository)* to the `win\win32\banks` directory so that on the first level are `Desktop` and `Mobile` directories.
-4. Choose the **x64** solution platform in the bar.
+4. Choose the **x64** solution platform in the menu bar.
 5. Right click on the GnollHackW project and choose **Analysis and Code Cleanup → Run Code Analysis on GnollHackW**.
 6. You should now be able to find GnollHackW.exe at [directory path of your GnollHack repository]\bin\Debug\x64. Double-click on it to play.
