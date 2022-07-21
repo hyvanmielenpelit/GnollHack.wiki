@@ -71,6 +71,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
 * [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
 * [[Spell Casting]] — Learn about how spell casting works in GnollHack.
+* [[Spells]] — Learn about spells and magic schools in GnollHack.
 * [[Fountains]] — Learn about new fountain types in GnollHack.
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 
