@@ -1,18 +1,3 @@
-## Starting Skill for Roles
-
-* Archaeologist: Basic
-
-## Maximum Skill Level for Roles
-
-* Archaeologist: Expert
-* Monk: Basic
-* Priest: Expert
-* Rogue: Skilled
-* Ranger: Expert
-* Samurai: Basic
-* Tourist: Basic
-* Wizard: Expert
-
 ## Minor Cantrips
 
 * Detect Food
