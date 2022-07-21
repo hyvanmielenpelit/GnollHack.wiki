@@ -1,19 +1,3 @@
-## Starting Skill for Roles
-
-* Monk: Basic
-* Priest (Lawful or Neutral): Basic
-
-## Maximum Skill Level for Roles
-
-* Archaeologist: Basic
-* Healer: Skilled
-* Knight: Skilled
-* Monk: Expert
-* Priest: Expert
-* Ranger: Basic
-* Tourist: Basic
-* Wizard: Skilled
-
 ## Major Cantrips
 
 * Protection from Lycanthropy
