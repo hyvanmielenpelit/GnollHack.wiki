@@ -1,66 +1,49 @@
-*This page is out of date.*
+## Minor Cantrip
+- [[Magic arrow]]
 
-## Minor Cantrips
-
-* Magic Arrow
-
-## Major Cantrips
-
-* Magic Missile
+## Major Cantrip
+- [[Magic missile]]
 
 ## Level 1
-
-* Force Bolt
+- [[Force bolt]]
 
 ## Level 2
-
-* Burning Hands
-* Fire Bolt
+- [[Burning hands]]
+- [[Fire bolt]]
+- [[Magical implosion]]
 
 ## Level 3
-
-* Lightning Bolt
-* Magical Implosion
-* Shocking Touch
+- [[Fireball]]
+- [[Lightning bolt]]
+- [[Shocking touch]]
 
 ## Level 4
-
-* Circle of Magic
-* Fireball
-* Freezing Touch
+- [[Circle of magic]]
+- [[Freezing touch]]
 
 ## Level 5
-
-* Circle of Fire
-* Cone of Cold
-* Drain Life
-* Ice Storm
+- [[Circle of fire]]
+- [[Cone of cold]]
+- [[Ice storm]]
 
 ## Level 6
-
-* Circle of Lightning
-* Fire Storm
-* Power Word Stun
+- [[Circle of lightning]]
+- [[Fire storm]]
+- [[Greater magic missile]]
+- [[Incinerate]]
 
 ## Level 7
-
-* Circle of Frost
-* Thunderstorm
+- [[Circle of frost]]
+- [[Flame burst]]
+- [[Electrocute]]
+- [[Force strike]]
+- [[Thunderstorm]]
 
 ## Level 8
-
-* Magic Storm
-* Power Word Blind
+- [[Glacial grasp]]
+- [[Magic storm]]
+- [[Thunderstrike]]
 
 ## Level 9
-
-* Meteor Swarm
-
-## Level 10
-
-* Disintegrate
-
-## Level 12
-
-* Power Word Kill
-* Sphere of Annihilation
+- [[Greater frost ray]]
+- [[Meteor swarm]]
