@@ -1,38 +1,25 @@
-*This page is out of date.*
+## Minor Cantrip
+- [[Minor healing]]
 
-## Minor Cantrips
-
-* Minor Healing
-
-## Major Cantrips
-
-* Cure Blindness
+## Major Cantrip
+- [[Cure blindness]]
 
 ## Level 1
-
-* Healing
-
-## Level 2
-
-* Cure Sickness
-* Restore Ability
+- [[Healing]]
 
 ## Level 3
-
-* Extra Healing
+- [[Cure sickness]]
+- [[Extra healing]]
 
 ## Level 4
-
-* Cure Petrification
+- [[Cure petrification]]
+- [[Restore ability]]
 
 ## Level 5
-
-* Greater Healing
+- [[Greater healing]]
 
 ## Level 7
-
-* Prodigious Healing
+- [[Prodigious healing]]
 
 ## Level 9
-
-* Full Healing
+- [[Full healing]]
