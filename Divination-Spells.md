@@ -1,3 +1,5 @@
+*This page is out of date.*
+
 ## Minor Cantrips
 
 * Detect Food
