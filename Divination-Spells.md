@@ -7,7 +7,7 @@
 - [[Light]]
 
 ## Level 1
-- [Detect blessedness]]
+- [[Detect blessedness]]
 
 ## Level 2
 - [[Clairvoyance]]
