@@ -1,12 +1,4 @@
-## Starting Skill for Roles
-
-* Priest (Chaotic): Basic
-
-## Maximum Skill Level for Roles
-
-* Priest: Expert
-* Tourist: Basic
-* Wizard: Skilled
+*This page is out of date.*
 
 ## Major Cantrips
 
