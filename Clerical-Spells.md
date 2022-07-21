@@ -1,16 +1,3 @@
-## Starting Skill for Roles
-
-* Priest: Basic
-
-## Maximum Skill Level for Roles
-
-* Healer: Basic
-* Knight: Skilled
-* Monk: Skilled
-* Priest: Expert
-* Samurai: Skilled
-* Tourist: Basic
-
 ## Minor Cantrips
 
 * Commune
