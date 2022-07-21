@@ -1,15 +1,3 @@
-## Starting Skill for Roles
-
-* Monk: Basic
-* Wizard: Basic
-
-## Maximum Skill Level for Roles
-
-* Monk: Skilled
-* Ranger: Basic
-* Tourist: Basic
-* Wizard: Expert
-
 ## Level 1
 
 * Cold-Enchant Item
