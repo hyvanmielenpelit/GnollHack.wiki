@@ -32,7 +32,7 @@
 - [[Death-enchant item]]
 - [[Sphere of charming]]
 
-# Level 9
+## Level 9
 - [[Mass conflict]]
 - [[Sphere of domination]]
 
