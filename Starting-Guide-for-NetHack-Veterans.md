@@ -38,7 +38,7 @@ This will enable automatic adjustment of status lines for you, with a minimum of
 
 ### Rebind the Save key *(optional)*
 
-Normally, you save the game in GnollHack by pressing Alt–s. This is different from NetHack, because we increased the importance of skills in the game and wanted to bind the **enchance** menu to S (as in **s**kills). If you are not fond of this change you can rebind the save key to S by adding the following line to your options file:
+Normally, you save the game in GnollHack by pressing Alt–s. This is different from NetHack, because we increased the importance of skills in the game and wanted to bind the **enchance** menu to S (as in *s*kills). If you are not fond of this change, you can rebind the save key to S by adding the following line to your options file:
 
 `BIND=S:save`
 
