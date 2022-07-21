@@ -1,55 +1,35 @@
-*This page is out of date.*
-
-## Minor Cantrips
-
-* Commune
-
-## Major Cantrips
-
-* Enlightenment
+## Minor Cantrip
+- [[Commune]]
 
 ## Level 1
-
-* Stick to Snake
+- [[Congregate]]
+- [[Create food]]
 
 ## Level 2
-
-* Stick to Cobra
+- [[Create fruits]]
+- [[Protection]]
 
 ## Level 3
-
-* Bless
-* Curse
-* Turn Undead
+- [[Create water]]
+- [[Enlightenment]]
 
 ## Level 4
-
-* Heavenly Warrior
-* Prayer
-* Remove Curse
+- [[Create clay golem]]
+- [[Curse]]
 
 ## Level 5
-
-* Guardian Angel
-* Resurrection
+- [[Bless]]
+- [[Divine endurance]]
+- [[Flame strike]]
+- [[Protection from curses]]
+- [[Remove curse]]
 
 ## Level 6
-
-* Divine Mount
+- [[Resurrection]]
 
 ## Level 7
-
-* Negate Undeath
+- [[Absolution]]
+- [[Divine strength]]
 
 ## Level 8
-
-* Banish Demon
-* Holy Word
-
-## Level 9
-
-* Heavenly Army
-
-## Level 10
-
-* Absolution
+- [[Prayer]]
