@@ -1,33 +1,32 @@
-*This page is out of date.*
+## Minor Cantrip
+- [[Detect food]]
+- [[Minor consultation]]
+- [[Probe]]
 
-## Minor Cantrips
-
-* Detect Food
-* Probe Monster
-
-## Major Cantrips
-
-* Detect Monsters
-* Detect Treasure
-* Light
+## Major Cantrip
+- [[Light]]
 
 ## Level 1
-
-* Detect Unseen
-* Identify
+- [Detect blessedness]]
 
 ## Level 2
-
-* Clairvoyance
+- [[Clairvoyance]]
+- [[Detect monsters]]
 
 ## Level 3
-
-* Telepathy
+- [[Detect treasure]]
+- [[Detect unseen]]
+- [[Identify]]
 
 ## Level 4
+- [[Major consultation]]
 
-* Magic Mapping
+## Level 5
+- [[Telepathy]]
 
 ## Level 6
+- [[Improved monster detection]]
+- [[Magic mapping]]
 
-* Detect Traps
+## Level 7
+- [[Detect traps]]
