@@ -1,3 +1,5 @@
+*This page is out of date.*
+
 ## Level 1
 
 * Cold-Enchant Item
