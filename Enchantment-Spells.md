@@ -1,53 +1,43 @@
-*This page is out of date.*
-
 ## Level 1
-
-* Cold-Enchant Item
-* Confuse Monster
-* Mirror Image
-* Protect Armor
+- [[Mirror image]]
 
 ## Level 2
-
-* Fire-Enchant Item
-* Invisibility
-* Protect Weapon
+- [[Confuse monster]]
+- [[Fire-enchant item]]
 
 ## Level 3
-
-* Charm Monster
-* Enchant Armor
-* Lightning-Enchant Item
+- [[Enchant armor]]
+- [[Fear]]
+- [[Lightning-enchant item]]
+- [[Protect armor]]
 
 ## Level 4
-
-* Enchant Weapon
-* Fear
+- [[Enchant weapon]]
+- [[Invisibility]]
+- [[Protect weapon]]
+- [[Sleep]]
 
 ## Level 5
-
-* Sleep
-* Sphere of Charming
+- [[Cold-enchant item]]
+- [[Mass fear]]
 
 ## Level 6
-
-* Dominate Monster
-* Mass Fear
+- [[Charm monster]]
+- [[Mass sleep]]
 
 ## Level 7
-
-* Mass Charm
-* Mass Sleep
+- [[Dominate monster]]
 
 ## Level 8
+- [[Death-enchant item]]
+- [[Sphere of charming]]
 
-* Death-Enchant Item
-* Sphere of Domination
-
-## Level 9
-
-* Mass Conflict
+# Level 9
+- [[Mass conflict]]
+- [[Sphere of domination]]
 
 ## Level 10
+- [[Mass charm]]
 
-* Mass Domination
+## Level 11
+- [[Mass domination]]
