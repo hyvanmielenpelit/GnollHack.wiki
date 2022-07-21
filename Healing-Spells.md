@@ -1,4 +1,4 @@
-*This page is out of date!*
+*This page is out of date*
 
 ## Minor Cantrips
 
