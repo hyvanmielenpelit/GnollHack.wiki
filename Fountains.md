@@ -32,7 +32,7 @@ When dipped into the fountain:
 10. A [[potion of greater rejuvenation]] becomes a [[potion of full healing]].
 11. Any other potion becomes a [[potion of healing]].
 
-### Dipping
+### Dipping Other Items
 No effect
 
 
@@ -56,7 +56,7 @@ No effect
 11. A [[potion of greater rejuvenation]] becomes a [[potion of full energy]].
 12. Any other potion becomes a [[potion of gain energy]].
 
-### Dipping
+### Dipping Other Items
 No effect
 
 ## Fountain of Power
@@ -89,7 +89,7 @@ Usually, dipping a potion into a fountain of power improves the power of the pot
 18. A [[potion of lightning speed]] — No effect.
 19. Any other potion becomes a [[potion of enlightenment]].
 
-### Dipping
+### Dipping Other Items
 Charges the dipped item.
 
 ## Fountain of Poison
@@ -99,14 +99,14 @@ You get poisoned.
 ### Potion Alchemy
 A dipped potion becomes a [[potion of poison]].
 
-### Dipping
+### Dipping Other Items
 A dipped weapon becomes poisoned.
 
 ## Fountain of Spring Water
 ### Drinking
 No effect.
 
-### Potion Alchemy and Dipping
+### Potion Alchemy and Dipping Other Items
 Dilutes a dipped potion. No special effect.
 
 ## Dipping for Excalibur
