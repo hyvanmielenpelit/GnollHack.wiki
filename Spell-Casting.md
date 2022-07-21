@@ -7,18 +7,18 @@ Spells have 14 different levels:
 ## Spell Schools
 Spells can belong to one of the following spell schools:
 
-- **Abjuration:** Int/Wis
-- **Arcane:** Int 
-- **Celestial:** Wis/Cha
-- **Clerical:** Wis/Cha
-- **Conjuration:** Int/Cha
-- **Divination:** Int/Wis/Cha (Any)
-- **Enchantment:** Int/Cha
-- **Healing:** Wis
-- **Movement:** Int/Wis
-- **Nature:** Wis/Cha
-- **Necromancy:** Wis/Cha
-- **Transmutation:** Int/Wis/Cha (Any)
+- **Abjuration** — Int/Wis, non-somatic
+- **Arcane** — Int, somatic
+- **Celestial** — Wis/Cha, non-somatic
+- **Clerical** — Wis/Cha, non-somatic
+- **Conjuration** — Int/Cha, somatic
+- **Divination** — Int/Wis/Cha (Any), non-somatic
+- **Enchantment** — Int/Cha, non-somatic
+- **Healing** — Wis, non-somatic
+- **Movement** — Int/Wis, somatic
+- **Nature** — Wis/Cha, non-somatic
+- **Necromancy** — Wis/Cha, non-somatic
+- **Transmutation** — Int/Wis/Cha (Any), somatic
 
 ### Attribute Bonus to Spell Casting Success Chance
 
