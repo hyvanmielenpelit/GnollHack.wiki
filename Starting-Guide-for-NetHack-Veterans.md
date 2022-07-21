@@ -36,7 +36,7 @@ You should be playing GnollHack with **at least 4 status lines**. If you are usi
 
 This will enable automatic adjustment of status lines for you, with a minimum of 4 status lines.
 
-### Rebind the Save key *(optional)*
+### Rebind the Save Key *(Optional)*
 
 Normally, you save the game in GnollHack by pressing Alt–s. This is different from NetHack, because we increased the importance of skills in the game and wanted to bind the **enchance** menu to S (as in *s*kills). If you are not fond of this change, you can rebind the save key to S by adding the following line to your options file:
 
