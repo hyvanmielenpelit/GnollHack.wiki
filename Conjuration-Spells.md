@@ -1,14 +1,3 @@
-## Starting Skill for Roles
-
-* Ranger: Basic
-
-## Maximum Skill Level for Roles
-
-* Priest: Skilled
-* Ranger: Expert
-* Tourist: Basic
-* Wizard: Expert
-
 ## Minor Cantrips
 
 * Summoning Call
