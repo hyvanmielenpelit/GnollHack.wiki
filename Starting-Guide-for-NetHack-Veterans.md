@@ -29,12 +29,19 @@ GnollHack is more difficult than NetHack in the end game, and therefore we recom
 If you are a NetHack veteran with many ascensions, we do not recommend starting with the **Standard difficulty**, because you will get lots of hints about things you already know. **Master** and **Grand Master difficulties**, on the other hand, require you to know GnollHack really well, or otherwise they can be overwhelming.
 
 ## Options
-
+### Enable 4 Statuslines
 You should be playing GnollHack with **at least 4 status lines**. If you are using the curses interface, we recommend setting the following in your options file:
 
 `OPTIONS=autostatuslines,statuslines:4`
 
 This will enable automatic adjustment of status lines for you, with a minimum of 4 status lines.
+
+### Rebind the Save key *(optional)*
+
+Normally, you save the game in GnollHack by pressing Alt–s. This is different from NetHack, because we increased the importance of skills in the game and wanted to bind the **enchance** menu to S (as in **s**kills). If you are not fond of this change you can rebind the save key to S by adding the following line to your options file:
+
+`BIND=S:save`
+
 
 ## Changed Command Keys
 
