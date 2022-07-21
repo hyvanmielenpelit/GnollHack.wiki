@@ -1,51 +1,37 @@
-*This page is out of date.*
-
-## Minor Cantrips
-
-* Knock
-* Wizard Lock
-
-## Major Cantrips
-
-* Create Paper Golem
+## Minor Cantrip
+- [[Create paper golem]]
+- [[Knock]]
+- [[Wizard lock]]
 
 ## Level 1
-
-* Create Gold Golem
-* Create Wood Golem
+- [[Create gold golem]]
 
 ## Level 2
-
-* Create Clay Golem
+- [[Dig]]
 
 ## Level 3
+- [[Stone to flesh]]
+- [[Water breathing]]
 
-* Create Stone Golem
-* Dig
-* Stone to Flesh
-* Water Breathing
+## Level 4
+- [[Create glass golem]]
+- [[Create stone golem]]
 
 ## Level 5
-
-* Cancellation
-* Lower Water
-* Polymorph
+- [[Create gemstone golem]]
+- [[Lower water]]
+- [[Titan strength]]
 
 ## Level 6
-
-* Create Iron Golem
-* Create Glass Golem
-
-## Level 7
-
-* Touch of Petrification
+- [[Create iron golem]]
+- [[Polymorph]]
 
 ## Level 8
-
-* Create Gemstone Golem
-* Flesh to Stone
+- [[Touch of petrification]]
 
 ## Level 9
+- [[Create silver golem]]
+- [[Flesh to stone]]
 
-* Create Silver Golem
-* Gaze of Medusa
+## Level 10
+- [[Disintegrate]]
