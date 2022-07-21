@@ -1,16 +1,4 @@
-## Starting Skill for Roles
-
-* Monk: Basic
-
-## Maximum Skill Level for Roles
-
-* Barbarian: Basic
-* Monk: Expert
-* Rogue: Skilled
-* Ranger: Basic
-* Tourist: Expert
-* Valkyrie: Basic
-* Wizard: Expert
+*This page is out of date.*
 
 ## Minor Cantrips
 
