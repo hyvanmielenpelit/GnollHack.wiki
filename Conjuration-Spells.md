@@ -1,55 +1,45 @@
-*This page is out of date.*
-
-## Minor Cantrips
-
-* Summoning Call
+## Minor Cantrip
+- [[Summoning call]]
 
 ## Level 1
-
-* Create Familiar
+- [[Create familiar]]
+- [[Mage armor]]
 
 ## Level 2
-
-* Stinking Cloud
+- [[Stinking cloud]]
 
 ## Level 3
-
-* Animate Water
-* Create Monster
+- [[Animate water]]
 
 ## Level 4
-
-* Animate Earth
-* Faithful Hound
+- [[Animate air]]
+- [[Animate earth]]
+- [[Create monster]]
 
 ## Level 5
-
-* Animate Fire
+- [[Animate fire]]
+- [[Greater animate water]]
 
 ## Level 6
-
-* Call Hierarch Modron
+- [[Greater animate air]]
+- [[Greater animate earth]]
+- [[Summon dragon]]
 
 ## Level 7
-
-* Animate Air
+- [[Greater animate fire]]
 
 ## Level 8
-
-* Summon Demon
+- [[Summon ancient dragon]]
 
 ## Level 9
-
-* Call Demogorgon
+- [[Great Yendorian summoning]]
 
 ## Level 10
-
-* Great Yendorian Summoning
+- [[Call hierarch modron]]
+- [[Wish]]
 
 ## Level 11
-
-* Black Blade of Disaster
+- [[Black blade of disaster]]
 
 ## Level 12
-
-* Wish
+- [[Sphere of annihilation]]
