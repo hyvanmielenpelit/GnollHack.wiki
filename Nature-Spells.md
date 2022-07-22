@@ -17,6 +17,7 @@
 ## Level 3
 - [[Summon cockatrice]]
 - [[Summon giant spider]]
+- [[Summon giant spider]]
 
 ## Level 4
 - [[Barkskin]]
