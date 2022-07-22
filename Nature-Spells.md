@@ -39,11 +39,9 @@
 - [[Summon owlbear patriarch]]
 
 ## Level 8
+- [[Power word stun]]
 - [[Stick to giant anaconda]]
 - [[Summon purple worm]]
-
-## Level 8
-- [[Power word stun]]
 
 ## Level 9
 - [[Summon gargantuan cockatrice]]
