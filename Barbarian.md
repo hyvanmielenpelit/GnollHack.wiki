@@ -28,23 +28,24 @@ Strong melee warrior with poison resistance.
 Starting skills / Maximum skill levels for Chaotic Human Barbarian. 
 
 ### Combat Skills                                                
-  * **Bare handed combat:** Basic/Master
-  * **Two weapon combat:** Unskilled/Expert
-  * **Shield:** Unskilled/Expert
-  * **Dodge:** Unskilled/Master
+* **Bare handed combat:** Basic/Master
+* **Two weapon combat:** Unskilled/Expert
+* **Shield:** Unskilled/Expert
+* **Dodge:** Unskilled/Master
 
 ### Weapon Skills                                                
-  * **Axe:** Basic/Grand Master
-  * **Bludgeoning weapon:** Unskilled/Master
-  * **Bow:** Unskilled/Expert
-  * **Dagger:** Unskilled/Master
-  * **Flail:** Unskilled/Master
-  * **Pick-axe:** Unskilled/Expert
-  * **Quarterstaff:** Unskilled/Expert
-  * **Spear:** Unskilled/Expert
-  * **Sword:** Basic/Grand Master
-  * **Thrown weapon:** Unskilled/Expert
+* **Axe:** Basic/Grand Master
+* **Bludgeoning weapon:** Unskilled/Master
+* **Bow:** Unskilled/Expert
+* **Crossbow:** Unskilled/Expert
+* **Dagger:** Unskilled/Master
+* **Flail:** Unskilled/Master
+* **Pick-axe:** Unskilled/Expert
+* **Quarterstaff:** Unskilled/Expert
+* **Spear:** Unskilled/Expert
+* **Sword:** Basic/Grand Master
+* **Thrown weapon:** Unskilled/Expert
 
 ### Non-Combat Skills                                            
-  * **Disarm trap:** Unskilled/Skilled
-  * **Riding:** Unskilled/Basic                   
+* **Disarm trap:** Unskilled/Skilled
+* **Riding:** Unskilled/Basic                   
