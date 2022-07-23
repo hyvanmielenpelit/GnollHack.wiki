@@ -1,6 +1,6 @@
 We cannot include **tile maps** and **FMOD sound banks** in the repository, because they are simply too big. You need to get the files from us.
 
-## Tile maps
+## Tile Maps
 
 Tile maps are two large PNG files.
 
