@@ -31,8 +31,8 @@ Versatile traveller that can specialize in almost every combat and magic skill.
 Starting skills / Maximum skill levels for Neutral Human Tourist.
 
 ### Combat Skills 
-- **Bare handed combat:** Unskilled/Master 
-- **Two weapon combat:** Unskilled/Master 
+- **Bare handed combat:** Unskilled/Expert
+- **Two weapon combat:** Unskilled/Expert
 - **Shield:** Unskilled/Expert
 - **Wand:** Unskilled/Expert 
 - **Dodge:** Unskilled/Expert
@@ -42,7 +42,7 @@ Starting skills / Maximum skill levels for Neutral Human Tourist.
 - **Bludgeoning weapon:** Basic/Master 
 - **Bow:** Unskilled/Expert 
 - **Crossbow:** Unskilled/Expert 
-- **Dagger:** Unskilled/Master 
+- **Dagger:** Unskilled/Expert 
 - **Flail:** Unskilled/Expert 
 - **Pick-axe:** Unskilled/Expert 
 - **Polearm:** Unskilled/Expert 
@@ -65,5 +65,5 @@ Starting skills / Maximum skill levels for Neutral Human Tourist.
 - **Transmutation spell:** Unskilled/Expert 
 
 ### Non-Combat Skills 
-- **Disarm trap:** Unskilled/Master 
+- **Disarm trap:** Unskilled/Expert
 - **Riding:** Unskilled/Expert
