@@ -78,3 +78,4 @@ The package is now signed and ready to be uploaded to Google Play Store.
 
 ## Notes
 - If you have updated mobile sound banks, you need to get their SHA256 fingerprints (using 7-zip, for example) and put them into **ghsettings.json** file under the Assets directory in the **GnollHackClient project**. This you must do before debugging or creating an archive package.
+- There are also some additional hurdles, when you publish the game to Google Play Store, which are not covered in this guide.
