@@ -18,7 +18,7 @@ They are in respective subdirectories: Desktop and Mobile. The sound banks are:
 - Master.bank
 - Master.strings.bank
 
-Both desktop and mobile sound banks have the same name.
+Both desktop and mobile sound banks have the same names.
 
 ## Installing the Files
 
