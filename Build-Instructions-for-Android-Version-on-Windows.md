@@ -33,7 +33,7 @@ Each time you start development in Visual Studio, you must also do:
 8. Select **Debug** as your solution configuration in the menu bar.
 9. Hit the green Start button to debug.
 
-## Creating APK/ABB Package
+## Creating APK/AAB Package
 
 1. Select the desired package format in the project options.
 2. Select **ARM64** as your solution platform in the menu bar.
@@ -43,5 +43,36 @@ Each time you start development in Visual Studio, you must also do:
 
 This will create an unsigned APK/ABB package.
 
-## Signing APK/ABB
+## Signing APK/AAB
+
+Once the APK/AAB package has been created, you need to sign it.
+
+### 1. Creating the Keystore File
+
+- In the Archive Manager, find the created archive and select **Distribute**.
+
+### 2. Downloading Java
+
+- [Download JDK](https://www.oracle.com/java/technologies/javase-downloads.html)
+
+### 3. Signing the Package with **jarsigner**
+
+1. In the Archive Manager, find the created archive and select **Open Folder**.
+2. Open Windows Powershell (or Terminal in Windows 11)
+    - You can right-click the File Explorer window and select **Open in Terminal** in Windows 11.
+    - You can find **File → Open in Windows Powershell** in the menu in Windows 10.
+
+Then write:
+
+`&"C:\Program Files\Java\jdk-[jdk-version]\bin\jarsigner" -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore "[created-key-store-location]" ./[your-package-name] [your-keystore-identity]`
+
+where:
+- [jdk-version] is the version of JDK installed, for example, `16.0.2`.
+- [created-key-store-location] is the location of the keystore created above, for example, `C:\Users\tommi\AppData\Local\Xamarin\Mono for Android\Keystore\tommi-hmp\tommi-hmp.keystore`
+- [your-package-name] is the name of your package, for example, `com.soundmindentertainment.gnollhack.aab`. Note that it includes the file extension.
+- [your-keystore-identity] is the name of the identity for which the keystore file was created, for example, `tommi-hmp`.
+
+For example, our command is:
+
+`&"C:\Program Files\Java\jdk-16.0.2\bin\jarsigner" -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore "C:\Users\tommi\AppData\Local\Xamarin\Mono for Android\Keystore\tommi-hmp\tommi-hmp.keystore" ./com.soundmindentertainment.gnollhack.aab tommi-hmp`
 
