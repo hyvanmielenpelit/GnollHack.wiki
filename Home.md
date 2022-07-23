@@ -96,7 +96,7 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 ## Development Information
 * [[Build Instructions for ASCII Version on Linux]]
 * [[Build Instructions for ASCII Version on Windows]]
-* [[Build Instructions for GUI Version on Windows]]
+* [[Build Instructions for Windows GUI Version on Windows]]
 * [[Build Instructions for Android Version on Windows]]
 * [[Build Instructions for iOS Version on Windows]]
 * [[Mobile Version Development]] — The technologies and the history of the mobile version of GnollHack.
