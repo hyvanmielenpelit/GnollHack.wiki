@@ -26,7 +26,7 @@
 5. Select **Debug** as your solution configuration in the menu bar.
 6. Hit the green Start button to start debugging.
 
-## Creating APK/AAB Package
+## Creating APK/AAB Archive Package
 
 1. Select the desired package format in the project options.
 2. Select **ARM64** as your solution platform in the menu bar.
