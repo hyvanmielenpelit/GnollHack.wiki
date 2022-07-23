@@ -74,3 +74,6 @@ For example, our command is:
 `&"C:\Program Files\Java\jdk-16.0.2\bin\jarsigner" -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore "C:\Users\tommi\AppData\Local\Xamarin\Mono for Android\Keystore\tommi-hmp\tommi-hmp.keystore" ./com.soundmindentertainment.gnollhack.aab tommi-hmp`
 
 The package is now signed and ready to be uploaded to Google Play Store.
+
+## Notes
+- If you have updated mobile sound banks, you need to get their SHA256 fingerprints (using 7-zip, for example) and put them into **ghsettings.json** file under the Assets directory in the **GnollHackClient project**. This you must do before debugging or creating an archive package.
