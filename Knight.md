@@ -61,3 +61,7 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 ### Non-Combat Skills                                
   * **Disarm trap:** Unskilled/Basic       
   * **Riding:** Basic/Expert      
+
+## Racial Adjustments
+### Dwarf
+- **Pick-axe:** Unskilled/Grand Master
