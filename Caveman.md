@@ -50,9 +50,9 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 ### Spell Casting Skills                             
 * **Nature spell:** Basic/Master
 
+### Non-Combat Skills                                
+* **Disarm trap:** Unskilled/Basic       
+
 ## Racial Adjustments
 ### Gnoll
 - **Flail:** Unskilled/Grand Master
-
-### Non-Combat Skills                                
-* **Disarm trap:** Unskilled/Basic       
