@@ -12,11 +12,8 @@
 1. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. Set **GnollHackClient.Android** as a startup project.
-
-Each time you start development in Visual Studio, you must also do:
-
-1. Start Windows Subsystem for Linux (WSL) from the start menu.
-2. In WSL, start SSH by typing `sudo service start ssh`.
+4. Start Windows Subsystem for Linux (WSL) from the start menu.
+5. In WSL, start SSH by typing `sudo service start ssh`.
 
 ## Debugging
 
