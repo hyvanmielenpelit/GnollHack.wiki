@@ -5,6 +5,7 @@
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]]
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
+4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
 
 ## Attaching Android Device
 
@@ -26,8 +27,21 @@ Each time you start development in Visual Studio, you must also do:
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. Set **GnollHackClient.Android** as a startup project.
 4. Select your **Android device** in the menu bar.
-5. If you want to use Xamarin Debugger, enable **Fast Deployment** in the project options.
+5. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
 6. C++ debugger works with and without **Fast Deployment**.
-7. Select ARM64 as your solution platform in the menu bar.
-8. Select debug as your solution configuration in the menu bar.
+7. Select **ARM64** as your solution platform in the menu bar.
+8. Select **Debug** as your solution configuration in the menu bar.
 9. Hit the green Start button to debug.
+
+## Creating APK/ABB Package
+
+1. Select the desired package format in the project options.
+2. Select **ARM64** as your solution platform in the menu bar.
+3. Select **Release** as your solution configuration in the menu bar.
+4. Disable **Fast deployment** in the Android options.
+5. Select **Build → Archive** or right-click on the project and select **Archive**.
+
+This will create an unsigned APK/ABB package.
+
+## Signing APK/ABB
+
