@@ -4,20 +4,8 @@
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-
-## Attaching Android Device
-
-1. Enable Developer Mode on your Android device.
-2. Enable USB Debugging in Developer Settings.
-3. Attach your Android device to your computer using a USB cable.
-4. Allow USB debugging on the device when asked.
-
-## Starting Windows Subsystem for Linux
-
-Each time you start development in Visual Studio, you must also do:
-
-1. Start WSL from the start menu.
-2. In WSL, start SSH by typing `sudo service start ssh`.
+5. Enable Developer Mode on your Android device.
+6. Enable USB Debugging in Developer Settings.
 
 ## Before Debugging or Creating Archive
 
@@ -25,8 +13,15 @@ Each time you start development in Visual Studio, you must also do:
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. Set **GnollHackClient.Android** as a startup project.
 
+Each time you start development in Visual Studio, you must also do:
+
+1. Start Windows Subsystem for Linux (WSL) from the start menu.
+2. In WSL, start SSH by typing `sudo service start ssh`.
+
 ## Debugging
 
+1. Attach your Android device to your computer using a USB cable.
+2. Allow USB debugging on the device if asked.
 1. Select your **Android device** in the menu bar.
 2. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
 3. C++ debugger works with and without **Fast Deployment**.
