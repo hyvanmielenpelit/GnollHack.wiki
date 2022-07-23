@@ -7,7 +7,7 @@
 5. Enable Developer Mode on your Android device.
 6. Enable USB Debugging in Developer Settings.
 
-## Before Debugging or Creating Archive
+## Startting Debugging or Creating Archive
 
 1. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
 2. [[Install Tile Maps and FMOD Sound Banks]]
