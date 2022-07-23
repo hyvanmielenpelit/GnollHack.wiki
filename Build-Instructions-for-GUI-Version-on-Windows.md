@@ -2,8 +2,11 @@
 
 1. Install Visual Studio — [[Visual Studio Installation for ASCII and Windows GUI Version Development]].
 2. Clone Repository — [[Clone Repository in Visual Studio]].
-3. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
-4. [[Install Tile Maps and FMOD Sound Banks]]
+
+## Tasks in Visual Studio
+
+1. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
+2. [[Install Tile Maps and FMOD Sound Banks]]
 
 ## Build
 
