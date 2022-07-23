@@ -1,13 +1,14 @@
-## Download Visual Studio 2022 Community
+## 1. Download Visual Studio 2022 Community
 - https://visualstudio.microsoft.com/vs/community/
 
-## Workloads
+## 2. Run Installer
 
+### Install Workloads
 Install the following workloads:
 
 1. Desktop development with C++
 
-## Individual components
+### Install Individual components
 
 Install the following individual components:
 
