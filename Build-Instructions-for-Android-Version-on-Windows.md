@@ -6,8 +6,7 @@ You need a **Windows computer** and an **Android device** to follow these instru
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-5. Enable Developer Mode on your Android device.
-6. Enable USB Debugging in Developer Settings on your Android device.
+5. Enable Developer Mode and USB Debugging on your Android device — [Configure on-device developer options in Android](https://developer.android.com/studio/debug/dev-options)
 
 ## Startting Debugging or Creating Archive
 
