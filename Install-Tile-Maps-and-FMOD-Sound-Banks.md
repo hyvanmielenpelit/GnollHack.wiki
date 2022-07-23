@@ -7,8 +7,8 @@ Tile maps are two large PNG files.
 ## FMOD Sound Banks
 There are 6 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
 
-- There are 3 desktop sound banks, which are used for Windows.
-- There are 3 mobile sound banks, which are used for Android and iOS.
+- There are 3 desktop sound banks, which are used for the Windows GUI version.
+- There are 3 mobile sound banks, which are used for the Android and iOS versions.
 
 They are in respective subdirectories (Desktop and Mobile) so that there are total of six files.
 
