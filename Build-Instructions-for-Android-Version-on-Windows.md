@@ -43,7 +43,7 @@ Once the APK/AAB package has been created, you need to sign it.
 ### 1. Creating the Keystore File
 
 1. In the Archive Manager, find the created archive and select **Distribute**.
-2. Select Ad Hoc.
+2. Select **Ad Hoc**.
 3. Click the green plus sign to add new **signing identity**.
 4. Fill all the fields and hit Create.
 5. Double-click the created identity in the identity list.
