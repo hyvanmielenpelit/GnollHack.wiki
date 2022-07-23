@@ -13,10 +13,12 @@
 3. Attach your Android device to our computer using a USB cable.
 4. Allow USB debugging when asked.
 
-## Start Windows Subsystem for Linux
+## Starting Windows Subsystem for Linux
 
-1. Start WSL from the start menu
-2. Start SSH
+Each time you start development in Visual Studio, you must also do:
+
+1. Start WSL from the start menu.
+2. Start SSH by typing `sudo service start ssh`.
 
 ## Debug
 
