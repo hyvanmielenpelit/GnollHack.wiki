@@ -28,7 +28,7 @@
 
 ## Creating APK/AAB Archive Package
 
-1. Select the desired package format in the Android options.
+1. Select the desired package format (APK or "bundle" for AAB) in the Android options.
 2. Select **ARM64** as your solution platform in the menu bar.
 3. Select **Release** as your solution configuration in the menu bar.
 4. Disable **Fast deployment** in the Android options.
