@@ -19,17 +19,20 @@ Each time you start development in Visual Studio, you must also do:
 1. Start WSL from the start menu.
 2. In WSL, start SSH by typing `sudo service start ssh`.
 
-## Debugging
+## Before Debugging or Creating Archive
 
 1. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. Set **GnollHackClient.Android** as a startup project.
-4. Select your **Android device** in the menu bar.
-5. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
-6. C++ debugger works with and without **Fast Deployment**.
-7. Select **ARM64** as your solution platform in the menu bar.
-8. Select **Debug** as your solution configuration in the menu bar.
-9. Hit the green Start button to start debugging.
+
+## Debugging
+
+1. Select your **Android device** in the menu bar.
+2. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
+3. C++ debugger works with and without **Fast Deployment**.
+4. Select **ARM64** as your solution platform in the menu bar.
+5. Select **Debug** as your solution configuration in the menu bar.
+6. Hit the green Start button to start debugging.
 
 ## Creating APK/AAB Package
 
