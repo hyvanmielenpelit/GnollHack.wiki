@@ -9,8 +9,8 @@
 
 1. Enable Developer Mode on your Android device.
 2. Enable USB Debugging in Developer Settings.
-3. Attach your Android device to our computer using a USB cable.
-4. Allow USB debugging when asked.
+3. Attach your Android device to your computer using a USB cable.
+4. Allow USB debugging on the device when asked.
 
 ## Starting Windows Subsystem for Linux
 
