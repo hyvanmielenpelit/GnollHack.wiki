@@ -55,9 +55,8 @@ Starting skills / Maximum skill levels for Neutral Human Monk.
 * **Dodge:** Basic/Grand Master
 
 ### Weapon Skills   
-* **Crossbow:** Unskilled/Basic 
 * **Quarterstaff:** Unskilled/Expert 
-* **Spear:** Unskilled/Expert 
+* **Sling:** Unskilled/Expert 
 * **Thrown weapon:** Unskilled/Expert 
 
 ### Spell Casting Skills  
