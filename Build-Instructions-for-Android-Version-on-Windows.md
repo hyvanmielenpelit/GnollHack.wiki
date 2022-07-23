@@ -4,7 +4,7 @@
 
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]].
 2. Clone Repository — [[Clone Repository in Visual Studio]].
-3. [[Install Windows Subsystem for Linux]]
+3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 
 ## Attaching Android Device
 
