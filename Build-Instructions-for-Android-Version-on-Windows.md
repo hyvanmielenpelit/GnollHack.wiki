@@ -19,13 +19,13 @@ You need a **Windows computer** and an **Android device** to follow these instru
 ## Debugging
 
 1. Attach your Android device to your computer using a USB cable.
-2. Allow USB debugging on the device if asked.
+2. Allow **USB debugging** on the device if asked.
 1. Select your **Android device** in the menu bar.
 2. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
 3. C++ debugger works with and without **Fast Deployment**.
 4. Select **ARM64** as your solution platform in the menu bar.
 5. Select **Debug** as your solution configuration in the menu bar.
-6. Hit the green Start button to start debugging.
+6. Hit the green **Start button** to start debugging.
 
 ## Creating APK/AAB Archive Package
 
@@ -85,5 +85,5 @@ The package is now signed and ready to be uploaded to Google Play Store.
 
 ## Notes
 
-- If you have updated mobile sound banks, you need to get their SHA256 fingerprints (using 7-zip, for example) and put them into **ghsettings.json** file under the Assets directory in the **GnollHackClient** project. This you must do before debugging or creating an archive package.
+- If you have updated mobile sound banks, you need to get their SHA256 fingerprints (using 7-zip, for example) and put them into **ghsettings.json** file under the **Assets** directory in the **GnollHackClient** project. This you must do before debugging or creating an archive package.
 - When you publish the game to Google Play Store, you also need to remember to add the version number in the Android manifest by 1.
