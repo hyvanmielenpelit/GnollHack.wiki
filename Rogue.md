@@ -53,3 +53,7 @@ Starting skills / Maximum skill levels for Chaotic Human Rogue.
 ### Non-Combat Skills 
 - **Disarm trap:** Basic/Grand Master
 - **Riding:** Unskilled/Skilled
+
+## Racial Adjustments
+### Gnoll
+- **Flail:** Unskilled/Master
