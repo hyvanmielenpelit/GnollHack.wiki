@@ -22,7 +22,7 @@ Make sure Visual Studio 2022 is installed and up to date. You need the following
 1. MSVC v141 - VS 2017 C++ x64/x86 build tools (v14.16)
 2. MSVC v142 - VS 2017 C++ x64/x86 build tools (v14.129-16.11)
 
-#### Additional Workloads for Android and iOS Versions of Game
+#### Additional Individual Components for Android and iOS Versions of Game
 
 3. Windows 10 SDK (10.0.18362.0)
 4. .NET Core 3.1 Runtime (LTS)
