@@ -1,3 +1,5 @@
+*This page is still incomplete.*
+
 ## Preparation
 
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]].
