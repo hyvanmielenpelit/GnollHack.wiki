@@ -62,12 +62,11 @@ Once the APK/AAB package has been created, you need to sign it.
 
 Then write:
 
-`&"C:\Program Files\Java\jdk-[jdk-version]\bin\jarsigner" -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore "[created-key-store-location]" ./[your-package-name] [your-keystore-identity]`
+`&"C:\Program Files\Java\jdk-[jdk-version]\bin\jarsigner" -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore "[created-key-store-location]" ./com.soundmindentertainment.gnollhack.aab [your-keystore-identity]`
 
 where:
 - [jdk-version] is the version of JDK installed, for example, `16.0.2`.
 - [created-key-store-location] is the location of the keystore created above, for example, `C:\Users\tommi\AppData\Local\Xamarin\Mono for Android\Keystore\tommi-hmp\tommi-hmp.keystore`
-- [your-package-name] is the name of your package, for example, `com.soundmindentertainment.gnollhack.aab`. Note that it includes the file extension.
 - [your-keystore-identity] is the name of the identity for which the keystore file was created, for example, `tommi-hmp`.
 
 For example, our command is:
