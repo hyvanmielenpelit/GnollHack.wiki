@@ -51,3 +51,7 @@ Starting skills / Maximum skill levels for Lawful Human Valkyrie.
 ### Non-Combat Skills 
 - **Disarm trap:** Unskilled/Skilled 
 - **Riding:** Unskilled/Skilled
+
+## Racial Adjustments
+### Dwarf
+- **Pick-axe:** Unskilled/Grand Master
