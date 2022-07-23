@@ -26,4 +26,8 @@ Each time you start development in Visual Studio, you must also do:
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. Set GnollHackClient.Android as a startup project.
 4. Select your Android device in the menu bar.
-5. Hit the Run button to debug.
+5. If you want to use Xamarin Debugger, enable **Fast Deployment** in the project options.
+6. C++ debugger works with and without **Fast Deployment**.
+7. Select ARM64 as your solution platform in the menu bar.
+8. Select debug as your solution configuration in the menu bar.
+9. Hit the Run button to debug.
