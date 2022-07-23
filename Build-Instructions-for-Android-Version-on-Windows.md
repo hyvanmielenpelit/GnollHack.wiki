@@ -1,11 +1,13 @@
 ## Preparation
 
+You need a **Windows computer** and an **Android device** to follow these instructions. We recommend having 16 GB or 32 GB RAM on the Windows computer.
+
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]]
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
 5. Enable Developer Mode on your Android device.
-6. Enable USB Debugging in Developer Settings.
+6. Enable USB Debugging in Developer Settings on your Android device.
 
 ## Startting Debugging or Creating Archive
 
