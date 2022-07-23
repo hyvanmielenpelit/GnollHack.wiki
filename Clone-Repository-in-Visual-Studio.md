@@ -7,4 +7,4 @@ You can do it as follows:
 2. Enter `https://github.com/hyvanmielenpelit/GnollHack.git` as **repository location**.
 3. Enter `C:\Repositories\hyvanmielenpelit\GnollHack` as **path**.
 4. Click "Clone" to download the sources from GitHub.
-5. Open GnollHack.sln from [directory path of your GnollHack repository]/win/win32/vs2017 in Visual Studio.
+5. Open **GnollHack.sln** from `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
