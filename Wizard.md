@@ -30,14 +30,9 @@ Starting skills / Maximum skill levels for Chaotic Human Wizard.
 - **Dodge:** Unskilled/Expert
 
 ### Weapon Skills 
-- **Axe:** Unskilled/Basic 
-- **Bludgeoning weapon:** Unskilled/Basic 
 - **Dagger:** Unskilled/Expert 
-- **Polearm:** Unskilled/Basic 
 - **Quarterstaff:** Basic/Expert 
-- **Sling:** Unskilled/Basic 
-- **Spear:** Unskilled/Basic 
-- **Sword:** Unskilled/Basic 
+- **Sword:** Unskilled/Basic
 - **Thrown weapon:** Unskilled/Skilled 
 
 ### Spell Casting Skills 
@@ -50,5 +45,5 @@ Starting skills / Maximum skill levels for Chaotic Human Wizard.
 - **Transmutation spell:** Basic/Grand Master
 
 ### Non-Combat Skills
-- **Disarm trap:** Unskilled/Basic 
-- **Riding:** Unskilled/Basic 
+- **Disarm trap:** Unskilled/Basic
+- **Riding:** Unskilled/Basic
