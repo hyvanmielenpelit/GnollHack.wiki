@@ -50,7 +50,7 @@ Once the APK/AAB package has been created, you need to sign it.
 6. Select **View in Explorer**.
 7. Write down the full path to the keystore file. You will need it later, when you sign archives with **jarsigner**.
 
-### 2. Downloading Java
+### 2. Download Java Development Kit
 
 - [Download JDK](https://www.oracle.com/java/technologies/javase-downloads.html)
 
