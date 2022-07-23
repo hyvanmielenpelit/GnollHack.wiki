@@ -19,7 +19,7 @@ Each time you start development in Visual Studio, you must also do:
 1. Start WSL from the start menu.
 2. In WSL, start SSH by typing `sudo service start ssh`.
 
-## Debug
+## Debugging
 
 1. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
 2. [[Install Tile Maps and FMOD Sound Banks]]
@@ -29,7 +29,7 @@ Each time you start development in Visual Studio, you must also do:
 6. C++ debugger works with and without **Fast Deployment**.
 7. Select **ARM64** as your solution platform in the menu bar.
 8. Select **Debug** as your solution configuration in the menu bar.
-9. Hit the green Start button to debug.
+9. Hit the green Start button to start debugging.
 
 ## Creating APK/AAB Package
 
