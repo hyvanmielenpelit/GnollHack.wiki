@@ -1,0 +1,18 @@
+We cannot include **tile maps** and **FMOD sound banks** in the repository, because they are simply too big. You need to get the files from us.
+
+## Tile maps
+
+Tile maps are two large PNG files.
+
+## FMOD Sound Banks
+There are 6 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
+
+- There are 3 desktop sound banks, which are used for Windows.
+- There are 3 mobile sound banks, which are used for Android and iOS.
+
+They are in respective subdirectories (Desktop and Mobile) so that there are total of six files.
+
+## Installing the Files
+
+1. Copy the tile map files to the `win\win32` directory.
+2. Copy the sound banks to the `win\win32\banks` directory so that on the first level are `Desktop` and `Mobile` directories.
