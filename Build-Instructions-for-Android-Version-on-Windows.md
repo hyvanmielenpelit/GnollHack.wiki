@@ -37,9 +37,8 @@ You need a **Windows computer** and an **Android device** to follow these instru
 
 This will create an unsigned APK/ABB package.
 
-## Signing APK/AAB
 
-Once the APK/AAB package has been created, you need to sign it.
+## Preparations for Signing APK/AAB
 
 ### 1. Creating the Keystore File
 
@@ -55,7 +54,10 @@ Once the APK/AAB package has been created, you need to sign it.
 
 - [Download JDK](https://www.oracle.com/java/technologies/javase-downloads.html)
 
-### 3. Signing the Package with **jarsigner**
+
+## Signing APK/AAB
+
+Once the APK/AAB package has been created, you need to sign it with **jarsigner**.
 
 1. In the Archive Manager, find the created archive and select **Open Folder**.
 2. Open Windows Powershell (or Terminal in Windows 11)
@@ -77,6 +79,8 @@ For example, our command is:
 
 The package is now signed and ready to be uploaded to Google Play Store.
 
+
 ## Notes
+
 - If you have updated mobile sound banks, you need to get their SHA256 fingerprints (using 7-zip, for example) and put them into **ghsettings.json** file under the Assets directory in the **GnollHackClient project**. This you must do before debugging or creating an archive package.
 - There are also some additional hurdles, when you publish the game to Google Play Store, which are not covered in this guide.
