@@ -29,26 +29,30 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 Starting skills / Maximum skill levels for Lawful Human Caveman. 
 
 ### Combat Skills                                    
-  * **Bare handed combat:** Basic/Master      
-  * **Shield:** Unskilled/Expert
-  * **Wand:** Unskilled/Expert      
-  * **Dodge:** Unskilled/Master
+* **Bare handed combat:** Basic/Master      
+* **Shield:** Unskilled/Expert
+* **Wand:** Unskilled/Expert      
+* **Dodge:** Unskilled/Master
 
 ### Weapon Skills                                    
-  * **Axe:** Unskilled/Expert      
-  * **Bludgeoning weapon:** Skilled/Grand Master
-  * **Bow:** Unskilled/Skilled
-  * **Dagger:** Unskilled/Expert      
-  * **Flail:** Unskilled/Grand Master
-  * **Pick-axe:** Unskilled/Master
-  * **Polearm:** Unskilled/Basic       
-  * **Quarterstaff:** Basic/Grand Master
-  * **Sling:** Basic/Grand Master
-  * **Spear:** Basic/Grand Master
-  * **Thrown weapon:** Basic/Master      
+* **Axe:** Unskilled/Expert      
+* **Bludgeoning weapon:** Skilled/Grand Master
+* **Bow:** Unskilled/Skilled
+* **Dagger:** Unskilled/Expert      
+* **Flail:** Unskilled/Grand Master
+* **Pick-axe:** Unskilled/Master
+* **Polearm:** Unskilled/Basic       
+* **Quarterstaff:** Basic/Grand Master
+* **Sling:** Basic/Grand Master
+* **Spear:** Basic/Grand Master
+* **Thrown weapon:** Basic/Master      
 
 ### Spell Casting Skills                             
-  * **Nature spell:** Basic/Master
+* **Nature spell:** Basic/Master
+
+## Racial Adjustments
+### Gnoll
+- **Flail:** Unskilled/Grand Master
 
 ### Non-Combat Skills                                
-  * **Disarm trap:** Unskilled/Basic       
+* **Disarm trap:** Unskilled/Basic       
