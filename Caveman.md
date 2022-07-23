@@ -54,5 +54,8 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 * **Disarm trap:** Unskilled/Basic       
 
 ## Racial Adjustments
+### Dwarf
+- **Pick-axe:** Unskilled/Grand Master
+
 ### Gnoll
 - **Flail:** Unskilled/Grand Master
