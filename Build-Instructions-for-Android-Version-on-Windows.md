@@ -46,9 +46,10 @@ This will create an unsigned APK/ABB package.
 2. Select **Ad Hoc**.
 3. Click the green plus sign to add a new **signing identity**.
 4. Fill all the fields and hit Create.
-5. Double-click the created identity in the identity list.
-6. Select **View in Explorer**.
-7. Write down the full path to the keystore file. You will need it later, when you sign archives with **jarsigner**.
+5. Write down the **password** used to create the signing identity.
+6. Double-click the created identity in the identity list.
+7. Select **View in Explorer**.
+8. Write down the full path to the keystore file. You will need it later, when you sign archives with **jarsigner**.
 
 ### 2. Download Java Development Kit
 
