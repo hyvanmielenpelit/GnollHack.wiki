@@ -10,7 +10,7 @@ There are 6 FMOD sound banks files. They come in two flavors: Desktop and Mobile
 - There are 3 desktop sound banks, which are used for the Windows GUI version.
 - There are 3 mobile sound banks, which are used for the Android and iOS versions.
 
-They are in respective subdirectories (Desktop and Mobile) so that there are total of six files.
+They are in respective subdirectories: Desktop and Mobile.
 
 ## Installing the Files
 
