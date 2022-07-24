@@ -35,7 +35,7 @@ You need a **Windows computer** and an **Android device** to follow these instru
 4. Disable **Fast deployment** in the Android options.
 5. Select **Build → Archive** or right-click on the project and select **Archive**.
 
-This will create an unsigned APK/ABB package.
+This will create an unsigned APK/AAB package.
 
 
 ## Preparations for Signing APK/AAB
