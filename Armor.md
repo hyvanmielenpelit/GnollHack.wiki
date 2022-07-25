@@ -18,3 +18,15 @@ Therefore, it is sometimes useless to enchant a robe while wearing a body armor,
 
 ### Bracers
 Bracers is a new wearable armor slot. It does not have any special properties.
+
+## Weapon-Armor
+Some armor can also be used as weapons. These include:
+- Weapon shields — E.g. a [[spiked shield]]
+- Gauntlets — E.g. [[gauntlets of ogre power]]
+- Weapon boots — E.g. [[spiked boots]]
+
+These armor can get weapon quality modifiers. When they do, these modifiers also give bonus to AC and MC:
+- Exceptional — Double base damage, -1 AC
+- Elite — Triple base damage, -2 AC
+- Celestial/Primordial/Infernal — Quadruple base damage, -3 AC, +1 MC, but can only be used by lawful/neutral/chaotic beings
+
