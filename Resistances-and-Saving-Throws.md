@@ -5,7 +5,8 @@ GnollHack has six kinds of resistances to magical attacks:
 3. Magic Resistance
 4. Magic Cancellation
 5. Wisdom-Based Saving Throw
-6. Reflection
+6. Constitution-Based Saving Throw
+7. Reflection
 
 These resistances work similarly for players and monsters with small differences.
 
@@ -140,7 +141,15 @@ Spells cast with the Skilled or higher spell school skill incur a -15% penalty t
 
 Blessed items with mind-affecting effects, such a blessed [[scroll of taming]] or a blessed [[wand of sleep]], incur a -25% penalty to the wisdom-based saving throw. Similarly, cursed items with mind-affecting effects – if there is no separate cursed effect – such as is the case with a cursed [[wand of sleep]], incur a +25% bonus to the wisdom-based saving throw.
 
-## 6. Reflection
+## 6. Constitution-Based Saving Throw
+
+Some spells, such as Power Words, check against the constitution of the target. The chance of resisting is:
+
+`-30% + 5% x Constitution`
+
+Spells cast with the Skilled or higher spell school skill incur a -15% penalty to the constitution-based saving throw per skill level above Basic. A spell cast at an Unskilled skill level incurs a +15% bonus to the constitution-based saving throw.
+
+## 7. Reflection
 
 Reflection gives a complete immunity to ray attacks, such as most wands and dragon breath. The rays reflect back to the caster.
 
