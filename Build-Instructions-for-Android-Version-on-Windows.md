@@ -61,7 +61,7 @@ This will create an unsigned APK/AAB package.
 Once the APK/AAB package has been created, you need to sign it with **jarsigner**.
 
 1. In the Archive Manager, find the created archive and select **Open Folder**.
-2. Open Windows Powershell (Windows 10) or Terminal (Windows 11)
+2. Open **Windows Powershell** (Windows 10) or **Terminal** (Windows 11)
     - **Windows 11:** You can right-click the File Explorer window and select **Open in Terminal** in Windows 11.
     - **Windows 10:** In the File Explorer menu, clock **File → Open in Windows Powershell**.
 
