@@ -36,7 +36,8 @@ On the windows computer, do the following:
 3. C++ debugger works with and without **Fast Deployment**.
 4. Select **ARM64** as your solution platform in the menu bar.
 5. Select **Debug** as your solution configuration in the menu bar.
-6. Hit the green **Start button** to start debugging.
+6. Select **APK** as the package format in the Android options (it's faster).
+7. Hit the green **Start button** to start debugging.
 
 ## Creating APK/AAB Archive Package
 
