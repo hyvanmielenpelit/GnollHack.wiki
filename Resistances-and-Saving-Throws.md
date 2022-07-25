@@ -147,6 +147,8 @@ Some spells, such as Power Words, check against the constitution of the target. 
 
 `-30% + 5% x Constitution`
 
+Thus, a monster with Constitution 10 has a 20% chance of resisting and a monster with Constitution 20 has a 70% chance of resisting such a spell or effect.
+
 Spells cast with the Skilled or higher spell school skill incur a -15% penalty to the constitution-based saving throw per skill level above Basic. A spell cast at an Unskilled skill level incurs a +15% bonus to the constitution-based saving throw.
 
 ## 7. Reflection
