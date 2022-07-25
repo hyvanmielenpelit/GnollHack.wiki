@@ -1,6 +1,6 @@
 ## Preparations
 
-You need a **Windows computer** (Windows 10 or later) and an **Android device** (Android 5.0 or later, but preferably Android 12 or later) to follow these instructions. We recommend having 16 GB or 32 GB RAM and 512 GB or 1 TB SSD disk space on the Windows computer.
+You need a **Windows computer** (Windows 10 or later) and an **Android device** (Android 5.0 or later, but preferably Android 12 or later) to follow these instructions. We recommend having 16 GB or 32 GB RAM and 512 GB or 1 TB SSD disk space on the Windows computer. The Android device should have at least 3 GB RAM and 4 GB free storage space.
 
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]]
 2. Clone Repository — [[Clone Repository in Visual Studio]]
