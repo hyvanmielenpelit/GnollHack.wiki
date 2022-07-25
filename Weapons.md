@@ -11,7 +11,7 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - Dagger — *See note 2 below*
 - Elven dagger — *See note 2 below*
 - Orcish dagger — *See note 2 below*
-- Bone dagger — *See note 2 below*
+- Bone dagger — *See note 2 below*, can be death-enchanted
 - Silver dagger — *See note 2 below*, 1d20 silver damage
 - Main-gauche — Left-hand dagger, *see note 2 below*
 - Athame — Dagger, can be used for engraving without dulling, can be thrown
@@ -160,11 +160,11 @@ These are mostly unchanged from NetHack, and the new ones don't have any special
 - Orcish arrow
 - Silver arrow — 1d20 silver damage
 - Ya — Japanese arrow
-- Bone arrow
+- Bone arrow — Can be death-enchanted
 - Crossbow bolt
 - Gnollish quarrel
 - Silver crossbow bolt — 1d20 silver damage
-- Bone quarrel
+- Bone quarrel — Can be death-enchanted
 - Leaden sling-bullet
 - Iron sling-bullet
 - Silver sling-bullet — 1d20 silver damage
