@@ -51,14 +51,28 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - Silver flail — 1d20 silver damage
 - Bullwhip — Can be applied to disarm opponents
 
+#### Simple Melee Weapon Modifiers
+
+1. Can get weapon quality modifiers
+2. Can be mythic or legendary
+
 #### Notes on Simple Melee Weapons
 1. **Spears** can be applied to hit targets at 2 or more squares away (depending on the skill level, requires Basic or better skill). The range is *2, SQRT(5), SQRT(8) on Basic/Skilled/Expert*. They also work as a melee weapon.
 2. **Daggers** stack and can also be thrown.
 3. **Axes** can be applied to chop down trees.
 
 ### New Melee Weapons
+#### Non-Magical Melee Weapons
 - [[Double-headed flail]]
 - [[Flindbar]]
+- [[Triple-headed flail]]
+
+##### Non-Magical Melee Weapon Modifiers
+
+1. Can get weapon quality modifiers
+2. Only **Flindbar** can be mythic or legendary
+
+#### Magical Weapons
 - [[Glass sword]]
 - [[Staff of fire]]
 - [[Staff of frost]]
@@ -68,8 +82,12 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - [[Staff of withering]]
 - [[Sword of holy vengeance]]
 - [[Sword of unholy desecration]]
-- [[Triple-headed flail]]
 - [[Wraithblade]]
+
+##### Magical Melee Weapon Modifiers
+
+1. Can get weapon quality modifiers
+2. *Cannot* be mythic or legendary
 
 ## Polearms
 Polearms can be applied to hit targets *SQRT(8)* squares away on all skill levels. They cannot be used as a melee weapon.
@@ -89,6 +107,11 @@ These polearms are mostly unchanged from NetHack.
 - Ancus
 - Lucern hammer
 - Bec de corbin
+
+### Polearm Modifiers
+
+1. Can get weapon quality modifiers
+2. Can be mythic or legendary
 
 ## Ranged Weapons
 
@@ -125,6 +148,11 @@ The following crossbows fire 2 shots per turn:
 - [[Sling]] — Fires 1 shot per turn.
 - [[Staff-sling]] — Fires up to 2 shots per turn.
 
+### Ranged Weapon Modifiers
+
+1. Can get weapon quality modifiers
+2. *Cannot* be mythic or legendary
+
 ## Ammunition
 These are mostly unchanged from NetHack, and the new ones don't have any special properties, except for 1d20 silver damage.
 - Arrow
@@ -141,6 +169,11 @@ These are mostly unchanged from NetHack, and the new ones don't have any special
 - Iron sling-bullet
 - Silver sling-bullet — 1d20 silver damage
 
+### Ammunition Modifiers
+
+1. Can get weapon quality modifiers
+2. Can be mythic or legendary
+
 ## Thrown weapons
 These are mostly unchanged from NetHack.
 - Dart
@@ -149,6 +182,11 @@ These are mostly unchanged from NetHack.
 - Javelin
 - Throwing axe
 - Aklys — Returns to hand after being thrown
+
+### Thrown Weapon Modifiers
+
+1. Can get weapon quality modifiers
+2. Can be mythic or legendary
 
 ## Weapon Quality Modifiers
 All weapons, including magical ones, can get weapon quality modifiers:
