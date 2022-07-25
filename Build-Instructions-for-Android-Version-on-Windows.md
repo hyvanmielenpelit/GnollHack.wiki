@@ -1,12 +1,23 @@
 ## Preparations
 
-You need a **Windows computer** (Windows 10 or later) and an **Android device** (Android 5.0 or later, but preferably Android 12 or later) to follow these instructions. We recommend having 16 GB or 32 GB RAM and 512 GB or 1 TB SSD disk space on the Windows computer. The Android device should have at least 3 GB RAM and 4 GB free storage space.
+### Devices
+
+You need the following devices to follow these instructions:
+1. **Windows computer** — Windows 10 or later, 16 GB or 32 GB RAM, 512 GB or 1 TB SSD space.
+2. **Android device** — Android 5.0 or later but preferably Android 12 or later, 3 GB or more RAM, 4 GB or more free storage space.
+
+### Software Installation
+
+On the windows computer, do the followign:
 
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]]
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-5. Enable Developer Mode and USB Debugging on your Android device — [Configure on-device developer options in Android](https://developer.android.com/studio/debug/dev-options)
+
+### Android Device Preparation
+
+1. Enable **Developer Mode** and **USB Debugging** — [Configure on-device developer options in Android](https://developer.android.com/studio/debug/dev-options)
 
 ## Startting Debugging or Creating Archive
 
