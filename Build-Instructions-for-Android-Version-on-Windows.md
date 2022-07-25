@@ -1,4 +1,4 @@
-## Preparation
+## Preparations
 
 You need a **Windows computer** and an **Android device** to follow these instructions. We recommend having 16 GB or 32 GB RAM and 512 GB or 1 TB SSD disk space on the Windows computer.
 
