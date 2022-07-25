@@ -8,6 +8,8 @@
 - **[Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/about)** — Used to build assets for Google Play Store as well as some other minor tasks.
 - **[TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler)** — Compiles the GnollHack tileset from individual PNG files.
 
+There's no separate game engine used for GnollHack, but the drawing is done with SkiaSharp, which runs on top of Xamarin.Forms.
+
 ## IDEs
 - **[Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/)** — Used for development for all platforms.
 - **[Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/)** — Used for iOS development on a paired Mac.
