@@ -1,5 +1,5 @@
 ## Overview
-GnollHack has six kinds of resistances to magical attacks:
+GnollHack has seven kinds of resistances to magical attacks:
 1. Full Resistances
 2. Partial Resistances
 3. Magic Resistance
