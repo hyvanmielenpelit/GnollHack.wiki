@@ -96,6 +96,6 @@ The package is now signed and ready to be uploaded to Google Play Store.
 
 
 ## Notes
-
-- If you have updated mobile sound banks, you need to get their SHA256 fingerprints (using 7-zip, for example) and put them into **[ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json)** file under the **Assets** directory in the **GnollHackClient** project. This you must do before debugging or creating an archive package.
-- When you publish a new version of the game to Google Play Store, you need to increase **android:versionCode** in the **[Android manifest](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient.Android/Properties/AndroidManifest.xml)** by 1.
+### Tasks to Do Before Building
+1. If you have **updated mobile sound banks**, you need to get their **SHA256 fingerprints** (using [7-zip](https://www.7-zip.org/), for example) and put them into **[ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json)** file under the **Assets** directory in the **GnollHackClient** project. This you must do before debugging or creating an archive package.
+2. When you publish a new version of the game to Google Play Store, you need to increase **android:versionCode** in the **[Android manifest](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient.Android/Properties/AndroidManifest.xml)** by 1.
