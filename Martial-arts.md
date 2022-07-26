@@ -1,4 +1,6 @@
-Combat Skill
+## Combat Skill
+
+Can be advanced once [[bare-handed combat]] is at Grand Master level.
 
 ## Unskilled
 
