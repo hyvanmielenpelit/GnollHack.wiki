@@ -1,7 +1,9 @@
 ## Combat Skills
 
+Combat skills give bonuses to combat.
+
 - [[Bare-handed combat]]
-- [[Dodge]]
+- [[Dodge]] — -3 AC per level
 - [[Martial arts]]
 - [[Shield|Shield (Skill)]]
 - [[Two-weapon combat]]
@@ -12,8 +14,9 @@
 - Increasing all combat skills except [[wand|Wand (Skill)]] costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 - Increasing the [[wand skill|Wand (Skill)]] costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
-
 ## Weapon Skills
+
+Weapon skills give bonuses to hit and to damage as well as increase the chance of a critical strike with a specific weapon type.
 
 - [[Axe|Axe (Skill)]]
 - [[Bludgeoning weapon]]
@@ -33,7 +36,10 @@
 
 - Increasing any weapon skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
-## Spell School Skills
+## Spell Casting Skills
+
+Spell casting skills increase the chance of successfully casting a spell of that school. Additionally, they reduce the mana cost and give penalties to saving throws.
+
 - [[Abjuration spell]]
 - [[Arcane spell]]
 - [[Celestial spell]]
