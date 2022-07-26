@@ -2,6 +2,8 @@
 
 Increases the spell casting success and reduces the mana cost of celestial spells. Also, incurs a saving throw penalty.
 
+Celestial spells are non-somatic. They do not get spell casting penalty from wearing heavy armor.
+
 ## Unskilled
 
 * Spell success bonus +0%
