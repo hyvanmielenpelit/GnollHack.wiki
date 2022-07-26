@@ -29,33 +29,33 @@ Potent archer, adept at ranged combat.
 Starting skills / Maximum skill levels for Neutral Human Ranger.
 
 ### Combat Skills 
-* **Bare handed combat:** Unskilled/Skilled 
-* **Wand:** Unskilled/Skilled 
-* **Dodge:** Unskilled/Skilled
+* [[Bare handed combat]]: Unskilled/Skilled 
+* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
+* [[Dodge]]: Unskilled/Skilled
 
 ### Weapon Skills 
-* **Axe:** Unskilled/Expert 
-* **Bow:** Basic/Grand Master
-* **Crossbow:** Basic/Grand Master
-* **Dagger:** Basic/Expert 
-* **Polearm:** Unskilled/Skilled 
-* **Quarterstaff:** Unskilled/Skilled 
-* **Sling:** Unskilled/Expert 
-* **Sword:** Unskilled/Expert 
-* **Thrown weapon:** Unskilled/Grand Master
-* **Thrusting weapon:** Basic/Expert 
-* **Whip:** Unskilled/Basic 
+* [[Axe|Axe (Skill)]]: Unskilled/Expert 
+* [[Bow|Bow (Skill)]]: Basic/Grand Master
+* [[Crossbow|Crossbow (Skill)]]: Basic/Grand Master
+* [[Dagger|Dagger (Skill)]]: Basic/Expert 
+* [[Polearm]]: Unskilled/Skilled 
+* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Skilled 
+* [[Sling|Sling (Skill)]]: Unskilled/Expert 
+* [[Sword|Sword (Skill)]]: Unskilled/Expert 
+* [[Thrown weapon]]: Unskilled/Grand Master
+* [[Thrusting weapon]]: Basic/Expert 
+* [[Whip|Whip (Skill)]]: Unskilled/Basic 
 
 ### Spell Casting Skills 
-* **Divination spell:** Unskilled/Expert 
-* **Healing spell:** Unskilled/Expert 
-* **Nature spell:** Unskilled/Grand Master
+* [[Divination spell]]: Unskilled/Expert 
+* [[Healing spell]]: Unskilled/Expert 
+* [[Nature spell]]: Unskilled/Grand Master
 
 ### Non-Combat Skills
-* **Digging:** Unskilled/Basic 
-* **Disarm trap:** Basic/Master
-* **Riding:** Unskilled/Grand Master
+* [[Digging]]: Unskilled/Basic 
+* [[Disarm trap]]: Basic/Master
+* [[Riding]]: Unskilled/Grand Master
 
 ## Racial Adjustments
 ### Gnoll
-- **Flail:** Unskilled/Expert
+- [[Flail|Flail (Skill)]]: Unskilled/Expert
