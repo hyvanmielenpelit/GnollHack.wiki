@@ -38,13 +38,12 @@ Starting skills / Maximum skill levels for Neutral Human Ranger.
 * **Bow:** Basic/Grand Master
 * **Crossbow:** Basic/Grand Master
 * **Dagger:** Basic/Expert 
-* **Pick-axe:** Unskilled/Basic 
 * **Polearm:** Unskilled/Skilled 
 * **Quarterstaff:** Unskilled/Skilled 
 * **Sling:** Unskilled/Expert 
-* **Spear:** Basic/Expert 
 * **Sword:** Unskilled/Expert 
 * **Thrown weapon:** Unskilled/Grand Master
+* **Thrusting weapon:** Basic/Expert 
 * **Whip:** Unskilled/Basic 
 
 ### Spell Casting Skills 
@@ -53,6 +52,7 @@ Starting skills / Maximum skill levels for Neutral Human Ranger.
 * **Nature spell:** Unskilled/Grand Master
 
 ### Non-Combat Skills
+* **Digging:** Unskilled/Basic 
 * **Disarm trap:** Basic/Master
 * **Riding:** Unskilled/Grand Master
 
