@@ -49,22 +49,22 @@ Martial artist, adept at several spells.
 Starting skills / Maximum skill levels for Neutral Human Monk. 
 
 ### Combat Skills   
-* **Bare handed combat:** Expert/Grand Master
-* **Martial arts:** Unskilled/Grand Master
-* **Wand:** Unskilled/Skilled 
-* **Dodge:** Basic/Grand Master
+* [[Bare handed combat]]: Expert/Grand Master
+* [[Martial arts]]: Unskilled/Grand Master
+* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
+* [[Dodge]]: Basic/Grand Master
 
 ### Weapon Skills   
-* **Quarterstaff:** Unskilled/Expert 
-* **Sling:** Unskilled/Expert 
-* **Thrown weapon:** Unskilled/Expert 
+* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
+* [[Sling|Sling (Skill)]]: Unskilled/Expert 
+* [[Thrown weapon]]: Unskilled/Expert 
 
 ### Spell Casting Skills  
-* **Abjuration spell:** Basic/Grand Master
-* **Clerical spell:** Unskilled/Grand Master
-* **Divination spell:** Unskilled/Grand Master
-* **Healing spell:** Unskilled/Grand Master
-* **Movement spell:** Basic/Grand Master
+* [[Abjuration spell]]: Basic/Grand Master
+* [[Clerical spell]]: Unskilled/Grand Master
+* [[Divination spell]]: Unskilled/Grand Master
+* [[Healing spell]]: Unskilled/Grand Master
+* [[Movement spell]]: Basic/Grand Master
 
 ### Non-Combat Skills
-* **Disarm trap:** Unskilled/Basic
+* [[Disarm trap]]: Unskilled/Basic
