@@ -44,13 +44,12 @@ Starting skills / Maximum skill levels for Neutral Human Tourist.
 - **Crossbow:** Unskilled/Expert 
 - **Dagger:** Unskilled/Expert 
 - **Flail:** Unskilled/Expert 
-- **Pick-axe:** Unskilled/Expert 
 - **Polearm:** Unskilled/Expert 
 - **Quarterstaff:** Unskilled/Expert 
 - **Sling:** Unskilled/Expert 
-- **Spear:** Unskilled/Expert 
 - **Sword:** Unskilled/Expert 
 - **Thrown weapon:** Basic/Grand Master
+- **Thrusting weapon:** Unskilled/Expert 
 - **Whip:** Unskilled/Expert 
 
 ### Spell Casting Skills 
@@ -65,5 +64,6 @@ Starting skills / Maximum skill levels for Neutral Human Tourist.
 - **Transmutation spell:** Unskilled/Expert 
 
 ### Non-Combat Skills 
+- **Digging:** Unskilled/Expert 
 - **Disarm trap:** Unskilled/Expert
 - **Riding:** Unskilled/Expert
