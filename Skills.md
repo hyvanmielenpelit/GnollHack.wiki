@@ -7,6 +7,12 @@
 - [[Two-weapon combat]]
 - [[Wand|Wand (Skill)]]
 
+### Notes
+
+- Increasing all combat skills except [[wand|Wand (Skill)]] costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- Increasing the [[wand skill|Wand (Skill)]] costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+
+
 ## Weapon Skills
 
 - [[Axe|Axe (Skill)]]
@@ -23,6 +29,10 @@
 - [[Thrusting weapon]]
 - [[Whip|Whip (Skill)]]
 
+### Notes
+
+- Increasing any weapon skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+
 ## Spell School Skills
 - [[Abjuration spell]]
 - [[Arcane spell]]
@@ -37,10 +47,18 @@
 - [[Necromancy spell]]
 - [[Transmutation spell]]
 
+### Notes
+
+- Increasing any spell casting skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+
 ## Non-Combat Skills
 
 - [[Digging]]
 - [[Disarm trap]]
 - [[Riding]]
 
-Even though these are named non-combat skills, the [[digging]] skill increases to-hit and damage of pick-axes and [[riding]] increases to-hit and damage of melee attacks while riding.
+### Notes
+
+- Even though these are named non-combat skills, the [[digging]] skill increases to-hit and damage of pick-axes and [[riding]] increases to-hit and damage of melee attacks while riding.
+- Increasing any non-combat skill costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+
