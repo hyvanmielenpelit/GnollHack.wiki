@@ -1,6 +1,6 @@
 ## Combat Skills
 
-Combat skills give bonuses to combat.
+Combat skills give different kinds of bonuses to combat.
 
 - [[Bare-handed combat]]
 - [[Dodge]] — -3 AC per level
@@ -58,6 +58,8 @@ Spell casting skills increase the chance of successfully casting a spell of that
 - Increasing any spell casting skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
 ## Non-Combat Skills
+
+Non-combat skills give bonuses to various non-combat activities.
 
 - [[Digging]]
 - [[Disarm trap]]
