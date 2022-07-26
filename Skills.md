@@ -3,7 +3,7 @@
 - [[Dodge]]
 - [[Martial arts]]
 - [[Shield|Shield (Skill)]]
-- [[Two-weapon fighting]]
+- [[Two-weapon combat]]
 - [[Wand|Wand (Skill)]]
 
 ## Weapon Skills
