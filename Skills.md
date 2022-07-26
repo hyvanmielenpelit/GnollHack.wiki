@@ -1,20 +1,39 @@
 ## Combat Skills
 - [[Bare-handed combat]]
+- [[Dodge]]
 - [[Martial arts]]
+- [[Shield]]
 - [[Two-weapon fighting]]
-- [[Wand]
+- [[Wand]]
 
 ## Weapon Skills
 - [[Axe]]
 - [[Bludgeoning weapon]]
+- [[Bow]]
+- [[Crossbow]]
 - [[Dagger]]
 - [[Flail]]
 - [[Polearm]]
 - [[Quarterstaff]]
+- [[Sling]]
 - [[Sword]]
 - [[Thrown weapon]]
 - [[Thrusting weapon]]
 - [[Whip]]
+
+## Spell School Skills
+- [[Abjuration spell]]
+- [[Arcane spell]]
+- [[Celestial spell]]
+- [[Clerical spell]]
+- [[Conjuration spell]]
+- [[Divination spell]]
+- [[Enchantment spell]]
+- [[Healing spell]]
+- [[Movement spell]]
+- [[Nature spell]]
+- [[Necromancy spell]]
+- [[Transmutation spell]]
 
 ## Non-Combat Skills
 - [[Digging]]
