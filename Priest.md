@@ -39,23 +39,23 @@ Armored clerical spell caster, who automatically identifies the beautitude of it
 Starting skills / Maximum skill levels for Human Priest. 
 
 ### Combat Skills 
-* **Bare handed combat:** Unskilled/Skilled
-* **Shield:** Unskilled/Master
-* **Wand:** Unskilled/Skilled 
-* **Dodge:** Unskilled/Skilled
+* [[Bare handed combat]]: Unskilled/Skilled
+* [[Shield|Shield (Skill)]]: Unskilled/Master
+* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
+* [[Dodge]]: Unskilled/Skilled
 
 ### Weapon Skills 
-* **Bludgeoning weapon:** Basic/Expert 
-* **Flail:** Unskilled/Expert 
-* **Quarterstaff:** Unskilled/Expert 
-* **Sling:** Unskilled/Expert 
-* **Thrown weapon:** Unskilled/Skilled 
+* [[Bludgeoning weapon]]: Basic/Expert 
+* [[Flail|Flail (Skill)]]: Unskilled/Expert 
+* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
+* [[Sling|Sling (Skill)]]: Unskilled/Expert 
+* [[Thrown weapon]]: Unskilled/Skilled 
 
 ### Spell Casting Skills 
-* **Abjuration spell:** Unskilled/Grand Master
-* **Celestial spell:** Basic/Grand Master *(lawful priest only)*
-* **Clerical spell:** Basic/Grand Master
-* **Divination spell:** Unskilled/Grand Master
-* **Healing spell:** Basic/Grand Master
-* **Nature spell:** Basic/Grand Master *(neutral priest only)*
-* **Necromancy spell:** Basic/Grand Master *(chaotic priest only)*
+* [[Abjuration spell]]: Unskilled/Grand Master
+* [[Celestial spell]]: Basic/Grand Master *(lawful priest only)*
+* [[Clerical spell]]: Basic/Grand Master
+* [[Divination spell]]: Unskilled/Grand Master
+* [[Healing spell]]: Basic/Grand Master
+* [[Nature spell]]: Basic/Grand Master *(neutral priest only)*
+* [[Necromancy spell]]: Basic/Grand Master *(chaotic priest only)*
