@@ -37,5 +37,5 @@
 
 ## Non-Combat Skills
 - [[Digging]]
-- [[Disarm traps]]
+- [[Disarm trap]]
 - [[Riding]]
