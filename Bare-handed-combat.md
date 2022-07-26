@@ -1,6 +1,4 @@
-## Bare Handed Combat
-
-Combat Skill
+## Combat Skill
 
 ## Levels
 ### Unskilled
