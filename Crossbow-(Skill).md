@@ -1,6 +1,6 @@
 ## Weapon Skill
 
-Increases to-hit, damage, and the chance of critical strike of crossbows.
+Increases to-hit, damage, and the chance of a critical strike of crossbows.
 
 ## Unskilled
 
