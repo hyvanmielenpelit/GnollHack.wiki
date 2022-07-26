@@ -29,3 +29,29 @@ Can be advanced once [[bare-handed combat]] is at Grand Master level.
 * Multistrike chance 20%
 * Critical strike chance 80%
 
+## Expert
+
+* 4 skill slots to advance
+* 540 training to advance
+* To-hit bonus +21
+* Damage bonus +15
+* Multistrike chance 30%
+* Critical strike chance 85%
+
+## Master
+
+* 5 skill slots to advance
+* 800 training to advance
+* To-hit bonus +28
+* Damage bonus +20
+* Multistrike chance 40%
+* Critical strike chance 90%
+
+## Grand Master
+
+* 5 skill slots to advance
+* 1100 training to advance
+* To-hit bonus +35
+* Damage bonus +25
+* Multistrike chance 50%
+* Critical strike chance 95%
