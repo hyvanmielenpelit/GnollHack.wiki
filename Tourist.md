@@ -31,39 +31,39 @@ Versatile traveller that can specialize in almost every combat and magic skill.
 Starting skills / Maximum skill levels for Neutral Human Tourist.
 
 ### Combat Skills 
-- **Bare handed combat:** Unskilled/Expert
-- **Two weapon combat:** Unskilled/Expert
-- **Shield:** Unskilled/Expert
-- **Wand:** Unskilled/Expert 
-- **Dodge:** Unskilled/Expert
+- [[Bare handed combat]]: Unskilled/Expert
+- [[Two weapon combat]]: Unskilled/Expert
+- [[Shield|Shield (Skill)]]: Unskilled/Expert
+- [[Wand|Wand (Skill)]]: Unskilled/Expert 
+- [[Dodge]]: Unskilled/Expert
 
 ### Weapon Skills 
-- **Axe:** Unskilled/Expert 
-- **Bludgeoning weapon:** Basic/Master 
-- **Bow:** Unskilled/Expert 
-- **Crossbow:** Unskilled/Expert 
-- **Dagger:** Unskilled/Expert 
-- **Flail:** Unskilled/Expert 
-- **Polearm:** Unskilled/Expert 
-- **Quarterstaff:** Unskilled/Expert 
-- **Sling:** Unskilled/Expert 
-- **Sword:** Unskilled/Expert 
-- **Thrown weapon:** Basic/Grand Master
-- **Thrusting weapon:** Unskilled/Expert 
-- **Whip:** Unskilled/Expert 
+- [[Axe|Axe (Skill)]]: Unskilled/Expert 
+- [[Bludgeoning weapon]]: Basic/Master 
+- [[Bow|Bow (Skill)]]: Unskilled/Expert 
+- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
+- [[Dagger|Dagger (Skill)]]: Unskilled/Expert 
+- [[Flail|Flail (Skill)]]: Unskilled/Expert 
+- [[Polearm]]: Unskilled/Expert 
+- [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
+- [[Sling|Sling (Skill)]]: Unskilled/Expert 
+- [[Sword|Sword (Skill)]]: Unskilled/Expert 
+- [[Thrown weapon]]: Basic/Grand Master
+- [[Thrusting weapon]]: Unskilled/Expert 
+- [[Whip|Whip (Skill)]]: Unskilled/Expert 
 
 ### Spell Casting Skills 
-- **Abjuration spell:** Unskilled/Expert 
-- **Arcane spell:** Unskilled/Expert 
-- **Clerical spell:** Unskilled/Expert 
-- **Conjuration spell:** Unskilled/Expert 
-- **Divination spell:** Unskilled/Master 
-- **Enchantment spell:** Unskilled/Expert 
-- **Healing spell:** Unskilled/Expert 
-- **Movement spell:** Unskilled/Grand Master
-- **Transmutation spell:** Unskilled/Expert 
+- [[Abjuration spell]]: Unskilled/Expert 
+- [[Arcane spell]]: Unskilled/Expert 
+- [[Clerical spell]]: Unskilled/Expert 
+- [[Conjuration spell]]: Unskilled/Expert 
+- [[Divination spell]]: Unskilled/Master 
+- [[Enchantment spell]]: Unskilled/Expert 
+- [[Healing spell]]: Unskilled/Expert 
+- [[Movement spell]]: Unskilled/Grand Master
+- [[Transmutation spell]]: Unskilled/Expert 
 
 ### Non-Combat Skills 
-- **Digging:** Unskilled/Expert 
-- **Disarm trap:** Unskilled/Expert
-- **Riding:** Unskilled/Expert
+- [[Digging]]: Unskilled/Expert 
+- [[Disarm trap]]: Unskilled/Expert
+- [[Riding]]: Unskilled/Expert
