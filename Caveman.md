@@ -43,8 +43,8 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 * **Polearm:** Unskilled/Basic       
 * **Quarterstaff:** Basic/Grand Master
 * **Sling:** Basic/Grand Master
-* **Spear:** Basic/Grand Master
 * **Thrown weapon:** Basic/Master      
+* **Thrusting weapon:** Basic/Grand Master
 
 ### Spell Casting Skills                             
 * **Nature spell:** Basic/Master
