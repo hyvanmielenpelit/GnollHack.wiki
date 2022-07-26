@@ -58,4 +58,4 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
 
 ### Dwarf
 
-- **[[Digging]]:** Skilled/Grand Master
+- [[Digging]]: Skilled/Grand Master
