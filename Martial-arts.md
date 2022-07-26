@@ -1,5 +1,7 @@
 ## Combat Skill
 
+Further increases bare-handed damage when no weapon is wielded. Can be used with weapon gauntlets.
+
 Can be advanced once [[bare-handed combat]] is at Grand Master level.
 
 ## Unskilled
