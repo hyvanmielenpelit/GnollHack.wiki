@@ -27,33 +27,33 @@ Versatile warrior, adept at melee and ranged combat and at disarming traps.
 Starting skills / Maximum skill levels for Chaotic Human Rogue. 
 
 ### Combat Skills 
-- **Bare handed combat:** Unskilled/Master 
-- **Two weapon combat:** Unskilled/Master 
-- **Shield:** Unskilled/Skilled
-- **Wand:** Unskilled/Master 
-- **Dodge:** Basic/Grand Master
+- [[Bare handed combat]]: Unskilled/Master 
+- [[Two weapon combat]]: Unskilled/Master 
+- [[Shield|Shield (Skill)]]: Unskilled/Skilled
+- [[Wand|Wand (Skill)]]: Unskilled/Master 
+- [[Dodge]]: Basic/Grand Master
 
 ### Weapon Skills 
-- **Bludgeoning weapon:** Unskilled/Expert 
-- **Bow:** Unskilled/Grand Master
-- **Crossbow:** Basic/Grand Master
-- **Dagger:** Basic/Grand Master
-- **Flail:** Unskilled/Expert
-- **Polearm:** Unskilled/Expert 
-- **Sling:** Unskilled/Grand Master
-- **Sword:** Basic/Master
-- **Thrown weapon:** Basic/Grand Master
-- **Thrusting weapon:** Unskilled/Expert 
+- [[Bludgeoning weapon]]: Unskilled/Expert 
+- [[Bow|Bow (Skill)]]: Unskilled/Grand Master
+- [[Crossbow|Crossbow (Skill)]]: Basic/Grand Master
+- [[Dagger|Dagger (Skill)]]: Basic/Grand Master
+- [[Flail|Flail (Skill)]]: Unskilled/Expert
+- [[Polearm]]: Unskilled/Expert 
+- [[Sling|Sling (Skill)]]: Unskilled/Grand Master
+- [[Sword|Sword (Skill)]]: Basic/Master
+- [[Thrown weapon]]: Basic/Grand Master
+- [[Thrusting weapon]]: Unskilled/Expert 
 
 ### Spell Casting Skills 
-- **Divination spell:** Unskilled/Expert 
-- **Movement spell:** Unskilled/Expert 
-- **Transmutation spell:** Unskilled/Expert
+- [[Divination spell]]: Unskilled/Expert 
+- [[Movement spell]]: Unskilled/Expert 
+- [[Transmutation spell]]: Unskilled/Expert
 
 ### Non-Combat Skills 
-- **Disarm trap:** Basic/Grand Master
-- **Riding:** Unskilled/Skilled
+- [[Disarm trap]]: Basic/Grand Master
+- [[Riding]]: Unskilled/Skilled
 
 ## Racial Adjustments
 ### Gnoll
-- **Flail:** Unskilled/Master
+- [[Flail|Flail (Skill)]]: Unskilled/Master
