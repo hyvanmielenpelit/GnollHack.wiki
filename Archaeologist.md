@@ -25,8 +25,8 @@ Lightly equipped explorer. The archaeologist starts with a touchstone, which can
 Starting skills / Maximum skill levels for Lawful Human Archaeologist. 
 
 ### Combat Skills                                     
-* **[[Bare handed combat]]:** Unskilled/Master      
-* **[[Two weapon combat]]:** Unskilled/Master      
+* [[Bare handed combat]]: Unskilled/Master      
+* [[Two weapon combat]]: Unskilled/Master      
 * **[[Wand]]:** Unskilled/Master      
 * **[[Dodge]]:** Unskilled/Expert
 
