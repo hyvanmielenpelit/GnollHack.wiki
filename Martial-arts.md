@@ -4,9 +4,9 @@ Further increases bare-handed damage when no weapon is wielded. Can be used with
 
 Can be advanced once [[bare-handed combat]] is at Grand Master level.
 
-## Unskilled
+Martia arts bonuses come on top of what you get from [[bare-handed combat]].
 
-*(When unskilled, the game uses [[bare-handed combat]] stats instead.)*
+## Unskilled
 
 * To-hit bonus +0
 * Damage bonus +0
