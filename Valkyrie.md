@@ -31,27 +31,27 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 Starting skills / Maximum skill levels for Lawful Human Valkyrie. 
 
 ### Combat Skills 
-- **Bare handed combat:** Basic/Grand Master
-- **Two weapon combat:** Basic/Grand Master
-- **Shield:** Basic/Grand Master
-- **Wand:** Unskilled/Basic
-- **Dodge:** Unskilled/Master
+- [[Bare handed combat]]: Basic/Grand Master
+- [[Two weapon combat]]: Basic/Grand Master
+- [[Shield|Shield (Skill)]]: Basic/Grand Master
+- [[Wand|Wand (Skill)]]: Unskilled/Basic
+- [[Dodge]]: Unskilled/Master
 
 ### Weapon Skills 
-- **Axe:** Basic/Grand Master
-- **Bludgeoning weapon:** Basic/Grand Master
-- **Bow:** Unskilled/Expert 
-- **Crossbow:** Unskilled/Expert 
-- **Dagger:** Basic/Grand Master
-- **Polearm:** Unskilled/Master 
-- **Sword:** Basic/Grand Master
-- **Thrown weapon:** Unskilled/Expert 
-- **Thrusting weapon:** Basic/Master 
+- [[Axe|Axe (Skill)]]: Basic/Grand Master
+- [[Bludgeoning weapon]]: Basic/Grand Master
+- [[Bow|Bow (Skill)]]: Unskilled/Expert 
+- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
+- [[Dagger|Dagger (Skill)]]: Basic/Grand Master
+- [[Polearm]]: Unskilled/Master 
+- [[Sword|Sword (Skill)]]: Basic/Grand Master
+- [[Thrown weapon]]: Unskilled/Expert 
+- [[Thrusting weapon]]: Basic/Master 
 
 ### Non-Combat Skills 
-- **Disarm trap:** Unskilled/Skilled 
-- **Riding:** Unskilled/Skilled
+- [[Disarm trap]]: Unskilled/Skilled 
+- [[Riding]]: Unskilled/Skilled
 
 ## Racial Adjustments
 ### Dwarf
-- **Digging:** Basic/Grand Master
+- [[Digging]]: Basic/Grand Master
