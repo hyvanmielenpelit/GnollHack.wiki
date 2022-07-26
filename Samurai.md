@@ -26,24 +26,24 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 Starting skills / Maximum skill levels for Lawful Human Samurai. 
 
 ### Combat Skills 
-- **Bare handed combat:** Basic/Grand Master
-- **Martial arts:** Unskilled/Skilled 
-- **Two weapon combat:** Unskilled/Grand Master
-- **Shield:** Unskilled/Expert
-- **Wand:** Unskilled/Basic 
-- **Dodge:** Unskilled/Master
+- [[Bare handed combat]]: Basic/Grand Master
+- [[Martial arts]]: Unskilled/Skilled 
+- [[Two weapon combat]]: Unskilled/Grand Master
+- [[Shield|Shield (Skill)]]: Unskilled/Expert
+- [[Wand|Wand (Skill)]]: Unskilled/Basic 
+- [[Dodge]]: Unskilled/Master
 
 ### Weapon Skills 
-- **Bow:** Basic/Grand Master
-- **Crossbow:** Unskilled/Expert 
-- **Dagger:** Unskilled/Expert
-- **Flail:** Unskilled/Grand Master
-- **Polearm:** Basic/Grand Master
-- **Quarterstaff:** Basic/Grand Master
-- **Sword:** Basic/Grand Master
-- **Thrown weapon:** Basic/Expert
-- **Thrusting weapon:** Unskilled/Grand Master
+- [[Bow|Bow (Skill)]]: Basic/Grand Master
+- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
+- [[Dagger|Dagger (Skill)]]: Unskilled/Expert
+- [[Flail|Flail (Skill)]]: Unskilled/Grand Master
+- [[Polearm]]: Basic/Grand Master
+- [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Grand Master
+- [[Sword|Sword (Skill)]]: Basic/Grand Master
+- [[Thrown weapon]]: Basic/Expert
+- [[Thrusting weapon]]: Unskilled/Grand Master
 
 ### Non-Combat Skills 
-- **Disarm trap:** Unskilled/Basic 
-- **Riding:** Unskilled/Skilled 
+- [[Disarm trap]]: Unskilled/Basic 
+- [[Riding]]: Unskilled/Skilled 
