@@ -2,6 +2,8 @@
 
 Increases the spell casting success and reduces the mana cost of abjuration spells. Also, incurs a saving throw penalty.
 
+Abjuration spells are non-somatic. They do not get spell casting penalty from wearing heavy armor.
+
 ## Unskilled
 
 * Spell success bonus +0%
