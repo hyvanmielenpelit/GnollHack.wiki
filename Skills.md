@@ -1,4 +1,5 @@
 ## Combat Skills
+
 - [[Bare-handed combat]]
 - [[Dodge]]
 - [[Martial arts]]
@@ -7,6 +8,7 @@
 - [[Wand|Wand (Skill)]]
 
 ## Weapon Skills
+
 - [[Axe|Axe (Skill)]]
 - [[Bludgeoning weapon]]
 - [[Bow|Bow (Skill)]]
@@ -36,6 +38,9 @@
 - [[Transmutation spell]]
 
 ## Non-Combat Skills
+
 - [[Digging]]
 - [[Disarm trap]]
 - [[Riding]]
+
+Even though these are named non-combat skills, the [[digging]] skill increases to-hit and damage of pick-axes and [[riding]] increases to-hit and damage of melee attacks while riding.
