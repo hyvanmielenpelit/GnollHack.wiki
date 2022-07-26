@@ -29,33 +29,33 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 Starting skills / Maximum skill levels for Lawful Human Caveman. 
 
 ### Combat Skills                                    
-* **Bare handed combat:** Basic/Master      
-* **Shield:** Unskilled/Expert
-* **Wand:** Unskilled/Expert      
-* **Dodge:** Unskilled/Master
+* [[Bare handed combat]]: Basic/Master      
+* [[Shield|Shield (Skill)]]: Unskilled/Expert
+* [[Wand|Wand (Skill)]]: Unskilled/Expert      
+* [[Dodge]]: Unskilled/Master
 
 ### Weapon Skills                                    
-* **Axe:** Unskilled/Expert      
-* **Bludgeoning weapon:** Skilled/Grand Master
-* **Bow:** Unskilled/Skilled
-* **Dagger:** Unskilled/Expert      
-* **Flail:** Unskilled/Grand Master
-* **Polearm:** Unskilled/Basic       
-* **Quarterstaff:** Basic/Grand Master
-* **Sling:** Basic/Grand Master
-* **Thrown weapon:** Basic/Master      
-* **Thrusting weapon:** Basic/Grand Master
+* [[Axe|Axe (Skill)]]: Unskilled/Expert      
+* [[Bludgeoning weapon]]: Skilled/Grand Master
+* [[Bow|Bow (Skill)]]: Unskilled/Skilled
+* [[Dagger|Dagger (Skill)]]: Unskilled/Expert      
+* [[Flail|Flail (Skill)]]: Unskilled/Grand Master
+* [[Polearm]]: Unskilled/Basic       
+* [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Grand Master
+* [[Sling|Sling (Skill)]]: Basic/Grand Master
+* [[Thrown weapon]]: Basic/Master      
+* [[Thrusting weapon]]: Basic/Grand Master
 
 ### Spell Casting Skills                             
-* **Nature spell:** Basic/Master
+* [[Nature spell]]: Basic/Master
 
 ### Non-Combat Skills                                
-* **Digging:** Unskilled/Master
-* **Disarm trap:** Unskilled/Basic       
+* [[Digging]]: Unskilled/Master
+* [[Disarm trap]]: Unskilled/Basic       
 
 ## Racial Adjustments
 ### Dwarf
-- **Digging:** Basic/Grand Master
+- [[Digging]]: Basic/Grand Master
 
 ### Gnoll
-- **Flail:** Unskilled/Grand Master
+- [[Flail|Flail (Skill)]]: Unskilled/Grand Master
