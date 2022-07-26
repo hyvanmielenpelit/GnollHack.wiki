@@ -10,7 +10,7 @@
 - [[Axe]]
 - [[Bludgeoning weapon]]
 - [[Bow]]
-- [[Crossbow]]
+- [[Crossbow|Crossbow (skill)]]
 - [[Dagger]]
 - [[Flail]]
 - [[Polearm]]
