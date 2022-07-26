@@ -34,39 +34,39 @@ Heavely armored melee warrior, adept at riding.
 Starting skills / Maximum skill levels for Lawful Human Knight. 
 
 ### Combat Skills                                    
-* **Bare handed combat:** Basic/Expert      
-* **Two weapon combat:** Unskilled/Grand Master      
-* **Shield:** Basic/Grand Master
-* **Wand:** Unskilled/Basic       
-* **Dodge:** Unskilled/Master
+* [[Bare handed combat]]: Basic/Expert      
+* [[Two weapon combat]]: Unskilled/Grand Master      
+* [[Shield|Shield (Skill)]]: Basic/Grand Master
+* [[Wand|Wand (Skill)]]: Unskilled/Basic       
+* [[Dodge]]: Unskilled/Master
 
 ### Weapon Skills                                    
 
-* **Axe:** Unskilled/Master      
-* **Bludgeoning weapon:** Unskilled/Master      
-* **Bow:** Unskilled/Expert      
-* **Crossbow:** Unskilled/Expert      
-* **Dagger:** Unskilled/Expert
-* **Flail:** Unskilled/Grand Master
-* **Polearm:** Unskilled/Grand Master
-* **Sword:** Basic/Grand Master
-* **Thrown weapon:** Unskilled/Skilled     
-* **Thrusting weapon:** Basic/Grand Master
+* [[Axe|Axe (Skill)]]: Unskilled/Master      
+* [[Bludgeoning weapon]]: Unskilled/Master      
+* [[Bow|Bow (Skill)]]: Unskilled/Expert      
+* [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert      
+* [[Dagger|Dagger (Skill)]]: Unskilled/Expert
+* [[Flail|Flail (Skill)]]: Unskilled/Grand Master
+* [[Polearm]]: Unskilled/Grand Master
+* [[Sword|Sword (Skill)]]: Basic/Grand Master
+* [[Thrown weapon]]: Unskilled/Skilled     
+* [[Thrusting weapon]]: Basic/Grand Master
 
 ### Spell Casting Skills                             
 
-* **Abjuration spell:** Unskilled/Skilled     
-* **Celestial spell:** Unskilled/Skilled     
-* **Clerical spell:** Unskilled/Skilled     
-* **Healing spell:** Unskilled/Skilled     
+* [[Abjuration spell]]: Unskilled/Skilled     
+* [[Celestial spell]]: Unskilled/Skilled     
+* [[Clerical spell]]: Unskilled/Skilled     
+* [[Healing spell]]: Unskilled/Skilled     
 
 ### Non-Combat Skills                                
 
-* **Disarm trap:** Unskilled/Basic       
-* **Riding:** Basic/Expert      
+* [[Disarm trap]]: Unskilled/Basic       
+* [[Riding]]: Basic/Expert      
 
 ## Racial Adjustments
 
 ### Dwarf
 
-- **Digging:** Basic/Expert
+- [[Digging]]: Basic/Expert
