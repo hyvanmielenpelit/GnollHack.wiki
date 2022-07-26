@@ -34,7 +34,6 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
   * **Bludgeoning weapon:** Unskilled/Master      
   * **Crossbow:** Basic/Master      
   * **Dagger:** Unskilled/Master      
-  * **Pick-axe:** Basic/Grand Master
   * **Quarterstaff:** Unskilled/Master      
   * **Sling:** Unskilled/Master      
   * **Sword:** Unskilled/Master      
@@ -50,5 +49,13 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
   * **Transmutation spell:** Unskilled/Master      
 
 ### Non-Combat Skills                                 
+  * **Digging:** Basic/Grand Master
   * **Disarm trap:** Unskilled/Master      
   * **Riding:** Unskilled/Master      
+
+
+## Racial Adjustments
+
+### Dwarf
+
+- **Digging:** Skilled/Grand Master
