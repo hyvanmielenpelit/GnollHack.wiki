@@ -1,5 +1,7 @@
 ## Combat Skill
 
+Gives bonus to-hit and to-damage when no weapon is wielded. Can be used with weapon gauntlets.
+
 When this skill is at Grand Master level, you can enhance [[martial arts]].
 
 ## Unskilled
