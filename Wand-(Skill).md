@@ -1,5 +1,7 @@
 ## Combat Skill
 
+Increases to-hit and damage of wands. Also, incurs a saving throw penalty.
+
 ## Unskilled
 
 * To-hit bonus +0
