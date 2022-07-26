@@ -6,6 +6,8 @@ Can be advanced once [[bare-handed combat]] is at Grand Master level.
 
 ## Unskilled
 
+*(When unskilled, the game uses [[bare-handed combat]] stats instead.)*
+
 * To-hit bonus +0
 * Damage bonus +0
 * Multistrike chance 0%
