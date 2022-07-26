@@ -40,7 +40,6 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 * **Bow:** Unskilled/Skilled
 * **Dagger:** Unskilled/Expert      
 * **Flail:** Unskilled/Grand Master
-* **Pick-axe:** Unskilled/Master
 * **Polearm:** Unskilled/Basic       
 * **Quarterstaff:** Basic/Grand Master
 * **Sling:** Basic/Grand Master
@@ -51,11 +50,12 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 * **Nature spell:** Basic/Master
 
 ### Non-Combat Skills                                
+* **Digging:** Unskilled/Master
 * **Disarm trap:** Unskilled/Basic       
 
 ## Racial Adjustments
 ### Dwarf
-- **Pick-axe:** Unskilled/Grand Master
+- **Digging:** Basic/Grand Master
 
 ### Gnoll
 - **Flail:** Unskilled/Grand Master
