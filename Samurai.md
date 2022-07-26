@@ -40,9 +40,9 @@ Starting skills / Maximum skill levels for Lawful Human Samurai.
 - **Flail:** Unskilled/Grand Master
 - **Polearm:** Basic/Grand Master
 - **Quarterstaff:** Basic/Grand Master
-- **Spear:** Unskilled/Grand Master
 - **Sword:** Basic/Grand Master
 - **Thrown weapon:** Basic/Expert
+- **Thrusting weapon:** Unskilled/Grand Master
 
 ### Non-Combat Skills 
 - **Disarm trap:** Unskilled/Basic 
