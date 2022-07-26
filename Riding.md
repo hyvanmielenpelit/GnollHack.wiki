@@ -1,18 +1,55 @@
 ## Non-Combat Skill
 
+Increases the saddling and mounting chance. Also increases to-hit and damage of melee attacks while riding.
+
 ## Unskilled
+
+* To-hit bonus -3 when riding
+* Damage bonus +0 when riding
+* Saddling success bonus +0%
+* Mount success bonus +0%
 
 ## Basic
 
 * 1 skill slot to advance
 * 20 training to advance
+* To-hit bonus -2 when riding
+* Damage bonus +1 when riding
+* Saddling success bonus +25%
+* Mount success bonus +40%
 
 ## Skilled
 
-* 2 skill slots to advance
+* 1 skill slot to advance
 * 80 training to advance
+* To-hit bonus -2 when riding
+* Damage bonus +2 when riding
+* Saddling success bonus +50%
+* Mount success bonus +80%
 
 ## Expert
 
-* 3 skill slots to advance
+* 2 skill slots to advance
 * 180 training to advance
+* To-hit bonus -1 when riding
+* Damage bonus +3 when riding
+* Saddling success bonus +75%
+* Mount success bonus +120%
+
+## Master
+
+* 2 skill slots to advance
+* 320 training to advance
+* To-hit bonus -1 when riding
+* Damage bonus +4 when riding
+* Saddling success bonus +100%
+* Mount success bonus +160%
+
+## Grand Master
+
+* 3 skill slots to advance
+* 500 training to advance
+* To-hit bonus +0 when riding
+* Damage bonus +5 when riding
+* Saddling success bonus +125%
+* Mount success bonus +200%
