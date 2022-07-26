@@ -1,6 +1,7 @@
 * [[Character Classes]]
 * [[Races]]
 * [[Alignments]]
+* [[Skills]]
 * [[Items]]
 * [[Artifacts]]
 * [[Spells]]
