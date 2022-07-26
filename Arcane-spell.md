@@ -2,6 +2,8 @@
 
 Increases the spell casting success and reduces the mana cost of arcane spells. Also, incurs a saving throw penalty.
 
+Arcane spells are somatic. They receive spell casting success penalty from wearing heavy armor.
+
 ## Unskilled
 
 * Spell success bonus +0%
