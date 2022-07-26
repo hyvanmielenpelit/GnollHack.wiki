@@ -1,6 +1,6 @@
 ## Weapon Skill
 
-Increases to-hit, damage, and the chance of critical strike of axes.
+Increases to-hit, damage, and the chance of a critical strike of axes.
 
 ## Unskilled
 
