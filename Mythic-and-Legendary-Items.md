@@ -60,7 +60,7 @@
 - **of eyes:** Searching and see invisible
 - **of fire resistance:** Fire immunity
 - **of free action:** Confers free action
-- **of lightness:** 1/3 weight
+- **of lightness:** 1/8 weight
 - **of providence:** Confers luck
 - **of shock resistance:** Shock immunity
 - **of sorcery:** Sets the spell casting penalty to 0% *(cannot appear with the Sorcerer's prefix on legendary items)*
