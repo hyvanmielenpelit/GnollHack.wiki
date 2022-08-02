@@ -8,3 +8,12 @@ Humans do not have any special abilities, but they can be of any character class
 - **Intelligence:** 18
 - **Wisdom:** 18
 - **Charisma:** 18
+
+## Mana
+### Starting mana
+
+1d4 (avg. 2.5)
+
+### Mana per Level
+
+1
