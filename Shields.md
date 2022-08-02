@@ -10,7 +10,7 @@ These are mostly unchanged from NetHack, and the new ones do not have any specia
 All simple shields can be mythic or legendary.
 
 ## Magical Shields
-- Shield of reflection — Grants reflection
+- [[Shield of reflection]] — Grants reflection
 
 Magical shields *cannot* be mythic or legendary.
 
