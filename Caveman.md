@@ -25,6 +25,15 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 ### Level 10
 - Searching
 
+## Mana
+### Starting Mana
+
+1d8-1 (avg. 3.5)
+
+### Mana per Level
+
+1d5-1 (avg. 2)
+
 ## Skills
 Starting skills / Maximum skill levels for Lawful Human Caveman. 
 
