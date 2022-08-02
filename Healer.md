@@ -22,6 +22,16 @@ Rich physician, adept at healing spells.
 ### Level 14
 * Sickness resistance
 
+## Mana
+### Starting Mana
+
+2d6 (avg. 7.0)
+
+### Mana per Level
+
+1d6 (avg. 3.5)
+
+
 ## Skills
 Starting skills / Maximum skill levels for Neutral Human Healer. 
 
