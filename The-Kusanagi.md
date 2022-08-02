@@ -19,7 +19,7 @@
 4. Artifact to-hit bonus is 1d5
 5. Artifact damage bonus is 1d5+5
 6. Sickness resistance when wielded
-7. Summon air elemental when invoked
+7. Summon greater air elemental when invoked
     * Effect duration is 6d6+200 rounds
     * Mana cost is 50
     * Repowers over 500 rounds
