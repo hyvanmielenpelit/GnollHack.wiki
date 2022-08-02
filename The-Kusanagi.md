@@ -7,9 +7,9 @@
 - **Appliable:**              Yes, for chopping wood
 - **Skill:**                  Sword
 - **Throw distance:**         5'
-- **Quality:**                Exceptional (double base damage)
-- **Base damage - Small:**    4d8 (avg 18.0)
-- **Base damage - Large:**    6d8 (avg 27.0)
+- **Quality:**                Elite (triple base damage)
+- **Base damage - Small:**    6d8 (avg 27.0)
+- **Base damage - Large:**    9d8 (avg 40.5)
 - **Safe enchantable level:** +15 or below
 
 ## Artifact properties
