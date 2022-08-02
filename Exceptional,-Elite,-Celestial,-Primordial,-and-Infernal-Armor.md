@@ -1,4 +1,4 @@
-In GnollHack, a piece of armor can have a quality modifier. The quality modifier give bonus to the armor's AC and MC. The following armor can have quality modifiers:
+In GnollHack, a piece of armor can have a quality modifier. The quality modifier gives bonus to the armor's AC and MC. The following armor can have quality modifiers:
 
 - [[Body armor]] — Non-magical and semi-magical body armor only
 - [[Shields]] — All shields including the [[shield of reflection]]
