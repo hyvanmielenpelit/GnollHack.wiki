@@ -27,6 +27,16 @@ Versatile traveller that can specialize in almost every combat and magic skill.
 ### Level 24
 - See invisible
 
+## Mana
+### Starting Mana
+
+1d8 (avg. 4.5)
+
+### Mana per Level
+
+1d4 (avg. 2.5)
+
+
 ## Skills
 Starting skills / Maximum skill levels for Neutral Human Tourist.
 
