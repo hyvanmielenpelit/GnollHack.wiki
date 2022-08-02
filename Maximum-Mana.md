@@ -1,5 +1,9 @@
 The maximum mana is calculated as follows:
 
+## Mana from Class and Race
+
+Both [[character class|character classes]] and [[race|races]] contribute to the maximum mana as follows:
+
 ```
 Mana_From_Race_And_Class
 = Starting_mana_from_Race
