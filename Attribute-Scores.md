@@ -19,7 +19,7 @@
 17. +3 to hit, +6 damage
 18. +3 to hit, +6 damage
 
-18/xx: +3–4 to hit, +6–8 damage
+*18/01–18/100:* +3–4 to hit, +6–8 damage
 
 19. +5 to hit, +9 damage
 20. +5 to hit, +10 to damage
