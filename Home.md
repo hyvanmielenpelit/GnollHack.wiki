@@ -64,6 +64,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
 * [[Races]] — Learn about races in GnollHack.
 * [[Alignments]] — Learn about alignments in GnollHack.
+* [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
 * [[Skills]] — Learn about skills in GnollHack.
 * [[Items]] — Learn about items in GnollHack.
 * [[Artifacts]] — GnollHack artifacts.
