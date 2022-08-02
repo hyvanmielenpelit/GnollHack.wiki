@@ -1,0 +1,20 @@
+The maximum mana is calculated as follows:
+
+```
+Mana_From_Race_And_Class
+= Starting_mana_from_Race
++ Starting_mana_from_Class
++ Mana_per_Level_from_Race x (Level-1)
++ Mana_per_Level_from_Class x (Level-1)
+```
+
+```
+Mana_From_Int_And_Wis = (Higher_of_Int_or_Wis-2) * (Level+3) / 6
+```
+
+```
+Maximum_Mana
+= (Mana_From_Race_And_Class + Mana_From_Int_And_Wis)
+x (1 + Item_Mana_Percentage_Bonus/100)
++ Item_Mana_Fixed_Bonus
+```
