@@ -35,6 +35,15 @@ Armored clerical spell caster, who automatically identifies the beautitude of it
 ### Level 19
 - Death resistance
 
+## Mana
+### Starting Mana
+
+2d7 (avg. 7.0)
+
+### Mana per Level
+
+1d6 (avg. 3.5)
+
 ## Skills
 Starting skills / Maximum skill levels for Human Priest. 
 
