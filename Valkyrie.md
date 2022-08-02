@@ -27,6 +27,16 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 ### Level 15
 - 50% shock resistance
 
+## Mana
+### Starting Mana
+
+1d2-1 (avg. 0.5)
+
+### Mana per Level
+
+1
+
+
 ## Skills
 Starting skills / Maximum skill levels for Lawful Human Valkyrie. 
 
