@@ -52,4 +52,7 @@
 19. +5 to hit, -5 to AC
 20. +5 to hit, -6 to AC
 21. +6 to hit, -6 to AC
-21. +6 to hit, -6 to AC
+22. +6 to hit, -7 to AC
+23. +7 to hit, -7 to AC
+24. +7 to hit, -8 to AC
+25. +8 to hit, -8 to AC
