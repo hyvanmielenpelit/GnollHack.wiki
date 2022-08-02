@@ -16,6 +16,15 @@ Gnolls are a versatile race who can smell the rottenness of food items. They are
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Mana
+### Starting Mana
+
+1
+
+### Mana per Level
+
+1d2-1 (avg. 0.5)
+
 ## Race Traits
 - Immune to lycanthropy
 - Can smell rotten food
