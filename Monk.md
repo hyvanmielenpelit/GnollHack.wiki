@@ -45,6 +45,15 @@ Martial artist, adept at several spells.
 ### Level 34
 - Teleport Control
 
+## Mana
+### Starting Mana
+
+1d10 (avg. 5.5)
+
+### Mana per Level
+
+1d5 (avg. 3.0)
+
 ## Skills
 Starting skills / Maximum skill levels for Neutral Human Monk. 
 
