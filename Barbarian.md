@@ -24,6 +24,15 @@ Strong melee warrior with poison resistance.
 ### Level 14
 - Stealth
 
+## Mana
+### Starting Mana
+
+1d2-1 (avg. 0.5)
+
+### Mana per Level
+
+1
+
 ## Skills
 Starting skills / Maximum skill levels for Chaotic Human Barbarian. 
 
