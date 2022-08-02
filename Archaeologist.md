@@ -21,6 +21,15 @@ Lightly equipped explorer. The archaeologist starts with a touchstone, which can
 ### Level 10
 - Searching
 
+## Mana
+### Starting Mana
+
+1d8 (avg. 4.5)
+
+### Mana per Level
+
+1d4 (avg. 2.5)
+
 ## Skills
 Starting skills / Maximum skill levels for Lawful Human Archaeologist. 
 
