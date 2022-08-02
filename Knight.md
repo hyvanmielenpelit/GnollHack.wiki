@@ -30,6 +30,15 @@ Heavely armored melee warrior, adept at riding.
 ### Level 19
 - Curse resistance
 
+## Mana
+### Starting Mana
+
+1d6 (avg. 3.5)
+
+### Mana per Level
+
+1d3 (avg. 2.0)
+
 ## Skills
 Starting skills / Maximum skill levels for Lawful Human Knight. 
 
