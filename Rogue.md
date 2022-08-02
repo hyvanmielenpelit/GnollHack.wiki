@@ -23,6 +23,16 @@ Versatile warrior, adept at melee and ranged combat and at disarming traps.
 ### Level 10
 - Searching
 
+## Mana
+### Starting Mana
+
+1d6 (avg. 3.5)
+
+### Mana per Level
+
+1d3 (avg. 2.0)
+
+
 ## Skills
 Starting skills / Maximum skill levels for Chaotic Human Rogue. 
 
