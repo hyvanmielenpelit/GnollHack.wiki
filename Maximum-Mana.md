@@ -12,9 +12,19 @@ Mana_From_Race_And_Class
 + Mana_per_Level_from_Class x (Level-1)
 ```
 
+## Mana from Intelligence and Wisdom
+
+Additionally, intelligence and wisdom contribute to the maximum mana as follows:
+
 ```
 Mana_From_Int_And_Wis = (Higher_of_Int_or_Wis-2) * (Level+3) / 6
 ```
+
+The higher of intelligence and wisdom is used in the above formula.
+
+## Mana from Items
+
+The mana from the character class and and race are summed together with the mana from intelligence and wisdom. This amount is multiplied by the item percentage bonus and finally the fixed mana bonus from items is added to the result. The formula is as follows:
 
 ```
 Maximum_Mana
