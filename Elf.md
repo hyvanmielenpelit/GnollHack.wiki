@@ -15,6 +15,15 @@ Elves are highly intelligent but physically fragile race. This makes them excell
 - **Wisdom:** 20
 - **Charisma:** 18
 
+## Mana
+### Starting Mana
+
+1d12 (avg. 6.5)
+
+### Mana per Level
+
+2
+
 ## Racial Traits
 - Increased nutrition from elven waybread
 - Infravision
