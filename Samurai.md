@@ -22,6 +22,16 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 ### Level 15
 - Stealth
 
+## Mana
+### Starting Mana
+
+1
+
+### Mana per Level
+
+1
+
+
 ## Skills
 Starting skills / Maximum skill levels for Lawful Human Samurai. 
 
