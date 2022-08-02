@@ -14,6 +14,15 @@ Orcs start with poison resistance and do not suffer penalty for cannibalism. How
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Mana
+### Starting Mana
+
+1
+
+### Mana per Level
+
+1d2-1 (avg. 0.5)
+
 ## Racial Traits
 - Can practice cannibalism
 - Poison resistance
