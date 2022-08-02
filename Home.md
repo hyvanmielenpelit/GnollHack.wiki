@@ -73,7 +73,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
 * [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
-* [[Maximum Mana]] — Learn which things contribute to the maximum mana
+* [[Maximum Mana]] — Learn about which things contribute to the maximum mana
 * [[Spell Casting]] — Learn about how spell casting works in GnollHack.
 * [[Spells]] — Learn about spells and magic schools in GnollHack.
 * [[Fountains]] — Learn about new fountain types in GnollHack.
