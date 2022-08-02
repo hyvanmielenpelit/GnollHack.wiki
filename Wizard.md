@@ -21,6 +21,16 @@ Powerful spell caster who can specialize in many spell schools.
 ### Level 19
 - Teleport control
 
+## Mana
+### Starting Mana
+
+2d8 (avg. 9.0)
+
+### Mana per Level
+
+1d8 (avg. 4.5)
+
+
 ## Skills
 Starting skills / Maximum skill levels for Chaotic Human Wizard. 
 
