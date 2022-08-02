@@ -16,6 +16,15 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Mana
+### Starting Mana
+
+0
+
+### Mana per Level
+
+0
+
 ## Racial Traits
 - Increased nutrition from cram ration
 - Infravision
