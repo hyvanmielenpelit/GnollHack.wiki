@@ -35,7 +35,7 @@ The score is calculated as follows:
 
 ### 2.1. Base Score
 
-`Base Score = (Deepest_Dungeon_Level - 1) * 5000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
+`Base_Score = (Deepest_Dungeon_Level - 1) * 5000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
 
 - `Deepest_Dungeon_Level` is the max dungeon depth the character has reached
 - `Achievements_Count` is the number of achievements
