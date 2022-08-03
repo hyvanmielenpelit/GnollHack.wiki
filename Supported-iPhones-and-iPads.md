@@ -19,3 +19,10 @@ GnollHack _may_ work with iPhones and iPads with **2 GB RAM**.
 - **iPhone Plus**: 6s Plus (2015)
 
 We recommend quiting all unnecessary apps running in the background to prevent out-of-memory crashes. If they still occur, we recommend disabling "Load Sound Banks" in the settings and playing the game without sounds.
+
+## Tested Devices
+GnollHack has been tested to work on the following iPhones and iPads:
+- iPhone SE 2nd gen (2020)
+- iPhone 12 mini (2020)
+- iPad 8th gen (2020)
+- iPad Air 4th gen (2020)
