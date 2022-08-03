@@ -1,0 +1,103 @@
+## 1. Overview
+
+The score determines how well your GnollHack went. The scoring system in GnollHack differs greatly from that of NetHack.
+
+### 1.1. You Gain Score From
+
+In GnollHack, you get score from the following things:
+
+1. **Delving deeper in the dungeon** — The deepest level you have reached
+2. **Achievements** — Such as obtaining [[the Gladstone]] from Mines' End
+3. **Small achievements** — Such as visiting a shop
+4. **Difficulty level** — The higher difficulty levels give out more score
+
+Additionally, if you ascend, you get score from:
+
+4. **Conducts** — Such being vegetarian
+5. **Low turn count** — The faster you ascend the more score you get
+
+The scoring system has been designed so that your current score can be shown at all times in the status bar.
+
+### 1.2. You Do Not Gain Score From
+
+Contrary to NetHack, you do not get score from:
+
+1. Artifacts
+2. Amulets
+3. Gold pieces
+4. Gems
+
+## 2. Calculating Score
+
+The score is calculated as follows:
+
+`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier`
+
+### 2.1. Base Score
+
+`Base Score = (Deepest_Dungeon_Level - 1) * 5000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
+
+- `Deepest_Dungeon_Level` is the max dungeon depth the charcter reached.
+- `Achievements_Count` is the number of achievements
+- `Small_Achievements_Count` is the number of small achievements
+- `Conduct_Score` is the sum of conduct values *(see below)*
+
+### 2.2. Ascension Multiplier
+
+`Ascension_Multiplier=`
+- **If ascension failed:** 1
+- **If ascension succeeded:** 4 &times; `Turn_Count_Multiplier` *(capped at maximum of 16 and minimum of 2)*
+
+#### 2.2.1. Turn Count Multiplier
+
+`Turn_Count_Multiplier=SQRT(50000) / SQRT(Turn_Count)`
+
+- `Turn_Count` = The turn when you ascended.
+
+Turn Count Multiplier is 1, if you ascended on turn 50000. It is capped at 4 and 0.5.
+
+- Minimum turn count multiplier is 0.5 at 200000 turns.
+- Maximum turn count multiplier is 4 at 3125 turns.
+
+This means that you do not lose score from ascensions slower than 200000 turns and you do not gain score from ascensions faster than 3125 turns.
+
+#### 2.2.2. Conduct Score
+
+The conduct score is the sum of the following values
+
+- [[Foodless]]: 50 *(does not stack with vegan and vegetarian)*
+- [[Vegan]]: 30 *(does not stack with foodless and vegetarian)*
+- [[Vegetarian]]: 10 *(does not stack with foodless and vegan)*
+- [[Atheist]]: 15
+- [[Pacifist]]: 60
+- [[Never hit with a wielded weapon]]: 15
+- [[Illiterate]]: 30
+- [[Never polymorphed an object]]: 2
+- [[Never change a form]]: 2
+- [[Genocideless]]: 10
+- [[Wishless]]: 10 *(does not stack with artifact wishless)*
+- [[Artifact Wishless]]: 2 *(does not stack with wishless)*
+- [[Zen]]: 80
+- [[Nudist]]: 60
+- [[Elberethless]]: 10
+
+## 2.3. Difficulty Multiplier
+
+`Difficulty_Multiplier=10^(1/4)^Difficulty_Level^2`
+
+or more consicely
+
+`Difficulty_Multiplier=SQRT(10)^Difficulty_Level`
+
+- Difficulty_Level is:
+    - Standard: -4
+    - Experienced: -3
+    - Adept: -2
+    - Veteran: -1
+    - Expert: 0
+    - Master: 1
+    - Grand Master_ 2
+
+This is, for example, on Very Easy = 1% and on Grand Master = 1000%.
+
+Note that `10^(1/4) (=1.7783)` is a good approximate for the real difficulty level, which is `SQRT(2)*2^(1/3) (=1.7818)`.
