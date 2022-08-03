@@ -46,11 +46,11 @@ The score is calculated as follows:
 
 `Ascension_Multiplier=`
 - **If ascension failed:** 1
-- **If ascension succeeded:** 4 &times; `Turn_Count_Multiplier` *(capped at maximum of 16 and minimum of 2)*
+- **If ascension succeeded:** `4 * Turn_Count_Multiplier` *(capped at maximum of 16 and minimum of 2)*
 
 #### 2.2.1. Turn Count Multiplier
 
-`Turn_Count_Multiplier=SQRT(50000) / SQRT(Turn_Count)`
+`Turn_Count_Multiplier=SQRT(50000)/SQRT(Turn_Count)`
 
 - `Turn_Count` = The turn when you ascended.
 
