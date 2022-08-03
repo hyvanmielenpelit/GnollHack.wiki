@@ -48,6 +48,9 @@ You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonma
 Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
 
 ## Choosing the Right Difficulty Level
+
+GnollHack has 7 difficulty levels:
+
 * **Standard** — You are new to GnollHack
 * **Experienced** — You have some experience with GnollHack
 * **Adept** — You are averagely experienced in GnollHack
@@ -61,6 +64,7 @@ If you are new to GnollHack and NetHack, we recommend starting with the **Standa
 If you are a NetHack veteran but new to GnollHack, we recommend starting with a difficulty between **Experienced** and **Expert**. Easier difficulties allow you to learn new mechanics and mitigate some of the additional hardships that come from not being familiar with them. Even though the **Expert difficulty** has an unadjusted combat difficulty, it can feel more intense than NetHack especially in the end game. Therefore, starting with one of the easier difficulties can be a good choice until you become familiar with the new mechanics in GnollHack.
 
 ## Gameplay Information
+* [[Difficulty Levels]] — See more information about difficulty levels.
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
 * [[Races]] — Learn about races in GnollHack.
 * [[Alignments]] — Learn about alignments in GnollHack.
