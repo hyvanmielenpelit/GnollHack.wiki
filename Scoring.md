@@ -6,7 +6,7 @@ The score determines how well your GnollHack went. The scoring system in GnollHa
 
 In GnollHack, you get score from the following things:
 
-1. **Delving deeper in the dungeon** — The deepest level you have reached
+1. **Delving deeper into the dungeon** — The deepest level you have reached
 2. **Achievements** — Such as obtaining [[the Gladstone]] from Mines' End
 3. **Small achievements** — Such as visiting a shop
 4. **Difficulty level** — The higher difficulty levels give out more score
