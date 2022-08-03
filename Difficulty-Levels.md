@@ -6,7 +6,7 @@
 - Starts with 4 scrolls of identify
 - Starts with a scroll of remove curse
 - Starts with a wand of probing
-- Displays gameplay hints
+- **Displays gameplay hints**
 
 ## Experienced
 - Combat difficulty 18%
