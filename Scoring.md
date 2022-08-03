@@ -61,7 +61,7 @@ Turn Count Multiplier is 1, if you ascended on turn 50000. It is capped at 4 and
 
 This means that you do not lose score from ascensions slower than 200000 turns and you do not gain score from ascensions faster than 3125 turns.
 
-#### 2.2.2. Conduct Score
+### 2.3. Conduct Score
 
 `Conduct_Score=`
 - If you did not ascend: 0
@@ -82,7 +82,7 @@ This means that you do not lose score from ascensions slower than 200000 turns a
     - [[Nudist]]: 60
     - [[Elberethless]]: 10
 
-## 2.3. Difficulty Multiplier
+### 2.4. Difficulty Multiplier
 
 `Difficulty_Multiplier=10^(1/4)^Difficulty_Level^2`
 
