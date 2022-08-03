@@ -1,4 +1,3 @@
-
 ## Standard
 - Combat difficulty 10%
     - Monsters deal 25% of normal damage
@@ -7,6 +6,7 @@
 - Starts with a scroll of remove curse
 - Starts with a wand of probing
 - **Displays gameplay hints**
+- Starting stash contains 2 manuals
 
 ## Experienced
 - Combat difficulty 18%
@@ -15,6 +15,7 @@
 - Starts with 3 scrolls of identify
 - Starts with a scroll of remove curse
 - Starts with a wand of probing
+- Starting stash contains 2 manuals
 
 ## Adept
 - Combat difficulty 31%
@@ -22,6 +23,7 @@
     - You deal 159% normal damage
 - Starts with 2 scrolls of identify
 - Starts with a wand of probing
+- Starting stash contains 2 manuals
 
 ## Veteran
 - Combat difficulty 56%
@@ -29,6 +31,7 @@
     - You deal 126% of normal damage
 - Starts with a scroll of identify
 - Starts with a wand of probing
+- Starting stash contains 2 manuals
 
 ## Expert
 - Combat difficulty 100%
