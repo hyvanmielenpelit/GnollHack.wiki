@@ -63,23 +63,24 @@ This means that you do not lose score from ascensions slower than 200000 turns a
 
 #### 2.2.2. Conduct Score
 
-The conduct score is the sum of the following values:
-
-- [[Foodless]]: 50 *(does not stack with vegan and vegetarian)*
-- [[Vegan]]: 30 *(does not stack with foodless and vegetarian)*
-- [[Vegetarian]]: 10 *(does not stack with foodless and vegan)*
-- [[Atheist]]: 15
-- [[Pacifist]]: 60
-- [[Never hit with a wielded weapon]]: 15
-- [[Illiterate]]: 30
-- [[Never polymorphed an object]]: 2
-- [[Never change a form]]: 2
-- [[Genocideless]]: 10
-- [[Wishless]]: 10 *(does not stack with artifact wishless)*
-- [[Artifact Wishless]]: 2 *(does not stack with wishless)*
-- [[Zen]]: 80
-- [[Nudist]]: 60
-- [[Elberethless]]: 10
+The conduct score is
+- If you did not ascend: 0
+- If you ascended, the sum of the following values:
+    - [[Foodless]]: 50 *(does not stack with vegan and vegetarian)*
+    - [[Vegan]]: 30 *(does not stack with foodless and vegetarian)*
+    - [[Vegetarian]]: 10 *(does not stack with foodless and vegan)*
+    - [[Atheist]]: 15
+    - [[Pacifist]]: 60
+    - [[Never hit with a wielded weapon]]: 15
+    - [[Illiterate]]: 30
+    - [[Never polymorphed an object]]: 2
+    - [[Never change a form]]: 2
+    - [[Genocideless]]: 10
+    - [[Wishless]]: 10 *(does not stack with artifact wishless)*
+    - [[Artifact Wishless]]: 2 *(does not stack with wishless)*
+    - [[Zen]]: 80
+    - [[Nudist]]: 60
+    - [[Elberethless]]: 10
 
 ## 2.3. Difficulty Multiplier
 
