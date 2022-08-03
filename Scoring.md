@@ -63,7 +63,7 @@ This means that you do not lose score from ascensions slower than 200000 turns a
 
 #### 2.2.2. Conduct Score
 
-The conduct score is the sum of the following values
+The conduct score is the sum of the following values:
 
 - [[Foodless]]: 50 *(does not stack with vegan and vegetarian)*
 - [[Vegan]]: 30 *(does not stack with foodless and vegetarian)*
