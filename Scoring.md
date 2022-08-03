@@ -37,7 +37,7 @@ The score is calculated as follows:
 
 `Base Score = (Deepest_Dungeon_Level - 1) * 5000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
 
-- `Deepest_Dungeon_Level` is the max dungeon depth the charcter reached.
+- `Deepest_Dungeon_Level` is the max dungeon depth the charcter reached
 - `Achievements_Count` is the number of achievements
 - `Small_Achievements_Count` is the number of small achievements
 - `Conduct_Score` is the sum of conduct values *(see below)*
@@ -96,8 +96,10 @@ or more consicely
     - Veteran: -1
     - Expert: 0
     - Master: 1
-    - Grand Master_ 2
+    - Grand Master: 2
 
-This is, for example, on Very Easy = 1% and on Grand Master = 1000%.
+This is, for example, on:
+- Standard: 1/100
+- Grand Master: 10
 
-Note that `10^(1/4) (=1.7783)` is a good approximate for the real difficulty level, which is `SQRT(2)*2^(1/3) (=1.7818)`.
+Note that `10^(1/4) (=1.7783)` is a good approximate for the real difficulty level multiplier, which is `SQRT(2)*2^(1/3) (=1.7818)`.
