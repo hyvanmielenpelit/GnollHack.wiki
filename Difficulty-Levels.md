@@ -27,23 +27,23 @@
 - Combat difficulty 56%
     - Monsters deal 71% of normal damage
     - You deal 126% of normal damage
-- Starts with a scrolls of identify
+- Starts with a scroll of identify
 - Starts with a wand of probing
 
 ## Expert
 - Combat difficulty 100%
     - Monsters and you deal normal damage
     - You deal normal damage
-- Starts with a scrolls of identify
+- Starts with a scroll of identify
 
 ## Master
 - Combat difficulty 178%
     - Monsters deal 141% of normal damage
     - You deal 79% of normal damage
-- Starts with a scrolls of identify
+- Starts with a scroll of identify
 
 ## Grand master
 - Combat difficulty 317%
     - Monsters deal 200% of normal damage
     - You deal 63% of normal damage
-- Starts with a scrolls of identify
+- Starts with a scroll of identify
