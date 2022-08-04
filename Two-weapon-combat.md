@@ -22,7 +22,7 @@ Gets training when you hit with an off-hand weapon.
 
 ## Skilled
 
-* 1 skill slot to advance
+* 2 skill slot to advance
 * 80 training to advance
 * To-hit bonus -1
 * Damage bonus -2
@@ -30,7 +30,7 @@ Gets training when you hit with an off-hand weapon.
 
 ## Expert
 
-* 2 skill slots to advance
+* 3 skill slots to advance
 * 180 training to advance
 * To-hit bonus -1
 * Damage bonus -1
@@ -38,16 +38,16 @@ Gets training when you hit with an off-hand weapon.
 
 ## Master
 
-* 2 skill slots to advance
+* 4 skill slots to advance
 * 320 training to advance
-* To-hit bonus -1
+* To-hit bonus +0
 * Damage bonus -1
 * Weapon skill limit Master
 
 ## Grand Master
 
-* 3 skill slots to advance
+* 5 skill slots to advance
 * 500 training to advance
-* To-hit bonus -1
-* Damage bonus -1
+* To-hit bonus +0
+* Damage bonus +0
 * Weapon skill limit Grand Master
