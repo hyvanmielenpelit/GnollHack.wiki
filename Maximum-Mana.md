@@ -17,7 +17,7 @@ Mana_From_Race_And_Class
 Additionally, intelligence and wisdom contribute to the maximum mana as follows:
 
 ```
-Mana_From_Int_And_Wis = (Higher_of_Int_or_Wis-2) * (Level+3) / 6
+Mana_From_Int_And_Wis = (Higher_of_Int_or_Wis-1) * (Level+3) / 6
 ```
 
 The higher of intelligence and wisdom is used in the above formula.
