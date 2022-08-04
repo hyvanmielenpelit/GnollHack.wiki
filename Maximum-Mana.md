@@ -8,8 +8,8 @@ Both [[character class|character classes]] and [[race|races]] contribute to the 
 Mana_From_Race_And_Class
 = Starting_mana_from_Race
 + Starting_mana_from_Class
-+ Mana_per_Level_from_Race x (Level-1)
-+ Mana_per_Level_from_Class x (Level-1)
++ Mana_per_Level_from_Race x (Level - 1)
++ Mana_per_Level_from_Class x (Level - 1)
 ```
 
 ## Mana from Intelligence and Wisdom
@@ -17,7 +17,7 @@ Mana_From_Race_And_Class
 Additionally, intelligence and wisdom contribute to the maximum mana as follows:
 
 ```
-Mana_From_Int_And_Wis = (Higher_of_Int_or_Wis-1) * (Level+3) / 6
+Mana_From_Int_And_Wis = (Higher_of_Int_or_Wis - 1) * (Level + 3) / 6
 ```
 
 The higher of intelligence and wisdom is used in the above formula.
