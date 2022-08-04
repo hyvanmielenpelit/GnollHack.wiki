@@ -77,10 +77,12 @@ You cast spells using the **Cast** command. Spells have:
 ### Mana Cost
 Spells cost **mana (energy)** to cast. The amount of current mana and your maximum mana amount are listed in the status bar (old versions of the game) or as a blue orb on the left side of the screen (mobile versions of the game).
 
-You get mana from:
-- **Intelligence or Wisdom** — Higher of Int/Wis is used to calculate your mana pool.
-- **Experience Level** — You gain more mana as you level up.
-- **Items** — Some items increase your mana pool.
+You get [[maximum mana]] from:
+- [[Character Class|Character Classes]]
+- [[Race|Races]]
+- [[Intelligence]] or [[Wisdom]] — Higher of Int/Wis is used to calculate your mana pool.
+- [[Experience Level]] — You gain more mana as you level up.
+- [[Items]] — Some items increase your mana pool.
 
 Mana regenerates over time at the rate of `Max_Mana/640` per turn. Energy regeneration from items doubles the rate.
 
