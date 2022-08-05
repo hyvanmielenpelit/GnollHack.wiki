@@ -84,11 +84,11 @@ This means that you do not lose score from ascensions slower than 200000 turns a
 
 ### 2.4. Difficulty Multiplier
 
-`Difficulty_Multiplier=10^(1/4)^Difficulty_Level^2`
+`Difficulty_Multiplier = 10 ^ (1/4) ^ Difficulty_Level ^ 2`
 
 or more consicely
 
-`Difficulty_Multiplier=SQRT(10)^Difficulty_Level`
+`Difficulty_Multiplier = SQRT(10) ^ Difficulty_Level`
 
 - Difficulty_Level is:
     - Standard: -4
