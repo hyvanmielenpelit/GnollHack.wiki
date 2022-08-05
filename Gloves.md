@@ -13,5 +13,13 @@
 - [[Spiked gauntlets]]
 - [[Spiked silver gauntlets]]
 
+## Armor Quality
+
+All gloves can be exceptional, elite, or celestial/primordial/infernal.
+
+- **Exceptional:** -2 AC
+- **Elite:** -4 AC, +1 MC
+- **Celestial/Primordial/Infernal:** -6 AC, +2 MC, but can be used only by lawful/neutral/chaotic beings.
+
 ## Notes
 Gloves *cannot* be mythic or legendary.
