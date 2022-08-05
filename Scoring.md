@@ -1,6 +1,6 @@
 ## 1. Overview
 
-The score determines how well your GnollHack went. The scoring system in GnollHack differs greatly from that of NetHack.
+The score determines how well your GnollHack run went. The scoring system in GnollHack differs greatly from that of NetHack.
 
 ### 1.1. You Gain Score From
 
