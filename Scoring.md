@@ -106,6 +106,6 @@ or more consicely
 - **Veteran:** 0.3162 *(=1/SQRT(10))*
 - **Expert:** 1
 - **Master:** 3.162 *(=SQRT(10))*
-- Grand Master: 10
+- **Grand Master:** 10
 
 Note that `10^(1/4)=1.7783` is a good approximate for the real difficulty level multiplier, which is `SQRT(2)*2^(1/3)=1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
