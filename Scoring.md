@@ -99,7 +99,7 @@ or more consicely
     - Master: 1
     - Grand Master: 2
 
-This is, for example, on:
+Difficulty_Multiplier is, for example, on:
 - Standard: 1/100
 - Grand Master: 10
 
