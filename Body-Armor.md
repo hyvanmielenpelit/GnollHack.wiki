@@ -51,3 +51,11 @@ Non-magical body armor can be mythic or legendary.
 - [[Orichalcum full plate mail]]
 
 Semi-magical body armor can be mythic or legendary.
+
+## Armor Quality
+
+Non-magical body armor, mithril-coats, and semi-magical body armor can be exceptional, elite, or celestial/primordial/infernal.
+
+- **Exceptional:** -4 AC, +1 MC
+- **Elite:** -8 AC, +2 MC
+- **Celestial/Primordial/Infernal:** -12 AC, +4 MC, but can be used only by lawful/neutral/chaotic beings.
