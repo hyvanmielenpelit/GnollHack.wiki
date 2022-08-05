@@ -99,8 +99,13 @@ or more consicely
     - Master: 1
     - Grand Master: 2
 
-Difficulty_Multiplier is, for example, on:
-- Standard: 1/100
+**Difficulty_Multiplier** is the following on different difficulties:
+- **Standard:** 0.01 *(=1/100)*
+- **Experienced:** 0.03162 *(=10^(-3/2))*
+- **Adept:** 0.1 *(=1/10)*
+- **Veteran:** 0.3162 *(=1/SQRT(10))*
+- **Expert:** 1
+- **Master:** 3.162 *(=SQRT(10))*
 - Grand Master: 10
 
 Note that `10^(1/4)=1.7783` is a good approximate for the real difficulty level multiplier, which is `SQRT(2)*2^(1/3)=1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
