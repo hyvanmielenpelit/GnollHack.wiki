@@ -41,6 +41,7 @@ These resistances work similarly for players and monsters with small differences
 ## 3. Magic Resistance
 Magic Resistance is very important to get in GnollHack, preferably before dungeon level 8, when polymorph traps start to appear. It protects you from the following things:
 - Polymorph traps
+- Some other polymorph effects *(see below)*
 - Anti-magic traps
 - Monster spells
 
