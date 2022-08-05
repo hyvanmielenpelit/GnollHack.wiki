@@ -50,7 +50,7 @@ The score is calculated as follows:
 
 #### 2.2.1. Turn Count Multiplier
 
-`Turn_Count_Multiplier=SQRT(50000)/SQRT(Turn_Count)`
+`Turn_Count_Multiplier = SQRT(50000) / SQRT(Turn_Count)`
 
 - `Turn_Count` = The turn when you ascended.
 
