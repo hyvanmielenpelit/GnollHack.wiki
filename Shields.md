@@ -32,7 +32,7 @@ Weapon-shields can be mythic or legendary.
 
 ## Armor Quality
 
-All shields, including the [[shield of reflection]] can be exceptional, elite, or celestial/primordial/infernal.
+All shields, including the [[shield of reflection]], can be exceptional, elite, or celestial/primordial/infernal.
 
 - **Exceptional:** -3 AC, +1 MC
 - **Elite:** -6 AC, +2 MC
