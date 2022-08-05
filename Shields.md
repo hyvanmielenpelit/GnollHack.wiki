@@ -1,3 +1,11 @@
+## Overview
+
+In GnollHack, shields give more AC bonus than in NetHack:
+
+- **Small shields:** -2 AC
+- **Medium shields:** -3 AC
+- **Large shields:** -4 AC
+
 ## Non-Magical Shields
 
 - [[Small shield]]
