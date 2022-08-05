@@ -37,3 +37,9 @@ All shields, including the [[shield of reflection]], can be exceptional, elite, 
 - **Exceptional:** -3 AC, +1 MC
 - **Elite:** -6 AC, +2 MC
 - **Celestial/Primordial/Infernal:** -9 AC, +3 MC, but can be used only by lawful/neutral/chaotic beings.
+
+On weapon shields, the armor quality also multiplies the base damage.
+
+- **Exceptional:** Double base damage
+- **Elite:** Triple base damage
+- **Celestial/Primordial/Infernal:** Quadruple base damage, but can be used only by lawful/neutral/chaotic beings.
