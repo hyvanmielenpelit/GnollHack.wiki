@@ -103,7 +103,7 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 
 **Difficulty_Multiplier** is the following on different difficulties:
 - **Standard:** 0.01 *(=1/100)*
-- **Experienced:** 0.03162 *(=10^(-3/2))*
+- **Experienced:** 0.03162 *(=1/√(100))*
 - **Adept:** 0.1 *(=1/10)*
 - **Veteran:** 0.3162 *(=1/√(10))*
 - **Expert:** 1.0
