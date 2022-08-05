@@ -50,7 +50,7 @@ The score is calculated as follows:
 
 #### 2.2.1. Turn Count Multiplier
 
-`Turn_Count_Multiplier = SQRT(50000) / SQRT(Turn_Count)`
+`Turn_Count_Multiplier = √(50000) / √(Turn_Count)`
 
 - `Turn_Count` = The turn when you ascended.
 
@@ -88,7 +88,7 @@ This means that you do not lose score from ascensions slower than 200000 turns a
 
 or more consicely
 
-`Difficulty_Multiplier = SQRT(10) ^ Difficulty_Level`
+`Difficulty_Multiplier = √(10) ^ Difficulty_Level`
 
 - Difficulty_Level is:
     - Standard: -4
@@ -103,9 +103,9 @@ or more consicely
 - **Standard:** 0.01 *(=1/100)*
 - **Experienced:** 0.03162 *(=10^(-3/2))*
 - **Adept:** 0.1 *(=1/10)*
-- **Veteran:** 0.3162 *(=1/SQRT(10))*
+- **Veteran:** 0.3162 *(=1/√(10))*
 - **Expert:** 1.0
-- **Master:** 3.162 *(=SQRT(10))*
+- **Master:** 3.162 *(=√(10))*
 - **Grand Master:** 10.0
 
-Note that `10^(1/4)=1.7783` is a good approximate for the real difficulty level multiplier, which is `SQRT(2)*2^(1/3)=1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
+Note that `10^(1/4)=1.7783` is a good approximate for the real difficulty level multiplier, which is `√(2)*2^(1/3)=1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
