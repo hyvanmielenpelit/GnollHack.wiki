@@ -21,7 +21,7 @@ On the windows computer, do the following:
 
 ## Startting Debugging or Creating Archive
 
-1. Open **GnollHack.sln** in `C:\Repositories\hyvanmielenpelit\GnollHack\win\win32\vs2017` in Visual Studio.
+1. Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. [[Install Main Menu Background Videos]]
 4. Set **GnollHackClient.Android** as a startup project.
