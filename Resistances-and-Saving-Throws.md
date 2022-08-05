@@ -81,10 +81,12 @@ Additionally, it is good to remember the following things about cancellation:
 Magic resitance protects from:
 - [[Wand of polymorph]] zapped at monsters
 - Polymorph traps
+- [[Polymorph]] spell cast at monsters
 
 Magic resistance does *not* protect you from:
 - Polymorph from [[ring of polymorph]]
 - [[Wand of polymorph]] zapped at yourself
+- [[Polymorph]] spell cast at yourself
 
 ## 4. Magic Cancellation
 Magic Cancellation protects you from *magical or semi-magical touch attacks*. You get Magic Cancellation (MC) from armor. Contrary to NetHack, it stacks and the effect is on the scale 0–25, which gives you a % chance to resist magical or semi-magical touch attacks. The chance is listed in the status bar. MC protects you from:
