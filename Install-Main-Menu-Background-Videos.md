@@ -9,7 +9,7 @@ They run on the background of the main menu screen of GnollHack Android. They ar
 
 ## Getting the Videos
 
-You need to get the videos from us. They are not part of the GitHub repository because of their file size.
+You need to get the videos [[from us|Contact Information]]. They are not part of the GitHub repository because of their file size.
 
 ## Installing the Videos
 
