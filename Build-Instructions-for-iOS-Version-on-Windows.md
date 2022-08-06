@@ -17,8 +17,7 @@ On the windows computer, do the following:
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
 5. Create `C:\Xamarin\iOSArchive` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin → iOS Settings**.
 6. In Windows, browse for environmental variables. Change both `TEMP` to `C:\Temp` and `TMP` to `C:\Temp`. Create the `C:\Temp` directory.
-7. [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]].
-8. Restart Visual Studio 2022 and the computer.
+7. Restart Visual Studio 2022 and the computer.
 
 ### 1.3. Software Installation and Configuration on Mac Computer
 
@@ -44,8 +43,12 @@ In Visual Studio, go to **Options → Cross Platform → C++ → iOS → Pairing
 
 ![image](https://user-images.githubusercontent.com/16661034/183250199-7fb14ef6-f581-4a1c-b24e-ecf669af3610.png)
 
+1.4.2. Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project
 
-### 1.5 Create Development Certificate and Profile
+- [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]]
+
+
+### 1.5. Create Development Certificate and Profile
 
 You should use **Manual Provisioning** in the Xamarin iOS project, found in Project Properties page’s iOS Bundle Signing tab on the Windows computer.
 
