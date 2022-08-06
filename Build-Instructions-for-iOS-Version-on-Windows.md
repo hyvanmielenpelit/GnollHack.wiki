@@ -31,5 +31,72 @@ On the windows computer, do the following:
 5. [[Enroll for Apple Development Program (Mac)]].
 6. [[Create Development Certificate and Profile]].
 
-### 1.4. iOS Device Preparation
+### 1.4 Create Development Certificate and Profile
+
+You should use **Manual Provisioning** in the Xamarin iOS project, found in Project Properties page’s iOS Bundle Signing tab.
+
+#### 1.4.1. Create Development Certificate
+
+On the Windows computer,
+1. Go to Certificates, Identifiers & Profiles. Create a new Device by pressing + next to Certificates title.
+2. Select Apple Development Certificate.
+
+On the Mac computer, 
+1. Use **Keychain Access → Certificate Assistant → Request a Certificate from a Certificate Authority…** menu command to create a Certificate Signing Request.
+    - User Email Address is the email address associated with your AppleID
+    - Common Name is the name for private key in the certificate. Name it something like “Janne Gustafsson Development Key” for development (and Distribution Key for distribution)
+    - CA Email Address is blank
+    - Request is Saved to disk
+    - Press continue and save to Development folder
+    - Upload to Apple Developer Center in Safari by Choose File
+
+2. Download the certificate and put it into Development folder. Double-click on it to add to KeyChain Access. (This should open and the certificate should appear on the Certificates page.)
+3. Right-click on the certificate and Export it to create a .p12 file into Development directory.
+
+On Windows computer,
+1. Copy the .p12 file to Windows and import it to Visual Studio 2022 using **Tools → Xamarin → Apple Accounts**.
+2. Select first to **Add to add your apple developer account**.
+3. Then select it, and press **View Details**. (Nothing is showing up because of some bugs.)
+4. Click **Import Certificate** and select your .p12 file. Nothing is still showing up because of some bugs, but you now have the Developer Certificate installed. 
+5. The Provisioning Profile will be just copied to the right directory below.
+
+#### 1.4.2. Create Identifier
+
+On Visual Studio on Windows,
+- Create a new Device by pressing + next to Identifiers title. This is the same as the BundleID for the game, e.g. com.soundmindgames.GnollHack, which can be set in Visual Studio 2022 in **Info.plist** in the Xamarin.iOS project's main directory.
+
+#### 1.4.3. Create Device
+
+On Visual Studio on Windows,
+- Create a new Device by pressing + next to Devices title. You can get the UDID for a connected device to Mac from XCode from **Window → Devices and Simulators**.
+
+#### 1.4.4. Create Provisioning Profile on Mac
+
+This links four things together:
+
+1. You (the Development Certificate)
+2. Development Computer (Mac you are using the Safari on)
+3. iOS Device (in the Device section)
+4. GnollHack (in the Identifier section)
+
+On the Mac computer,
+1. Select Exact Provisioning for a single project. Wildcard Provisioning can be used for all projects in the firm, but it does not enable any special features.
+2. Name the Profile like something "GnollHack HMP iPad".
+3. Download the profile and save it into `Development` directory. Copy the profile to Windows to
+C:\Users\[loginname]\AppData\Local\Xamarin\iOS\Provisioning\Profiles
+    - where [loginname] is your login name on Windows
+
+You do *not* need to change the file name. The profile should now appear to Visual Studio 2022 in **Manual Provisioning**.
+
+1.4.5	Set Manual Provisioning for Xamarin iOS Project
+
+In Visual Studio on Windows,
+1. Go to Project Properties page’s iOS Bundle Signing tab.
+2. Select Manual Provisioning. *(Automatic provisioning is something a bit too automatic. Manual provisioning is the way it should work, as long as you can get .p12 and .mobileprovision files to Windows.)*
+3. Select **Signing Identity** to be your Development Certificate, or the respective Team.
+4. Select **Provisioning Profile** that matches the BundleID in Info.plist and that has been copied to **Xamarin/iOS/Provisioning/Profiles** folder in your AppData folder.
+5. Do this for both Debug and Release configurations.
+
+![image](https://user-images.githubusercontent.com/16661034/183247001-2c2a9905-775d-480c-b50f-5c45e068d60b.png)
+
 
