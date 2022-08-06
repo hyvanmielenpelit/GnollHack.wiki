@@ -1,4 +1,4 @@
-*This page is incomplete.
+*This page is incomplete.*
 
 ## 1. Preparations
 
