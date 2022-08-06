@@ -17,7 +17,10 @@ On the windows computer, do the following:
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-5. [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]].
+5. Create `C:\Xamarin\iOSArchive` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin → iOS Settings**.
+6. In Windows, browse for environmental variables. Change both `TEMP` to `C:\Temp` and `TMP` to `C:\Temp`. Create the `C:\Temp` directory.
+7. [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]].
+8. Restart Visual Studio 2022 and the computer.
 
 ### 1.3. Software Installation and Configuration on Mac computer
 
