@@ -43,7 +43,7 @@ In Visual Studio, go to **Options → Cross Platform → C++ → iOS → Pairing
 
 ![image](https://user-images.githubusercontent.com/16661034/183250199-7fb14ef6-f581-4a1c-b24e-ecf669af3610.png)
 
-1.4.2. Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project
+#### 1.4.2. Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project
 
 - [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]]
 
