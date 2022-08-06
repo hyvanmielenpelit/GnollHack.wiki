@@ -116,14 +116,13 @@ On the Windows computer,
 
 1. Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
 2. [[Install Tile Maps and FMOD Sound Banks]]
-3. [[Install Main Menu Background Videos]]
-4. Set **GnollHackClient.iOS** as a startup project.
-5. Start Windows Subsystem for Linux (WSL) from the start menu.
-6. In WSL, start SSH by typing `sudo service start ssh`.
-7. Select your **iOS device** in the menu bar.
-8. Select **ARM64** as your solution platform in the menu bar.
-9. Select **Debug** as your solution configuration in the menu bar.
-10. Hit the green **Start button** to start debugging.
+3. Set **GnollHackClient.iOS** as a startup project.
+4. Start Windows Subsystem for Linux (WSL) from the start menu.
+5. In WSL, start SSH by typing `sudo service start ssh`.
+6. Select your **iOS device** in the menu bar.
+7. Select **ARM64** as your solution platform in the menu bar.
+8. Select **Debug** as your solution configuration in the menu bar.
+9. Hit the green **Start button** to start debugging.
 
 
 ## 3. Notes
