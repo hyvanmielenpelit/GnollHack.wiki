@@ -7,7 +7,7 @@ You need the following devices to follow these instructions:
 2. **Mac computer** — macOS 12 (Monterey) or later, M1 processor or better, 512 GB or more SSD space.
 3. **iPhone or iPad** — iOS 13 or later, 3 GB or more RAM, 4 GB or more free storage space.
 
-### 1.2. Software Installation on Windows computer
+### 1.2. Software Installation on Windows Computer
 
 On the windows computer, do the following:
 
@@ -20,7 +20,7 @@ On the windows computer, do the following:
 7. [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]].
 8. Restart Visual Studio 2022 and the computer.
 
-### 1.3. Software Installation and Configuration on Mac computer
+### 1.3. Software Installation and Configuration on Mac Computer
 
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
