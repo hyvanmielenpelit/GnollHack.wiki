@@ -13,7 +13,7 @@ In GnollHack, you get score from the following things:
 
 Additionally, if you ascend, you get score from:
 
-5. **Conducts** — Such being vegetarian
+5. **Conducts** — Such as being vegetarian
 6. **Low turn count** — The faster you ascend the more score you get
 
 The scoring system has been designed so that your current score can be shown at all times in the status bar.
