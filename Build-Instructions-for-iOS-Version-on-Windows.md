@@ -106,6 +106,12 @@ It is often useful to clear the Xamarin build cache on Mac at `~/Library/Caches/
 
 ## 2. Debugging
 
+On the Mac computer,
+
+1. Start Visual Studio for Mac 2022
+2. Start Xcode
+3. Attach your iOS device to the Mac computer using a USB cable.
+
 On the Windows computer,
 
 1. Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
@@ -114,11 +120,10 @@ On the Windows computer,
 4. Set **GnollHackClient.iOS** as a startup project.
 5. Start Windows Subsystem for Linux (WSL) from the start menu.
 6. In WSL, start SSH by typing `sudo service start ssh`.
-7. Attach your iOS device to your the Mac computer using a USB cable.
-8. Select your **iOS device** in the menu bar.
-9. Select **ARM64** as your solution platform in the menu bar.
-10. Select **Debug** as your solution configuration in the menu bar.
-11. Hit the green **Start button** to start debugging.
+7. Select your **iOS device** in the menu bar.
+8. Select **ARM64** as your solution platform in the menu bar.
+9. Select **Debug** as your solution configuration in the menu bar.
+10. Hit the green **Start button** to start debugging.
 
 
 ## 3. Notes
