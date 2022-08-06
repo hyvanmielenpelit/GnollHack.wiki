@@ -80,7 +80,7 @@ On the Mac computer,
 1. Select Exact Provisioning for a single project. Wildcard Provisioning can be used for all projects in the firm, but it does not enable any special features.
 2. Name the Profile like something "GnollHack HMP iPad".
 3. Download the profile and save it into `Development` directory. Copy the profile to Windows to
-C:\Users\[loginname]\AppData\Local\Xamarin\iOS\Provisioning\Profiles
+`C:\Users\[loginname]\AppData\Local\Xamarin\iOS\Provisioning\Profiles`
     - where [loginname] is your login name on Windows
 
 You do *not* need to change the file name. The profile should now appear to Visual Studio 2022 in **Manual Provisioning**.
