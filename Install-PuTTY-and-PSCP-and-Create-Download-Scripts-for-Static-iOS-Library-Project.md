@@ -30,3 +30,7 @@ The command can be, for example:
 ### Notes on Download Scripts
 
 Note that the IP Address can change depending on which network you are connected to. You may need to create separate download scripts for each network environment, for example, workplace and home.
+
+## 4. Run Download script
+
+Run the appropriate download script in **Windows PowerShell** and answer y to store the key to cache. *(You may need to create the downloadable library first.)*
