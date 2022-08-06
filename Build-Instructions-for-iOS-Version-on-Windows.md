@@ -65,7 +65,7 @@ In Visual Studio on Windows,
 #### 1.4.3. Create Device
 
 In Visual Studio on Windows,
-- Create a new Device by pressing + next to Devices title. You can get the UDID for a connected device to Mac from XCode from **Window → Devices and Simulators**.
+- **Create a new Device** by pressing + next to the **Devices** title. You can get the **UDID** for a connected device to Mac from XCode from **Window → Devices and Simulators**.
 
 #### 1.4.4. Create Provisioning Profile on Mac
 
