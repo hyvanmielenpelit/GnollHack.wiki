@@ -13,4 +13,7 @@
 
 ## Debugging
 
-After building the solution according to the above instructions, hit the green **Start button** to debug the program.
+After building the solution according to the above instructions:
+
+1. Set **GnollHack** as **startup project**.
+2. Hit the green **Start button** to debug the program.
