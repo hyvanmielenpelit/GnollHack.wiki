@@ -104,7 +104,7 @@ Disable Virus Protection in the source, build and cache folders on both Windows 
 
 ### 1.6. Clear Cache
 
-It is often useful to clear the Xamarin build cache on Mac at ~/Library/Caches/Xamarin/mtbs by moving it to bin. Do this if you update the files with the same name such as static libraries.
+It is often useful to clear the Xamarin build cache on Mac at `~/Library/Caches/Xamarin/mtbs` by moving it to bin. Do this if you update the files with the same name such as static libraries.
 
 ## 2. Debugging
 
