@@ -41,6 +41,13 @@ On the windows computer, do the following:
 7. **Rebuild solution**.
 8. Hit the green **Start button** to start debugging.
 
+If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging process in an early breakpoint and write the following in the **Command Window**:
+
+```
+Debug.MIExec handle SIGPWR nostop noprint
+Debug.MIExec handle SIGXCPU nostop noprint
+```
+
 ## Creating APK/AAB Archive Package
 
 1. Select the desired package format (APK or "bundle" for AAB) in the Android options.
