@@ -34,11 +34,11 @@ You should use **Manual Provisioning** in the Xamarin iOS project, found in Proj
 
 #### 1.4.1. Create Development Certificate
 
-On the Windows computer,
-1. Go to Certificates, Identifiers & Profiles. Create a new Device by pressing + next to Certificates title.
-2. Select Apple Development Certificate.
+In Visual Studio on the Windows computer,
+1. Go to **Certificates, Identifiers & Profiles**. **Create a new Device** by pressing + next to the **Certificates** title.
+2. Select **Apple Development Certificate**.
 
-On the Mac computer, 
+In Xcode on the Mac computer, 
 1. Use **Keychain Access → Certificate Assistant → Request a Certificate from a Certificate Authority…** menu command to create a Certificate Signing Request.
     - **User Email Address** is the email address associated with your AppleID
     - **Common Name** is the name for private key in the certificate. Name it something like “Janne Gustafsson Development Key” for development (and Distribution Key for distribution)
