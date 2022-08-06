@@ -29,7 +29,6 @@ On the windows computer, do the following:
 3. [[Enable Xamarin.iOS Connections]].
 4. [[Install vcremote for Static iOS Library Project]].
 5. [[Enroll for Apple Development Program (Mac)]].
-6. [[Create Development Certificate and Profile]].
 
 ### 1.4 Create Development Certificate and Profile
 
