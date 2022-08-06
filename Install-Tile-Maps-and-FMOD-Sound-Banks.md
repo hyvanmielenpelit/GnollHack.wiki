@@ -7,16 +7,17 @@ Tile maps are two large PNG files:
 - gnollhack_64x96_transparent_32bits-2.png
 
 ## FMOD Sound Banks
-There are 6 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
+There are 8 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
 
-- There are 3 desktop sound banks, which are used for the Windows GUI version.
-- There are 3 mobile sound banks, which are used for the Android and iOS versions.
+- There are 4 desktop sound banks, which are used for the Windows GUI version.
+- There are 4 mobile sound banks, which are used for the Android and iOS versions.
 
 They are in respective subdirectories: Desktop and Mobile. The sound banks are:
 
-- Auxiliary.bank
-- Master.bank
-- Master.strings.bank
+- **Auxiliary.bank** — Contains most voice overs.
+- **Intro.bank** — Contains voice overs for the intro.
+- **Master.bank** — Contains background music and sound effects.
+- **Master.strings.bank** — A special bank which contains the string lookup of event path to GUID.
 
 Both desktop and mobile sound banks have the same names.
 
