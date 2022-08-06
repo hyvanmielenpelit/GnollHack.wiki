@@ -25,7 +25,8 @@ On the windows computer, do the following:
 
 ### 1.4. Pair Windows Computer to Mac
 
-- [Follow Microsoft's instructions how to pair the Windows computer to the Mac computer](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/)
+- Microsoft documentation: [Pair to Mac for Xamarin.iOS development](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/)
+- Follow the instructions in Appendices 1 and 2.
 
 ### iOS Device Preparation
 
