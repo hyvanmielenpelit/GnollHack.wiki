@@ -24,9 +24,10 @@ On the windows computer, do the following:
 
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
-3. [[Enable Xamarin.iOS Connections]].
-4. [[Install vcremote for Static iOS Library Project]].
-5. [[Enroll for Apple Development Program (Mac)]].
+3. [[Install Bison and Flex on Mac]].
+4. [[Enable Xamarin.iOS Connections]].
+5. [[Install vcremote for Static iOS Library Project]].
+6. [[Enroll for Apple Development Program (Mac)]].
 
 ### 1.4. Additional Configurations in Visual Studio on Windows
 
