@@ -6,7 +6,7 @@ This is needed to download the library file from Mac to Windows using **pscp** t
 
 Install PuTTY on your Windows computer from [www.putty.org](http://www.putty.org/).
 
-## 3. Create PSCP Download scripts
+## 3. Create PSCP Download Scripts
 
 Write **two download scripts** for **pscp** to download libgnollhackios.a from the Mac computer. You need put the two scripts in `win32\winclisrv\GnollHackClient\gnollhackios` directory. They are:
 
