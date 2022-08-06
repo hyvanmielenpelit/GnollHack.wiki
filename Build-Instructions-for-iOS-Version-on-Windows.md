@@ -167,7 +167,7 @@ On Windows,
 2. Wait until the Archive process completes.
 
 On Mac,
-1. Restart XCode. Then, open **XCode → Window → Organizer**.
+1. Start XCode. Then, open **XCode → Window → Organizer**. If Xcode was already open, please restart it.
 2. There should be a new archive under **Archives** in the left pane.
 3. Select **GnollHackClient**.
 4. Press first **Validate App** on the right pane.
