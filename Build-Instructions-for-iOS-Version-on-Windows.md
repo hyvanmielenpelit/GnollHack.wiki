@@ -28,7 +28,7 @@ On the windows computer, do the following:
 4. [[Install vcremote for Static iOS Library Project]].
 5. [[Enroll for Apple Development Program (Mac)]].
 
-### 1.4. Additional Installations on Visual Studio on Windows
+### 1.4. Additional Configurations on Visual Studio on Windows
 
 #### 1.4.1. Enable vcremote
 
