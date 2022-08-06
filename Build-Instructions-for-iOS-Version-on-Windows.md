@@ -59,7 +59,7 @@ On the Windows computer,
 
 #### 1.4.2. Create Identifier
 
-On Visual Studio on Windows,
+In Visual Studio on Windows,
 - Create a new Device by pressing + next to Identifiers title. This is the same as the BundleID for the game, e.g. com.soundmindgames.GnollHack, which can be set in Visual Studio 2022 in **Info.plist** in the Xamarin.iOS project's main directory.
 
 #### 1.4.3. Create Device
