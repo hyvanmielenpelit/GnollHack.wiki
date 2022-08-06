@@ -108,8 +108,8 @@ It is often useful to clear the Xamarin build cache on Mac at `~/Library/Caches/
 
 On the Mac computer,
 
-1. Start Visual Studio for Mac 2022
-2. Start Xcode
+1. Start Visual Studio for Mac 2022.
+2. Start Xcode.
 3. Attach your iOS device to the Mac computer using a USB cable.
 
 On the Windows computer,
