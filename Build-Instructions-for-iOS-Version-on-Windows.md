@@ -32,11 +32,14 @@ On the windows computer, do the following:
 
 #### 1.4.1. Enable vcremote
 
-In Visual Studio, go to Options → Cross Platform → C++ → iOS → Pairing and:
-- Set **Host** to the **IP Address** or **DNS name** of the Mac computer. You can find this on the Mac Computer's System → Preferences → Sharing page.
-- Set **Port** to 3030.
-- Check the **Secure** check box. 
-- Write to the **Pin** field the pin you got from [[install vcremote on Mac|Install vcremote for Static iOS Library Project]].
+In Visual Studio, go to **Options → Cross Platform → C++ → iOS → Pairing** and:
+
+1. Set **Host** to the **IP Address** or **DNS name** of the Mac computer. You can find this on the Mac Computer's System → Preferences → Sharing page.
+2. Set **Port** to 3030.
+3. Check the **Secure** check box. 
+4. Write to the **Pin** field the pin you got from [[install vcremote on Mac|Install vcremote for Static iOS Library Project]].
+5. Set **Remote Root** to `/Users/[user-id-on-mac]/vcremote`, where `[user-id-on-mac]` is your user id on the Mac computer.
+6. Then, click **Pair**.
 
 ![image](https://user-images.githubusercontent.com/16661034/183250199-7fb14ef6-f581-4a1c-b24e-ecf669af3610.png)
 
