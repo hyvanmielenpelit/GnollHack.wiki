@@ -53,7 +53,7 @@ On the Mac computer,
 2. Download the certificate and put it into Development folder. Double-click on it to add to KeyChain Access. (This should open and the certificate should appear on the Certificates page.)
 3. Right-click on the certificate and Export it to create a .p12 file into Development directory.
 
-On Windows computer,
+On the Windows computer,
 1. Copy the .p12 file to Windows and import it to Visual Studio 2022 using **Tools → Xamarin → Apple Accounts**.
 2. Select first to **Add to add your apple developer account**.
 3. Then select it, and press **View Details**. (Nothing is showing up because of some bugs.)
@@ -88,7 +88,7 @@ C:\Users\[loginname]\AppData\Local\Xamarin\iOS\Provisioning\Profiles
 
 You do *not* need to change the file name. The profile should now appear to Visual Studio 2022 in **Manual Provisioning**.
 
-1.4.5	Set Manual Provisioning for Xamarin iOS Project
+#### 1.4.5 Set Manual Provisioning for Xamarin iOS Project
 
 In Visual Studio on Windows,
 1. Go to Project Properties page’s iOS Bundle Signing tab.
@@ -99,4 +99,11 @@ In Visual Studio on Windows,
 
 ![image](https://user-images.githubusercontent.com/16661034/183247001-2c2a9905-775d-480c-b50f-5c45e068d60b.png)
 
+### 1.5. Disable Virus Protection for Source, Build and Cache Folders
+
+- Disable Virus Protection in the source, build and cache folders on both Windows and Mac.
+
+### 1.6. Clear Cache
+
+It is often useful to clear the Xamarin build cache on Mac at ~/Library/Caches/Xamarin/mtbs by moving it to bin. Do this if you update the files with the same name such as static libraries.
 
