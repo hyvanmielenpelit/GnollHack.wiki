@@ -47,8 +47,8 @@ On the Mac computer,
     - Press **Continue** and save to the `Development` folder
     - Upload to **Apple Developer Center** in Safari by Choose File
 
-2. Download the certificate and put it into Development folder. Double-click on it to add to KeyChain Access. (This should open and the certificate should appear on the Certificates page.)
-3. Right-click on the certificate and Export it to create a .p12 file into Development directory.
+2. Download the certificate and put it into the `Development` folder. Double-click on it to add to KeyChain Access. (This should open and the certificate should appear on the Certificates page.)
+3. Right-click on the certificate and **Export** it to create a **.p12** file into the `Development` directory.
 
 On the Windows computer,
 1. Copy the .p12 file to Windows and import it to Visual Studio 2022 using **Tools → Xamarin → Apple Accounts**.
