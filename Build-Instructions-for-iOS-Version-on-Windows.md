@@ -153,14 +153,14 @@ Note that C++ debugging does not work with the iOS project (but you get good sta
 Include `UNITY_IPHONE` preprocessor definition in both Debug and Release configurations in Xamarin.iOS. You must open **Xamarin.iOS csproj file** and add there a line in the right property group (for debug configuration):
 
 `<DefineConstants>DEBUG;UNITY_IPHONE</DefineConstants>`
-
-#### 3.1.2. Other Libraries
-
-Import them using **right-click on Xamarin.iOS Project → Add Native Reference → Add Static Native Library** menu command. They go to **Native References** folder. Then in **Properties** mark them as **Force Load**. The **GnollHack library** must be marked as **Is C++**, as it contain a bit of C++ code.
  
 **FMOD libraries** use **AudioToolbox** and **CoreAudio** frameworks. Write on the frameworks line: `AudioToolbox CoreAudio`:
  
 ![image](https://user-images.githubusercontent.com/16661034/183247838-0b5e9509-f7d4-41ed-bd34-ee4f084f9536.png)
+
+#### 3.1.2. Other Libraries
+
+Import them using **right-click on Xamarin.iOS Project → Add Native Reference → Add Static Native Library** menu command. They go to **Native References** folder. Then in **Properties** mark them as **Force Load**. The **GnollHack library** must be marked as **Is C++**, as it contain a bit of C++ code.
 
 ## 4. Uploading to App Store
 
