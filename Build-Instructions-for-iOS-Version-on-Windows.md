@@ -15,19 +15,15 @@ On the windows computer, do the following:
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-5. [[Install vcremote for Static iOS Library Project]].
-6. [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]].
+5. [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]].
 
-### 1.3. Software Installation on Mac computer
+### 1.3. Software Installation and Configuration on Mac computer
 
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
-3. [[Enable Xamarin.iOS Connections]]
+3. [[Enable Xamarin.iOS Connections]].
+4. [[Install vcremote for Static iOS Library Project]].
+5. 
 
-### 1.4. Pair Windows Computer to Mac
-
-- Microsoft documentation: [Pair to Mac for Xamarin.iOS development](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/)
-- Follow the instructions in Appendices 1 and 2.
-
-### 1.5. iOS Device Preparation
+### 1.4. iOS Device Preparation
 
