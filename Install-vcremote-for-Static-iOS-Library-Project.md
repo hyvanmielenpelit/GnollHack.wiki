@@ -11,7 +11,7 @@ Install vcremote on the Mac computer using these instructions:
 ## Generate PIN
 
 1. Generate PIN by running `vcremote generateClientCert` in Terminal.
-2. **Write the PIN down**, you will need to enter it to Visual Studio on Windows.
+2. **Write the PIN down**. You will need to enter it to Visual Studio on Windows.
 
 ## Run vcremote and get Pin
 
