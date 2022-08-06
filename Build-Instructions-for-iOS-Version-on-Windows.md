@@ -1,3 +1,5 @@
+*This page is incomplete.
+
 ## 1. Preparations
 
 ### 1.1. Devices
