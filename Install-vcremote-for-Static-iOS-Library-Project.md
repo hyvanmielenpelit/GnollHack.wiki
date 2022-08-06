@@ -1,6 +1,6 @@
 ## Overview
 
-This is needed for building iOS Static Library projects in Visual Studio 2022 on Windows. Follow the instructions from the start (also in Appendix 2):
+This is needed for building iOS Static Library projects in Visual Studio 2022 on Windows.
 
 ## Documentation
 
