@@ -46,7 +46,7 @@ In Visual Studio, go to **Options → Cross Platform → C++ → iOS → Pairing
 #### 1.4.2. Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project
 
 - [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]]
-- Note that you need to create new downloadble scripts and store them into the cache everytime your network environment changes.
+- Note that you need to create new Download Scripts and store them into the cache everytime your network environment changes.
 
 ### 1.5. Create Development Certificate and Profile
 
