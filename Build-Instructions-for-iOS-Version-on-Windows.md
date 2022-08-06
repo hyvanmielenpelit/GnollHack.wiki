@@ -141,11 +141,11 @@ Import them using **right-click on Xamarin.iOS Project → Add Native Reference 
 ## 4. Uploading to App Store
 
 On Windows,
-1. Create an archive on Visual Studio 2022 using right-click on GnollHackClient.iOS project and select **Archive…**
-2. Wait until Archive process completes.
+1. Create an archive on Visual Studio 2022 using **right-click on the GnollHackClient.iOS project** and select **Archive…**
+2. Wait until the Archive process completes.
 
 On Mac,
-1. Restart XCode. Then, open **XCode → Window → Organizer**
+1. Restart XCode. Then, open **XCode → Window → Organizer**.
 2. There should be a new archive under **Archives** in the left pane.
 3. Select **GnollHackClient**.
 4. Press first **Validate App** on the right pane.
