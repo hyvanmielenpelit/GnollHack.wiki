@@ -28,7 +28,8 @@ On the windows computer, do the following:
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
 3. [[Enable Xamarin.iOS Connections]].
 4. [[Install vcremote for Static iOS Library Project]].
-5. [[Enroll for Apple Development Program (Mac)]]
+5. [[Enroll for Apple Development Program (Mac)]].
+6. [[Create Development Certificate and Profile]].
 
 ### 1.4. iOS Device Preparation
 
