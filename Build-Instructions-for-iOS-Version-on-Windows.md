@@ -125,7 +125,7 @@ It is often useful to clear the Xamarin build cache on Mac at `~/Library/Caches/
 On the Mac computer,
 
 1. Attach your **iOS device** to the Mac computer using a USB cable.
-2. Start **vcremote** by typing `vcremote` in Terminal
+2. Start **vcremote** by typing `vcremote` in Terminal.
 
 On the Windows computer,
 
