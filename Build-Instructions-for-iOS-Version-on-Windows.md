@@ -88,8 +88,8 @@ You do *not* need to change the file name. The profile should now appear to Visu
 #### 1.4.5 Set Manual Provisioning for Xamarin iOS Project
 
 In Visual Studio on Windows,
-1. Go to Project Properties page’s iOS Bundle Signing tab.
-2. Select Manual Provisioning. *(Automatic provisioning is something a bit too automatic. Manual provisioning is the way it should work, as long as you can get .p12 and .mobileprovision files to Windows.)*
+1. Go to **Project Properties** page’s iOS Bundle Signing tab.
+2. Select **Manual Provisioning**. *(Automatic provisioning is something a bit too automatic. Manual provisioning is the way it should work, as long as you can get .p12 and .mobileprovision files to Windows.)*
 3. Select **Signing Identity** to be your Development Certificate, or the respective Team.
 4. Select **Provisioning Profile** that matches the BundleID in Info.plist and that has been copied to **Xamarin/iOS/Provisioning/Profiles** folder in your AppData folder.
 5. Do this for both Debug and Release configurations.
