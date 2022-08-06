@@ -30,7 +30,7 @@ On the windows computer, do the following:
 
 ### 1.4 Create Development Certificate and Profile
 
-You should use **Manual Provisioning** in the Xamarin iOS project, found in Project Properties page’s iOS Bundle Signing tab.
+You should use **Manual Provisioning** in the Xamarin iOS project, found in Project Properties page’s iOS Bundle Signing tab on the Windows computer.
 
 #### 1.4.1. Create Development Certificate
 
