@@ -115,7 +115,7 @@ Include `UNITY_IPHONE` preprocessor definition in both Debug and Release configu
 
 `<DefineConstants>DEBUG;UNITY_IPHONE</DefineConstants>`
 
-#### 3.1.2. Other lLibraries
+#### 3.1.2. Other Libraries
 
 Import them using **right-click on Xamarin.iOS Project → Add Native Reference → Add Static Native Library** menu command. They go to **Native References** folder. Then in **Properties** mark them as **Force Load**. The **GnollHack library** must be marked as **Is C++**, as it contain a bit of C++ code.
  
