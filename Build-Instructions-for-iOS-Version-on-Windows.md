@@ -15,7 +15,8 @@ On the windows computer, do the following:
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-5. [[Install vcremote for static iOS library projects for Visual Studio on Windows]].
+5. [[Install vcremote for Static iOS Library Project]].
+6. [[Install PuTTY for Static iOS Library Project]].
 
 ### 1.3. Software Installation on Mac computer
 
@@ -28,5 +29,5 @@ On the windows computer, do the following:
 - Microsoft documentation: [Pair to Mac for Xamarin.iOS development](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/)
 - Follow the instructions in Appendices 1 and 2.
 
-### iOS Device Preparation
+### 1.5. iOS Device Preparation
 
