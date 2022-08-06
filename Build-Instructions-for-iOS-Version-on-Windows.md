@@ -15,12 +15,13 @@ On the windows computer, do the following:
 2. Clone Repository — [[Clone Repository in Visual Studio]]
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
+5. [[Install vcremote for static iOS library projects for Visual Studio on Windows]].
 
 ### 1.3. Software Installation on Mac computer
 
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
-3. [[Install vcremote for static iOS library project]].
+
 
 ### 1.4. Pair Windows Computer to Mac
 
