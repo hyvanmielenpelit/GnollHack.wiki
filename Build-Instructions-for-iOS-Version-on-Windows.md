@@ -141,6 +141,7 @@ On the Windows computer,
 9. **Rebuild solution**.
 10. Hit the green **Start button** to start debugging.
 
+Note that C++ debugging does not work with the iOS project (but you get good stack traces, though). The Xamarin debugger works also with iOS projects. If you want to debug C++, you need to use the Android project.
 
 ## 3. Notes
 ### 3.1. Connecting Static Libraries to Xamarin
