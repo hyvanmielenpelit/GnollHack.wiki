@@ -40,12 +40,12 @@ On the Windows computer,
 
 On the Mac computer, 
 1. Use **Keychain Access → Certificate Assistant → Request a Certificate from a Certificate Authority…** menu command to create a Certificate Signing Request.
-    - User Email Address is the email address associated with your AppleID
-    - Common Name is the name for private key in the certificate. Name it something like “Janne Gustafsson Development Key” for development (and Distribution Key for distribution)
-    - CA Email Address is blank
-    - Request is Saved to disk
-    - Press continue and save to Development folder
-    - Upload to Apple Developer Center in Safari by Choose File
+    - **User Email Address** is the email address associated with your AppleID
+    - **Common Name** is the name for private key in the certificate. Name it something like “Janne Gustafsson Development Key” for development (and Distribution Key for distribution)
+    - **CA Email Address** is blank
+    - **Request is Saved** to disk
+    - Press **Continue** and save to the `Development` folder
+    - Upload to **Apple Developer Center** in Safari by Choose File
 
 2. Download the certificate and put it into Development folder. Double-click on it to add to KeyChain Access. (This should open and the certificate should appear on the Certificates page.)
 3. Right-click on the certificate and Export it to create a .p12 file into Development directory.
