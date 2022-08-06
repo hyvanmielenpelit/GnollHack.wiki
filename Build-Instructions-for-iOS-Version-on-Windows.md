@@ -100,7 +100,7 @@ In Visual Studio on Windows,
 
 ### 1.5. Disable Virus Protection for Source, Build and Cache Folders
 
-- Disable Virus Protection in the source, build and cache folders on both Windows and Mac.
+Disable Virus Protection in the source, build and cache folders on both Windows and Mac. The virus protection often interferes with the building process by deleting intermediate files on the fly.
 
 ### 1.6. Clear Cache
 
