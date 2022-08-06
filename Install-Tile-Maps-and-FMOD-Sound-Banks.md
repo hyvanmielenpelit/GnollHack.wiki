@@ -25,4 +25,11 @@ Both desktop and mobile sound banks have the same names.
 
 1. Copy the tile map files to the `win\win32` directory.
 2. Copy the sound banks to the `win\win32\bank` directory so that on the first level are `Desktop` and `Mobile` subdirectories.
+
+### Additional Step for Android and iOS
+
+If you are building GnollHack for Android or iOS, you might need to a third step:
+
 3. If you have banks, the information of which is not updated to the GitHub repository, you need to put their **SHA256 fingerprints and other info** to the [ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json) file in the GnollHackClient project (it is in the Assets directory).
+
+If you do not, the banks are discarded in the app start up, because the mobile apps verify that the banks are indeed correct.
