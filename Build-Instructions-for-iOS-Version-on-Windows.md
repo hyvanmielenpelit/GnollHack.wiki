@@ -22,7 +22,7 @@ On the windows computer, do the following:
 
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
-
+3. [[Enable Xamarin.iOS Connections]]
 
 ### 1.4. Pair Windows Computer to Mac
 
