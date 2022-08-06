@@ -27,6 +27,6 @@ The command can be, for example:
 
 `pscp -pw mypassword123 tommi@192.168.0.21:/Users/tommi/vcremote/C/hmp/GnollHack/tools/Debug/ARM64/libgnollhackios.a c:\mac-out`
 
-## 4. Run Download Scripts
+## 4. Run Download Script
 
 Then run one of them manually in **Windows PowerShell** and answer y to store the key to cache. (You may need to create the downloadable library first.)
