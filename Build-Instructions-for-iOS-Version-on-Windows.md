@@ -29,7 +29,7 @@ On the Windows computer, do the following:
 
 ### 1.4. Additional Configuration in Visual Studio on Windows
 
-#### 1.4.1. Enable vcremote
+#### 1.4.1. Enable C++ Mac Pairing (vcremote)
 
 In Visual Studio, go to **Options → Cross Platform → C++ → iOS → Pairing** and:
 
