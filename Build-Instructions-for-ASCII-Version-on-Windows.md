@@ -10,7 +10,7 @@
 3. Select **x64** as your solution platform.
 4. Select **Debug** as your solution configuration. You can also use **Release**, when you plan to build a release build.
 5. Build GnollHack using **Build->Run Code Analysis on Solution**.
-6. You should now be able to find GnollHack.exe at `bin\Debug\x64`. Double-click on it to play.
+6. You should now be able to find **GnollHack.exe** at `bin\Debug\x64`. Double-click on it to play.
 
 ## Debugging
 
