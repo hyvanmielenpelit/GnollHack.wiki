@@ -123,3 +123,15 @@ Import them using **right-click on Xamarin.iOS Project → Add Native Reference 
  
 ![image](https://user-images.githubusercontent.com/16661034/183247838-0b5e9509-f7d4-41ed-bd34-ee4f084f9536.png)
 
+## 4. Uploading to App Store
+
+On Windows,
+1. Create an archive on Visual Studio 2022 using right-click on GnollHackClient.iOS project and select **Archive…**
+2. Wait until Archive process completes.
+
+On Mac,
+1. Restart XCode. Then, open **XCode → Window → Organizer**
+2. There should be a new archive under **Archives** in the left pane.
+3. Select **GnollHackClient**.
+4. Press first **Validate App** on the right pane.
+5. If ok, then click **Distribute App** on the right pane.
