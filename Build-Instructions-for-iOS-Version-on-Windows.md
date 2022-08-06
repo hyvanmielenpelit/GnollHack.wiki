@@ -28,11 +28,24 @@ On the windows computer, do the following:
 4. [[Install vcremote for Static iOS Library Project]].
 5. [[Enroll for Apple Development Program (Mac)]].
 
-### 1.4 Create Development Certificate and Profile
+### 1.4. Additional Installations on Visual Studio on Windows
+
+#### 1.4.1. Enable vcremote
+
+In Visual Studio, go to Options → Cross Platform → C++ → iOS → Pairing and:
+- Set **Host** to the **IP Address** or **DNS name** of the Mac computer. You can find this on the Mac Computer's System → Preferences → Sharing page.
+- Set **Port** to 3030.
+- Check the **Secure** check box. 
+- Write to the **Pin** field the pin you got from [[install vcremote on Mac|Install vcremote for Static iOS Library Project]].
+
+![image](https://user-images.githubusercontent.com/16661034/183250199-7fb14ef6-f581-4a1c-b24e-ecf669af3610.png)
+
+
+### 1.5 Create Development Certificate and Profile
 
 You should use **Manual Provisioning** in the Xamarin iOS project, found in Project Properties page’s iOS Bundle Signing tab on the Windows computer.
 
-#### 1.4.1. Create Development Certificate
+#### 1.5.1. Create Development Certificate
 
 In Visual Studio on the Windows computer,
 1. Go to **Certificates, Identifiers & Profiles**. **Create a new Device** by pressing + next to the **Certificates** title.
@@ -57,17 +70,17 @@ On the Windows computer,
 4. Click **Import Certificate** and select your .p12 file. Nothing is still showing up because of some bugs, but you now have the Developer Certificate installed. 
 5. The Provisioning Profile will be just copied to the right directory below.
 
-#### 1.4.2. Create Identifier
+#### 1.5.2. Create Identifier
 
 In Visual Studio on Windows,
 - **Create a new Device** by pressing + next to the **Identifiers** title. This is the same as the BundleID for the game, e.g. `com.soundmindgames.GnollHack`, which can be set in Visual Studio 2022 in **Info.plist** in the Xamarin.iOS project's main directory.
 
-#### 1.4.3. Create Device
+#### 1.5.3. Create Device
 
 In Visual Studio on Windows,
 - **Create a new Device** by pressing + next to the **Devices** title. You can get the **UDID** for a connected device to Mac from XCode from **Window → Devices and Simulators**.
 
-#### 1.4.4. Create Provisioning Profile on Mac
+#### 1.5.4. Create Provisioning Profile on Mac
 
 This links four things together:
 
@@ -85,7 +98,7 @@ On the Mac computer,
 
 You do *not* need to change the file name. The profile should now appear to Visual Studio 2022 in **Manual Provisioning**.
 
-#### 1.4.5 Set Manual Provisioning for Xamarin iOS Project
+#### 1.5.5 Set Manual Provisioning for Xamarin iOS Project
 
 In Visual Studio on Windows,
 1. Go to **Project Properties** page’s iOS Bundle Signing tab.
@@ -96,11 +109,11 @@ In Visual Studio on Windows,
 
 ![image](https://user-images.githubusercontent.com/16661034/183247001-2c2a9905-775d-480c-b50f-5c45e068d60b.png)
 
-### 1.5. Disable Virus Protection for Source, Build and Cache Folders
+### 1.6. Disable Virus Protection for Source, Build and Cache Folders
 
 Disable Virus Protection in the source, build and cache folders on both Windows and Mac. The virus protection often interferes with the building process by deleting intermediate files on the fly.
 
-### 1.6. Clear Cache
+### 1.7. Clear Cache
 
 It is often useful to clear the Xamarin build cache on Mac at `~/Library/Caches/Xamarin/mtbs` by moving it to bin. Do this if you update the files with the same name such as static libraries.
 
