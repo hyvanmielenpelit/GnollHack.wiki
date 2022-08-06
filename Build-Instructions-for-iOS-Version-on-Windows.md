@@ -9,7 +9,7 @@ You need the following devices to follow these instructions:
 
 ### 1.2. Software Installation and Configuration on Windows Computer
 
-On the windows computer, do the following:
+On the Windows computer, do the following:
 
 1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]]
 2. Clone Repository — [[Clone Repository in Visual Studio]]
