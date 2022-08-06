@@ -106,6 +106,23 @@ Disable Virus Protection in the source, build and cache folders on both Windows 
 
 It is often useful to clear the Xamarin build cache on Mac at ~/Library/Caches/Xamarin/mtbs by moving it to bin. Do this if you update the files with the same name such as static libraries.
 
+## 2. Debugging
+
+On the Windows computer,
+
+1. Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
+2. [[Install Tile Maps and FMOD Sound Banks]]
+3. [[Install Main Menu Background Videos]]
+4. Set **GnollHackClient.iOS** as a startup project.
+5. Start Windows Subsystem for Linux (WSL) from the start menu.
+6. In WSL, start SSH by typing `sudo service start ssh`.
+7. Attach your iOS device to your the Mac computer using a USB cable.
+8. Select your **iOS device** in the menu bar.
+9. Select **ARM64** as your solution platform in the menu bar.
+10. Select **Debug** as your solution configuration in the menu bar.
+11. Hit the green **Start button** to start debugging.
+
+
 ## 3. Notes
 ### 3.1. Connecting Static Libraries to Xamarin
 
