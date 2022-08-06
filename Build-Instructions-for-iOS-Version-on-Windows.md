@@ -119,7 +119,7 @@ On the Windows computer,
 3. Start **Windows Subsystem for Linux (WSL)** from the start menu.
 4. In WSL, **start SSH** by typing `sudo service start ssh`.
 5. Set **GnollHackClient.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
-6. Select **iPhone** or **Any CPU** as your solution platform in the menu bar.
+6. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
 7. Select **Debug** as your solution configuration in the menu bar.
 8. Select your **iOS device** in the menu bar.
 9. Hit the green **Start button** to start debugging.
