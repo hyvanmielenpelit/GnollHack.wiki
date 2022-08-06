@@ -4,7 +4,7 @@ This is needed for building iOS Static Library projects in Visual Studio 2022 on
 
 ## Documentation
 
-- [Install And Configure Tools to Build using iOS](https://docs.microsoft.com/fi-fi/previous-versions/visualstudio/visual-studio-2015/cross-platform/install-and-configure-tools-to-build-using-ios?view=vs-2015&redirectedfrom=MSDN)
+- [Install And Configure Tools to Build using iOS](https://docs.microsoft.com/en-us/cpp/cross-platform/install-and-configure-tools-to-build-using-ios?view=msvc-170)
 
 ## Setup
 
