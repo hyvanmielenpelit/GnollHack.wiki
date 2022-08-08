@@ -21,16 +21,17 @@ This the [same fountain as in NetHack](https://nethackwiki.com/wiki/Fountain). H
 ### Potion Alchemy
 When dipped into the fountain:
 1. A [[potion of gain energy]] becomes a [[potion of extra-healing]].
-2. A [[potion of greater energy]] becomes a [[potion of full healing]].
-3. A [[potion of full energy]] becomes a [[potion of full healing]].
-4. Any potion of healing — No change.
-5. A [[potion of speed]] becomes a [[potion of extra-healing]].
-6. A [[potion of greater speed]] becomes a [[potion of greater healing]].
-7. A [[potion of lightning speed]] becomes a [[potion of full healing]].
-8. A [[potion of lesser rejuvenation]] becomes a [[potion of extra-healing]].
-9. A [[potion of rejuvenation]] becomes a [[potion of greater healing]].
-10. A [[potion of greater rejuvenation]] becomes a [[potion of full healing]].
-11. Any other potion becomes a [[potion of healing]].
+2. A [[potion of extra energy]] becomes a [[potion of greater healing]].
+3. A [[potion of greater energy]] becomes a [[potion of full healing]].
+4. A [[potion of full energy]] becomes a [[potion of full healing]].
+5. Any potion of healing — No change.
+6. A [[potion of speed]] becomes a [[potion of extra-healing]].
+7. A [[potion of greater speed]] becomes a [[potion of greater healing]].
+8. A [[potion of lightning speed]] becomes a [[potion of full healing]].
+9. A [[potion of lesser rejuvenation]] becomes a [[potion of extra-healing]].
+10. A [[potion of rejuvenation]] becomes a [[potion of greater healing]].
+11. A [[potion of greater rejuvenation]] becomes a [[potion of full healing]].
+12. Any other potion becomes a [[potion of healing]].
 
 ### Dipping Other Items
 No effect
@@ -43,7 +44,7 @@ No effect
 
 ### Potion Alchemy
 
-1. A [[potion of healing]] becomes a [[potion of greater energy]].
+1. A [[potion of healing]] becomes a [[potion of extra energy]].
 2. A [[potion of extra-healing]] becomes a [[potion of greater energy]].
 3. A [[potion of greater healing]] becomes a [[potion of full energy]].
 4. A [[potion of full healing]] becomes a [[potion of full energy]].
