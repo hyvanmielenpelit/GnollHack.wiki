@@ -1,4 +1,4 @@
-1. Make sure gcc, bison, flex, and libncurses are all installed and up to date.
+1. Make sure **gcc**, **bison**, **flex**, and **libncurses** are all installed and up to date.
 2. Create a directory for the GnollHack repository (`mkdir [directory path of your GnollHack repository]`).
 3. Go to your GnollHack repository with `cd [directory path of GnollHack repository]`.
 4. Download the sources from GitHub using `git clone https://github.com/hyvanmielenpelit/GnollHack.git`.
