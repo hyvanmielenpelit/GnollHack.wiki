@@ -42,6 +42,7 @@
 - [[Potion of rejuvenation]]
 - [[Potion of greater rejuvenation]]
 - [[Potion of greater healing]]
+- [[Potion of extra energy]]
 - [[Potion of greater energy]]
 - [[Potion of full energy]]
 - [[Potion of elven herbal brew]]
