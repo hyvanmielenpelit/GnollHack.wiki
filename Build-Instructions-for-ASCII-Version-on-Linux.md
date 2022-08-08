@@ -1,5 +1,5 @@
 1. Make sure **gcc**, **bison**, **flex**, and **libncurses** are all installed and up to date:
-    - `sudo apt install build-essential`
+    - `sudo apt-get install build-essential`
     - `sudo apt-get install flex bison`
     - `sudo apt-get install libncurses5-dev libncursesw5-dev`
 2. Create a directory for the GnollHack repository (`mkdir [directory path of your GnollHack repository]`).
