@@ -1,3 +1,5 @@
+## Ubuntu 20.04
+
 1. Make sure **gcc**, **bison**, **flex**, and **libncurses** are all installed and up to date:
     - `sudo apt-get install build-essential`
     - `sudo apt-get install flex bison`
