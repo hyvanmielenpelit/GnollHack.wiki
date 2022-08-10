@@ -132,7 +132,7 @@ On the Mac computer,
 
 On the Windows computer,
 
-1. Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
+1. [[Open GnollHack Solution in Visual Studio]].
 2. [[Install Tile Maps and FMOD Sound Banks]].
 3. Start **Windows Subsystem for Linux (WSL)** from the start menu.
 4. In WSL, **start SSH** by typing `sudo service start ssh`.
