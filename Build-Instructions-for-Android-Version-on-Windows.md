@@ -51,7 +51,7 @@ Debug.MIExec handle SIGXCPU nostop noprint
 ## Creating APK/AAB Archive Package
 
 1. Select the desired package format (APK or "bundle" for AAB) in the Android options.
-2. Select **ARM64** as your solution platform in the menu bar.
+2. Select **Any CPU** as your solution platform in the menu bar. _(**ARM64** might work, too.)_
 3. Select **Release** as your solution configuration in the menu bar.
 4. Disable **Fast deployment** in the Android options.
 5. Select **Build → Archive** or right-click on the project and select **Archive**.
