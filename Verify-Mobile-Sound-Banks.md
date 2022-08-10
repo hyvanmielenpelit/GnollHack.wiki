@@ -13,3 +13,10 @@ You need to get the sound banks' **SHA256 fingerprints** (using [7-zip](https://
 where
 - `[file-size-in-bytes]` is the file size in bytes, for example, `73022432`.
 - `[sha-256-CRC]` is the SHA256 fingerprint, for example, `d165147e5343e1dc6ec432b477b4dfc137ae5b4dffab996922b42438a6c8f27d`.
+
+## Using 7-Zip
+
+The get a file's size in bytes and its SHA256 fingerprint, you can do the following
+
+1. Install [7-zip](https://www.7-zip.org/)
+2. Right-click on the file and select **CRC → SHA256**.
