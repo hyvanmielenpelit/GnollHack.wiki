@@ -4,4 +4,12 @@ GnollHack Android and iOS verify the sound banks on app start up. If you get err
 
 ## Updating Right Information
 
-You need to get the sound banks' **SHA256 fingerprints** (using [7-zip](https://www.7-zip.org/), for example) and put them into **[ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json)** file under the **Assets** directory in the **GnollHackClient** project. Additionally, you need to update also the sound banks' file sizes.
+You need to get the sound banks' **SHA256 fingerprints** (using [7-zip](https://www.7-zip.org/), for example) and put them into **[ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json)** file under the **Assets** directory in the **GnollHackClient** project. Additionally, you need to update also the sound banks' file sizes. This information goes to the following JSON fields:
+
+```
+    "length": [file-size-in-bytes]
+    "sha256": "[sha-256-CRC]"
+```
+where
+- `[file-size-in-bytes]` is the file size in bytes, for example, `73022432`.
+- `[sha-256-CRC]` is the SHA256 fingerprint, for example, `d165147e5343e1dc6ec432b477b4dfc137ae5b4dffab996922b42438a6c8f27d`.
