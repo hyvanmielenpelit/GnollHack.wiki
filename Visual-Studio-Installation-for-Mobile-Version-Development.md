@@ -7,7 +7,7 @@ Install the following workloads:
 
 1. Desktop development with C++
 2. ASP.NET and web development
-3. Mobile development with .NET (17.2 or earlier) / .NET Multi-platform App UI Development (17.3 or later)
+3. Mobile development with .NET _(17.2 or earlier)_ / .NET Multi-platform App UI Development _(17.3 or later)_
 4. .NET desktop development
 5. Universal Windows Platform development
 6. Mobile development with C++
