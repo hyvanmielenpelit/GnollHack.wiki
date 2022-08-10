@@ -35,7 +35,7 @@ On the windows computer, do the following:
 1. Select your **Android device** in the menu bar.
 2. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
 3. C++ debugger works with and without **Fast Deployment**.
-4. Select **ARM64** as your solution platform in the menu bar.
+4. Select **Any CPU** as your solution platform in the menu bar. _(**ARM64** might work, too.)_
 5. Select **Debug** as your solution configuration in the menu bar.
 6. Select **APK** as the package format in the Android options (it's faster).
 7. **Rebuild solution**.
