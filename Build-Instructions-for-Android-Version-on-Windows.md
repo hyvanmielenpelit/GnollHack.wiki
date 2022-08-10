@@ -21,9 +21,9 @@ On the windows computer, do the following:
 
 ## Startting Debugging or Creating Archive
 
-1. Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
-2. [[Install Tile Maps and FMOD Sound Banks]]
-3. [[Install Main Menu Background Videos]]
+1. [[Open GnollHack Solution in Visual Studio]].
+2. [[Install Tile Maps and FMOD Sound Banks]].
+3. [[Install Main Menu Background Videos]].
 4. Set **GnollHackClient.Android** as a startup project.
 5. Start Windows Subsystem for Linux (WSL) from the start menu.
 6. In WSL, start SSH by typing `sudo service start ssh`.
