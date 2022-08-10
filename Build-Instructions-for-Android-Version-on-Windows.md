@@ -72,9 +72,9 @@ This will create an unsigned APK/AAB package.
 7. Select **View in Explorer**.
 8. Write down the full path to the keystore file. You will need it later, when you sign archives with **jarsigner**.
 
-### 2. Download Java Development Kit
+### 2. Download Java Development Kit for Windows
 
-- [Download JDK](https://www.oracle.com/java/technologies/javase-downloads.html)
+- [Download JDK for Windows](https://www.oracle.com/java/technologies/javase-downloads.html)
 
 
 ## Signing APK/AAB
