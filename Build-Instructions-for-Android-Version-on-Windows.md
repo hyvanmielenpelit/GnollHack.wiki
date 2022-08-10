@@ -24,6 +24,7 @@ On the windows computer, do the following:
 1. [[Open GnollHack Solution in Visual Studio]].
 2. [[Install Tile Maps and FMOD Sound Banks]].
 3. [[Install Main Menu Background Videos]].
+4. [[Verify Mobile Sound Banks]].
 4. Set **GnollHackClient.Android** as a startup project.
 5. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
 6. Start Windows Subsystem for Linux (WSL) from the start menu.
@@ -48,10 +49,6 @@ If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging proces
 Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
-
-## Sound Bank Verification
-
-GnollHack verifies the sound banks on start up. If you get error popups on start up and sounds don't play, you have a mismatch between installed sound banks and the verification info in **[ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json)** file under the **Assets** directory in the **GnollHackClient** project. The sound banks can be older or newer than what is listed in the repository. In any case, you need to get new sound bank files or update the right information to the **ghsettings.json** file. See [tasks to do before building](#tasks-to-do-before-building) for more info.
 
 ## Creating APK/AAB Archive Package
 
@@ -111,5 +108,5 @@ The package is now signed and ready to be uploaded to Google Play Store.
 
 ## Notes
 ### Tasks to Do Before Building
-1. If you have *updated mobile sound banks*, you need to get their **SHA256 fingerprints** (using [7-zip](https://www.7-zip.org/), for example) and put them into **[ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json)** file under the **Assets** directory in the **GnollHackClient** project. This you must do before debugging or creating an archive package.
+1. 
 2. When you publish a new version of the game to Google Play Store, you need to increase **android:versionCode** in the **[Android manifest](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient.Android/Properties/AndroidManifest.xml)** by 1.
