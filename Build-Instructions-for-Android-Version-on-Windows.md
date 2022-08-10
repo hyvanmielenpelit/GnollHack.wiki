@@ -25,7 +25,7 @@ On the windows computer, do the following:
 2. [[Install Tile Maps and FMOD Sound Banks]].
 3. [[Install Main Menu Background Videos]].
 4. Set **GnollHackClient.Android** as a startup project.
-5. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS and gnollhackios** projects.
+5. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
 6. Start Windows Subsystem for Linux (WSL) from the start menu.
 7. In WSL, start SSH by typing `sudo service start ssh`.
 
