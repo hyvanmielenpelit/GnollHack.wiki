@@ -21,6 +21,8 @@ They are in respective subdirectories: Desktop and Mobile. The sound banks are:
 
 Both desktop and mobile sound banks have the same names.
 
+You can download the sound banks from [this link](https://drive.google.com/drive/folders/1LQ5G7cSWiv712M73-6e2TvzJqpk4EEqi?usp=sharing).
+
 ## Installing the Files
 
 1. Copy the tile map files to the `win\win32` directory.
