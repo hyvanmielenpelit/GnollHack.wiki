@@ -1,10 +1,10 @@
-We cannot include **tile maps** and **FMOD sound banks** in the repository, because they are simply too big. You need to get the files [[from us|Contact Information]].
+We cannot include **tile maps** and **FMOD sound banks** in the repository, because they are simply too big. You can download them from the links below.
 
 ## Tile Maps
 
 Tile maps are two large PNG files:
-- gnollhack_64x96_transparent_32bits.png
-- gnollhack_64x96_transparent_32bits-2.png
+- [gnollhack_64x96_transparent_32bits.png](https://drive.google.com/file/d/1XHOaeO3KhrJ1J6czr9UPMX3PgUhw79r7/view?usp=sharing)
+- [gnollhack_64x96_transparent_32bits-2.png](https://drive.google.com/file/d/17H3EDskQ6YTFIWv-6mHt9ub2V65tUGVv/view?usp=sharing)
 
 ## FMOD Sound Banks
 There are 8 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
