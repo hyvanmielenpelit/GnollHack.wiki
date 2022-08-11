@@ -37,3 +37,7 @@ If you are building GnollHack for Android or iOS, you might need to do a third s
 If you do not, the banks are discarded in the app start up, because the mobile apps verify that the banks are indeed correct.
 
 You can use [7-zip](https://www.7-zip.org/) to get the SHA256 fingerprints.
+
+## Important Notice
+
+Note that the tile maps and sound banks must be aligned with the code. The links above are to the **most recent** tile maps and sound banks that we have built. We do not guarantee that they are aligned with the most recent commit in the repository.
