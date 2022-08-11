@@ -11,4 +11,4 @@ To install Windows Subsystem for Linux and reequired programs, please do the fol
 
 We recommend using WSL 1 over WSL 2, since it requires less configuration.
 
-Please write down your WSL user name and password. You will need them later.
+Please write down your **WSL user name** and **password**. You will need them later.
