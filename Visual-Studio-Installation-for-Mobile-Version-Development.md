@@ -17,7 +17,5 @@ Install the following workloads:
 
 Install the following individual components:
 
-1. MSVC v141 - VS 2017 C++ x64/x86 build tools (v14.16)
-2. MSVC v142 - VS 2019 C++ x64/x86 build tools (v14.129-16.11)
-3. Windows 10 SDK (10.0.18362.0)
-4. .NET Core 3.1 Runtime (LTS)
+1. Windows 11 SDK 10.0.22621
+2. .NET Core 3.1 Runtime (LTS)
