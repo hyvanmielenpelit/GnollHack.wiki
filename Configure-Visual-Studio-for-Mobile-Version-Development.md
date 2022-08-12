@@ -14,6 +14,6 @@
 - **Debugging → Program** must be set to: `$(RemoteProjectDir)/./tools/$(TargetFileName)`
 - There is a bug with expanding the string, hence `/./` and also otherwise written out in detail, rather than using `$(TargetPath)`.
 
-![image](https://user-images.githubusercontent.com/16661034/184308481-5dd0945f-1150-4e53-a1ee-e03131aa9c9e.png)
+![image](https://user-images.githubusercontent.com/16661034/184308584-d900f5d5-3ebd-4322-9a23-b8adbb658d86.png)
 
-![image](https://user-images.githubusercontent.com/16661034/184308491-0f82001a-9b8e-413c-9993-6fc2a8222cfb.png)
+![image](https://user-images.githubusercontent.com/16661034/184308608-da3c1aa5-d090-42c2-99e7-402ab3add735.png)
