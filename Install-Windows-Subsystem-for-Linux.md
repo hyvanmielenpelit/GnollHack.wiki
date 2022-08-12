@@ -11,7 +11,7 @@ To install Windows Subsystem for Linux and reequired programs, please do the fol
     - `Set PasswordAuthentication yes`
 9. `sudo ssh-keygen -A`.
 10. `sudo service ssh start`
-11. `sudo systemctl enable ssh` (SSH starts on boot)
+11. `sudo systemctl enable ssh` *(SSH starts on boot)*
 
 We recommend using WSL 1 over WSL 2, since it requires less configuration.
 
