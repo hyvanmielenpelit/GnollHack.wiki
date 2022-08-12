@@ -167,9 +167,11 @@ Import other C/C++ libraries using **right-click on Xamarin.iOS Project → Add 
 ## 4. Uploading to App Store
 
 On Windows,
-1. Select **Release** as your solution configuration in the menu bar.
-2. Create an archive on Visual Studio 2022 using **right-click on the GnollHackClient.iOS project** and select **Archive…**
-3. Wait until the Archive process completes.
+1. Follow the instructions for debugging steps 1–7.
+2. Select **Release** as your solution configuration in the menu bar.
+3. **Rebuild solution**.
+4. Create an archive on Visual Studio 2022 using **right-click on the GnollHackClient.iOS project** and select **Archive…**
+5. Wait until the Archive process completes.
 
 On Mac,
 1. Start XCode. Then, open **XCode → Window → Organizer**. If Xcode was already open, please restart it.
