@@ -26,23 +26,23 @@ On the windows computer, do the following:
 2. [[Install Tile Maps and FMOD Sound Banks]].
 3. [[Install Main Menu Background Videos]].
 4. [[Verify Mobile Sound Banks]].
-4. Set **GnollHackClient.Android** as a startup project.
-5. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
-6. Start Windows Subsystem for Linux (WSL) from the start menu.
-7. In WSL, start SSH by typing `sudo service start ssh`.
+5. Set **GnollHackClient.Android** as a startup project.
+6. Select **Any CPU** as your solution platform in the menu bar. _(**ARM64** might work, too.)_
+7. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
+8. Start Windows Subsystem for Linux (WSL) from the start menu.
+9. In WSL, start SSH by typing `sudo service start ssh`.
 
 ## Debugging
 
 1. Attach your Android device to your computer using a USB cable.
 2. Allow **USB debugging** on the device if asked.
-1. Select your **Android device** in the menu bar.
-2. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
-3. C++ debugger works with and without **Fast Deployment**.
-4. Select **Any CPU** as your solution platform in the menu bar. _(**ARM64** might work, too.)_
-5. Select **Debug** as your solution configuration in the menu bar.
-6. Select **APK** as the package format in the Android options (it's faster).
-7. **Rebuild solution**.
-8. Hit the green **Start button** to start debugging.
+3. Select your **Android device** in the menu bar.
+4. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
+5. C++ debugger works with and without **Fast Deployment**.
+6. Select **Debug** as your solution configuration in the menu bar.
+7. Select **APK** as the package format in the Android options (it's faster).
+8. **Rebuild solution**.
+9. Hit the green **Start button** to start debugging.
 
 If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging process in an early breakpoint and write the following in the **Command Window**:
 
@@ -54,10 +54,9 @@ Debug.MIExec handle SIGXCPU nostop noprint
 ## Creating APK/AAB Archive Package
 
 1. Select the desired package format (APK or "bundle" for AAB) in the Android options.
-2. Select **Any CPU** as your solution platform in the menu bar. _(**ARM64** might work, too.)_
-3. Select **Release** as your solution configuration in the menu bar.
-4. Disable **Fast deployment** in the Android options.
-5. Select **Build → Archive** or right-click on the project and select **Archive**.
+2. Select **Release** as your solution configuration in the menu bar.
+3. Disable **Fast deployment** in the Android options.
+4. Select **Build → Archive** or right-click on the project and select **Archive**.
 
 This will create an unsigned APK/AAB package.
 
