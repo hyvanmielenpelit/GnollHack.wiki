@@ -7,7 +7,7 @@ To install Windows Subsystem for Linux and reequired programs, please do the fol
 5. Install **dos2unix** by `sudo apt install dos2unix`.
 6. Install **Bison** by `sudo apt-get install -y bison`.
 7. Install **Flex** by `sudo apt-get install -y flex`.
-8. Enable password authentication with editing sshd_config: `sudo nano /etc/ssh/sshd_config`:
+8. Enable password authentication by editing sshd_config: `sudo nano /etc/ssh/sshd_config`:
     - `Set PasswordAuthentication yes`
 9. `sudo ssh-keygen -A`.
 10. `sudo service ssh start`
