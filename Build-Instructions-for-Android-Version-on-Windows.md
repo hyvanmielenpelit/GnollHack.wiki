@@ -28,9 +28,12 @@ On the windows computer, do the following:
 4. [[Verify Mobile Sound Banks]].
 5. Set **GnollHackClient.Android** as a startup project.
 6. Select **Any CPU** as your solution platform in the menu bar. (ARM64 might work, too.)
-7. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
-8. Start Windows Subsystem for Linux (WSL) from the start menu.
-9. In WSL, start SSH by typing `sudo service start ssh`.
+7. Set Solution Configuration:
+    - **Debugging:** Select **Debug** as your solution configuration in the menu bar.
+    - **Archiving:** Select **Release** as your solution configuration in the menu bar.
+8. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
+9. Start Windows Subsystem for Linux (WSL) from the start menu.
+10. In WSL, start SSH by typing `sudo service start ssh`.
 
 ## Debugging
 
@@ -39,10 +42,9 @@ On the windows computer, do the following:
 3. Select your **Android device** in the menu bar.
 4. If you want to use Xamarin Debugger, enable **Fast Deployment** in the Android options.
 5. C++ debugger works with and without **Fast Deployment**.
-6. Select **Debug** as your solution configuration in the menu bar.
-7. Select **APK** as the package format in the Android options (it's faster).
-8. **Rebuild solution**.
-9. Hit the green **Start button** to start debugging.
+6. Select **APK** as the package format in the Android options (it's faster).
+7. **Rebuild solution**.
+8. Hit the green **Start button** to start debugging.
 
 If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging process in an early breakpoint and write the following in the **Command Window**:
 
@@ -54,9 +56,8 @@ Debug.MIExec handle SIGXCPU nostop noprint
 ## Creating APK/AAB Archive Package
 
 1. Select the desired package format (APK or "bundle" for AAB) in the Android options.
-2. Select **Release** as your solution configuration in the menu bar.
-3. Disable **Fast deployment** in the Android options.
-4. Select **Build → Archive** or right-click on the project and select **Archive**.
+2. Disable **Fast deployment** in the Android options.
+3. Select **Build → Archive** or right-click on the project and select **Archive**.
 
 This will create an unsigned APK/AAB package.
 
