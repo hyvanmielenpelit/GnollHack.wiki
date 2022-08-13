@@ -8,7 +8,9 @@
     - **Password:** [Your WSL Password] *(This is the password you created the WSL with.)*
 3. Click **Verify** to verify the connection. Please make sure that WSL and SSH are running when you do this.
 
-## Set Up Visual Studio Linux Remote Debugger for Linux Projects
+Note that WSL can accept this connection,  SSH in WSL must be configured to allow password authentication. 
+
+## (OPTIONAL) Set Up Visual Studio Linux Remote Debugger for Linux Projects
 
 - Debugging settings are not saved in the project file.
 - **Debugging → Program** must be set to: `$(RemoteProjectDir)/./tools/$(TargetFileName)`
