@@ -10,7 +10,7 @@
 
 Note that WSL can accept this connection,  SSH in WSL must be configured to allow password authentication. 
 
-## (OPTIONAL) Set Up Visual Studio Linux Remote Debugger for Linux Projects
+## Set Up Visual Studio Linux Remote Debugger for Linux Projects
 
 - Debugging settings are not saved in the project file.
 - **Debugging → Program** must be set to: `$(RemoteProjectDir)/./tools/$(TargetFileName)`
@@ -20,7 +20,7 @@ Note that WSL can accept this connection,  SSH in WSL must be configured to allo
 
 ![image](https://user-images.githubusercontent.com/16661034/184308608-da3c1aa5-d090-42c2-99e7-402ab3add735.png)
 
-## Installing VS Code on WSL (for Remote Debugging on WSL)
+## (OPTIONAL) Installing VS Code on WSL (for Remote Debugging on WSL)
 
 ### 1. Install [Visual Studio Code](https://code.visualstudio.com/) on Windows.
 
