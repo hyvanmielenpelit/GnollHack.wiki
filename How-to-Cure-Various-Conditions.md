@@ -20,3 +20,9 @@ When a [[cockatrice]] touches you and its attack bypasses your [Magic Cancellati
 - Pray _(if it is safe to pray)_
 
 These will convey you also a 13-turn stoning resistance. Because you need to act quickly when the stoning occurs, most players keep a [[lizard corpse]] or a [[dragon fruit]] in open inventory when playing the game.
+
+## Blindness
+
+- Eat a [[carrot]]
+- Apply a noncursed [[unicorn horn]]
+- Quaff a blessed [[potion of healing]], or a noncursed [[potion of extra healing]], or a noncursed [[potion of greater healing]], or a noncursed [[potion of full healing]]
