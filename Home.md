@@ -82,6 +82,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Spells]] — Learn about spells and magic schools in GnollHack.
 * [[Fountains]] — Learn about new fountain types in GnollHack.
 * [[Scoring]] — Learn about the scoring system in GnollHack.
+* [[How to Cure Various Conditions]] — For example, mummy rot and stoning.
 * [[Frequently Asked Questions]] — Check solutions to common problems.
 
 
