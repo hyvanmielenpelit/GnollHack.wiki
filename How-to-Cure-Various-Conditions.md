@@ -1,12 +1,14 @@
 ## Mummy Rot
-The mummy rot can be cured like any other disease in the game.
-- Eat a fig _(cures disease)_
-- Use a jar of medicinal salve
-- Cast a cure disease spell
+
+You can contract a mummy rot from mummies in the game. If their melee attack bypasses your [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation), you contract mummy rot. The mummy rot can be cured like any other disease in the game.
+
+- Eat a [[fig]] _(cures disease)_
+- Use a [[jar of medicinal salve]]
+- Cast a [[cure disease]] spell
 - Pray _(if it is safe to pray)_
-- Apply a noncursed unicorn horn
+- Apply a noncursed [[unicorn horn]]
 - Talk to a priest and ask for cure sickness
-- Quaff a blessed potion of healing, or a noncursed potion of extra healing
+- Quaff a blessed [[potion of healing]], or a noncursed [[potion of extra healing]], or a noncursed [[potion of greater healing]], or a noncursed [potion of full healing]]
 - Any other means that cures a disease in the game
 
 ## Stoning/Petrification
