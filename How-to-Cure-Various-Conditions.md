@@ -26,3 +26,5 @@ These will convey you also a 13-turn stoning resistance. Because you need to act
 - Eat a [[carrot]]
 - Apply a noncursed [[unicorn horn]]
 - Quaff a blessed [[potion of healing]], or a noncursed [[potion of extra healing]], or a noncursed [[potion of greater healing]], or a noncursed [[potion of full healing]]
+- Wait — Blindness is never permanent in GnollHack, so you can wait some time and it will time out.
+- Pray _(if it is safe to pray)_ — This can be overkill for curing blindness.
