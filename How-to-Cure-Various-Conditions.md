@@ -1,0 +1,20 @@
+## Mummy Rot
+The mummy rot can be cured like any other disease in the game.
+- Eat a fig _(cures disease)_
+- Use a jar of medicinal salve
+- Cast a cure disease spell
+- Pray _(if it is safe to pray)_
+- Apply a noncursed unicorn horn
+- Talk to a priest and ask for cure sickness
+- Quaff a blessed potion of healing, or a noncursed potion of extra healing
+- Any other means that cures a disease in the game
+
+## Stoning/Petrification
+
+When a [[cockatrice]] touches you and its attack bypasses your [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation), you will quickly turn to stone. You have a few turns time to cure the condition. It can be cured as follows:
+
+- Eat a [[lizard corpse]]
+- Eat a [[dragon fruit]]
+- Pray _(if it is safe to pray)_
+
+These will convey you also a 13-turn stoning resistance. Because you need to act quickly when the stoning occurs, most players keep a [[lizard corpse]] or a [[dragon fruit]] in the open inventory when playing the game.
