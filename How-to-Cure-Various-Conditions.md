@@ -19,4 +19,4 @@ When a [[cockatrice]] touches you and its attack bypasses your [Magic Cancellati
 - Eat a [[dragon fruit]]
 - Pray _(if it is safe to pray)_
 
-These will convey you also a 13-turn stoning resistance. Because you need to act quickly when the stoning occurs, most players keep a [[lizard corpse]] or a [[dragon fruit]] in the open inventory when playing the game.
+These will convey you also a 13-turn stoning resistance. Because you need to act quickly when the stoning occurs, most players keep a [[lizard corpse]] or a [[dragon fruit]] in open inventory when playing the game.
