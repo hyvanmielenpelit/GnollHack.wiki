@@ -108,6 +108,7 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 * [[Build Instructions for Windows GUI Version on Windows]]
 * [[Build Instructions for Android Version on Windows]]
 * [[Build Instructions for iOS Version on Windows]]
+* [[Debugging Linux Version in WSL using Visual Studio Code]]
 * [[Mobile Version Development]] — The technologies and the history of the mobile version of GnollHack.
 
 ## Community
