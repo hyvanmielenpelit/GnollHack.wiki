@@ -1,10 +1,18 @@
-## 1. Install [Visual Studio Code](https://code.visualstudio.com/) on Windows.
+## Overview
 
-## 2. In WSL
+You can install the Linux version of GnollHack to Windows Subsystem for Linux and then debug it using these instructions.
+
+- [[Build Instructions for ASCII Version on Linux]]
+
+## Installing Visual Studio Code for Debugging
+
+### 1. Install [Visual Studio Code](https://code.visualstudio.com/) on Windows.
+
+### 2. In WSL
 
 Type `code` in WSL to install vscode server in Ubuntu.
 
-## 3. In Windows VS Code
+### 3. In Windows VS Code
 
 1. Install Remote – WSL Extension.
 2. Install C/C++ Extension (for Debugging) for your user
@@ -12,18 +20,18 @@ Type `code` in WSL to install vscode server in Ubuntu.
 4. Start Debug should work if GnollHack is compiled
 5. Close VS Code
 
-## 4. In WSL (open in Windows by typing wsl, if not already open)
+### 4. In WSL (open in Windows by typing wsl, if not already open)
 
 Set root password in WSL by
 
 1. `sudo –i`
 2. `passwd`
 
-## 5. In Windows Command Prompt
+### 5. In Windows Command Prompt
 
 Change default user to root by typing `ubuntu2004 config --default-user root`.
 
-## 6. In Windows VS Code
+### 6. In Windows VS Code
 
 1. Open VS Code
 2. Open GnollHack remote location in WSL (opens automatically due to step 4, or if not, open from green toolbar box in left bottom corner):
