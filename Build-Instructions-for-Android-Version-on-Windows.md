@@ -56,10 +56,11 @@ Debug.MIExec handle SIGXCPU nostop noprint
 ## Creating APK/AAB Archive Package
 
 1. Select the desired package format (**APK** or **"bundle"** for **AAB**) in the Android options.
+    - Note that **Google Play Store** accepts only **AAB** packages.
 2. Disable **Fast deployment** in the Android options.
 3. Select **Build → Archive** or right-click on the project and select **Archive**.
 
-This will create an unsigned APK/AAB package. Note that **Google Play Store** accepts only **AAB** packages.
+This will create an unsigned APK/AAB package. 
 
 
 ## Preparations for Signing APK/AAB
