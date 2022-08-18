@@ -39,9 +39,9 @@ On the windows computer, do the following:
 1. Attach your Android device to your computer using a USB cable.
 2. Allow **USB debugging** on the device if asked.
 3. Select your **Android device** in the menu bar.
-4. Select debugger:
-    - Xamarin debugger (for C# code) — Enable **Fast Deployment** in the Android options.
-    - C++ debugger — Works with and without **Fast Deployment**.
+4. Select the **debugger** in the Android options:
+    - **Xamarin debugger** (for C# code) — Enable **Fast Deployment** in the Android options.
+    - **C++ debugger** — Works with and without **Fast Deployment** in the Android options.
 5. Select **APK** as the package format in the Android options (it's faster).
 6. **Rebuild solution**.
 7. Hit the green **Start button** to start debugging.
