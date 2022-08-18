@@ -27,13 +27,12 @@ On the windows computer, do the following:
 3. [[Install Main Menu Background Videos]].
 4. [[Verify Mobile Sound Banks]].
 5. Set **GnollHackClient.Android** as a startup project.
-6. Select **Any CPU** as your solution platform in the menu bar. (ARM64 might work, too.)
+6. Select **Android+Windows** as your solution platform in the menu bar.
 7. Select the right solution configuration in the menu bar:
     - **Debugging** — Select **Debug**.
     - **Archiving** — Select **Release**.
-8. If you don't want to build the **GnollHackClient.iOS** project, you need to go to the **Configuration Manager** (e.g. Build → Configuration Manager) and **uncheck GnollHackClient.iOS** and **gnollhackios** projects from the projects to be built.
-9. Start Windows Subsystem for Linux (WSL) from the start menu.
-10. In WSL, start SSH by typing `sudo service start ssh`.
+8. Start Windows Subsystem for Linux (WSL) from the start menu.
+9. In WSL, start SSH by typing `sudo service start ssh`.
 
 ## Debugging
 
