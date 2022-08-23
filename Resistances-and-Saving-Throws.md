@@ -12,6 +12,7 @@ These resistances work similarly for players and monsters with small differences
 
 ## 1. Full Resistances
 - **Bisection Resistance** — Immunity to bisection attacks *(namely, [[The Tsurugi of Muramasa]])*
+- **Charm Resistance** — Immunity to nymph stealing and seduction attacks
 - **Curse Resistance** — Immunity to cursing of items in the inventory
 - **Death Resistance** — Immunity to death attacks
 - **Disintegration Resistance** — Immunity to disintegration attacks
