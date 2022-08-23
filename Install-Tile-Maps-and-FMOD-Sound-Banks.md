@@ -3,8 +3,10 @@ We cannot include **tile maps** and **FMOD sound banks** in the repository, beca
 ## Tile Maps
 
 Tile maps are two large PNG files:
-- [gnollhack_64x96_transparent_32bits.png](https://drive.google.com/file/d/1XHOaeO3KhrJ1J6czr9UPMX3PgUhw79r7/view?usp=sharing)
-- [gnollhack_64x96_transparent_32bits-2.png](https://drive.google.com/file/d/17H3EDskQ6YTFIWv-6mHt9ub2V65tUGVv/view?usp=sharing)
+- gnollhack_64x96_transparent_32bits.png
+- gnollhack_64x96_transparent_32bits-2.png
+
+You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileMap](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of GnollHackTileSet repository has instructions how to do it.
 
 ## FMOD Sound Banks
 There are 8 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
