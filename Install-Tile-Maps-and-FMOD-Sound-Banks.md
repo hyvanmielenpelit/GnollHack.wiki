@@ -1,4 +1,4 @@
-We cannot include **tile maps** and **FMOD sound banks** in the repository, because they are simply too big. You can download them from the links below.
+We cannot include **tile maps** and **FMOD sound banks** in the repository, because they are simply too big.
 
 ## Tile Maps
 
