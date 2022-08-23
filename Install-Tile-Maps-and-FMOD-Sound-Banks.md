@@ -42,4 +42,4 @@ You can use [7-zip](https://www.7-zip.org/) to get the SHA256 fingerprints.
 
 ## Important Notice
 
-Note that the tile maps and sound banks must be aligned with the code. The links above are to the **most recent** tile maps and sound banks that we have built. We do not guarantee that they are aligned with the most recent commit in the repository.
+Note that the sound banks must be aligned with the code. The links above are to the **most recent** sound banks that we have built. We do not guarantee that they are aligned with the most recent commit in the repository.
