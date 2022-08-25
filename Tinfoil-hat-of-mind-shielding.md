@@ -18,5 +18,3 @@
 
 ## Notes
 Mind shielding shields from tentacled ones' telepathic attacks and prevents you from being noticed by telepathy.
-
-Players cannot be charmed, wherefore *charm resistance* is more of a story element. The same is true for *visionary ideas*.
