@@ -2,9 +2,13 @@ We cannot include **tile maps** and **FMOD sound banks** in the repository, beca
 
 ## Tile Maps
 
+### Overview
+
 Tile maps are two large PNG files:
 - gnollhack_64x96_transparent_32bits.png
 - gnollhack_64x96_transparent_32bits-2.png
+
+### Building Tile Maps
 
 You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileMap](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of the GnollHackTileSet repository has instructions how to do it.
 
