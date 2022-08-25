@@ -24,15 +24,14 @@ On the windows computer, do the following:
 
 1. [[Open GnollHack Solution in Visual Studio]].
 2. [[Install Tile Maps and FMOD Sound Banks]].
-3. [[Install Main Menu Background Videos]].
-4. [[Verify Mobile Sound Banks]].
-5. Set **GnollHackClient.Android** as a startup project.
-6. Select **Android+Windows** as your solution platform in the menu bar.
-7. Select the right solution configuration in the menu bar:
+3. [[Verify Mobile Sound Banks]].
+4. Set **GnollHackClient.Android** as a startup project.
+5. Select **Android+Windows** as your solution platform in the menu bar.
+6. Select the right solution configuration in the menu bar:
     - **Debugging** — Select **Debug**.
     - **Archiving** — Select **Release**.
-8. Start Windows Subsystem for Linux (WSL) from the start menu.
-9. In WSL, start SSH by typing `sudo service start ssh`.
+7. Start Windows Subsystem for Linux (WSL) from the start menu.
+8. In WSL, start SSH by typing `sudo service start ssh`.
 
 ## Debugging
 
