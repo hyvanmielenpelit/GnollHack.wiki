@@ -8,7 +8,7 @@ Tile maps are two large PNG files:
 - gnollhack_64x96_transparent_32bits.png
 - gnollhack_64x96_transparent_32bits-2.png
 
-### Building Tile Maps
+### Building
 
 You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileMap](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of the GnollHackTileSet repository has instructions how to do it.
 
@@ -30,7 +30,7 @@ They are in respective subdirectories: Desktop and Mobile. The sound banks are:
 
 Both desktop and mobile sound banks have the same names.
 
-### Building Sound Banks
+### Building
 
 You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) 2.00.09 and the files in the [GnollHackSoundSet](https://github.com/hyvanmielenpelit/GnollHackSoundSet) repository.
 
