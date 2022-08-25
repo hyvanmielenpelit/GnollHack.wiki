@@ -135,15 +135,14 @@ On the Windows computer,
 
 1. [[Open GnollHack Solution in Visual Studio]].
 2. [[Install Tile Maps and FMOD Sound Banks]].
-3. [[Verify Mobile Sound Banks]].
-4. Start **Windows Subsystem for Linux (WSL)** from the start menu.
-5. In WSL, **start SSH** by typing `sudo service start ssh`.
-6. Set **GnollHackClient.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
-7. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
-8. Select **Debug** as your solution configuration in the menu bar.
-9. Select your **iOS device** in the menu bar.
-10. **Rebuild solution**.
-11. Hit the green **Start button** to start debugging.
+3. Start **Windows Subsystem for Linux (WSL)** from the start menu.
+4. In WSL, **start SSH** by typing `sudo service start ssh`.
+5. Set **GnollHackClient.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
+6. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
+7. Select **Debug** as your solution configuration in the menu bar.
+8. Select your **iOS device** in the menu bar.
+9. **Rebuild solution**.
+10. Hit the green **Start button** to start debugging.
 
 Note that C++ debugging does not work with the iOS project (but you get good stack traces, though). The Xamarin debugger works also with iOS projects. If you want to debug C++, you need to use the Android project.
 
