@@ -9,6 +9,9 @@ Tile maps are two large PNG files:
 You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileMap](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of the GnollHackTileSet repository has instructions how to do it.
 
 ## FMOD Sound Banks
+
+### Overview 
+
 There are 8 FMOD sound banks files. They come in two flavors: Desktop and Mobile.
 
 - There are 4 desktop sound banks, which are used for the Windows GUI version.
@@ -23,7 +26,9 @@ They are in respective subdirectories: Desktop and Mobile. The sound banks are:
 
 Both desktop and mobile sound banks have the same names.
 
-You can download the sound banks from [this link](https://drive.google.com/drive/folders/1LQ5G7cSWiv712M73-6e2TvzJqpk4EEqi?usp=sharing).
+### Building Sound Banks
+
+You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) 2.00.09 and the files in the [GnollHackSoundSet](https://github.com/hyvanmielenpelit/GnollHackSoundSet) repository.
 
 ## Installing the Files
 
@@ -39,7 +44,3 @@ If you are building GnollHack for Android or iOS, you might need to do a third s
 If you do not, the banks are discarded in the app start up, because the mobile apps verify that the banks are indeed correct.
 
 You can use [7-zip](https://www.7-zip.org/) to get the SHA256 fingerprints.
-
-## Important Notice
-
-Note that the sound banks must be aligned with the code. The links above are to the **most recent** sound banks that we have built. We do not guarantee that they are aligned with the most recent commit in the repository.
