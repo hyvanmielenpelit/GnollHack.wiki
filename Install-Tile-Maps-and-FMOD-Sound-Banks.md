@@ -39,6 +39,8 @@ You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) 2.0
 
 ### Additional Step for Android and iOS
 
+*Main article: [[Verify Mobile Sound Banks]]*
+
 If you are building GnollHack for Android or iOS, you might need to do a third step:
 
 3. If you have banks, the information of which is not updated to the GitHub repository, you need to put their **SHA256 fingerprints and other info** to the [ghsettings.json](https://github.com/hyvanmielenpelit/GnollHack/blob/master/win/win32/winclisrv/GnollHackClient/GnollHackClient/Assets/ghsettings.json) file in the GnollHackClient project (it is in the Assets directory).
