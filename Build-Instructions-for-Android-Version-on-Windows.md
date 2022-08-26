@@ -41,7 +41,7 @@ On the windows computer, do the following:
     - **Xamarin debugger** (for C# code) — Enable **Fast Deployment** in the Android options.
     - **C++ debugger** — Works with and without **Fast Deployment** in the Android options.
 5. Select **APK** as the package format in the Android options (it's faster).
-6. **Rebuild solution**.
+6. [[Rebuild solution]].
 7. Hit the green **Start button** to start debugging.
 
 If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging process in an early breakpoint and write the following in the **Command Window**:
