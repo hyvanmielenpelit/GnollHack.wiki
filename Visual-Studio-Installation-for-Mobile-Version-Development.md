@@ -1,7 +1,7 @@
 ## Download Visual Studio 2022 Community
 
 - [Download Visual Studio](https://visualstudio.microsoft.com/vs/community/)
-- These installation instructions pertain to Visual Studio 2022 Community 17.3.0
+- These installation instructions pertain to Visual Studio 2022 Community 17.3.0 or later
 
 ## Workloads
 
