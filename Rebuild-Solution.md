@@ -8,4 +8,4 @@ You can try:
 
 - Rebuilding the solution again.
 - Building/rebuilding the projects that failed individually.
-- Run Code Analysis on Solution.
+- Running **Build → Run Code Analysis on Solution**.
