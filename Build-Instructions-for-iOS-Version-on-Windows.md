@@ -141,7 +141,7 @@ On the Windows computer,
 6. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
 7. Select **Debug** as your solution configuration in the menu bar.
 8. Select your **iOS device** in the menu bar.
-9. **Rebuild solution**.
+9. [[Rebuild Solution]].
 10. Hit the green **Start button** to start debugging.
 
 Note that C++ debugging does not work with the iOS project (but you get good stack traces, though). The Xamarin debugger works also with iOS projects. If you want to debug C++, you need to use the Android project.
