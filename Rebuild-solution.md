@@ -1,6 +1,6 @@
 ## Rebuilding Solution
 
-**Build → Rebuild Solution**
+Use **Build → Rebuild Solution**.
 
 ## If Rebuilding Fails
 
