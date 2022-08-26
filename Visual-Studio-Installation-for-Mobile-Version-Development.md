@@ -28,4 +28,4 @@ Install the following individual components:
 
 1. Windows 11 SDK 10.0.22621
 2. .NET Core 3.1 Runtime (LTS)
-3. C++ iOS Development
+3. C++ iOS development tools *(under Development activities)*
