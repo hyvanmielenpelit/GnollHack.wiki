@@ -16,7 +16,7 @@ where
 
 ## Getting File Size and SHA256 Fingerprint
 
-The get a file's size in bytes and its SHA256 fingerprint, you can do the following:
+To get a file's size in bytes and its SHA256 fingerprint, you can do the following:
 
 1. Install [7-zip](https://www.7-zip.org/).
 2. Right-click on the file and select **CRC → SHA256**. (In Windows 11, you need to choose **Show more options** first before you can see 7-zip's context commands.)
