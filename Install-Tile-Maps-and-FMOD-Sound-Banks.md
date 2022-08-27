@@ -10,6 +10,10 @@ Tile maps are two large PNG files:
 
 You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileMap](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of the GnollHackTileSet repository has instructions how to do it.
 
+## Prebuilt Tile Maps
+
+You can find prebuilt tile maps in the [Releases](https://github.com/hyvanmielenpelit/GnollHackTileSet/releases) section of the GnollHackTileSet repository.
+
 ## FMOD Sound Banks
 
 ### Overview 
