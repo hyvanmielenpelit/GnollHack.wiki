@@ -33,7 +33,7 @@ In difficult fights, such as with Primus, you can use a [[potion of greater spee
 
 ## 6. Use Potions of Full Healing and Gladstone for Healing
 
-You should have at least one [[potion of full healing]] in an open inventory for emergencies. [[Gladstone]] is good for partial healing, too.
+You should have at least one [[potion of full healing]] in an open inventory for emergencies. [[The Gladstone]] is good for partial healing, too.
 
 ## 7. Use Amulet of Life Saving
 
