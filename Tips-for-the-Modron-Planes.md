@@ -13,7 +13,7 @@ You pretty much can skip the Modron planes, or visit the shop and then skip the 
 
 ## 2. Use Invisibility and Ranged Weapons
 
-Invisibility and ranged weapons are really good against Modrons, because they cannot see invisible. Do not engage in melee combat with Modrons.
+Invisibility and ranged weapons are really good against Modrons, because they cannot see invisible. Do not engage in melee combat with Modrons unless necessary.
 
 ## 3. Use Scroll of Conflict and Dropped Blessed Scroll of Scare Monster
 
