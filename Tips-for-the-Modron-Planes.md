@@ -39,6 +39,6 @@ You should have at least one [[potion of full healing]] in an open inventory for
 
 For emergencies, an [[amulet of life saving]] is great as well, because Modrons can deal a great amount of damage quite quickly.
 
-## 8. Boost your HP
+## 8. Boost Your HP
 
 Use all means in the game, such as a [[belt of fortitude]] to boost your HP to high levels. This is important, because Modrons deal a lot of damage quite quickly.
