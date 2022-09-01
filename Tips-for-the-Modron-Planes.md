@@ -37,7 +37,7 @@ You should have at least one [[potion of full healing]] in an open inventory for
 
 ## 7. Use Amulet of Life Saving
 
-For emergencies, an [[amulet of life saving]] is great as well, because Modrons can deal great deal of damage quite quickly.
+For emergencies, an [[amulet of life saving]] is great as well, because Modrons can deal a great amount of damage quite quickly.
 
 ## 8. Boost your HP
 
