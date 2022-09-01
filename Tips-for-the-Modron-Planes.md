@@ -4,8 +4,8 @@ The Modron planes can be pretty tough in GnollHack, but the rewards are great. H
 
 Because
 
-- Priests have half damage from demons and undead from [[The Mitre of Holiness]].
-- Valkyries have half damage from all sources from [[The Orb of Fate]].
+- Priests have half damage from demons and undead from [[The Mitre of Holiness]]
+- Valkyries have half damage from all sources from [[The Orb of Fate]]
 
 they do not need [[The Prime Codex]].
 
