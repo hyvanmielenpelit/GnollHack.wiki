@@ -1,6 +1,6 @@
 ## Old Amulets
 - Amulet of ESP — Grants telepathy
-- Amulet of life saving — Prevents death, single-use
+- [[Amulet of life saving]] — Prevents death, single-use
 - Amulet of strangulation — Strangles user to death
 - Amulet of restful sleep — The wearer falls to sleep randomly
 - Amulet versus poison — Grants poison resistance
