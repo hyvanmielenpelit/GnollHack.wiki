@@ -13,7 +13,7 @@ You pretty much can skip the Modron planes, or visit the shop and then skip the 
 
 ## 2. Use Invisibility and Ranged Weapons
 
-Invisibility and ranged weapons are really good against Modrons, because they cannot see invisible.
+Invisibility and ranged weapons are really good against Modrons, because they cannot see invisible. Do not engage in melee combat with Modrons.
 
 ## 3. Use Scroll of Conflict and Dropped Blessed Scroll of Scare Monster
 
@@ -30,3 +30,15 @@ It is also possible to engage several hierarchical Modrons while a single [[scro
 ## 5. Use Potions of Greater/Lightning Speed and Potions of Heroism/Super Heroism
 
 In difficult fights, such as with Primus, you can use a [[potion of greater speed]] or a [[potion of lightning speed]] to speed up your movement. A [[potion of heroism]] and a [[potion of super-heroism]] will also give you advantage in difficult fights.
+
+## 6. Use Potions of Full Healing and Gladstone for Healing
+
+You should have at least one [[potion of full healing]] in an open inventory for emergencies. [[Gladstone]] is good for partial healing, too.
+
+## 7. Use Amulet of Life Saving
+
+For emergencies, an [[amulet of life saving]] is great as well, because Modrons can deal great deal of damage quite quickly.
+
+## 8. Boost your HP
+
+Use all means in the game, such as a [[belt of fortitude]] to boost your HP to high levels. This is important, because Modrons deal a lot of damage quite quickly.
