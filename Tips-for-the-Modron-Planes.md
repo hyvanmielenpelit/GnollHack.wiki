@@ -17,7 +17,7 @@ Invisibility and ranged weapons are really good against Modrons, because they ca
 
 ## 3. Use Scroll of Conflict and Dropped Blessed Scroll of Scare Monster
 
-In hard situations, you can drop a blessed [[scroll of scare monster]] and stand on it. It works on all Modrons except Primus. Just remember not to attack any monsters while standing on it, or it will turn cursed and you cannot pick it up any more. However, you can use the [[scroll of confict]] to wreck havoc among the Modrons. 
+In hard situations, you can drop a blessed [[scroll of scare monster]] and stand on it. It works on all Modrons except Primus. Just remember not to attack any monsters while standing on it, or it will turn cursed and you cannot pick it up any more. However, you can use a [[scroll of conflict]] to wreck havoc among the Modrons. 
 
 After picking the [[scroll of scare monster]] up, please remember to bless it again.
 
