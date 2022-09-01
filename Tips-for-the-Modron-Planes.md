@@ -41,4 +41,4 @@ For emergencies, an [[amulet of life saving]] is great as well, because Modrons 
 
 ## 8. Boost Your HP
 
-Use all means in the game, such as a [[belt of fortitude]] to boost your HP to high levels. This is important, because Modrons deal a lot of damage quite quickly.
+Use all means in the game, such as a [[belt of fortitude]], to boost your HP to high levels. This is important because Modrons deal a lot of damage quite quickly.
