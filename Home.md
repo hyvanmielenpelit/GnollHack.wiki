@@ -83,6 +83,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Fountains]] — Learn about new fountain types in GnollHack.
 * [[Scoring]] — Learn about the scoring system in GnollHack.
 * [[How to Cure Various Conditions]] — For example, mummy rot and stoning.
+* [[Tips for the Modron Plane]] — How to complete the Modron plane.
 
 
 ## Tutorials _(for keyboard-based versions)_
