@@ -80,7 +80,7 @@ Additionally, it is good to remember the following things about cancellation:
 
 ### Polymorph and Magic Resistance
 
-Magic resitance protects from:
+Magic resistance protects from:
 - [[Wand of polymorph]] zapped at monsters
 - Polymorph traps
 - [[Polymorph]] spell cast at monsters
