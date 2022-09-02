@@ -1,6 +1,6 @@
-**GnollHack Android** and **GnollHack iOS** are built with the following technologies:
-
 ## Technologies
+
+**GnollHack Android** and **GnollHack iOS** are built with the following technologies:
 
 - **[Xamarin.Forms](https://dotnet.microsoft.com/en-us/apps/xamarin/xamarin-forms)** — UI library and cross-platform development framework.
 - **[SkiaSharp](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/graphics/skiasharp/)** — Game rendering with the Skia graphics library using C#.
