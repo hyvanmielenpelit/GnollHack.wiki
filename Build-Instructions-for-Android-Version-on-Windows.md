@@ -30,7 +30,7 @@ On the windows computer, do the following:
     - **Debugging** — Select **Debug**.
     - **Archiving** — Select **Release**.
 6. Start Windows Subsystem for Linux (WSL) from the start menu.
-7. In WSL, start SSH by typing `sudo service start ssh`.
+7. In WSL, start SSH by typing `sudo service ssh start`.
 
 ## Debugging
 
