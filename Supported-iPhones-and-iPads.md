@@ -22,6 +22,8 @@ We recommend quiting all unnecessary apps running in the background to prevent o
 
 ## Tested Devices
 GnollHack has been tested to work on the following iPhones and iPads:
+
+- iPhone 11 (2019)
 - iPhone SE 2nd gen (2020)
 - iPhone 12 mini (2020)
 - iPad 8th gen (2020)
