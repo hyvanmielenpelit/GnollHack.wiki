@@ -26,8 +26,8 @@ You must first go to the settings and **disable Load Sound Banks** before playin
 
 GnollHack has been tested to work on the following iPhones and iPads:
 
-- iPhone 11 (2019)
-- iPhone SE 2nd gen (2020)
-- iPhone 12 mini (2020)
-- iPad 8th gen (2020)
-- iPad Air 4th gen (2020)
+- iPhone 11 (2019, 4 GB RAM)
+- iPhone SE 2nd gen (2020, 3 GB RAM)
+- iPhone 12 mini (2020, 4 GB RAM)
+- iPad 8th gen (2020, 3 GB RAM)
+- iPad Air 4th gen (2020, 4 GB RAM)
