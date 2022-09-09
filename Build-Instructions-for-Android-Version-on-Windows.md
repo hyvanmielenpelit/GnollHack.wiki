@@ -56,7 +56,7 @@ Debug.MIExec handle SIGXCPU nostop noprint
 1. Select the desired package format (**APK** or **"bundle"** for **AAB**) in the Android options.
     - Note that **Google Play Store** accepts only **AAB** packages.
 2. Disable **Fast deployment** in the Android options.
-3. [[Rebuild solution]].
+3. [[Rebuild Solution]].
 4. Select **Build → Archive** or right-click on the project and select **Archive**.
 
 This will create an unsigned APK/AAB package. 
