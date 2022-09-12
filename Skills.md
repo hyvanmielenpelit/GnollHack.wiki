@@ -12,8 +12,8 @@ Combat skills give different kinds of bonuses to combat.
 
 ### Notes
 
-- Increasing all combat skills except [[wand|Wand (Skill)]] and [[dual wielding]] costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
-- Increasing the [[wand|Wand (Skill)]] skill or the [[dual wielding]] skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- Increasing all combat skills except [[wand|Wand (Skill)]], [[dual wielding]], and [[two-handed weapon]] costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- Increasing the [[wand|Wand (Skill)]] skill, the [[dual wielding]] skill, and the [[two-handed weapon]] skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
 ## Weapon Skills
 
