@@ -4,9 +4,10 @@ Combat skills give different kinds of bonuses to combat.
 
 - [[Bare-handed combat]]
 - [[Dodge]] — -3 AC per level
+- [[Dual wielding]]
 - [[Martial arts]]
 - [[Shield|Shield (Skill)]] — -2 AC and +1 MC per level, plus bonuses to combat with weapon shields
-- [[Dual wielding]]
+- [[Two-handed weapon]]
 - [[Wand|Wand (Skill)]]
 
 ### Notes
