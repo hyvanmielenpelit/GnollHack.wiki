@@ -20,7 +20,7 @@ You may play GnollHack with iPhones and iPads with **2 GB RAM** with **no sounds
 - **iPhone SE**: 1st gen (2016)
 - **iPhone Plus**: 6s Plus (2015)
 
-You must first go to the settings and **disable Load Sound Banks** before playing the game.
+You must first go to the settings and **disable Load Sound Banks** before playing the game. We also recommend **restarting your iPad before playing the game** so that there are no apps on the background, which might consume RAM.
 
 ## Tested Devices
 
