@@ -18,7 +18,7 @@
 - Potion of object detection
 - [[Potion of gain energy]]
 - [[Potion of sleeping]]
-- Potion of polymorph
+- [[Potion of polymorph]]
 - Potion of sickness
 - Potion of fruit juice
 - Potion of acid
