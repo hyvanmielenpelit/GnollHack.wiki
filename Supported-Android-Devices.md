@@ -9,7 +9,7 @@
   - **Unisoc:** Tiger T618 or better
   - **Google Tensor**: GPU Acceleration not supported, you must disable it in settings
 
-With these processors, the game runs at at least 60 FPS in the zoomed-in mode. The game works also with slower processors, but may not run at 60 FPS in the zoomed-in mode.
+With these processors, the game runs at at least 60 FPS in the zoomed-in mode, when the device has about 2.3–2.4 megapixel screen (e.g. 1920x1200). The game works also with slower processors, but may not run at 60 FPS in the zoomed-in mode.
 
 ## Android Phones
 GnollHack has been tested to work on the following Android phones:
