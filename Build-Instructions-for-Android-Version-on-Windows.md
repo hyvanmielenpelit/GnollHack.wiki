@@ -47,7 +47,7 @@ On the windows computer, do the following:
 ### Notes
 #### Note 1
 
-You need to have [Visual Studio 2019](https://visualstudio.microsoft.com/vs/older-downloads/) with the same workloads as Visual Studio 2022 installed that you may use C++ debugger. This bug is reported [here](https://developercommunity.visualstudio.com/t/XamarinForms-Android-C-debugger-does/10132674) and [here](https://developercommunity.visualstudio.com/t/Xamarin-Android-NDK-missing-registry-key/10044363).
+You need to have [Visual Studio 2019](https://visualstudio.microsoft.com/vs/older-downloads/) with the same workloads as Visual Studio 2022 installed that you may use the C++ debugger. This bug is reported [here](https://developercommunity.visualstudio.com/t/XamarinForms-Android-C-debugger-does/10132674) and [here](https://developercommunity.visualstudio.com/t/Xamarin-Android-NDK-missing-registry-key/10044363).
 
 #### Note 2
 
