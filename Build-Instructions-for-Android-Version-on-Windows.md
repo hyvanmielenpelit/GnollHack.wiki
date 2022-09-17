@@ -39,10 +39,17 @@ On the windows computer, do the following:
 3. Select your **Android device** in the menu bar.
 4. Select the **debugger** in the Android options:
     - **Xamarin debugger** (for C# code) — Enable **Fast Deployment** in the Android options.
-    - **C++ debugger** — Works with and without **Fast Deployment** in the Android options.
+    - **C++ debugger** — Works with and without **Fast Deployment** in the Android options. *(See notes 1 and 2 below)*
 5. Select **APK** as the package format in the Android options (it's faster).
 6. [[Rebuild Solution]].
 7. Hit the green **Start button** to start debugging.
+
+### Notes
+#### Note 1
+
+You need to have [Visual Studio 2019](https://visualstudio.microsoft.com/vs/older-downloads/) with the same workloads as Visual Studio 2022 installed that you may use C++ debugger. This bug is reported [here](https://developercommunity.visualstudio.com/t/XamarinForms-Android-C-debugger-does/10132674) and [here](https://developercommunity.visualstudio.com/t/Xamarin-Android-NDK-missing-registry-key/10044363).
+
+#### Note 2
 
 If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging process in an early breakpoint and write the following in the **Command Window**:
 
