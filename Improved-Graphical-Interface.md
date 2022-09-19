@@ -1,4 +1,8 @@
-![GnollHack Graphical User Interface](https://images.gnollhack.com/wiki/screenshot1c.png)
+## Android screenshot
+
+<img src="https://user-images.githubusercontent.com/16661034/190995159-74a7ff0a-626e-465a-bbae-115cda30bd78.png" height="740" />
+
+## Features
 
 * **Several dungeon tilesets** — Supports up to 16 tilesets for differents parts of the dungeon, including dedicated tilesets for Gnomish Mines, Valley of the Dead, and Gehennom.
 * **Tile layers** — Several layers (background, items, monsters, effects) drawable at the same square.
