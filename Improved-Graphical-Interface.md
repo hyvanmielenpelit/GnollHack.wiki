@@ -1,4 +1,4 @@
-## Android screenshot
+## Android Screenshot
 
 <img src="https://user-images.githubusercontent.com/16661034/190995159-74a7ff0a-626e-465a-bbae-115cda30bd78.png" height="740" />
 
