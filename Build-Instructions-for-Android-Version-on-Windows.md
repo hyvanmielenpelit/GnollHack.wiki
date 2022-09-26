@@ -39,7 +39,7 @@ On the windows computer, do the following:
 3. Select your **Android device** in the menu bar.
 4. Select the **debugger** in the Android options:
     - **Xamarin debugger** (for C# code) — Enable **Fast Deployment** in the Android options.
-    - **C++ debugger** — Works with and without **Fast Deployment** in the Android options. *(See notes 1 and 2 below.)*
+    - **C++ debugger** — Works with and without **Fast Deployment** in the Android options. *(See notes 1, 2, and 3 below.)*
 5. Select **APK** as the package format in the Android options (it's faster).
 6. [[Rebuild Solution]].
 7. Hit the green **Start button** to start debugging.
@@ -57,6 +57,11 @@ If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging proces
 Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
+
+#### Note 3
+
+As of Visual Studio 2022 17.3.4, the C++ debugger does not work. You can make it work by installing Visual Studio 2019 with the same workloads as Visual Studio 2019. Note that there's no MAUI workload in VS 2019, and you must install the **Mobile Development with .NET** workload instead.
+
 
 ## Creating APK/AAB Archive Package
 
