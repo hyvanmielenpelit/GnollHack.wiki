@@ -21,7 +21,7 @@ On the Windows computer, do the following:
 
 #### Notes
 
-GnollHack does not compile with iOS 16 SDK for some reason. Therefore, you need **Visual Studio 2022 17.3.4** and **Xamarin.iOS 15.12.0.2** (not 16). You can install older version of Visual Studio [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#fixed-version-bootstrappers). You can use the Enterprise version downloader and close the first installation window to install the Community version.
+GnollHack does not compile with iOS 16 SDK for some reason. Therefore, you need **Visual Studio 2022 17.3.4** and **Xamarin.iOS 15.12.0.2** (not 16). You can install an older version of Visual Studio [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#fixed-version-bootstrappers). You can use the Enterprise version downloader and close the first installation window to install the Community version.
 
 ### 1.3. Software Installation and Configuration on Mac Computer
 
@@ -34,7 +34,7 @@ GnollHack does not compile with iOS 16 SDK for some reason. Therefore, you need 
 
 #### Notes
 
-You need to install both **Xcode 14** and **Xcode 13.4.1**, because GnollHack does not compile with iOS 16 / Xcode 14 build tools. You need to choose 13.4.1 command line tools in **Xcode → Preferences → Locations → Command line tools**. You can get old versions of Xcode [here](https://developer.apple.com/download/all/).
+You need to install both **Xcode 14** and **Xcode 13.4.1**, because GnollHack does not compile with iOS 16 / Xcode 14 build tools. You need to choose 13.4.1 command line tools in **Xcode → Preferences → Locations → Command line tools**. You can get the old versions of Xcode [here](https://developer.apple.com/download/all/).
 
 You can have multiple Xcode versions installed side by side and use `sudo xcode-select -s /path/to/XCode.app` to switch between them.
 
