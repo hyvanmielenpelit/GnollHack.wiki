@@ -36,6 +36,8 @@ GnollHack does not compile with iOS 16 SDK for some reason. Therefore, you need 
 
 You need to install both **Xcode 14** and **Xcode 13.4.1**, because GnollHack does not compile with iOS 16 / Xcode 14 build tools. You need to choose 13.4.1 command line tools in **Xcode → Preferences → Locations → Command line tools**. You can get old versions of Xcode [here](https://developer.apple.com/download/all/).
 
+You can have multiple Xcode version installed side by side and use `sudo xcode-select -s /path/to/XCode.app` to switch between them.
+
 ### 1.4. Additional Configuration in Visual Studio on Windows
 
 #### 1.4.1. Enable C++ Mac Pairing (vcremote)
