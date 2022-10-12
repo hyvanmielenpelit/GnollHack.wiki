@@ -21,7 +21,8 @@ See [[Detailed Features]] for more information. You may also want to read [[How 
 
 Google Play and the Google Play logo are trademarks of Google LLC.
 
-View [[Supported Android Devices]].
+- View [[Supported Android Devices]].
+- [[Android Releases]]
 
 ### iOS
 <a href="https://testflight.apple.com/join/FI7LuppZ"><img alt="Get it on Google Play" src="https://images.gnollhack.com/ios/available-on-testflight-badge.png" height="90" /></a>
