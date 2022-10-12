@@ -1,0 +1,27 @@
+## Overview
+
+You can download old APKs and AABs here. If you want to download a specific release, you should download the **APK file** and install it on your device.
+
+## Build 43
+
+### Information
+
+- **Name:** 4.1.0 Beta 13
+- **Release Date:** 7th October, 2022
+
+### Download
+
+- **APK** — [43.apk](https://drive.google.com/file/d/1xKQoGCDd-c1r8yPXZybLej9WrHJjNuuj/view?usp=sharing)
+- **AAB** — [43.aab](https://drive.google.com/file/d/1xJwrBuSJbv5fmk8Cdds2pSCCQ4Jm8bGk/view?usp=sharing)
+
+## Build 42
+
+### Information
+
+- **Name:** 4.1.0 Beta 12 Hot Fix 4
+- **Release Date:** 3rd September, 2022 
+
+### Download
+
+- **APK** — [42.apk](https://drive.google.com/file/d/1xJCH0-e4qQzvJ0bEAbTqEJA6rRwP-Rkv/view?usp=sharing)
+- **AAB** — [42.aab](https://drive.google.com/file/d/1xJBM9Zywyd7OcDESvErI5QF-9DLlIJWi/view?usp=sharing)
