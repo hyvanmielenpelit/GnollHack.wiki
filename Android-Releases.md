@@ -1,6 +1,6 @@
 ## Overview
 
-You can download old APKs and AABs here. If you want to download a specific release, you should download the **APK file** and install it on your device.
+You can download old APKs and AABs here. If you want to download a specific release, you should download the **APK file** and install it on your device. If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
 ## Build 43
 
