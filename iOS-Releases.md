@@ -1,0 +1,17 @@
+## Overview
+
+You can install the IPA files by:
+- [Using a Mac or Windows computer](https://support.youreka.io/hc/en-us/articles/4409699986967-Installing-an-IPA-File-on-an-Apple-Device)
+- [Using InstallOnAir](https://installonair.com)
+
+## Build 43
+
+- **Name:** 4.1.0 Beta 13
+- **Release date:** 7th October, 2022
+- **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/1xLVNdmQQSS5bP3qL-LwLX_wPe0yd9dlR/view?usp=sharing)
+
+## Build 42
+
+- **Name:** 4.1.0 Beta 12 Hot Fix 4
+- **Release date:** 3rd September, 2022 
+- **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/1xLHqRnHoOdARHv8fnCgqlwSygE-_t2Ki/view?usp=sharing)
