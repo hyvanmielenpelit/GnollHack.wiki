@@ -7,7 +7,7 @@ You can download old APKs and AABs here. If you want to download a specific rele
 ### Information
 
 - **Name:** 4.1.0 Beta 13
-- **Release Date:** 7th October, 2022
+- **Release date:** 7th October, 2022
 
 ### Download
 
@@ -19,7 +19,7 @@ You can download old APKs and AABs here. If you want to download a specific rele
 ### Information
 
 - **Name:** 4.1.0 Beta 12 Hot Fix 4
-- **Release Date:** 3rd September, 2022 
+- **Release date:** 3rd September, 2022 
 
 ### Download
 
