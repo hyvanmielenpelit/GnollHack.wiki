@@ -12,13 +12,12 @@
 - **Safe enchantable level:** +15 or below
 
 ## Artifact properties
-1. Alignment is lawful
-2. Artifact is associated with knights
-3. Artifact damage type is physical damage
-4. Artifact to-hit bonus is 1d5
-5. Artifact deals double normal damage
-6. Monsters can track the artifact
-7. Angers demons on sight
-8. Reflection when wielded
-9. Raises wisdom to 25 when wielded
-10. Hallucination resistance when carried
+1. Alignment is neutral
+2. Artifact damage type is physical damage
+3. Artifact to-hit bonus is 1d5
+4. Artifact deals double normal damage
+5. Monsters can track the artifact
+6. Angers demons on sight
+7. Reflection when wielded
+8. Raises wisdom to 25 when wielded
+9. Hallucination resistance when carried
