@@ -3,7 +3,7 @@
 - **Weight:**       4.4 lbs
 - **Base value:**   4000 gold
 - **Material:**     Iron
-- **Hands to use:** Single-handed
+- **Hands to use:** Two-handed
 - **Skill:**        Flail
 - **Attacks per round:**      1/2/3 for expert/master/grand master in melee
 - **Throw distance:**         5'
