@@ -33,3 +33,9 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **RAM:** 3 GB RAM
 - **Display resolution:** 1620 x 2160
 - **FPS:** 48 in the zoomed out mode, 60 in the zoomed in mode *(almost perfect)*
+
+### iPad Air 5th generation
+- **Processor:** M1
+- **RAM:** 8 GB RAM
+- **Display resolution:** 1640 x 2360
+- **FPS:** 60 in the zoomed out mode *(perfect result)*
