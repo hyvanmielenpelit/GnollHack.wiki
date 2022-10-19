@@ -39,3 +39,11 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **RAM:** 8 GB RAM
 - **Display resolution:** 1640 x 2360
 - **FPS:** 60 in the zoomed out mode *(perfect result)*
+
+### iPad Pro 5th generation
+- **Processor:** M1
+- **RAM:** 8 GB RAM
+- **Display resolution:** 1640 x 2360 @ 120 Hz
+- **FPS:** 63 in the zoomed out mode, 75* in the zoomed in mode *(excellent)*
+
+*) Skia FPS seems to be capped at 75 Hz.
