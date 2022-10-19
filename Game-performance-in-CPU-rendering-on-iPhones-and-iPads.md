@@ -44,7 +44,7 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **Display resolution:** 1640 x 2360
 - **FPS:** 60 in the zoomed out mode *(perfect result)*
 
-### iPad Pro 12.9 2021
+### iPad Pro 12.9" 2021
 - **Processor:** M1
 - **RAM:** 8/16 GB RAM
 - **Display resolution:** 2048 x 2732 @ 120 Hz
