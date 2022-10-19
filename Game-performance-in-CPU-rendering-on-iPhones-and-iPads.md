@@ -1,8 +1,10 @@
 Sometimes GPU rendering can cause crashes on iOS devices. In that case, you can switch **Game GPU Acceleration** off in settings.
 
-## CPU Rendering Speeds
+# CPU Rendering Speeds
 
 GnollHack works pretty well with CPU rendering as well. We have tested CPU rendering on the following devices:
+
+## iPhones
 
 ### iPhone 11
 - **Processor:** A13 Bionic
@@ -21,6 +23,8 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **RAM:** 6 GB
 - **Display resolution:** 1284 x 2778
 - **FPS**: 60 in the zoomed out mode *(perfect result)*
+
+## iPads
 
 ### iPad 8th generation
 - **Processor:** A12 Bionic
