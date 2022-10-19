@@ -2,7 +2,7 @@
 - **Mythic items** get *one* special prefix or suffix power.
 - **Legendary items** have *two* special powers: one prefix power and one suffix power.
 - Mythic affixes can appear on the following items:
-  - Non-magical hats
+  - Non-magical helms
   - Non-magical shields
   - Non-magical and semi-magical body armor (including [[crystal plate mail]], [[orichalcum full plate mail]], etc.)
   - Non-magical melee weapons
