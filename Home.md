@@ -23,6 +23,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 - View [[Supported Android Devices]].
 - [[Android Releases]] — Rollback to a previous release here.
+- If the game crashes, try **disabling GPU acceleration** in the settings.
 
 ### iOS
 <a href="https://testflight.apple.com/join/FI7LuppZ"><img alt="Get it on Google Play" src="https://images.gnollhack.com/ios/available-on-testflight-badge.png" height="90" /></a>
@@ -33,6 +34,7 @@ TestFlight is Apple's app for beta testing iOS apps.
 - Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
 - [[iOS Releases]] — Rollback to a previous iOS release here (if they are no longer on TestFlight).
 - [[Game performance in CPU rendering on iPhones and iPads]] — Discover how fast GnollHack renders on CPU.
+- If the game crashes, try **disabling GPU acceleration** in the settings.
 
 ### Windows Binaries (64-bit)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
