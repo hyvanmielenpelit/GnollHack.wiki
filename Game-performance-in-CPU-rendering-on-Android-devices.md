@@ -21,6 +21,12 @@ We have tested CPU rendering on the following Android devices:
     - **Throttled:** 23 in the zoomed out mode, 28 in the zoomed in mode *(barely playable)*
     - **Note:** FPS seems to be low even with GPU acceleration *(the same low value as with CPU renderding)*
 
+### OnePlus 9
+- **Processor:** Qualcomm Snapdragon 888 5G 
+- **RAM:** 8/12 GB
+- **Display:** 1080 x 2400 pixels @ 120 Hz
+- **FPS:** 45 in the zoomed out mode, 68 in the zoomed in mode *(very good)*
+
 ## Tablets
 
 ### Samsung Galaxy Tab S8
