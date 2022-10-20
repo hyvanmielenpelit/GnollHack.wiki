@@ -23,6 +23,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 - View [[Supported Android Devices]].
 - [[Android Releases]] — Rollback to a previous release here.
+- [[Game performance in CPU rendering on Android devices]] — Discover how fast GnollHack renders on CPU.
 - If the game crashes, try **disabling game GPU acceleration** in the settings.
 
 ### iOS
