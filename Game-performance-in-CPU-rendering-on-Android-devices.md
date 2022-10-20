@@ -2,7 +2,7 @@ Sometimes GPU rendering can cause crashes (e.g. with phones that have a Google T
 
 # CPU Rendering Speeds
 
-We have tested CPU rendering on the following devices:
+We have tested CPU rendering on the following Android devices:
 
 ## Phones
 
