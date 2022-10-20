@@ -23,7 +23,7 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 
 ## Tablets
 
-### Samsung Galaxy S22
+### Samsung Galaxy Tab S8
 - **Processor:** Snapdragon 8 Gen 1
 - **RAM:** 8/12 GB
 - **Display:** 1600 x 2560 pixels @ 120 Hz
