@@ -17,7 +17,7 @@ We have tested CPU rendering on the following Android devices:
 - **RAM:** 8 GB
 - **Display:** 1080 x 2340 pixels @ 120 Hz
 - **FPS**
-    - **At start:** 43 in the zoomed out mode, 69 in the zoomed in mode *(good)*
+    - **At start:** 43 in the zoomed out mode, 69 in the zoomed in mode *(very good)*
     - **Throttled:** 23 in the zoomed out mode, 28 in the zoomed in mode *(barely playable)*
     - **Note:** FPS seems to be low even with GPU acceleration *(the same low value as with CPU renderding)*
 
