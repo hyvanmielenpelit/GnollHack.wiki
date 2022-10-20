@@ -19,7 +19,7 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **FPS**
     - **At start:** 43 in the zoomed out mode, 69 in the zoomed in mode *(good)*
     - **Throttled:** 23 in the zoomed out mode, 28 in the zoomed in mode *(barely playable)*
-    - *FPS seems to be low even with GPU acceleration (the same as with CPU)*
+    - **Note:** FPS seems to be low even with GPU acceleration *(the same low value as with CPU renderding)*
 
 ## Tablets
 
@@ -30,4 +30,4 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **FPS**
     - **At start:** 50 in the zoomed in mode *(good)*
     - **Throttled:** 25 in the zoomed out mode, 28 in the zoomed in mode *(barely playable)*
-    - *FPS seems to be low even with GPU acceleration (the same as with CPU)*
+    - **Note:** FPS seems to be low even with GPU acceleration *(the same low value as with CPU renderding)*
