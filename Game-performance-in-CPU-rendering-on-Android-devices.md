@@ -16,9 +16,10 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **Processor:** Exynos 2200
 - **RAM:** 8 GB
 - **Display:** 1080 x 2340 pixels @ 120 Hz
-- **FPS:**
+- **FPS**
     - **At start:** 43 in the zoomed out mode, 69 in the zoomed in mode *(good)*
     - **Throttled:** 23 in the zoomed out mode, 28 in the zoomed in mode *(barely playable)*
+    - *FPS seems to be low even with GPU acceleration (the same as with CPU)*
 
 ## Tablets
 
@@ -26,6 +27,7 @@ GnollHack works pretty well with CPU rendering as well. We have tested CPU rende
 - **Processor:** Snapdragon 8 Gen 1
 - **RAM:** 8/12 GB
 - **Display:** 1600 x 2560 pixels @ 120 Hz
-- **FPS:**
+- **FPS**
     - **At start:** 50 in the zoomed in mode *(good)*
     - **Throttled:** 25 in the zoomed out mode, 28 in the zoomed in mode *(barely playable)*
+    - *FPS seems to be low even with GPU acceleration (the same as with CPU)*
