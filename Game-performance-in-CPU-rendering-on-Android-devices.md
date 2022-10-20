@@ -1,8 +1,8 @@
-Sometimes GPU rendering can cause crashes on iOS devices. In that case, you can switch **Game GPU Acceleration** off in settings.
+Sometimes GPU rendering can cause crashes (e.g. with phones that have a Google Tensor processor). In that case, you can switch **Game GPU Acceleration** off in the settings.
 
 # CPU Rendering Speeds
 
-GnollHack works pretty well with CPU rendering as well. We have tested CPU rendering on the following devices:
+We have tested CPU rendering on the following devices:
 
 ## Phones
 
