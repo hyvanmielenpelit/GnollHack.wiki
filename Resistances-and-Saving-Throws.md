@@ -25,6 +25,7 @@ These resistances work similarly for players and monsters with small differences
 - **Full Magic Missile Resistance** — Immunity to magic missiles and striking
 - **Full Shock Resistance** — Immunity to lightning attacks, also protects equipment from lightning attacks
 - **Hallucination Resistance** — Immunity to hallucination
+- **Lycanthropy Resistance** — Immunity to lycanthropy
 - **Mind Shielding** — Immunity to telepathic attacks of tentacled ones
 - **Poison Resistance** — Immunity to poison attacks
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
