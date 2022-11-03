@@ -55,3 +55,10 @@ This will enable automatic adjustment of status lines for you, with a minimum of
 Hardfought recommends to use `xterm-256color` terminal-type string, but the default `xterm` also works to some extent.
 
 The terminal-type string is found under **Connection → Data** in PuTTY and it must be set before establishing a connection.
+
+## Watching Games
+
+You can watch games on public servers live by clicking 'w' in the main menu. After that you can select a game, if there are any, and finally you can press 'r' to resize the terminal. When you want to quit watching the game, press 'q'.
+
+Sometimes the games you watch do not look right, depending on the settings what the player is using. Here, you can find instructions how to make games look right.
+- [[Solving Problems Watching Games Using PuTTY]] (Windows)
