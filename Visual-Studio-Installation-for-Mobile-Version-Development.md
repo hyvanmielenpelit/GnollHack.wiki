@@ -5,7 +5,7 @@
 
 ### Important Notice
 
-GnollHack may not work with newer releases of Visual Studio. We recommend installing Visual Studio 2022 Community **17.3.4** from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history).
+GnollHack may not work with newer releases of Visual Studio. We recommend installing Visual Studio 2022 Community **17.3.4** from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history). You need to download the Enterprise version installer, close the first window, and then select Visual Studio Community.
 
 ## Workloads
 
