@@ -2,7 +2,10 @@
 
 - [Download Visual Studio](https://visualstudio.microsoft.com/vs/community/)
 - These installation instructions pertain to Visual Studio 2022 Community 17.3.2 or later
-- We recommend installing Visual Studio 2022 Community **17.3.4** from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history)
+
+### Important Notice
+
+GnollHack may not work with newer releases of Visual Studio. We recommend installing Visual Studio 2022 Community **17.3.4** from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history)
 
 ## Workloads
 
