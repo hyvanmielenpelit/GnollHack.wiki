@@ -7,7 +7,7 @@
 - **Skill:**        Flail
 - **Attacks per round:**      1/2/3 for expert/master/grand master in melee
 - **Throw distance:**         5'
-- **Quality:**      Infernal (quadruple base damage)
+- **Quality:**      Elite (triple base damage)
 - **Base damage - Small:**    4d6+4 (avg 18.0)
 - **Base damage - Large:**    8d4 (avg 20.0)
 - **To hit bonus:** -2
