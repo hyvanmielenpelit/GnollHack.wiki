@@ -5,7 +5,7 @@
 - **Material:**     Iron
 - **Hands to use:** Two-handed
 - **Skill:**        Flail
-- **Attacks per round:**      1/2/3 for expert/master/grand master in melee
+- **Attacks per round:**      1 + 1/2 per skill level after basic in melee
 - **Throw distance:**         5'
 - **Quality:**      Elite (triple base damage)
 - **Base damage - Small:**    3d6+3 (avg 13.5)
