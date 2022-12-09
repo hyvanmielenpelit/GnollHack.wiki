@@ -6,9 +6,9 @@
 - **Hands to use:**           Single-handed
 - **Skill:**                  Bludgeoning weapon
 - **Throw distance:**         5'
-- **Quality:**                Celestial (quadruple base damage)
-- **Base damage - Small:**    4d6+4 (avg 18.0)
-- **Base damage - Large:**    4d6 (avg 14.0)
+- **Quality:**                Elite (triple base damage)
+- **Base damage - Small:**    3d6+3 (avg 13.5)
+- **Base damage - Large:**    3d6 (avg 10.5)
 - **To hit bonus:**           +1
 - **Safe enchantable level:** +10 or below
 - **Mythic status:**          Legendary
