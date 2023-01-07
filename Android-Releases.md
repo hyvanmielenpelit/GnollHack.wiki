@@ -2,6 +2,20 @@
 
 You can download old APKs and AABs here. If you want to download a specific release, you should download the **APK file** and install it on your device. If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
+
+## Build 44
+
+### Information
+
+- **Name:** 4.1.0 Beta 14
+- **Release date:** 23rd December, 2022
+
+### Download
+
+- **APK** — [44.apk](https://drive.google.com/file/d/1xtPQGM24rsM53LiH8CW2UDYh1zVE4iZa/view?usp=sharing)
+- **AAB** — [44.aab](https://drive.google.com/file/d/1xszHREL8CAH2YVDA8h15SEX14je_8YEg/view?usp=sharing)
+
+
 ## Build 43
 
 ### Information
