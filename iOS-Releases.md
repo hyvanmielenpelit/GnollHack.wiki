@@ -4,6 +4,8 @@ You can install the IPA files by:
 - [Using a Mac or Windows computer](https://support.youreka.io/hc/en-us/articles/4409699986967-Installing-an-IPA-File-on-an-Apple-Device)
 - [Using InstallOnAir](https://installonair.com)
 
+If this page is missing the version you want to download, please [[contact us|Contact Information]].
+
 ## Build 43
 
 - **Name:** 4.1.0 Beta 13
