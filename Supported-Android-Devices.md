@@ -7,7 +7,7 @@
   - **MediaTek:** Helio G80, Helio P70, Helio X30 or Dimensity 700 or better *(untested)*
   - **HiSilicon:** Kirin 960 or better *(untested)*
   - **Unisoc:** Tiger T618 or better
-  - **Google Tensor**: GPU Acceleration not supported, you must disable it in settings
+  - **Google Tensor**: All versions (but must update the system to latest drivers)
 
 With these processors, the game runs at at least 60 FPS in the zoomed-in mode, when the device has about 2.0–2.8 megapixel screen (e.g. 1920x1200). The game works also with slower processors, but may not run at 60 FPS in the zoomed-in mode.
 
@@ -24,4 +24,4 @@ GnollHack has been tested to work on the following Android tablets:
 - **Samsung Galaxy Tab A8 (2021/4 GB RAM model):** 3.5–4 GB RAM, Unisoc Tiger T618
 
 ## Problems
-- GPU acceleration on **Google Pixel 6**, **Google Pixel 6 Pro** and **Google Pixel 6a** crashes the game, when zooming out. Please disable GPU acceleration in the settings. 
+- **Google Pixel 6**, **Google Pixel 6 Pro**, **Google Pixel 6a** and later Pixel phones, which use Google Tensor processors, must be updated to latest drivers or the game will crash when zooming out.
