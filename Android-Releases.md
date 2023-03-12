@@ -24,8 +24,8 @@ You can download old APKs and AABs here. If you want to download a specific rele
 
 ### Download
 
-- **APK** — [47.apk](https://drive.google.com/file/d/1yk0cobn4IoxgWdZ7vq4VWrujElpGkTAp/view?usp=sharing)
-- **AAB** — [47.aab](https://drive.google.com/file/d/1ykLJXtKZYleTD-Z-XxpummJ1Nk7bi_-5/view?usp=sharing)
+- **APK** — [47.apk](https://drive.google.com/file/d/1ykLJXtKZYleTD-Z-XxpummJ1Nk7bi_-5/view?usp=sharing)
+- **AAB** — [47.aab](https://drive.google.com/file/d/1yk0cobn4IoxgWdZ7vq4VWrujElpGkTAp/view?usp=sharing)
 
 
 ## Build 44
