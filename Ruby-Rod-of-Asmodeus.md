@@ -18,8 +18,8 @@
 4. Artifact damage bonus is 2d8
 5. Magic resistance when wielded
 6. Bolt of cold, lightning or fire when invoked
-- Mana cost is 10
-- Repowers over 10 rounds
+    * Mana cost is 10
+    * Repowers over 10 rounds
 7. Telepathy when wielded
 8. Regeneration when wielded
 9. Mana regeneration when wielded
