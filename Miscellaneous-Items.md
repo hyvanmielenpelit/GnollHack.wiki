@@ -25,6 +25,7 @@ You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic i
 ## Brooches
 
 - [[Brooch of shielding]]
+- [[Brooch of haplessness]]
 
 ## Earrings
 - [[Golden earrings]]
@@ -33,6 +34,7 @@ You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic i
 - [[Eyeglasses of awkwardness]]
 - [[Eyeglasses of hallucination]]
 - [[Eyeglasses of see invisible]]
+- [[Eyeglasses of X-ray vision]]
 - [[Goggles of eye protection]]
 - [[Goggles of night]]
 - [[Lenses]]
@@ -40,6 +42,8 @@ You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic i
 
 ## Headbands
 - [[Headband of intellect]]
+- [[Headband of martial prowess]]
+- [[Headband of cranial tightness]]
 
 ## Ioun Stones
 - [[Ioun stone of awareness]]
