@@ -5,6 +5,6 @@
 - **Material:** Cloth
 
 ## Conferred powers
-1. Confers -4 penalty to intelligence
-2. Confers -4 penalty to wisdom
-3. Confers -4 penalty to charisma
+1. Lowers intelligence by 4 when worn
+2. Lowers wisdom by 4 when worn
+3. Lowers charisma by 4 when worn
