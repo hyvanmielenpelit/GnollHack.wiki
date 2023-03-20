@@ -47,6 +47,7 @@ GnollHack has the following artifacts:
 * [[Ruby Rod of Asmodeus]] — Carried by Asmodeus.
 * [[Triple-Headed Flail of Yeenaghu]] — Carried by Yeenaghu.
 * [[Wand of Orcus]] — Replaces the wand of death that Orcus normally has. Can be invoked for a death ray.
+* [[Tooth of Tarrasque]] — Dropped by Tarrasque first time it is defeated.
 
 ## Quest artifacts
 * [[The Orb of Detection]] — Archaeologist Quest Artifact
