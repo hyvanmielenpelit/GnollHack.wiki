@@ -2,6 +2,18 @@
 
 You can download old APKs and AABs here. If you want to download a specific release, you should download the **APK file** and install it on your device. If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
+## Build 54
+
+### Information
+
+- **Name:** 4.1.0
+- **Release date:** 21st March, 2023
+
+### Download
+
+- **APK** — [54.apk](https://drive.google.com/file/d/1BVjitAkDaAS1jTFuwDm2vjF79Gw_JFRE/view?usp=sharing)
+- **AAB** — [54.aab](https://drive.google.com/file/d/1BefuV65pAkiGvxlGb0oFLLOxiOEW0TV6/view?usp=sharing)
+
 
 ## Build 49
 
