@@ -27,9 +27,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 - If the game crashes, try **disabling game GPU acceleration** in the settings.
 
 ### iOS
-<a href="https://testflight.apple.com/join/FI7LuppZ"><img alt="Get it on Google Play" src="https://images.gnollhack.com/ios/available-on-testflight-badge.png" height="90" /></a>
-
-TestFlight is Apple's app for beta testing iOS apps.
+<a href="https://apps.apple.com/app/gnollhack/id1626979951" style="height:80px;"><img alt="Download on the App Store" src="https://user-images.githubusercontent.com/16661034/226737460-9a57591a-9ca6-4a01-ae4e-14ed454c3d02.jpg" height="80" /></a>
 
 - Requires 3 GB RAM but may work with 2 GB RAM. View [[supported iPhones and iPads]].
 - Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
