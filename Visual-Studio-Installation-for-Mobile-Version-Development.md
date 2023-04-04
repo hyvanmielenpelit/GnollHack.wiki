@@ -3,9 +3,9 @@
 - [Download Visual Studio](https://visualstudio.microsoft.com/vs/community/)
 - These installation instructions pertain to Visual Studio 2022 Community 17.3.2 or later
 
-### Important Notice
+### Last Known Working Version
 
-GnollHack may not work with newer releases of Visual Studio. We recommend installing **Visual Studio 2022 Community 17.3.4** from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history). You need to download the Enterprise version installer, close the first window, and then select Visual Studio Community.
+If you run into problems building GnollHack, it might be that there's some problem with the Visual Studio version you are using. The last known working version (this info might be old) is **Visual Studio 2022 Community 17.5.3**. You can install it from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history). You need to download the Enterprise version installer, close the first window, and then select Visual Studio Community.
 
 ## Workloads
 
