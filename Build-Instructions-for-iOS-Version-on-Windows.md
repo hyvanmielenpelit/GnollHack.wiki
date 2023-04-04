@@ -19,12 +19,6 @@ On the Windows computer, do the following:
 6. In Windows, browse for environmental variables. Change both `TEMP` to `C:\Temp` and `TMP` to `C:\Temp`. Create the `C:\Temp` directory.
 7. Restart Visual Studio 2022 and the computer.
 
-#### Notes
-
-*This problem is probably fixed now, but we are keeping this information here until we can test it ourselves.*
-
-GnollHack does not compile with iOS 16 SDK for some reason. Therefore, you need **Visual Studio 2022 17.3.4** and **Xamarin.iOS 15.12.0.2** (not 16). You can install an older version of Visual Studio [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#fixed-version-bootstrappers). You can use the Enterprise version downloader and close the first installation window to install the Community version.
-
 ### 1.3. Software Installation and Configuration on Mac Computer
 
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
