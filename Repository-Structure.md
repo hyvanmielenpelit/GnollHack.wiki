@@ -44,7 +44,7 @@ The solution contains the following projects:
 ### GnollHackClient.iOS
 - Xamarin.iOS project (main project for iOS)
 
-¤¤¤¤ GnollHackClient.UWP
+### GnollHackClient.UWP
 - Xamarin.UWP project (main project for Universal Windows Platform)
 
 ### GnollHackCommon
