@@ -11,94 +11,94 @@ The Visual Studio solution is used to compile the following versions of GnollHac
 - Android
 - iOS
 
-### Solution File
+## Solution File
 
 The Visual Studio 2022 solution `GnollHack.sln` is found under `win\win32\vs2017`.
 
-### Projects
+## Projects
 
 The solution contains the following projects:
 
-#### dgncomp
+### dgncomp
 - Dungeon compiler for Windows and Linux
 
-#### dgncompdroid
+### dgncompdroid
 - Dungeon compiler for Android and iOS
 
-#### dlb
+### dlb
 
-#### dlbdroid
+### dlbdroid
 
-#### GnollHack
+### GnollHack
 - ASCII version of GnollHack on Windows
 
-#### GnollHackClient
+### GnollHackClient
 - Xamarin.Forms common project (for Android and iOS)
 
-#### GnollHackClient.Android
+### GnollHackClient.Android
 - Xamarin.Android project (main project for Android)
 
-#### GnollHackClient.Android.Bindings
+### GnollHackClient.Android.Bindings
 - Xamarin.Android Bindings project (for FMOD on Android)
 
-#### GnollHackClient.iOS
+### GnollHackClient.iOS
 - Xamarin.iOS project (main project for iOS)
 
 ¤¤¤¤ GnollHackClient.UWP
 - Xamarin.UWP project (main project for Universal Windows Platform)
 
-#### GnollHackCommon
+### GnollHackCommon
 - Shared code between GnollHack Xamarin projects
 
-#### gnollhackdroid
+### gnollhackdroid
 - GnollHack C library for Android
 - Compiles into a .so file
 
-#### gnollhackios
+### gnollhackios
 - GnollHack C library for iOS
 - Compiles into a .a file
 
-#### gnollhacklib
+### gnollhacklib
 
-#### GnollHackServer
+### GnollHackServer
 - Unused project for running GnollHack on a Windows server
 - ASP.NET Core 3.1 project
 
-#### GnollHackW
+### GnollHackW
 - Graphical version of GnollHack on Windows
 - Win32 project
 
-#### levcomp
+### levcomp
 - Level compiler for Windows versions of GnollHack
 
-#### levcompdroid
+### levcompdroid
 - Level compiler for Android and iOS versions of GnollHack
 
-#### makedefs
+### makedefs
 - Definition compiler for Windows
 
-#### makedefsdroid
+### makedefsdroid
 - Definition compiler for Android and iOS
 
-#### nh340key
+### nh340key
 - Keyboard input handler
 
-#### nhdefkey
+### nhdefkey
 - Keyboard input handler
 
-#### nhraykey
+### nhraykey
 - Keyboard input handler
 
-#### PDCurses
+### PDCurses
 
-#### recover
+### recover
 - Crash recovery utility
 
-#### SourceFileTimeStamper
+### SourceFileTimeStamper
 - Unused C# project for time stamping source files
 
-#### tile2bmp
+### tile2bmp
 
-#### tilemap
+### tilemap
 
-#### uudecode
+### uudecode
