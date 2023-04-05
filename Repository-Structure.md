@@ -30,7 +30,7 @@ The solution contains the following projects:
 #### dlbdroid
 
 #### GnollHack
-- ASCII version of GnollHack on Window
+- ASCII version of GnollHack on Windows
 
 #### GnollHackClient
 - Xamarin.Forms common project (for Android and iOS)
