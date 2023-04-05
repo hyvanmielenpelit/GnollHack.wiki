@@ -1,10 +1,6 @@
 # Windows
 
-GnollHack is compiled on Windows using Visual Studio.
-
-## Visual Studio Solution Structure
-
-The Visual Studio solution is used to compile the following versions of GnollHack:
+GnollHack is compiled on Windows using Visual Studio. The Visual Studio solution is used to compile the following versions of GnollHack:
 
 - Windows/ASCII
 - Windows/GUI
