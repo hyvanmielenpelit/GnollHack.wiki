@@ -107,6 +107,7 @@ You can play the text version of GnollHack on public servers over SSH. Two types
 You need an SSH client to connect to the servers. You can use [PuTTY](https://www.putty.org/) on Windows. On macOS and Linux, you can use the Terminal `ssh` command.
 
 ## Development Information
+* [[Solution Structure]]
 * [[Build Instructions for ASCII Version on Linux]]
 * [[Build Instructions for ASCII Version on Windows]]
 * [[Build Instructions for Windows GUI Version on Windows]]
