@@ -16,7 +16,7 @@ The Visual Studio 2022 solution `GnollHack.sln` is found under `win\win32\vs2017
 The solution contains the following projects:
 
 ### dgncomp
-- Dungeon compiler for Windows and Linux
+- Dungeon compiler for Windows
 
 ### dgncompdroid
 - Dungeon compiler for Android and iOS
