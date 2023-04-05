@@ -42,6 +42,7 @@ The solution contains the following projects:
 
 ### GnollHackClient.UWP
 - Xamarin.UWP project (main project for Universal Windows Platform)
+- Not yet implemented
 
 ### GnollHackCommon
 - Shared code between GnollHack Xamarin projects
