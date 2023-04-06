@@ -3,7 +3,7 @@
 GnollHack is compiled on Windows using Visual Studio. The Visual Studio solution is used to compile the following versions of GnollHack:
 
 - Windows/ASCII
-- Windows/GUI
+- Windows/GUI *(ComCtl32)*
 - Android
 - iOS
 
@@ -63,7 +63,7 @@ The solution contains the following projects:
 
 ### GnollHackW
 - Graphical version of GnollHack on Windows
-- Win32 project
+- Win32 project using ComCtl32 controls (see https://learn.microsoft.com/en-us/windows/win32/controls/window-controls)
 
 ### levcomp
 - Level compiler for Windows versions of GnollHack
