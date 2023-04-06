@@ -87,6 +87,8 @@ The solution contains the following projects:
 - Keyboard input handler
 
 ### PDCurses
+- PDCurses is a public domain curses library for DOS, OS/2, Windows console, X11, and SDL, implementing most of the functions available in X/Open and System V R4 curses.
+- See https://pdcurses.org/
 
 ### recover
 - Crash recovery utility
