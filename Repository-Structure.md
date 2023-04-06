@@ -27,6 +27,7 @@ The solution contains the following projects:
 
 ### GnollHack
 - ASCII version of GnollHack on Windows
+- Win32 console application
 
 ### GnollHackClient
 - Xamarin.Forms common project (for Android and iOS)
