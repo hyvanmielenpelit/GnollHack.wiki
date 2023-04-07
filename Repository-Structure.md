@@ -22,8 +22,12 @@ The solution contains the following projects:
 - Dungeon compiler for Android and iOS
 
 ### dlb
+- Middleware that compiles levcomp and dlgcomp results into one file
+- For Windows
 
 ### dlbdroid
+- Middleware that compiles levcomp and dlgcomp results into one file
+- For Android and iOS
 
 ### GnollHack
 - ASCII version of GnollHack on Windows
