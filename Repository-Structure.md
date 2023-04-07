@@ -73,7 +73,8 @@ The solution contains the following projects:
 
 ### GnollHackW
 - Graphical version of GnollHack on Windows
-- Win32 project using ComCtl32 controls (see https://learn.microsoft.com/en-us/windows/win32/controls/window-controls)
+- Win32 project using ComCtl32 controls
+- See https://learn.microsoft.com/en-us/windows/win32/controls/window-controls
 
 ### levcomp
 - Special level compiler for Windows
