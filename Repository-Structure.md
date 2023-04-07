@@ -53,6 +53,7 @@ The solution contains the following projects:
 
 ### GnollHackCommon
 - Shared code between GnollHack Xamarin projects
+- Originally was a shared project between GnollHack server and client
 
 ### gnollhackdroid
 - GnollHack C library for Android
