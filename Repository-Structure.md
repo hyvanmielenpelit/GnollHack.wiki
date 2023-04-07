@@ -80,10 +80,12 @@ The solution contains the following projects:
 - Level compiler for Android and iOS versions of GnollHack
 
 ### makedefs
-- Definition compiler for Windows
+- GnollHack miscellaneous build-time functions
+- For Windows
 
 ### makedefsdroid
-- Definition compiler for Android and iOS
+- GnollHack miscellaneous build-time functions
+- For Android and iOS
 
 ### nh340key
 - Keyboard input handler
