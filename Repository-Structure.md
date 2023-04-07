@@ -24,8 +24,7 @@ The solution contains the following projects:
 
 ### dlb
 - GnollHack data librarian
-- Dlb is a file archiving tool in the spirit of tar for GnollHack. It is used to maintain the archive files from which GnollHack reads  special level files and other read-only information.  Note that like tar the command and option specifiers are specified as a continuous string and are followed by any arguments required in the same order as the option specifiers.
-- This facility is optional and may be excluded during GnollHack configuration.
+- File archiving tool in the spirit of tar. It is used to maintain the archive files from which GnollHack reads special level files and other read-only information.
 - For Windows
 
 ### dlbdroid
