@@ -61,7 +61,7 @@ The solution contains the following projects:
 - GnollHack C library for iOS
 - Compiles into a .a file
 
-### gnollhacklib
+### gnollhackwin
 - GnollHack C library for Windows
 - Compiles into a .dll file
 
@@ -106,14 +106,3 @@ The solution contains the following projects:
 ### SourceFileTimeStamper
 - Unused C# project for time stamping source files
 - C# console application
-
-### tile2bmp
-- Unused C project that creates individual BMP tiles based on text files
-- Instead GnollHack's tile set is in [its own repository](https://github.com/hyvanmielenpelit/GnollHackTileSet). All tiles are PNG files.
-
-### tilemap
-- Unused C project that compiles individual BMP files into a tile map
-- Instead GnollHack's tile set is created using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [individual PNG files](https://github.com/hyvanmielenpelit/GnollHackTileSet).
-
-### uudecode
-- Unused C project
