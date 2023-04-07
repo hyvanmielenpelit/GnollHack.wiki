@@ -76,10 +76,10 @@ The solution contains the following projects:
 - Win32 project using ComCtl32 controls (see https://learn.microsoft.com/en-us/windows/win32/controls/window-controls)
 
 ### levcomp
-- Special level compiler for Windows versions of GnollHack
+- Special level compiler for Windows
 
 ### levcompdroid
-- Special level compiler for Android and iOS versions of GnollHack
+- Special level compiler for Android and iOS
 - Linux C project
 
 ### makedefs
