@@ -22,12 +22,13 @@ The solution contains the following projects:
 - Dungeon compiler for Android and iOS
 
 ### dlb
+- Dlb is a file archiving tool in the spirit of tar for GnollHack. It is used to maintain the archive files from which GnollHack reads  special level files and other read-only information.  Note that like tar the command and option specifiers are specified as a continuous string and are followed by any arguments required in the same order as the option specifiers.
+- This facility is optional and may be excluded during GnollHack configuration.
 - Middleware that compiles levcomp and dlgcomp results into one file
 - For Windows
 
 ### dlbdroid
-- Middleware that compiles levcomp and dlgcomp results into one file
-- For Android and iOS
+- dlb for Android and iOS
 
 ### GnollHack
 - ASCII version of GnollHack on Windows
@@ -61,6 +62,8 @@ The solution contains the following projects:
 - Compiles into a .a file
 
 ### gnollhacklib
+- GnollHack C library for Windows
+- Compiles into a .dll file
 
 ### GnollHackServer
 - Unused project for running GnollHack on a Windows server
