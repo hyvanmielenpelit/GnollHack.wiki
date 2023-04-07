@@ -96,6 +96,7 @@ The solution contains the following projects:
 
 ### SourceFileTimeStamper
 - Unused C# project for time stamping source files
+- C# console application
 
 ### tile2bmp
 
