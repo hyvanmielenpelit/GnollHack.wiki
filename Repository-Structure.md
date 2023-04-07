@@ -33,17 +33,17 @@ The solution contains the following projects:
 - Xamarin.Forms common project (for Android and iOS)
 
 ### GnollHackClient.Android
-- Xamarin.Android project (main project for Android)
+- Xamarin.Forms / Xamarin.Android project (main project for Android)
 
 ### GnollHackClient.Android.Bindings
-- Xamarin.Android Bindings project (for FMOD on Android)
+- Xamarin.Forms / Xamarin.Android Bindings project (for FMOD on Android)
 
 ### GnollHackClient.iOS
-- Xamarin.iOS project (main project for iOS)
+- Xamarin.Forms / Xamarin.iOS project (main project for iOS)
 
 ### GnollHackClient.UWP
-- Xamarin.UWP project (main project for Universal Windows Platform)
-- Not yet implemented
+- Xamarin.Forms / Xamarin.UWP project (main project for Universal Windows Platform)
+- Not implemented
 
 ### GnollHackCommon
 - Shared code between GnollHack Xamarin projects
