@@ -20,6 +20,7 @@ The solution contains the following projects:
 
 ### dgncompdroid
 - Dungeon compiler for Android and iOS
+- Linux C project
 
 ### dlb
 - GnollHack data librarian
@@ -29,6 +30,7 @@ The solution contains the following projects:
 
 ### dlbdroid
 - dlb for Android and iOS
+- Linux C project
 
 ### GnollHack
 - ASCII version of GnollHack on Windows
@@ -78,6 +80,7 @@ The solution contains the following projects:
 
 ### levcompdroid
 - Special level compiler for Android and iOS versions of GnollHack
+- Linux C project
 
 ### makedefs
 - GnollHack miscellaneous build-time functions
@@ -86,6 +89,7 @@ The solution contains the following projects:
 ### makedefsdroid
 - GnollHack miscellaneous build-time functions
 - For Android and iOS
+- Linux C project
 
 ### nh340key
 - Keyboard input handler
