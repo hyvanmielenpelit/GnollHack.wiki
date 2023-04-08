@@ -123,3 +123,8 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 ## Privacy Policy
 * [[GnollHack Android App Privacy Policy]]
 * [[GnollHack iOS App Privacy Policy]]
+
+## Credits
+* [GnollHack on IMDB](https://www.imdb.com/title/tt20859530/)
+* [Credits file in the respository]](https://github.com/hyvanmielenpelit/GnollHack/blob/master/dat/credits)
+* [Credits file for the mobile version development in the repository](https://github.com/hyvanmielenpelit/GnollHack/blob/master/dat/xcredits)
