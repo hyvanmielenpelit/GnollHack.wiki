@@ -31,7 +31,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 - Requires 3 GB RAM but may work with 2 GB RAM. View [[supported iPhones and iPads]].
 - Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
-- [[iOS Releases]] — Rollback to a previous iOS release here (if they are no longer on TestFlight).
+- [[iOS Releases]] — Rollback to a previous iOS release here.
 - [[Game performance in CPU rendering on iPhones and iPads]] — Discover how fast GnollHack renders on CPU.
 - If the game crashes, try **disabling game GPU acceleration** in the settings.
 
