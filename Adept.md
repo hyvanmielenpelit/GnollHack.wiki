@@ -2,6 +2,6 @@
 - You deal 159% of normal damage
 - 2 [[scrolls of identify|scroll of identify]] in the starting inventory
 - A [[wand of probing]] in the starting inventory
-- A random manual in the starting stash
+- 2 random manuals in the starting stash
 - Hints are shown during gameplay
 - Lindisse, elven bard, has a 60% chance of appearing in the game
