@@ -1,5 +1,5 @@
 - Monsters deal 50% of normal damage and
-- You deal 159% normal damage
+- You deal 159% of normal damage
 - 2 [[scrolls of identify|scroll of identify]] in the starting inventory
 - A random manual in the starting stash
 - Hints are shown during gameplay
