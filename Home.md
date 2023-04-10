@@ -54,13 +54,13 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 GnollHack has 7 difficulty levels:
 
-* **Standard** — You are new to GnollHack
-* **Experienced** — You have some experience with GnollHack
-* **Adept** — You are averagely experienced in GnollHack
-* **Veteran** — You have lots of experience with GnollHack
-* **Expert** – You are expert at GnollHack
-* **Master** — You are a GnollHack professional
-* **Grand Master** — You are a GnollHack professional looking for ultimate challenge
+* [[Standard]] — You are new to GnollHack
+* [[Experienced]] — You have some experience with GnollHack
+* [[Adept]] — You are averagely experienced in GnollHack
+* [[Veteran]] — You have lots of experience with GnollHack
+* [[Expert]] – You are expert at GnollHack
+* [[Master]] — You are a GnollHack professional
+* [[Grand Master]] — You are a GnollHack professional looking for ultimate challenge
 
 If you are new to GnollHack and NetHack, we recommend starting with the **Standard difficulty**.
 
