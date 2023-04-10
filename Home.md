@@ -52,7 +52,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 ## Choosing the Right Difficulty Level
 
-GnollHack has 7 difficulty levels:
+GnollHack has 7 [[difficulty levels]]:
 
 * [[Standard]] — You are new to GnollHack
 * [[Experienced]] — You have some experience with GnollHack
