@@ -1,6 +1,6 @@
 - Monsters deal 71% of normal damage and
 - You deal 126% normal damage
-- 1 [[scroll of identify]] in the starting inventory
+- A [[scroll of identify]] in the starting inventory
 - A random manual in the starting stash
 - Hints are shown during gameplay
 - Lindisse, elven bard, has a 40% chance of appearing in the game
