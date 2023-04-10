@@ -4,4 +4,4 @@
 - [[Wand of probing]] in the starting inventory
 - 2 random manuals in the starting stash
 - Hints are shown during gameplay
-- Lindisse, elven bard, has 100% chance of appearing in the game
+- Lindisse, elven bard, has a 100% chance of appearing in the game
