@@ -4,4 +4,4 @@
 - A [[wand of probing]] in the starting inventory
 - 2 random manuals in the starting stash
 - Hints are shown during gameplay
-- Lindisse, elven bard, has a 20% chance of appearing in the game on each dungeon level (beyond the first), unless there is a shop on the lvel
+- Lindisse, elven bard, has a 20% chance of appearing in the game on each dungeon level (beyond the first), unless there is a shop on the level
