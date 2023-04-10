@@ -1,0 +1,4 @@
+- Monsters deal 141% of normal damage
+- You deal 79% of normal damage
+- A [[scroll of identify]] in the starting inventory
+- Lindisse, elven bard, has a 0% chance of appearing in the game
