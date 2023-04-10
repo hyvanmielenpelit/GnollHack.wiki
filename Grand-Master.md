@@ -1,4 +1,4 @@
 - Monsters deal 200% of normal damage
 - You deal 63% of normal damage
 - A [[scroll of identify]] in the starting inventory
-- Lindisse, elven bard, has a 0% chance of appearing in the game
+- Lindisse, elven bard, has a 1/220 chance of appearing in the game on each dungeon level (beyond the first), unless there is a shop on the level
