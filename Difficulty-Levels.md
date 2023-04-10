@@ -15,6 +15,7 @@
 - Starts with 3 scrolls of identify
 - Starts with a scroll of remove curse
 - Starts with a wand of probing
+- **Displays gameplay hints**
 - Starting stash contains 2 manuals
 
 ## Adept
@@ -23,6 +24,7 @@
     - You deal 159% normal damage
 - Starts with 2 scrolls of identify
 - Starts with a wand of probing
+- **Displays gameplay hints**
 - Starting stash contains 2 manuals
 
 ## Veteran
@@ -31,6 +33,7 @@
     - You deal 126% of normal damage
 - Starts with a scroll of identify
 - Starts with a wand of probing
+- **Displays gameplay hints**
 - Starting stash contains 2 manuals
 
 ## Expert
