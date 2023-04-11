@@ -25,5 +25,5 @@ GnollHack has been tested to work on the following Android tablets:
 - **Samsung Galaxy Tab A8 (2021/4 GB RAM model):** 3.5–4 GB RAM, Unisoc Tiger T618
 
 ## Problems
-- **Google Pixel 6**, **Google Pixel 6 Pro**, **Google Pixel 6a** and later Pixel phones, which have a Google Tensor processor, must be updated to latest drivers or the game will crash when zooming out.
+- **Google Pixel 6**, **Google Pixel 6 Pro**, **Google Pixel 6a**, and **later Pixel phones**, which have a Google Tensor processor, must be updated to latest drivers or the game will crash when zooming out.
     - If the crash still occurs, please disable **Game GPU Acceleration** in the setting.
