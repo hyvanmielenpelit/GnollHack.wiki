@@ -17,7 +17,7 @@ GnollHack has been tested to work on the following Android phones:
 - **Google Pixel 3a (2019):** 3.5–4 GB RAM, Qualcomm Snapdragon 670
 - **Google Pixel 4a (2020):** 6 GB RAM, Qualcomm Snapdragon 730G
 - **Samsung Galaxy A52s 5G (2021):** 6 GB RAM, Qualcomm Snapdragon 778G 5G
-- **Google Pixel 6a (2022):** 6 GB RAM, Google Tensor
+- **Google Pixel 6a (2022):** 6 GB RAM, Google Tensor *(with occasional crashes)*
 
 ## Android Tablets
 GnollHack has been tested to work on the following Android tablets:
