@@ -24,7 +24,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 - View [[Supported Android Devices]].
 - [[Android Releases]] — Rollback to a previous release here.
 - [[Game performance in CPU rendering on Android devices]] — Discover how fast GnollHack renders on CPU.
-- If the game crashes, try **disabling game GPU acceleration** in the settings.
+- [Mobile Version Troubleshooting](https://community.soundmindgames.com/threads/technical-problem-troubleshooting-android-ios.68/)
 
 ### iOS
 <a href="https://apps.apple.com/app/gnollhack/id1626979951" style="height:80px;"><img alt="Download on the App Store" src="https://user-images.githubusercontent.com/16661034/226737460-9a57591a-9ca6-4a01-ae4e-14ed454c3d02.jpg" height="80" /></a>
@@ -33,7 +33,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 - Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
 - [[iOS Releases]] — Rollback to a previous iOS release here.
 - [[Game performance in CPU rendering on iPhones and iPads]] — Discover how fast GnollHack renders on CPU.
-- If the game crashes, try **disabling game GPU acceleration** in the settings.
+- [Mobile Version Troubleshooting](https://community.soundmindgames.com/threads/technical-problem-troubleshooting-android-ios.68/)
 
 ### Windows Binaries (64-bit)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
