@@ -29,3 +29,9 @@ These will convey you also a 13-turn stoning resistance. Because you need to act
 - Cast a [[cure blindness]] spell
 - Wait — Blindness is never permanent in GnollHack, so you can wait some time and it will time out.
 - Pray _(if it is safe to pray)_ — This can be overkill for curing blindness.
+
+## Lycanthropy
+
+- Eat a [[sprig of wolfsbane]] *(but beware, it's poisonous)*
+- Drink a potion of holy water
+- Pray *(if it is safe to pray)*
