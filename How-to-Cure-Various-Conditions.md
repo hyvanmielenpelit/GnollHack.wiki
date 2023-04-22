@@ -33,5 +33,5 @@ These will convey you also a 13-turn stoning resistance. Because you need to act
 ## Lycanthropy
 
 - Eat a [[sprig of wolfsbane]] *(but beware, it's poisonous)*
-- Drink a potion of holy water
+- Drink a potion of holy water *(it's a blessed [[potion of water]])*
 - Pray *(if it is safe to pray)*
