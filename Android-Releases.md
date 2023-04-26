@@ -6,7 +6,7 @@ You can download old APKs and AABs here. If you want to download a specific rele
 
 ### Information
 
-- **Name:** 4.1.0
+- **Name:** 4.1.0 Build 42
 - **Release date:** 14th April, 2023
 
 ### Download
