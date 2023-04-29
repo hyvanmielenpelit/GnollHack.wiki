@@ -6,6 +6,12 @@ You can install the IPA files by:
 
 If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
+## Build 57
+
+- **Name:** 4.1.0 Build 43
+- **Release date:** 30th April, 2023
+- **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/11enQ98cKxX-OG-aDl1CrMdrfSBZ4Av7y/view?usp=sharing)
+
 
 ## Build 56
 
