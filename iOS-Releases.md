@@ -10,6 +10,7 @@ If this page is missing the version you want to download, please [[contact us|Co
 
 - **Name:** 4.1.0 Build 43
 - **Release date:** 30th April, 2023
+- **iOS Version Number:** 1.2
 - **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/11enQ98cKxX-OG-aDl1CrMdrfSBZ4Av7y/view?usp=sharing)
 
 
