@@ -21,8 +21,9 @@ Most typical special materials give the following effects:
     - +1 AC and +3 MC for body armors only
     - 4/3 added enchantability
 - Orichalcum: 
-    - +7 MC and magic resistance for body armors
+    - +7 MC for body armors
     - +2 MC for other armor types
+    - Magic resistance for body armors
     - 75% of normal weight
     - Half normal enchantability
 - Mithril: 
