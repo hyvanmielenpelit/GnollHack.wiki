@@ -18,10 +18,10 @@ Most typical special materials give the following effects:
 - Silver: No effect, but special material against demons etc. (1d20 silver damage)
 - Crystal: +3 bonus to size of die for damage to small and +2 large creatures; +5 digging effort
 - Gemstone:
-** +2 damage to small and large creatures
-** die size of damage to small and large creatures is increased by +2
-** 4/3 added enchantability
-** +10 digging effort
+    - +2 damage to small and large creatures
+    - die size of damage to small and large creatures is increased by +2
+    - 4/3 added enchantability
+    - +10 digging effort
 - Bronze: +1 AC and +3 MC for body armors
 - Orichalcum: +7 MC and magic resistance for body armors and +2 MC for other armor types; 75% of normal weight
 - Mithril: Half normal weight, -3 AC and +2 MC and bisection resistance for body armors, and -2 AC and +1 MC for other armor types; 5% spell casting penalty reduction for body armors
