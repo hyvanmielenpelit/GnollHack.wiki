@@ -17,10 +17,13 @@ Most typical special materials give the following effects:
     - +7 MC and magic resistance for body armors and +2 MC for other armor types
     - 75% of normal weight
 - Mithril: 
-    - -3 AC and +2 MC and bisection resistance for body armors, and -2 AC and +1 MC for other armor types
+    - -3 AC and +2 MC and -2 AC and +1 MC for other armor types
+    - Bisection resistance for body armors
     - 5% spell casting penalty reduction for body armors
     - Half normal weight
-- Adamantium: -5 AC and disintegration and bisection resistance for body armors, and -4 AC for other armor types
+- Adamantium: 
+    - -5 AC for body armors and -4 AC for other armor types
+    - Disintegration and bisection resistance for body armors
 
 ## Weapons
 Most typical special materials give the following effects:
