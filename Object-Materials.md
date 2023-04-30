@@ -2,9 +2,12 @@ In GnollHack, certain weapons, tools, and pieces of armor can be generated with 
 
 ## Armor
 Most typical special materials give the following effects:
-- Dragonhide: -1 AC and +1 MC (except for body armors -2 AC)
-- Steel: -1 AC
-- Silver: No effect, but special material against demons etc.
+- Dragonhide:
+    - -1 AC and +1 MC (except for body armors -2 AC)
+- Steel:
+    - -1 AC
+- Silver:
+    - No effect, but special material against demons etc.
 - Crystal: 
     - Reflection for body armors
     - 4/3 added enchantability
@@ -12,7 +15,8 @@ Most typical special materials give the following effects:
 - Gemstone: 
     - -4 AC for body armors and -3 AC for other armor types
     - 4/3 added enchantability
-- Bronze: +1 AC and +3 MC for body armors
+- Bronze:
+    - +1 AC and +3 MC for body armors
 - Orichalcum: 
     - +7 MC and magic resistance for body armors and +2 MC for other armor types
     - 75% of normal weight
@@ -33,7 +37,8 @@ Most typical special materials give the following effects:
 - Steel:
     - Damage to small creatures: +1 to die size
     - Damage to large creatures: +1 to die size
-- Silver: Special material against demons etc. (1d20 silver damage)
+- Silver:
+    - Special material against demons etc. (1d20 silver damage)
 - Crystal:
     - Damage to small creatures: +3 to die size
     - Damage to large creatures: +2 to die size
