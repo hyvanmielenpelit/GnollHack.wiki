@@ -3,7 +3,7 @@ In GnollHack, certain weapons, tools, and pieces of armor can be generated with 
 ## Armor
 Most typical special materials give the following effects:
 - Dragonhide: -1 AC and +1 MC (except for body armors -2 AC)
-- Steel: -1 AC (not applicable to cloaks, robes, and shirts)
+- Steel: -1 AC
 - Silver: No effect, but special material against demons etc.
 - Crystal: 
     - Reflection for body armors
