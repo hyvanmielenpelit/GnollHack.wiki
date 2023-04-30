@@ -78,6 +78,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Armor]] — Learn about armor quality modifiers.
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
+* [[Object Materials]] — Learn more about object materials in GnollHack.
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
 * [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
 * [[Maximum Mana]] — Learn about which things contribute to the maximum mana.
