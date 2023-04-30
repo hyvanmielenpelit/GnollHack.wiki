@@ -16,26 +16,41 @@ Most typical special materials give the following effects:
 - Orichalcum: 
     - +7 MC and magic resistance for body armors and +2 MC for other armor types
     - 75% of normal weight
+    - Half normal enchantability
 - Mithril: 
     - -3 AC and +2 MC and -2 AC and +1 MC for other armor types
     - Bisection resistance for body armors
     - 5% spell casting penalty reduction for body armors
     - Half normal weight
+    - 4/3 added enchantability
 - Adamantium: 
     - -5 AC for body armors and -4 AC for other armor types
     - Disintegration and bisection resistance for body armors
+    - 5/4 added enchantability
 
 ## Weapons
 Most typical special materials give the following effects:
-- Steel: die size of damage to small and large creatures is increased by +1
-- Silver: No effect, but special material against demons etc. (1d20 silver damage)
-- Crystal: +3 bonus to size of die for damage to small and +2 large creatures; +5 digging effort
+- Steel:
+    - Damage to small creatures: +1 to die size
+    - Damage to large creatures: +1 to die size
+- Silver: Special material against demons etc. (1d20 silver damage)
+- Crystal:
+    - Damage to small creatures: +3 to die size
+    - Damage to large creatures: +2 to die size
+    - +5 digging effort
 - Gemstone:
-    - +2 damage to small and large creatures
-    - die size of damage to small and large creatures is increased by +2
+    - Damage to small creatures: +2 to damage and +2 to die size
+    - Damage to large creatures: +2 to damage and +2 to die size
     - 4/3 added enchantability
     - +10 digging effort
-- Bronze: +1 AC and +3 MC for body armors
-- Orichalcum: +7 MC and magic resistance for body armors and +2 MC for other armor types; 75% of normal weight
-- Mithril: Half normal weight, -3 AC and +2 MC and bisection resistance for body armors, and -2 AC and +1 MC for other armor types; 5% spell casting penalty reduction for body armors
-- Adamantium: -5 AC and disintegration and bisection resistance for body armors, and -4 AC for other armor types
+- Mithril: 
+    - Damage to small creatures: +3 to die size
+    - Damage to large creatures: +3 to die size
+    - Half normal weight
+    - 4/3 added enchantability
+    - +15 digging effort
+- Adamantium: 
+    - Damage to small creatures: +6 to die size
+    - Damage to large creatures: +6 to die size
+    - 5/4 added enchantability
+    - +20 digging effort
