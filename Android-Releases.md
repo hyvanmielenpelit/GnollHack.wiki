@@ -7,7 +7,7 @@ You can download old APKs and AABs here. If you want to download a specific rele
 
 ### Information
 
-- **GnollHack Library Version Name:** 4.1.0 Build 43
+- **GnollHack Library Version:** 4.1.0 Build 43
 - **Android Version Code:** 57
 - **Android Version Name:** 1.2
 - **Release date:** 30th April, 2023
