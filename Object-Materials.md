@@ -17,6 +17,7 @@ Most typical special materials give the following effects:
     - 4/3 added enchantability
 - Bronze:
     - +1 AC and +3 MC for body armors
+    - 4/3 added enchantability
 - Orichalcum: 
     - +7 MC and magic resistance for body armors and +2 MC for other armor types
     - 75% of normal weight
