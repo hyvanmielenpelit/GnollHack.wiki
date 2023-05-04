@@ -141,6 +141,7 @@ There can be one or two values. If there is only one value, it means that you ar
 
 ### Value
 - Current Experience Level / Current Experience Points
+- Experience points are not shown in the mobile status bar.
 
 ### Special
 - You can disable the showing of current experience points in the options file.
