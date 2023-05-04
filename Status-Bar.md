@@ -61,7 +61,7 @@ The character's alignment.
 ### Value
 - Current dungeon level depth
 
-### Special
+### Notes
 - On some special levels, the label can be changed to describe the current dungeon branch, such as "Home" in the class quest. In such a case, the value depicts the current depth of the current branch.
 
 
@@ -73,7 +73,7 @@ The character's alignment.
 ### Value
 - Current Hit Points (Maximum Hit Points)
 
-### Special
+### Notes
 - You can turn on the showing of maximum hit point in the mobile user interface by clicking on the red orb.
 
 
@@ -85,7 +85,7 @@ The character's alignment.
 ### Value
 - Current Mana Points (Maximum Mana Points)
 
-### Special
+### Notes
 - You can turn on the showing of maximum mana point in the mobile user interface by clicking on the blue orb.
 
 
@@ -96,7 +96,7 @@ The character's alignment.
 ### Value
 - Current Armor Class
 
-### Special
+### Notes
 - Lower is better
 
 
@@ -107,7 +107,7 @@ The character's alignment.
 ### Value
 - Current Magic Cancellation Value / Percentage Chance of Success
 
-### Special
+### Notes
 - Higher is better
 - See [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation)
 
@@ -119,7 +119,7 @@ The character's alignment.
 ### Value
 - Current Movement Speed
 
-### Special
+### Notes
 - 12 is normal speed
 - Higher is better
 
@@ -161,7 +161,7 @@ There can be one or two values. If there is only one value, it means that you ar
 - Current Experience Level / Current Experience Points
 - Experience points are not shown in the mobile status bar.
 
-### Special
+### Notes
 - You can disable the showing of current experience points in the options file.
 
 
@@ -197,7 +197,7 @@ There can be one or two values. If there is only one value, it means that you ar
 ### Value
 - Current score
 
-### Special
+### Notes
 - See [[scoring]].
 
 ## Condition Symbols
