@@ -161,7 +161,7 @@ There can be one or two values. If there is only one value, it means that you ar
 - Not shown in the mobile user interface
 
 ### Value
-- Current playtime in the Format 0d:0h:0m:0s
+- Current playtime is in the format `0d:0h:0m:0s`
 
 ## Score
 ### Label
