@@ -36,7 +36,7 @@ Attribute scores are shown in the status bar in the ASCII user interface.
 - **Ch** — [[Charisma]]
 
 
-## [[Alignment]]
+## [[Alignment|Alignments]]
 
 - Alignment is shown after the attribute scores in the ASCII user interface.
 - Alignment is not shown in the mobile user interface.
