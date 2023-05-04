@@ -50,6 +50,31 @@ You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonma
 ### macOS and Linux
 Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
 
+## Choosing the Right Gameplay Mode
+- [[Classic Mode]]
+    - Permadeath.
+    - Saves are deleted upon loading.
+    - Suitable for veteran players.
+    - Accessed in the mobile user interface by turning on the Classic Mode toggle.
+- [[Casual Mode]]
+    - Character resurrects upon dying.
+    - Saves are not deleted upon loading.
+    - Suitable for beginners.
+    - Accessed in the mobile user interface by turning on the Casual Mode toggle.
+- [[Casual-Classic Mode]]
+    - Permadeath.
+    - Saves are not deleted upon saving.
+    - Suitable for players who are transitioning towards [[classic mode]].
+    - Acessed in the mobile user interface by turning on both Classic Mode and Casual Mode toggles.
+- [[Modern Mode]]
+    - Character resurrects upon dying.
+    - Saves are deleted upon dying.
+    - Suitable for players who dislike permadeath but do not want to reload saves multiple times.
+    - Accessed in the mobile user interface by leaving both Classic Mode and Casual Mode toggles in the off position.
+- [[Wizard Mode]]
+    - Debug mode with special commands
+    - Accessed in the mobile user interface by first activating [[Developer Mode]] in the settings and then turning on the Wizard Mode toggle.
+
 ## Choosing the Right Difficulty Level
 
 GnollHack has 7 [[difficulty levels]]:
