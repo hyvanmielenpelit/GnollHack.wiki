@@ -12,7 +12,7 @@
 - **m** / ![image](https://user-images.githubusercontent.com/16661034/236141467-9fa1f741-08b7-4f5a-b398-f9abbba8fb6a.png) — [[Master]]
 - **g** / ![image](https://user-images.githubusercontent.com/16661034/236141840-08620951-bada-4340-8091-06ebd40d4d3e.png) — [[Grand Master]]
 
-## Mode
+## Gameplay Mode
 ### Label
 
 *(No label)*
