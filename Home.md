@@ -51,11 +51,19 @@ You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonma
 Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
 
 ## Choosing the Right Gameplay Mode
+
 ### [[Modern Mode]]
+
+#### Activated By
+- Classic Mode: Off
+- Casual Mode: Off
+
+#### Effect
 - Character resurrects upon dying.
 - Saves are deleted upon loading.
+
+#### For Whom
 - Suitable for players who dislike permadeath but do not want to reload saves multiple times.
-- Accessed in the mobile user interface by leaving both Classic Mode and Casual Mode toggles in the off position.
 
 ### [[Classic Mode]]
 - Permadeath.
