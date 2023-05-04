@@ -72,7 +72,7 @@
 - Current Armor Class
 
 ### Special
-- **Lower is better**
+- Lower is better
 
 
 ## Magic Cancellation
@@ -83,7 +83,7 @@
 - Current Magic Cancellation Value / Percentage Chance of Success
 
 ### Special
-- **Higher is better**
+- Higher is better
 - See https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation
 
 
