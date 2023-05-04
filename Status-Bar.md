@@ -13,8 +13,8 @@
 ### Label
 
 - *(No label)*
-- First on the third row of the ASCII user interface
-- First on the first row of the mobile user interface
+- First or second on the third row of the ASCII user interface
+- First or second on the first row of the mobile user interface
 
 ### Values
 - **s** / ![image](https://user-images.githubusercontent.com/16661034/236141120-feac676e-d07a-4c8c-9351-5f228f959d3e.png) — [[Standard]]
@@ -28,7 +28,9 @@
 ## Gameplay Mode
 ### Label
 
-*(No label)*
+- *(No label)*
+- First on the third row of the ASCII user interface
+- First on the first row of the mobile user interface
 
 ### Values
 - *(No letter)* / *(No image)* — [[Classic Mode]]
