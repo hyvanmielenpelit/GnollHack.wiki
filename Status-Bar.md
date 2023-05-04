@@ -171,3 +171,36 @@ There can be one or two values. If there is only one value, it means that you ar
 ### Value
 - Current score
 - See [[scoring]]
+
+## Conditions Symbols
+
+Conditions are shown as symbols in the mobile user interface.
+
+- ![image](https://user-images.githubusercontent.com/16661034/236161943-9cafc86c-9754-4454-b417-ecdf2e8c3da3.png) — Burdened
+- ![image](https://user-images.githubusercontent.com/16661034/236162040-7e07f2e7-7997-40d9-85ac-de020cde969f.png) — HP at critical level
+- ![image](https://user-images.githubusercontent.com/16661034/236162213-bfc96aad-993f-47c8-9621-7c499a753cf3.png) — Fainting
+- ![image](https://user-images.githubusercontent.com/16661034/236162267-c1e97f6e-4b64-4ed4-963f-1b6b86fc667d.png) — Hungry
+- ![image](https://user-images.githubusercontent.com/16661034/236162360-172606f6-bc1a-4058-8723-42b29e066972.png) — HP at low level
+- ![image](https://user-images.githubusercontent.com/16661034/236162448-c1d5b3f1-cc97-42da-a39b-c3f81a36a851.png) — Overloaded
+- ![image](https://user-images.githubusercontent.com/16661034/236162514-b255c34a-8185-487f-a3b0-16367426d048.png) — Overtaxed
+- ![image](https://user-images.githubusercontent.com/16661034/236162615-162ab9da-2325-4bfa-a946-ee2b9deed944.png) — Satiated
+- ![image](https://user-images.githubusercontent.com/16661034/236162733-d82532bf-ce74-42af-b2a4-d8854b2fbdb1.png) — Skill slot available
+- ![image](https://user-images.githubusercontent.com/16661034/236162817-710bc242-01fa-4136-843f-e2f5d7a9e46b.png) — Special ability is on cooldown
+- ![image](https://user-images.githubusercontent.com/16661034/236162925-2d08bbf0-998e-4280-8824-c78a98d5d8e0.png) — Strained
+- ![image](https://user-images.githubusercontent.com/16661034/236163024-eb4d4d0d-5983-4a7d-80a3-c596b7697d63.png) — Stressed
+- ![image](https://user-images.githubusercontent.com/16661034/236163170-420d563c-93d0-417f-a2b5-888d73633e74.png) — Dual wielding
+- ![image](https://user-images.githubusercontent.com/16661034/236163299-bfecbf47-59d1-460e-9276-0a3c5e033768.png) — Stuck or grabbed
+- ![image](https://user-images.githubusercontent.com/16661034/236163378-0849c3f0-2809-4a54-bb4e-32a1faaf6c79.png) — Weak
+
+
+
+
+
+
+
+
+
+
+
+
+
