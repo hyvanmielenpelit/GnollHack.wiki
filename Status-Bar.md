@@ -43,7 +43,7 @@ Attribute scores are shown in the status bar in the ASCII user interface.
 
 ### Label
 
-- *(No label)*
+*(No label)*
 
 ### Values
 
