@@ -34,7 +34,7 @@
 
 ## Dungeon Level
 ### Label
-- Dlvl / ![image](https://user-images.githubusercontent.com/16661034/236150250-1811347c-348e-4ae3-9311-e1fb8bf74dcb.png)
+- **Dlvl** / ![image](https://user-images.githubusercontent.com/16661034/236150250-1811347c-348e-4ae3-9311-e1fb8bf74dcb.png)
 
 ### Values
 - Current dungeon level depth
