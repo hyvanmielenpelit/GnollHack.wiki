@@ -109,7 +109,7 @@ The character's alignment.
 
 ### Special
 - Higher is better
-- See [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation).
+- See [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation)
 
 
 ## Movement Speed
