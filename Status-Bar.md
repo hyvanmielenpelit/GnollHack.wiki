@@ -101,7 +101,7 @@
 
 ## Weapon Style
 ### Label
-- W / ![image](https://user-images.githubusercontent.com/16661034/236153325-aff633b2-46af-4751-bd60-f1fc900f1dd4.png)
+- **W** / ![image](https://user-images.githubusercontent.com/16661034/236153325-aff633b2-46af-4751-bd60-f1fc900f1dd4.png)
 
 ### Hands
 There can be one or two values. If there is only one value, it means that you are holding just one weapon. If there are two values separated by a slash, it means that you are holding two weapons, one in the right hand and one in the left hand.
