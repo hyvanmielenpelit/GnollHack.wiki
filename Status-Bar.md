@@ -39,4 +39,13 @@
 ### Values
 - Current dungeon level depth
 
-###
+## Hit Points
+### Label
+- **HP** in the ASCII
+- **Red orb** in the mobile user interface
+
+### Values
+- Current Hit Points (Maximum Hit Points)
+
+### Special
+- *You can turn on the showing of maximum hit point in the mobile user interface by clicking on the red orb.*
