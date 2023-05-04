@@ -64,3 +64,12 @@
 - *You can turn on the showing of maximum mana point in the mobile user interface by clicking on the blue orb.*
 
 
+## Armor Class
+### Label
+- **AC** / ![image](https://user-images.githubusercontent.com/16661034/236151988-c658715b-f764-4485-8138-8b36f10c7a85.png)
+
+### Values
+- Current AC
+
+### Special
+- **Lower is better**
