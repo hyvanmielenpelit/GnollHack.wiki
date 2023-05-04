@@ -24,8 +24,19 @@
 - **M** / ![image](https://user-images.githubusercontent.com/16661034/236143267-edc0673e-f306-4417-9b87-c908403e22be.png) — [[Modern Mode]]
 - **W** / ![image](https://user-images.githubusercontent.com/16661034/236143543-650531b2-a12b-4a44-b9ad-cb702d94ef38.png) — [[Wizard Mode]]
 
+## Attributes
+- **St** — Strength
+- **Dx** — Dexterity
+- **Co** — Constitution
+- **In** — Intelligence
+- **Wi** — Wisdom
+- **Ch** — Charisma
 
+## Dungeon Level
+### Label
+- Dlvl / ![image](https://user-images.githubusercontent.com/16661034/236150250-1811347c-348e-4ae3-9311-e1fb8bf74dcb.png)
 
+### Values
+- Current dungeon level depth
 
-
-
+###
