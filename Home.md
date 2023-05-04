@@ -52,6 +52,14 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 ## Choosing the Right Gameplay Mode
 
+There are four different gameplay modes in the mobile version of the game:
+1. Modern Mode
+2. Classic Mode
+3. Casual Mode
+4. Casual-Classic Mode
+
+Additionally, one can also activate **Wizard Mode** for debugging purposes.
+
 ### [[Modern Mode]]
 
 #### Activated By
