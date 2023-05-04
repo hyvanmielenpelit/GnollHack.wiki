@@ -53,7 +53,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 ## Choosing the Right Gameplay Mode
 ### [[Modern Mode]]
 - Character resurrects upon dying.
-- Saves are deleted upon dying.
+- Saves are deleted upon loading.
 - Suitable for players who dislike permadeath but do not want to reload saves multiple times.
 - Accessed in the mobile user interface by leaving both Classic Mode and Casual Mode toggles in the off position.
 
@@ -76,7 +76,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 - Acessed in the mobile user interface by turning on both Classic Mode and Casual Mode toggles.
 
 ### [[Wizard Mode]]
-- Debug mode with special commands
+- Debug mode with special commands.
 - Accessed in the mobile user interface by first activating [[Developer Mode]] in the settings and then turning on the Wizard Mode toggle.
 
 
