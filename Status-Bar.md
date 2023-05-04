@@ -18,7 +18,7 @@
 *(No label)*
 
 ### Values
-- *(No image)* — *(No letter)* — [[Classic Mode]]
+- *(No letter)* / *(No image)* — [[Classic Mode]]
 - **C** / ![image](https://user-images.githubusercontent.com/16661034/236142344-00d24bda-62e2-4004-b5b2-0aee14768537.png) — [[Casual Mode]]
 - **R** / ![image](https://user-images.githubusercontent.com/16661034/236143039-0ecb3b85-e2c9-45f8-bd2f-3fa5d8ebb08d.png) — [[Casual-Classic Mode]]
 - **M** / ![image](https://user-images.githubusercontent.com/16661034/236143267-edc0673e-f306-4417-9b87-c908403e22be.png) — [[Modern Mode]]
