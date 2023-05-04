@@ -66,27 +66,51 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 - Suitable for players who dislike permadeath but do not want to reload saves multiple times.
 
 ### [[Classic Mode]]
+#### Activated By
+- Classic Mode: On
+- Casual Mode: Off
+
+#### Effect
 - Permadeath.
 - Saves are deleted upon loading.
+
+#### For Whom
 - Suitable for veteran players.
-- Accessed in the mobile user interface by turning on the Classic Mode toggle.
 
 ### [[Casual Mode]]
+#### Activated By
+- Classic Mode: Off
+- Casual Mode: On
+
+#### Effect
 - Character resurrects upon dying.
 - Saves are not deleted upon loading.
+
+#### For Whom
 - Suitable for beginners.
-- Accessed in the mobile user interface by turning on the Casual Mode toggle.
 
 ### [[Casual-Classic Mode]]
+#### Activated By
+- Classic Mode: On
+- Casual Mode: On
+
+#### Effect
 - Permadeath.
 - Saves are not deleted upon saving.
+
+#### For Whom
 - Suitable for players who are transitioning towards the [[classic mode]].
-- Accessed in the mobile user interface by turning on both Classic Mode and Casual Mode toggles.
 
 ### [[Wizard Mode]]
-- Debug mode with special commands.
-- Accessed in the mobile user interface by first activating [[Developer Mode]] in the settings and then turning on the Wizard Mode toggle.
+#### Activated By
+- [[Developer Mode]] (in the settings): On
+- Wizard Mode (in the main screen): On
 
+#### Effect
+- Debug mode with special commands.
+
+#### For Whom
+- For debugging and testing purposes.
 
 ## Choosing the Right Difficulty Level
 
