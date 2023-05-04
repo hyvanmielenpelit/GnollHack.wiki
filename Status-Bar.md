@@ -25,12 +25,16 @@
 - **W** / ![image](https://user-images.githubusercontent.com/16661034/236143543-650531b2-a12b-4a44-b9ad-cb702d94ef38.png) — [[Wizard Mode]]
 
 ## [[Attribute Scores]]
+
+Attribute scores are shown in the status bar in the ASCII user interface.
+
 - **St** — [[Strength]]
 - **Dx** — [[Dexterity]]
 - **Co** — [[Constitution]]
 - **In** — [[Intelligence]]
 - **Wi** — [[Wisdom]]
 - **Ch** — [[Charisma]]
+
 
 ## Dungeon Level
 ### Label
