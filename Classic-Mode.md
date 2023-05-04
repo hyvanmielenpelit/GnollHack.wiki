@@ -1,0 +1,2 @@
+- Permadeath
+- Saves are deleted on loading
