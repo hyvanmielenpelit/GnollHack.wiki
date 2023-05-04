@@ -124,4 +124,4 @@ There can be one or two values. If there is only one value, it means that you ar
 - **P** — Polearm
 - **c** — Wielding a corpse
 - **!** — Wielding a potion
-- \* — Wielding something else
+- **\*** — Wielding something else
