@@ -172,7 +172,7 @@ There can be one or two values. If there is only one value, it means that you ar
 - Current score
 - See [[scoring]]
 
-## Conditions Symbols
+## Condition Symbols
 
 Conditions are shown as symbols in the mobile user interface.
 
