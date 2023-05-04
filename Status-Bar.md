@@ -178,7 +178,9 @@ There can be one or two values. If there is only one value, it means that you ar
 
 ### Value
 - Current score
-- See [[scoring]]
+
+### Special
+- See [[scoring]].
 
 ## Condition Symbols
 
