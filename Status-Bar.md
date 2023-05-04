@@ -49,7 +49,7 @@
 - Current Hit Points (Maximum Hit Points)
 
 ### Special
-- *You can turn on the showing of maximum hit point in the mobile user interface by clicking on the red orb.*
+- You can turn on the showing of maximum hit point in the mobile user interface by clicking on the red orb.
 
 
 ## Mana Points
@@ -61,7 +61,7 @@
 - Current Mana Points (Maximum Mana Points)
 
 ### Special
-- *You can turn on the showing of maximum mana point in the mobile user interface by clicking on the blue orb.*
+- You can turn on the showing of maximum mana point in the mobile user interface by clicking on the blue orb.
 
 
 ## Armor Class
