@@ -147,7 +147,7 @@ There can be one or two values. If there is only one value, it means that you ar
 - You can disable the showing of current experience points in the options file.
 
 
-## Gold Coins (in Open Inventory)
+## Gold Pieces
 ### Label
 - **$** / ![image](https://user-images.githubusercontent.com/16661034/236156962-8d36a851-11d9-44de-aa29-8f9c13f3c00f.png)
 
