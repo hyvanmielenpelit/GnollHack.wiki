@@ -39,6 +39,7 @@
 ### Values
 - Current dungeon level depth
 
+
 ## Hit Points
 ### Label
 - **HP** in the ASCII
@@ -49,3 +50,17 @@
 
 ### Special
 - *You can turn on the showing of maximum hit point in the mobile user interface by clicking on the red orb.*
+
+
+## Mana Points
+### Label
+- **MP** in the ASCII
+- **Blue orb** in the mobile user interface
+
+### Values
+- Current Mana Points (Maximum Mana Points)
+
+### Special
+- *You can turn on the showing of maximum mana point in the mobile user interface by clicking on the blue orb.*
+
+
