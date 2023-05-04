@@ -111,6 +111,7 @@ There can be one or two values. If there is only one value, it means that you ar
 - **M** — Melee weapon
 - **2hM** — Two-handed melee weapon
 - **R** — Ranged weapon (launcher)
+- **2hR** — Two-handed ranged weapon (launcher)
 - **Re** — Ranged weapon (launcher) but with an empty quiver
 - **R0** — Ranged weapon (launcher) but without quivered ammunition
 - **g** — Empty handed but wearing gloves
