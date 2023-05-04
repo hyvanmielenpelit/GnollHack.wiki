@@ -36,7 +36,7 @@
 ### Label
 - **Dlvl** / ![image](https://user-images.githubusercontent.com/16661034/236150250-1811347c-348e-4ae3-9311-e1fb8bf74dcb.png)
 
-### Values
+### Value
 - Current dungeon level depth
 
 
@@ -45,7 +45,7 @@
 - **HP** in the ASCII
 - **Red orb** in the mobile user interface
 
-### Values
+### Value
 - Current Hit Points (Maximum Hit Points)
 
 ### Special
@@ -57,7 +57,7 @@
 - **MP** in the ASCII
 - **Blue orb** in the mobile user interface
 
-### Values
+### Value
 - Current Mana Points (Maximum Mana Points)
 
 ### Special
@@ -68,7 +68,7 @@
 ### Label
 - **AC** / ![image](https://user-images.githubusercontent.com/16661034/236151988-c658715b-f764-4485-8138-8b36f10c7a85.png)
 
-### Values
+### Value
 - Current Armor Class
 
 ### Special
@@ -79,7 +79,7 @@
 ### Label
 - **MC** / ![image](https://user-images.githubusercontent.com/16661034/236152330-4ba852c6-bbfe-4b4f-8a4f-4321e447414c.png)
 
-### Values
+### Value
 - Current Magic Cancellation Value / Percentage Chance of Success
 
 ### Special
@@ -91,7 +91,7 @@
 ### Label
 - **MS** / ![image](https://user-images.githubusercontent.com/16661034/236152936-43322025-8d53-468e-afd9-780c6a11cd44.png)
 
-### Values
+### Value
 - Current Movement Speed
 
 ### Special
