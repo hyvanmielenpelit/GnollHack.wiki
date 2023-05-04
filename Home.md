@@ -72,6 +72,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 * [[Races]] — Learn about races in GnollHack.
 * [[Alignments]] — Learn about alignments in GnollHack.
 * [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
+* [[Status Bar]] — Learn about what different acronyms and symbols mean in the status bar.
 * [[Skills]] — Learn about skills in GnollHack.
 * [[Items]] — Learn about items in GnollHack.
 * [[Artifacts]] — GnollHack artifacts.
