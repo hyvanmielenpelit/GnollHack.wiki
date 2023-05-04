@@ -43,6 +43,9 @@ Attribute scores are shown in the status bar in the ASCII user interface.
 ### Value
 - Current dungeon level depth
 
+### Special
+- On some special levels, the label can be changed to describe the current dungeon branch, such as "Home" in the class quest.
+
 
 ## Hit Points
 ### Label
