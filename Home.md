@@ -73,7 +73,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 - Permadeath.
 - Saves are not deleted upon saving.
 - Suitable for players who are transitioning towards the [[classic mode]].
-- Acessed in the mobile user interface by turning on both Classic Mode and Casual Mode toggles.
+- Accessed in the mobile user interface by turning on both Classic Mode and Casual Mode toggles.
 
 ### [[Wizard Mode]]
 - Debug mode with special commands.
