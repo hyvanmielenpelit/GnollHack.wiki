@@ -87,3 +87,41 @@
 - See https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation
 
 
+## Movement Speed
+### Label
+- **MS** / ![image](https://user-images.githubusercontent.com/16661034/236152936-43322025-8d53-468e-afd9-780c6a11cd44.png)
+
+### Values
+- Current Movement Speed
+
+### Special
+- 12 is normal speed
+- Higher is better
+
+
+## Weapon Style
+### Label
+- W / ![image](https://user-images.githubusercontent.com/16661034/236153325-aff633b2-46af-4751-bd60-f1fc900f1dd4.png)
+
+### Hands
+There can be one or two values. If there is only one value, it means that you are holding just one weapon. If there are two values separated by a slash, it means that you are holding two weapons, one in the right hand and one in the left hand.
+
+### Values
+- **-** — Empty handed
+- **M** — Melee weapon
+- **2hM** — Two-handed melee weapon
+- **R** — Ranged weapon (launcher)
+- **Re** — Ranged weapon (launcher) but with an empty quiver
+- **R0** — Ranged weapon (launcher) but without quivered ammunition
+- **g** — Empty handed but wearing gloves
+- **mg** — Empty handed but wearing weapon gloves
+- **S** — Shield
+- **A** — Wielding ammunition
+- **T** — Throwing weapon
+- **MT** — Melee weapon that can also be thrown
+- **MD** — Melee weapon that can also be used for digging
+- **D** — Digging tool
+- **P** — Polearm
+- **c** — Wielding a corpse
+- **!** — Wielding a potion
+- ***** — Wielding something else
