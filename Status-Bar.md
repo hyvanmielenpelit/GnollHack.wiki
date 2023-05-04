@@ -126,3 +126,30 @@ There can be one or two values. If there is only one value, it means that you ar
 - **c** — Wielding a corpse
 - **!** — Wielding a potion
 - **\*** — Wielding something else
+
+
+## Experience Level
+### Label
+- **XL** / ![image](https://user-images.githubusercontent.com/16661034/236156546-2549a4cd-5a46-4586-ae80-684c723c673b.png)
+
+### Value
+- Current Experience Level / Current Experience Points
+
+### Special
+- You can disable the showing of current experience points in the options file.
+
+
+## Gold Coins (in Open Inventory)
+### Label
+- **$** / ![image](https://user-images.githubusercontent.com/16661034/236156962-8d36a851-11d9-44de-aa29-8f9c13f3c00f.png)
+
+### Value
+- Gold pieces in the open inventory
+
+
+## Current Turn
+### Label
+- **T** / ![image](https://user-images.githubusercontent.com/16661034/236157260-d186b812-c719-4a43-8958-88a1ab2eeb8d.png)
+
+### Value
+- Current turn
