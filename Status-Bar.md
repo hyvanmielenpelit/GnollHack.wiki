@@ -69,7 +69,21 @@
 - **AC** / ![image](https://user-images.githubusercontent.com/16661034/236151988-c658715b-f764-4485-8138-8b36f10c7a85.png)
 
 ### Values
-- Current AC
+- Current Armor Class
 
 ### Special
 - **Lower is better**
+
+
+## Magic Cancellation
+### Label
+- **MC** / ![image](https://user-images.githubusercontent.com/16661034/236152330-4ba852c6-bbfe-4b4f-8a4f-4321e447414c.png)
+
+### Values
+- Current Magic Cancellation Value / Percentage Chance of Success
+
+### Special
+- **Higher is better**
+- See https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation
+
+
