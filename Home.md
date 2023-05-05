@@ -52,73 +52,23 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 ## Choosing the Right Gameplay Mode
 
-There are four different gameplay modes in the mobile version of the game:
-1. Modern Mode
-2. Classic Mode
-3. Casual Mode
-4. Casual-Classic Mode
+There are two toggles in the mobile user interface that control in what mode you will play your game:
+1. **Classic Mode**
+    - **Off:** Character resurrects at the starting altar or another checkpoint
+    - **On:** Character dies permanently
+2. **Casual Mode**
+    - **Off:** Saved games are *not* deleted upon loading *(cannot reload games)*
+    - **On:** Saved games are deleted upon loading *(can reload games)*
+
+Thus, there are four different gameplay modes in the mobile version of the game. They are named as follows:
+
+1. **[[Modern Mode]]** — Classic Mode: Off, Casual Mode: Off
+2. **[[Classic Mode]]** — Classic Mode: On, Casual Mode: Off
+3. **[[Casual Mode]]** — Classic Mode: Off, Casual Mode: On
+4. **[[Casual-Classic Mode]]** — Classic Mode: On, Casual Mode: On
 
 Additionally, one can also activate **Wizard Mode** for debugging purposes.
 
-### [[Modern Mode]]
-
-#### Activated By
-- Classic Mode: Off
-- Casual Mode: Off
-
-#### Effect
-- Character resurrects upon dying.
-- Saves are deleted upon loading.
-
-#### For Whom
-- Suitable for players who dislike permadeath but do not want to reload saves multiple times.
-
-### [[Classic Mode]]
-#### Activated By
-- Classic Mode: On
-- Casual Mode: Off
-
-#### Effect
-- Permadeath.
-- Saves are deleted upon loading.
-
-#### For Whom
-- Suitable for veteran players.
-
-### [[Casual Mode]]
-#### Activated By
-- Classic Mode: Off
-- Casual Mode: On
-
-#### Effect
-- Character resurrects upon dying.
-- Saves are not deleted upon loading.
-
-#### For Whom
-- Suitable for beginners.
-
-### [[Casual-Classic Mode]]
-#### Activated By
-- Classic Mode: On
-- Casual Mode: On
-
-#### Effect
-- Permadeath.
-- Saves are not deleted upon saving.
-
-#### For Whom
-- Suitable for players who are transitioning towards the [[classic mode]].
-
-### [[Wizard Mode]]
-#### Activated By
-- [[Developer Mode]] (in the settings): On
-- Wizard Mode (in the main screen): On
-
-#### Effect
-- Debug mode with special commands.
-
-#### For Whom
-- For debugging and testing purposes.
 
 ## Choosing the Right Difficulty Level
 
