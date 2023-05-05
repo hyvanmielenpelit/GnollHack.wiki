@@ -57,8 +57,8 @@ There are two toggles in the mobile user interface that control in what mode you
     - **Off:** Character resurrects at the starting altar or another checkpoint
     - **On:** Character dies permanently
 2. **Casual Mode toggle**
-    - **Off:** Saved games are *not* deleted upon loading *(cannot reload games)*
-    - **On:** Saved games are deleted upon loading *(can reload games)*
+    - **Off:** Saved games are deleted upon loading *(cannot reload games)*
+    - **On:** Saved games are *not* deleted upon loading *(can reload games)*
 
 Thus, there are four different gameplay modes in the mobile version of the game. They are named as follows:
 
