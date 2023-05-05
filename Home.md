@@ -54,7 +54,7 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 
 There are two toggles in the mobile user interface that control in what mode you will play your game:
 1. **Classic Mode toggle**
-    - **Off:** Character resurrects at the starting altar or another checkpoint
+    - **Off:** Character resurrects at the starting altar or another checkpoint upon dying
     - **On:** Character dies permanently
 2. **Casual Mode toggle**
     - **Off:** Saved games are deleted upon loading *(cannot load saved games multiple times)*
