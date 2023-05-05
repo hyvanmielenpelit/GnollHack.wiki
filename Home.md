@@ -53,19 +53,19 @@ Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com
 ## Choosing the Right Gameplay Mode
 
 There are two toggles in the mobile user interface that control in what mode you will play your game:
-1. **Classic Mode**
+1. **Classic Mode toggle**
     - **Off:** Character resurrects at the starting altar or another checkpoint
     - **On:** Character dies permanently
-2. **Casual Mode**
+2. **Casual Mode toggle**
     - **Off:** Saved games are *not* deleted upon loading *(cannot reload games)*
     - **On:** Saved games are deleted upon loading *(can reload games)*
 
 Thus, there are four different gameplay modes in the mobile version of the game. They are named as follows:
 
-1. **[[Modern Mode]]** — Classic Mode: Off, Casual Mode: Off
-2. **[[Classic Mode]]** — Classic Mode: On, Casual Mode: Off
-3. **[[Casual Mode]]** — Classic Mode: Off, Casual Mode: On
-4. **[[Casual-Classic Mode]]** — Classic Mode: On, Casual Mode: On
+1. **[[Modern Mode]]** — Classic Mode toggle: Off, Casual Mode toggle: Off
+2. **[[Classic Mode]]** — Classic Mode toggle: On, Casual Mode toggle: Off
+3. **[[Casual Mode]]** — Classic Mode toggle: Off, Casual Mode toggle: On
+4. **[[Casual-Classic Mode]]** — Classic Mode toggle: On, Casual Mode toggle: On
 
 Additionally, one can also activate **[[Wizard Mode]]** for debugging purposes.
 
