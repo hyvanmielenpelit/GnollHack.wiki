@@ -24,7 +24,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 - View [[Supported Android Devices]].
 - [[Android Releases]] — Rollback to a previous release here.
 - [[Game performance in CPU rendering on Android devices]] — Discover how fast GnollHack renders on CPU.
-- If the game won't start and presents a black screen, please go to Android's **Settings → Accessibility → Visibility Enhancements** and disable **Remove Animations**.​
+- If the game won't start and presents a black screen, please go to Android's **Settings → Accessibility → Visibility Enhancements** and disable **Remove Animations**.​ *(This problem is exclusive to Samsung Galaxy phones and tablets.)* 
 - [Mobile Version Troubleshooting](https://community.soundmindgames.com/threads/technical-problem-troubleshooting-android-ios.68/) – What to do in the case of crashes and other problems.
 
 ### iOS
