@@ -67,7 +67,7 @@ This means that you do not lose score from ascensions slower than 200000 turns a
 - If you did not ascend: 0
 - If you ascended, the sum of the following values:
     - [[Foodless]]: 50 *(does not stack with vegan and vegetarian)*
-    - [[Vegan]]: 30 *(does not stack with foodless and vegetarian)*
+    - [[Vegan]]: 15 *(does not stack with foodless and vegetarian)*
     - [[Vegetarian]]: 10 *(does not stack with foodless and vegan)*
     - [[Atheist]]: 15
     - [[Pacifist]]: 60
