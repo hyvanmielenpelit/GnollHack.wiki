@@ -8,3 +8,5 @@ Vegetarians may, on top of [[vegan]] foods, eat:
 ## Conduct Multiplier
 
 10
+
+This conduct does not stack with foodless and vegan. You will get the highest achieved multiplier of these three conducts.
