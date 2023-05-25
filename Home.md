@@ -51,7 +51,7 @@ You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonma
 ### macOS and Linux
 Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
 
-## Choosing the Right Gameplay Mode
+## Choosing the Right Gameplay Mode *(Mobile Only)*
 
 There are two toggles in the mobile user interface that control in what mode you will play your game:
 1. **Classic Mode toggle**
