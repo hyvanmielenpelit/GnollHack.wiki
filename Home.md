@@ -76,7 +76,7 @@ Thus, there are four different gameplay modes in the mobile version of the game.
     - **Classic Mode toggle:** On
     - **Casual Mode toggle:** On
 
-Additionally, one can also activate **[[Wizard Mode]]** for debugging purposes.
+Additionally, one can also activate **[[Wizard Mode]] (W)** for debugging purposes.
 
 
 ## Choosing the Right Difficulty Level
