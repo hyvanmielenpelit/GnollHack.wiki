@@ -10,7 +10,7 @@ If this page is missing the version you want to download, please [[contact us|Co
 
 - **GnollHack Library Version:** 4.1.1
 - **iOS Version Number:** 1.5
-- **Release date:** 24th May, 2023
+- **Release Date:** 24th May, 2023
 - **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/120awthECX09xO5HF6y9xnVSpnYgORnrg/view?usp=sharing)
 
 
