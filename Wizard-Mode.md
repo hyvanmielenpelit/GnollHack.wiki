@@ -15,4 +15,4 @@ Wizard Mode is a special debug mode, which meant to be used for testing.
 
 ## Activation in the Desktop Version
 
-You can activate Wizard Mode in the desktop versions of the game by adding `-D -u wizard` command line parameters when you start the game. On Windows, you need to create a shortcut for this and add the command line parameters to the end of the "Target" property.
+You can activate Wizard Mode in the desktop versions of the game by starting the game with `-D -u wizard` command line parameters. On Windows, you need to create a shortcut for this and add these command line parameters to the end of the "Target" property.
