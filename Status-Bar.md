@@ -162,8 +162,8 @@ There can be one or two values. If there is only one value, it means that you ar
 - **A** — Wielding ammunition
 - **T** — Throwing weapon
 - **MT** — Melee weapon that can also be thrown
-- **MD** — Melee weapon that can also be used for digging
 - **D** — Digging tool
+- **MD** — Melee weapon that can also be used for digging
 - **P** — Polearm
 - **c** — Wielding a corpse
 - **!** — Wielding a potion
