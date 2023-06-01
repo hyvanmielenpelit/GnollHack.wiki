@@ -27,6 +27,7 @@ Most of them are valid for GnollHack as well, except for what is reported below.
 
 ## Command Keys Changed in GnollHack
 * **Chat**: C
+* **Name**: N
 * **Explore mode**: Alt-e
 * **Skills/Enhance**: S
 * **Sit**: Ctrl-s
