@@ -95,6 +95,11 @@ If you are new to GnollHack and NetHack, we recommend starting with the **[[Stan
 
 If you are a NetHack veteran but new to GnollHack, we recommend starting with a difficulty between **[[Experienced]]** and **[[Expert]]**. Easier difficulties allow you to learn new mechanics and mitigate some of the additional hardships that come from not being familiar with them. Even though the **[[Expert]] difficulty** has an unadjusted combat difficulty, it can feel more intense than NetHack especially in the end game. Therefore, starting with one of the easier difficulties can be a good choice until you become familiar with the new mechanics in GnollHack.
 
+### NetHack Scoreboard and JunetHack: Expert is Minimum Difficulty Level
+
+If you want your game be registered on [NetHack Scoreboard](https://nethackscoreboard.org/) or for [JunetHack](https://junethack.net/) please select [[Expert]] or higher difficulty level.
+
+
 ## Gameplay Information
 * [[Difficulty Levels]] — See more information about difficulty levels.
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
