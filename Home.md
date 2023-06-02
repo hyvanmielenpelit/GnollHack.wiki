@@ -97,7 +97,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 
 ### NetHack Scoreboard and JunetHack: Expert is Minimum Difficulty Level
 
-If you want your game be registered on [NetHack Scoreboard](https://nethackscoreboard.org/) or for [JunetHack](https://junethack.net/) please select [[Expert]] or higher difficulty level.
+If you are playing the ASCII version of GnollHack on [public servers](#public-servers) and you want your game to be registered on [NetHack Scoreboard](https://nethackscoreboard.org/) or for [JunetHack](https://junethack.net/), please select [[Expert]] or higher difficulty level.
 
 
 ## Gameplay Information
