@@ -99,8 +99,8 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 
 If you are playing the ASCII version of GnollHack on [public servers](#public-servers) and you want your game to be registered for a tournament or a scoreboard, please set the difficulty to at least the following level:
 
-* **[NetHack Scoreboard](https://nethackscoreboard.org/):** Expert
-* **[JunetHack](https://junethack.net/):** Standard
+* **[NetHack Scoreboard](https://nethackscoreboard.org/):** [[Expert]]
+* **[JunetHack](https://junethack.net/):** [[Standard]]
 
 *Information based on the situation on 6th June, 2023.*
 
