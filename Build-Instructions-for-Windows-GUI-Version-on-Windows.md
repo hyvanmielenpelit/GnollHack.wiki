@@ -9,7 +9,7 @@
 2. [[Install Tile Maps and FMOD Sound Banks]]
 3. Choose the **x64** solution platform in the menu bar.
 4. Select **Debug** as your solution configuration. You can also use **Release**, when you plan to build a release build.
-5. Right click on the GnollHackW project and choose **Analysis and Code Cleanup → Run Code Analysis on GnollHackW**.
+5. Right click on the GnollHackW project and choose **Rebuild**.
 6. You should now be able to find **GnollHackW.exe** at [directory path of your GnollHack repository]\bin\Debug\x64. Double-click on it to play.
 
 ## Debugging
