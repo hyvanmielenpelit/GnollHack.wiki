@@ -42,7 +42,7 @@ You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) 2.0
 
 You can find prebuilt sound banks in the [Releases](https://github.com/hyvanmielenpelit/GnollHackSoundSet/releases) section of the GnollHackSoundSet repository.
 
-### Verifying Banks (No Longer Needed)
+### Verifying Sound Banks (No Longer Needed)
 
 The sound banks are **no longer** verified by their SHA-256 fingerprints.
 
