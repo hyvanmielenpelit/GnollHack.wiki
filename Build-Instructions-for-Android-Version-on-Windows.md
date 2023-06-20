@@ -41,8 +41,8 @@ On the windows computer, do the following:
     - **Xamarin debugger** (for C# code) — Enable **Fast Deployment** in the Android options.
     - **C++ debugger** — Works with and without **Fast Deployment** in the Android options. *(See notes 1 and 2 below.)*
 5. Select the package format in the Android options:
-    - **APK** — it's faster to deploy but sound and music streaming has noticeable lag (up to several seconds). 
-    - **AAB (bundle)** — it's slower to deploy but sound and music streaming has no noticeable lag.
+    - **APK** — It's faster to deploy but sound and music streaming has noticeable lag (up to several seconds). 
+    - **AAB (bundle)** — It's slower to deploy but sound and music streaming has no noticeable lag.
 6. [[Rebuild Solution]].
 7. Hit the green **Start button** to start debugging.
 
