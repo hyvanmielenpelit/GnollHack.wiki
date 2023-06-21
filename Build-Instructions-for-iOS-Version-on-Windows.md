@@ -159,6 +159,23 @@ Include `UNITY_IPHONE` preprocessor definition in both Debug and Release configu
  
 ![image](https://user-images.githubusercontent.com/16661034/183247838-0b5e9509-f7d4-41ed-bd34-ee4f084f9536.png)
 
+Also, you should add the following lines to [fmod.cs](https://github.com/hyvanmielenpelit/GnollHack/blob/ddb9200d5f71bb0134bebf78918c3b4bd8d67b06/win/win32/winclisrv/GnollHackClient/GnollHackClient.FMOD/fmod.cs#L23) and [fmod_studio.cs](https://github.com/hyvanmielenpelit/GnollHack/blob/ddb9200d5f71bb0134bebf78918c3b4bd8d67b06/win/win32/winclisrv/GnollHackClient/GnollHackClient.FMOD/fmod_studio.cs#L18), if it is not there:
+
+```
+#if (UNITY_IPHONE || UNITY_TVOS || UNITY_SWITCH || UNITY_WEBGL) && !UNITY_EDITOR
+        public const string dll    = "__Internal";
+#elif !UNITY_2019_4_OR_NEWER
+        public const string dll     = "fmodstudio";
+#endif
+```
+
+Otherwise, the iOS version does not work. It comes where this line is:
+
+```
+        public const string dll     = "fmodstudio";
+```
+
+
 #### 3.1.2. Other Libraries
 
 Import other C/C++ libraries using **right-click on Xamarin.iOS Project → Add Native Reference → Add Static Native Library** menu command. They go to **Native References** folder. Then in **Properties** mark them as **Force Load**. The **GnollHack library** must be marked as **Is C++**, as it contain a bit of C++ code.
