@@ -23,7 +23,7 @@ There are 12 FMOD sound banks files. They come in two flavors: Desktop and Mobil
 - There are 6 desktop sound banks, which are used for the Windows GUI version.
 - There are 6 mobile sound banks, which are used for the Android and iOS versions.
 
-They are in respective subdirectories: Desktop and Mobile. The sound banks are:
+They are in respective subdirectories: `Desktop` and `Mobile`. The sound banks are:
 
 - **Auxiliary.bank** — Contains most voice overs. A streaming bank.
 - **Intro.bank** — Contains voice overs for the intro. A streaming bank.
