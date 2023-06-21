@@ -134,7 +134,7 @@ On the Mac computer,
 On the Windows computer,
 
 1. [[Open GnollHack Solution in Visual Studio]].
-2. [[Install Tile Maps and FMOD Sound Banks]].
+2. [[Install Tile Sets and FMOD Sound Banks]].
 3. Start **Windows Subsystem for Linux (WSL)** from the start menu.
 4. In WSL, **start SSH** by typing `sudo service ssh start`.
 5. Set **GnollHackClient.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
