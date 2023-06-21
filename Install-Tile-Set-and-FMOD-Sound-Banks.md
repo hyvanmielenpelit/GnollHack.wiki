@@ -1,18 +1,18 @@
-## Tile Maps
+## Tile Sets
 
 ### Overview
 
-Tile maps are two large PNG files:
+Tile sets are two large PNG files:
 - gnollhack_64x96_transparent_32bits.png
 - gnollhack_64x96_transparent_32bits-2.png
 
 ### Building
 
-You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileMap](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of the GnollHackTileSet repository has instructions how to do it.
+You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/TileSetCompiler) and [GnollHackTileSet](https://github.com/hyvanmielenpelit/GnollHackTileSet) repositories. The [README.md](https://github.com/hyvanmielenpelit/GnollHackTileSet#readme) file of the GnollHackTileSet repository has instructions how to do it.
 
-### Prebuilt Tile Maps
+### Prebuilt Tile Sets
 
-You can find prebuilt tile maps in the [Releases](https://github.com/hyvanmielenpelit/GnollHackTileSet/releases) section of the GnollHackTileSet repository. However, please note that the prebuilt tile maps may only work for GnollHack releases and not for the latest commit of code. Code and tile maps need always be aligned.
+You can find prebuilt tile sets in the [Releases](https://github.com/hyvanmielenpelit/GnollHackTileSet/releases) section of the GnollHackTileSet repository. However, please note that the prebuilt tile sets may only work for GnollHack releases and not for the latest commit of code. Code and tile sets need always be aligned.
 
 ## FMOD Sound Banks
 
@@ -48,6 +48,6 @@ The sound banks are **no longer** verified by their SHA-256 fingerprints.
 
 ## Installing the Files
 
-1. Copy the tile map files to the `win\win32` directory.
+1. Copy the tile set files to the `win\win32` directory.
 2. Copy the sound banks to the `win\win32\bank` directory so that on the first level are `Desktop` and `Mobile` subdirectories.
 
