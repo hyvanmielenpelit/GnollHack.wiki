@@ -175,6 +175,8 @@ Otherwise, the iOS version does not work. It comes where this line is:
         public const string dll     = "fmodstudio";
 ```
 
+The two files that need to be changed are in this folder: `win/win32/winclisrv/GnollHackClient/GnollHackClient.FMOD`
+
 
 #### 3.1.2. Other Libraries
 
