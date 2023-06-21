@@ -12,7 +12,7 @@ You can build them using [TileSetCompiler](https://github.com/hyvanmielenpelit/T
 
 ### Prebuilt Tile Maps
 
-You can find prebuilt tile maps in the [Releases](https://github.com/hyvanmielenpelit/GnollHackTileSet/releases) section of the GnollHackTileSet repository.
+You can find prebuilt tile maps in the [Releases](https://github.com/hyvanmielenpelit/GnollHackTileSet/releases) section of the GnollHackTileSet repository. However, please note that the prebuilt tile maps may only work for GnollHack releases and not for the latest commit of code. Code and tile maps need always be aligned.
 
 ## FMOD Sound Banks
 
