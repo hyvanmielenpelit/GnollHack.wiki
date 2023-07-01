@@ -35,12 +35,6 @@ The score is calculated as follows:
 
 ### 2.1. Base Score
 
-In GnollHack 4.1.1 the formula is:
-
-`Base_Score = (Deepest_Dungeon_Level - 1) * 5000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
-
-Starting from GnollHack 4.1.2 the formula is:
-
 `Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
 
 - `Deepest_Dungeon_Level` is the max dungeon depth the character has reached
