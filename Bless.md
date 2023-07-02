@@ -1,4 +1,3 @@
-# Bless
 ## Level 3 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 22.0
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. a noncursed opal
 2. a noncursed holy symbol as a catalyst
-## Description:
+## Description
 Blesses on object

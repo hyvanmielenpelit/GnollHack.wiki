@@ -1,4 +1,3 @@
-# Summon roc
 ## Level 6 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 110
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 4 feathers
 2. 4 heaps of sporal powder
-## Description:
+## Description
 Summons a permanent roc

@@ -1,4 +1,3 @@
-# Celestial dove
 ## Level 1 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 26.4
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 2 castings:
+## Material components - 2 castings
 1. a noncursed feather
-## Description:
+## Description
 Summons a permanent celestial dove

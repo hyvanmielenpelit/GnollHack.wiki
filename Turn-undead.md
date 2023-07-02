@@ -1,4 +1,3 @@
-# Turn undead
 ## Level 3 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 22.0
@@ -10,9 +9,9 @@
 - **Duration:** 2d50+200 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 10 castings:
+## Material components - 10 castings
 1. a clove of garlic
-## Spell statistics:
+## Spell statistics
 1. Average damage is 0.0
-## Description:
+## Description
 Makes damages undead creatures and makes them flee

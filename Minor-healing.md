@@ -1,4 +1,3 @@
-# Minor healing
 ## Minor healing cantrip
 - **Attributes:** Wisdom
 - **Mana cost:** 3.3
@@ -10,9 +9,9 @@
 - **Damage type:** Healing
 - **Train chance:** 50%
 - **Components:** Verbal, Material
-## Material components - 25 castings:
+## Material components - 25 castings
 1. a ginseng root
-## Spell statistics:
+## Spell statistics
 1. Average damage is 7.0
-## Description:
+## Description
 Heals a target for 2d6 hit points

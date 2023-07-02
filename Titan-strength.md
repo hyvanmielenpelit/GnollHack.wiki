@@ -1,7 +1,6 @@
-# Titan strength
 ## Level 5 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 40.0
+- **Mana cost:** 44.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
@@ -9,7 +8,7 @@
 - **Duration:** 10d6+250 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Somatic, Material
-## Material components - 15 castings:
+## Material components - 15 castings
 1. a nugget of adamantium ore
-## Description:
+## Description
 Raises the caster's strength to 25

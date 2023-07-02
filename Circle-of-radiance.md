@@ -1,4 +1,3 @@
-# Circle of radiance
 ## Level 8 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 44.0
@@ -12,11 +11,11 @@
 - **Damage type:** Celestial
 - **Train chance:** 50%
 - **Components:** Verbal, Material
-## Material components - 50 castings:
+## Material components - 50 castings
 1. a nugget of silver ore
 2. a heap of sporal powder
 3. a holy symbol as a catalyst
-## Spell statistics:
+## Spell statistics
 1. Average damage is 112.0
-## Description:
+## Description
 Damages undead monsters and demons around you with celestial light

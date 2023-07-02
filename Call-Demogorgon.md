@@ -1,4 +1,3 @@
-# Call Demogorgon
 ## Level 10 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 330
@@ -8,9 +7,9 @@
 - **Duration:** 9d9+666 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. a cursed ape corpse
 2. a black opal
 3. a mandrake root
-## Description:
+## Description
 Calls the Prince of Demons from the Abyss

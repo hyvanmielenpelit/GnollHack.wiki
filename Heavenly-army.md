@@ -1,4 +1,3 @@
-# Heavenly army
 ## Level 12 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 330
@@ -8,7 +7,7 @@
 - **Duration:** 8d8+888 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 3 noncursed opals
-## Description:
+## Description
 Summons 2d4 angelic beings for a duration

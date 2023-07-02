@@ -1,4 +1,3 @@
-# Prodigious healing
 ## Level 7 healing spell
 - **Attributes:** Wisdom
 - **Mana cost:** 49.6
@@ -10,10 +9,10 @@
 - **Damage type:** Healing
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. a ginseng root
 2. a healing mushroom
-## Spell statistics:
+## Spell statistics
 1. Average damage is 126.0
-## Description:
+## Description
 Heals a target for 36d6 hit points

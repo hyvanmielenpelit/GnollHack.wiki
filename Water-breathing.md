@@ -1,7 +1,6 @@
-# Water breathing
 ## Level 3 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 20.0
+- **Mana cost:** 22.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
@@ -9,7 +8,7 @@
 - **Duration:** 5d6+125 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Somatic, Material
-## Material components - 15 castings:
+## Material components - 15 castings
 1. a pearl
-## Description:
+## Description
 Makes the caster able to breathe underwater

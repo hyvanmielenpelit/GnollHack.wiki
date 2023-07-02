@@ -1,4 +1,3 @@
-# Magic mapping
 ## Level 6 divination spell
 - **Attributes:** Higher of intelligence, wisdom, and charisma
 - **Mana cost:** 110
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. a jacinth stone
-## Description:
+## Description
 The caster gains the knowledge of the map of the level

@@ -1,4 +1,3 @@
-# Stick to boa
 ## Level 6 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 110
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 200%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 3 pieces of wood
 2. a thread of spider silk
-## Description:
+## Description
 Summons a permanent boa constrictor

@@ -1,4 +1,3 @@
-# Heavenly touch
 ## Level 2 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 8.8
@@ -12,9 +11,9 @@
 - **Damage type:** Celestial
 - **Train chance:** 20%
 - **Components:** Verbal, Material
-## Material components - 60 castings:
+## Material components - 60 castings
 1. a nugget of silver ore
-## Spell statistics:
+## Spell statistics
 1. Average damage is 42.0
-## Description:
+## Description
 Causes the target undead or demon to suffer celestial damage

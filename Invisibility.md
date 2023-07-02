@@ -1,14 +1,13 @@
-# Invisibility
 ## Level 4 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 30.0
+- **Mana cost:** 33.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
 - **Duration:** 2d10+80 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. a worthless piece of black glass
-## Description:
+## Description
 The caster becomes invisible

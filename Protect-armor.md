@@ -1,13 +1,12 @@
-# Protect armor
 ## Level 3 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 40.0
+- **Mana cost:** 44.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 200%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. an agate stone
-## Description:
+## Description
 Makes a piece of armor rus. or burn-proof

@@ -1,4 +1,3 @@
-# Sunlight beam
 ## Level 3 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 11.0
@@ -12,10 +11,10 @@
 - **Damage type:** Celestial
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 60 castings:
+## Material components - 60 castings
 1. a nugget of silver ore
 2. a holy symbol as a catalyst
-## Spell statistics:
+## Spell statistics
 1. Average damage is 35.0
-## Description:
+## Description
 Causes damage to demons and undead

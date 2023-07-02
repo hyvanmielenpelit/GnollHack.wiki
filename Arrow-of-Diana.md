@@ -1,4 +1,3 @@
-# Arrow of Diana
 ## Level 6 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 27.6
@@ -12,9 +11,9 @@
 - **Damage type:** Magic
 - **Train chance:** 20%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. any type of arrow
-## Spell statistics:
+## Spell statistics
 1. Average damage is 42.0
-## Description:
+## Description
 Shoots a magical arrow causing massive damage

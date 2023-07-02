@@ -1,4 +1,3 @@
-# Drain level
 ## Level 3 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 22.0
@@ -8,7 +7,7 @@
 - **Range:** 25'
 - **Train chance:** 20%
 - **Components:** Verbal, Material
-## Material components - 100 castings:
+## Material components - 100 castings
 1. a human skull
-## Description:
+## Description
 Drains one experience level from the target

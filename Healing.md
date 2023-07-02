@@ -1,4 +1,3 @@
-# Healing
 ## Level 1 healing spell
 - **Attributes:** Wisdom
 - **Mana cost:** 9.9
@@ -10,9 +9,9 @@
 - **Damage type:** Healing
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 12 castings:
+## Material components - 12 castings
 1. a ginseng root
-## Spell statistics:
+## Spell statistics
 1. Average damage is 21.0
-## Description:
+## Description
 Heals a target for 6d6 hit points

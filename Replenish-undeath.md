@@ -1,4 +1,3 @@
-# Replenish undeath
 ## Level 2 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 8.8
@@ -9,9 +8,9 @@
 - **Damage type:** Healing
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 40 castings:
+## Material components - 40 castings
 1. a mandrake root
-## Spell statistics:
+## Spell statistics
 1. Average damage is 21.0
-## Description:
+## Description
 Heals a target undead for 6d6 hit points

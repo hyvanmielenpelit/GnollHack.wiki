@@ -1,4 +1,3 @@
-# Power word kill
 ## Level 12 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 330
@@ -10,5 +9,5 @@
 - **Save adjustment:** -9 (-12 base, +3 unskilled skill)
 - **Train chance:** 10%
 - **Components:** Verbal
-## Description:
+## Description
 Kills the target

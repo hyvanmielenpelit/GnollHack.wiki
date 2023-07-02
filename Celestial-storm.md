@@ -1,4 +1,3 @@
-# Celestial storm
 ## Level 5 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 22.0
@@ -12,11 +11,11 @@
 - **Damage type:** Celestial
 - **Train chance:** 50%
 - **Components:** Verbal, Material
-## Material components - 50 castings:
+## Material components - 50 castings
 1. a nugget of silver ore
 2. a feather
 3. a noncursed holy symbol as a catalyst
-## Spell statistics:
+## Spell statistics
 1. Average damage is 56.0
-## Description:
+## Description
 Conjures a storm of celestial energy upon target

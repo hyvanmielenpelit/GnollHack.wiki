@@ -1,4 +1,3 @@
-# Protection from curses
 ## Level 5 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 44.0
@@ -9,8 +8,8 @@
 - **Duration:** 10d6+25 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 8 castings:
+## Material components - 8 castings
 1. a noncursed clove of garlic
 2. a noncursed nugget of orichalcum ore
-## Description:
+## Description
 Items of the caster cannot be cursed

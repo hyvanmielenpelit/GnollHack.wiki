@@ -1,4 +1,3 @@
-# Summon pegasus
 ## Level 4 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 88.0
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. a feather
 2. a penny bun
-## Description:
+## Description
 Summons a permanent pegasus

@@ -1,4 +1,3 @@
-# Summon gargantuan beetle
 ## Level 4 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 66.0
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 3 clumps of bat guano
 2. a nugget of iron ore
-## Description:
+## Description
 Summons a permanent gargantuan beetle

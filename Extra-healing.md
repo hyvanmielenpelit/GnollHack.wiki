@@ -1,4 +1,3 @@
-# Extra healing
 ## Level 3 healing spell
 - **Attributes:** Wisdom
 - **Mana cost:** 16.5
@@ -10,10 +9,10 @@
 - **Damage type:** Healing
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 12 castings:
+## Material components - 12 castings
 1. a ginseng root
 2. a heap of sporal powder
-## Spell statistics:
+## Spell statistics
 1. Average damage is 42.0
-## Description:
+## Description
 Heals a target for 12d6 hit points

@@ -1,17 +1,16 @@
-# Charm monster
 ## Level 6 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 50.0
+- **Mana cost:** 55.1
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
 - **Range:** 40'
 - **Duration:** 10d10+50 rounds
 - **Saving throw:** Against wisdom
-- **Save adjustment:** +0 (+0 base, +0 basic skill)
+- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 10 castings:
+## Material components - 10 castings
 1. an oracular toadstool
-## Description:
+## Description
 Charms a monster for a duration

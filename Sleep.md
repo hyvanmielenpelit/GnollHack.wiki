@@ -1,7 +1,6 @@
-# Sleep
 ## Level 4 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 30.0
+- **Mana cost:** 33.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
@@ -9,10 +8,10 @@
 - **Effect type:** Sleeping
 - **Duration:** 2d6+7 rounds
 - **Saving throw:** Against wisdom
-- **Save adjustment:** +0 (+0 base, +0 basic skill)
+- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 10 castings:
+## Material components - 10 castings
 1. a mandrake root
-## Description:
+## Description
 Shoots a sleep ray

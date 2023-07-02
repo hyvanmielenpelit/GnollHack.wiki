@@ -1,20 +1,19 @@
-# Cone of cold
 ## Level 5 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 25.0
+- **Mana cost:** 27.6
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
 - **Range:** 60'
 - **Damage:** 8d6
 - **Level bonus:** 1d6 per 3 caster levels
-- **Level limit:** 10 (Basic at arcane spells)
+- **Level limit:** 0 (Unskilled at arcane spells)
 - **Damage type:** Cold
 - **Train chance:** 20%
 - **Components:** Verbal, Somatic, Material
-## Material components - 30 castings:
+## Material components - 30 castings
 1. a nugget of iron ore
-## Spell statistics:
+## Spell statistics
 1. Average damage is 28.0
-## Description:
+## Description
 Shoots a ray of cold

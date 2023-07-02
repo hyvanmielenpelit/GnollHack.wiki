@@ -1,4 +1,3 @@
-# Enlightenment
 ## Level 3 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 22.0
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 200%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. a topaz stone
-## Description:
+## Description
 Provides enlightenment about your statistics

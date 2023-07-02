@@ -1,4 +1,3 @@
-# Armageddon
 ## Level 12 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 660
@@ -8,9 +7,9 @@
 - **Radius:** 1275'
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 2 noncursed black pearls
 2. 2 noncursed death caps
 3. a noncursed death-magical dagger as a catalyst
-## Description:
+## Description
 Kills all creatures on the level

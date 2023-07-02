@@ -1,4 +1,3 @@
-# Restore ability
 ## Level 4 healing spell
 - **Attributes:** Wisdom
 - **Mana cost:** 33.0
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 4 castings:
+## Material components - 4 castings
 1. a clove of garlic
-## Description:
+## Description
 Restores lost ability points

@@ -1,4 +1,3 @@
-# Summon giant ant
 ## Minor nature cantrip
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 8.8
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. a heap of sporal powder
-## Description:
+## Description
 Summons a permanent giant ant

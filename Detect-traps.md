@@ -1,4 +1,3 @@
-# Detect traps
 ## Level 7 divination spell
 - **Attributes:** Higher of intelligence, wisdom, and charisma
 - **Mana cost:** 132
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 2 castings:
+## Material components - 2 castings
 1. a chrysoberyl stone
-## Description:
+## Description
 The caster gains the knowledge of traps on the level

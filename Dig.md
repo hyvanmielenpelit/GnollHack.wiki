@@ -1,7 +1,6 @@
-# Dig
 ## Level 2 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 10.0
+- **Mana cost:** 11.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
@@ -9,7 +8,7 @@
 - **Effect type:** Digs stone
 - **Train chance:** 100%
 - **Components:** Verbal, Somatic, Material
-## Material components - 8 castings:
+## Material components - 8 castings
 1. a clump of bat guano
-## Description:
+## Description
 Digs stone

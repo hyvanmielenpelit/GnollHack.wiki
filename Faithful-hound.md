@@ -1,4 +1,3 @@
-# Faithful hound
 ## Level 2 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 35.2
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 2 bones
-## Description:
+## Description
 Summons a permanent faithful large dog

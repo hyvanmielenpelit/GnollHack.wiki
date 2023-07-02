@@ -1,4 +1,3 @@
-# Cure sickness
 ## Level 3 healing spell
 - **Attributes:** Wisdom
 - **Mana cost:** 22.0
@@ -8,7 +7,7 @@
 - **Range:** 25'
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. a ginseng root
-## Description:
+## Description
 Cures sickness, terminal illness, and sliming

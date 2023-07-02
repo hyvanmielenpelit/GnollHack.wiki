@@ -1,13 +1,12 @@
-# Enchant weapon
 ## Level 4 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 60.0
+- **Mana cost:** 66.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 300%
 - **Components:** Verbal, Material
-## Material components - 2 castings:
+## Material components - 2 castings
 1. a garnet stone
-## Description:
+## Description
 Increases the enchantment on a weapon

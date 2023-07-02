@@ -1,7 +1,6 @@
-# Disjunction
 ## Level 10 abjuration spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 330
+- **Mana cost:** 300
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
@@ -10,7 +9,7 @@
 - **Train chance:** 100%
 - **Other:** Bypasses magic resistance for all monsters
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. a nugget of orichalcum ore
-## Description:
+## Description
 Prohibits the target from using magic or magical attacks

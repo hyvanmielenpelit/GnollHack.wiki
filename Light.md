@@ -1,4 +1,3 @@
-# Light
 ## Major divination cantrip
 - **Attributes:** Higher of intelligence, wisdom, and charisma
 - **Mana cost:** 2.2
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. any kind of candle
-## Description:
+## Description
 Lights up the nearby area

@@ -1,4 +1,3 @@
-# Sphere of annihilation
 ## Level 12 conjuration spell
 - **Attributes:** Higher of intelligence and charisma
 - **Mana cost:** 330
@@ -8,9 +7,9 @@
 - **Radius:** 25'
 - **Train chance:** 100%
 - **Components:** Verbal, Somatic, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. a noncursed black pearl
 2. a noncursed obsidian stone
 3. a noncursed heap of sporal powder
-## Description:
+## Description
 Disintegrates everything around you

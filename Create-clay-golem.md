@@ -1,4 +1,3 @@
-# Create clay golem
 ## Level 4 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 66.0
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 4 blessed clay pebbles
-## Description:
+## Description
 Creates a permanent clay golem

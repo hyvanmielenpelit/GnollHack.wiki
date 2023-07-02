@@ -1,4 +1,3 @@
-# Banish demon
 ## Level 8 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 88.0
@@ -12,10 +11,10 @@
 - **Magic resistance:** Affected by magic resistance
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. a noncursed nugget of silver ore
 2. a noncursed holy symbol as a catalyst
-## Spell statistics:
+## Spell statistics
 1. Average damage is 84.0
-## Description:
+## Description
 Destroys the target demon

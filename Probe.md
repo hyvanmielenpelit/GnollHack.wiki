@@ -1,4 +1,3 @@
-# Probe
 ## Minor divination cantrip
 - **Attributes:** Higher of intelligence, wisdom, and charisma
 - **Mana cost:** 4.4
@@ -8,7 +7,7 @@
 - **Range:** 60'
 - **Train chance:** 5%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 80 gold pieces
-## Description:
+## Description
 Displays monsters' and items' statistics

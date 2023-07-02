@@ -1,4 +1,3 @@
-# Detect blessedness
 ## Level 1 divination spell
 - **Attributes:** Higher of intelligence, wisdom, and charisma
 - **Mana cost:** 13.2
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. a worthless piece of green glass
-## Description:
+## Description
 Detects whether an item is cursed, uncursed, or blessed

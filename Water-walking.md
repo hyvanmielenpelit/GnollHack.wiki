@@ -1,7 +1,6 @@
-# Water walking
 ## Level 3 movement spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 22.0
+- **Mana cost:** 20.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
@@ -9,7 +8,7 @@
 - **Duration:** 10d6+25 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 8 castings:
+## Material components - 8 castings
 1. a feather
-## Description:
+## Description
 Makes the caster able to walk on water

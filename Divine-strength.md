@@ -1,4 +1,3 @@
-# Divine strength
 ## Level 7 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 66.0
@@ -9,7 +8,7 @@
 - **Duration:** 6d10+270 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 2 clay pebbles
-## Description:
+## Description
 Raises the caster's strength to 25

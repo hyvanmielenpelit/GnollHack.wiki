@@ -1,17 +1,16 @@
-# Slow monster
 ## Level 1 movement spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 13.2
+- **Mana cost:** 12.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
 - **Range:** 60'
 - **Duration:** 1d50+100 rounds
 - **Saving throw:** Against wisdom
-- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
+- **Save adjustment:** +0 (+0 base, +0 basic skill)
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 10 castings:
+## Material components - 10 castings
 1. a clump of bat guano
-## Description:
+## Description
 Slows down the target

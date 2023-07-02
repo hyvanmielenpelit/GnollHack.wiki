@@ -1,4 +1,3 @@
-# Summon demon
 ## Level 6 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 110
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 2 castings:
+## Material components - 2 castings
 1. a black opal
-## Description:
+## Description
 Summons a permanent demon

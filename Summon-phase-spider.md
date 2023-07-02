@@ -1,4 +1,3 @@
-# Summon phase spider
 ## Level 5 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 88.0
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 3 threads of spider silk
 2. a nugget of mithril ore
-## Description:
+## Description
 Summons a permanent phase spider

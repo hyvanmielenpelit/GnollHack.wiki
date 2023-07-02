@@ -1,7 +1,6 @@
-# Shield
 ## Level 1 abjuration spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 6.6
+- **Mana cost:** 6.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
@@ -9,7 +8,7 @@
 - **Duration:** 2d10+130 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 20 castings:
+## Material components - 20 castings
 1. a nugget of iron ore
-## Description:
+## Description
 Gives. 6 bonus to AC and +2 to MC

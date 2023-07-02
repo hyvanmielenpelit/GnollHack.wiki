@@ -1,7 +1,6 @@
-# Protection from lightning
 ## Level 2 abjuration spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 17.6
+- **Mana cost:** 16.0
 - **Casting time:** 1 round
 - **Cooldown:** 120 rounds
 - **Targeting:** None
@@ -9,7 +8,7 @@
 - **Duration:** 10d6+25 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. a nugget of iron ore
-## Description:
+## Description
 Grants immunity to lightning attacks

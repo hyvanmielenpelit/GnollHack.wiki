@@ -1,4 +1,3 @@
-# Deathspell
 ## Level 10 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 165
@@ -9,8 +8,8 @@
 - **Radius:** 5'
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 3 castings:
+## Material components - 3 castings
 1. a death cap
 2. a human skull
-## Description:
+## Description
 Kills the targets in the area of effect

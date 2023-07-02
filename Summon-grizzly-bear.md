@@ -1,4 +1,3 @@
-# Summon grizzly bear
 ## Level 5 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 88.0
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 2 castings:
+## Material components - 2 castings
 1. a nugget of adamantium ore
 2. a bone
-## Description:
+## Description
 Summons a permanent grizzly bear

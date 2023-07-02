@@ -1,4 +1,3 @@
-# Power word blind
 ## Level 6 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 66.0
@@ -11,5 +10,5 @@
 - **Save adjustment:** -5 (-8 base, +3 unskilled skill)
 - **Train chance:** 5%
 - **Components:** Verbal
-## Description:
+## Description
 Blinds the target

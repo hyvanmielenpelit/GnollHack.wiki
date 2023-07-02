@@ -1,4 +1,3 @@
-# Stick to giant anaconda
 ## Level 8 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 165
@@ -7,8 +6,8 @@
 - **Targeting:** None
 - **Train chance:** 200%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 4 pieces of wood
 2. an amber stone
-## Description:
+## Description
 Summons a permanent giant anaconda

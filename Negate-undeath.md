@@ -1,4 +1,3 @@
-# Negate undeath
 ## Level 7 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 110
@@ -13,10 +12,10 @@
 - **Save adjustment:** +3 (+0 base, +3 unskilled skill)
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 4 castings:
+## Material components - 4 castings
 1. a noncursed clove of garlic
 2. a noncursed holy symbol as a catalyst
-## Spell statistics:
+## Spell statistics
 1. Average damage is 84.0
-## Description:
+## Description
 Destroys the target undead

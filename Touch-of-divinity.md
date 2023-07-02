@@ -1,4 +1,3 @@
-# Touch of divinity
 ## Level 6 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 27.6
@@ -12,9 +11,9 @@
 - **Damage type:** Celestial
 - **Train chance:** 20%
 - **Components:** Verbal, Material
-## Material components - 60 castings:
+## Material components - 60 castings
 1. a nugget of mithril ore
-## Spell statistics:
+## Spell statistics
 1. Average damage is 84.0
-## Description:
+## Description
 Causes the target undead or demon to suffer celestial damage

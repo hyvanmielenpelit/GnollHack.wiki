@@ -1,4 +1,3 @@
-# Summon archon
 ## Level 8 celestial spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 176
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. 2 noncursed opals
-## Description:
+## Description
 Summons a permanent archon

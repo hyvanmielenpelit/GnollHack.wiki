@@ -1,4 +1,3 @@
-# Divine endurance
 ## Level 5 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 44.0
@@ -9,7 +8,7 @@
 - **Duration:** 4d10+180 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 15 castings:
+## Material components - 15 castings
 1. a noncursed diamond
-## Description:
+## Description
 Raises the caster's constitution to 25

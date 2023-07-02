@@ -1,4 +1,3 @@
-# Summon winter wolf
 ## Level 1 nature spell
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 26.4
@@ -7,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 1 casting:
+## Material components - 1 casting
 1. a nugget of iron ore
-## Description:
+## Description
 Summons a permanent winter wolf

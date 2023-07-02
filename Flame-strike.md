@@ -1,4 +1,3 @@
-# Flame strike
 ## Level 5 clerical spell
 - **Attributes:** Wisdom
 - **Mana cost:** 22.0
@@ -11,9 +10,9 @@
 - **Duration:** 1d8 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 20 castings:
+## Material components - 20 castings
 1. a pinch of sulfurous ash
-## Spell statistics:
+## Spell statistics
 1. Average damage is 44.0
-## Description:
+## Description
 Projects a 3x3 fiery pillar of fire at target location

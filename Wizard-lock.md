@@ -1,14 +1,13 @@
-# Wizard lock
 ## Minor transmutation cantrip
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 4.0
+- **Mana cost:** 4.4
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
 - **Range:** 60'
 - **Train chance:** 50%
 - **Components:** Verbal, Somatic, Material
-## Material components - 20 castings:
+## Material components - 20 castings
 1. a thread of spider silk
-## Description:
+## Description
 Locks the target door

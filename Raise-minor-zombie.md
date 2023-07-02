@@ -1,4 +1,3 @@
-# Raise minor zombie
 ## Major necromancy cantrip
 - **Attributes:** Higher of wisdom and charisma
 - **Mana cost:** 8.8
@@ -8,7 +7,7 @@
 - **Range:** 25'
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings:
+## Material components - 5 castings
 1. a bone
-## Description:
+## Description
 Raises a zombifiable no. giant corpse into a permanent zombie
