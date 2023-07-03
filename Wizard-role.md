@@ -2,9 +2,9 @@
 Powerful spell caster who can specialize in many spell schools.
 
 ## Allowed Races
-- [[Human]]
-- [[Elf]]
-- [[Orc]]
+- [[Human race]]
+- [[Elf race]]
+- [[Orc race]]
 
 ## Allowed Genders
 - Male
