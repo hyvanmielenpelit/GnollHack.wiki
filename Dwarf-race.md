@@ -34,7 +34,7 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 - [[Lawful]]
 
 ## Character Classes
-- [[Archaeologist]]
-- [[Caveman]]
-- [[Knight]]
-- [[Valkyrie]]
+- [[Archaeologist role]]
+- [[Caveman role]]
+- [[Knight role]]
+- [[Valkyrie role]]
