@@ -34,7 +34,7 @@ Orcs start with poison resistance and do not suffer penalty for cannibalism. How
 - [[Chaotic]]
 
 ## Character Classes
-- [[Barbarian]]
-- [[Ranger]]
-- [[Rogue]]
-- [[Wizard]]
+- [[Barbarian role]]
+- [[Ranger role]]
+- [[Rogue role]]
+- [[Wizard role]]
