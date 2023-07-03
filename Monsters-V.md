@@ -1,0 +1,10 @@
+## V
+- [Valkyrie](monsters/Valkyrie.md)
+- [Vampire](monsters/Vampire.md)
+- [Vampire bat](monsters/Vampire-bat.md)
+- [Vampire king](monsters/Vampire-king.md)
+- [Vampire lord](monsters/Vampire-lord.md)
+- [Vampire mage](monsters/Vampire-mage.md)
+- [Violet fungus](monsters/Violet-fungus.md)
+- [Vlad the Impaler](monsters/Vlad-the-Impaler.md)
+- [Vrock](monsters/Vrock.md)
