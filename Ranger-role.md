@@ -2,10 +2,10 @@
 Potent archer, adept at ranged combat.
 
 ## Allowed Races
-- [[Human]]
-- [[Elf]]
-- [[Gnoll]]
-- [[Orc]]
+- [[Human race]]
+- [[Elf race]]
+- [[Gnoll race]]
+- [[Orc race]]
 
 ## Allowed Genders
 - Male
