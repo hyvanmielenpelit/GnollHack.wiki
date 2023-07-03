@@ -2,8 +2,8 @@
 Strong female melee warrior, who starts with cold resistance and stealth.
 
 ## Allowed Races
-- [[Human]]
-- [[Dwarf]]
+- [[Human race]]
+- [[Dwarf race]]
 
 ## Allowed Genders
 - Female
