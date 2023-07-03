@@ -2,7 +2,7 @@
 Strong Japanese warrior adept at both melee and ranged combat. Some item names show in Japanese, when playing the Samurai.
 
 ## Allowed Races
-- [[Human]]
+- [[Human race]]
 
 ## Allowed Genders
 - Male
