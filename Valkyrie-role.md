@@ -1,0 +1,67 @@
+## Description
+Strong female melee warrior, who starts with cold resistance and stealth.
+
+## Allowed Races
+- [[Human]]
+- [[Dwarf]]
+
+## Allowed Genders
+- Female
+
+## Allowed Alignments
+- [[Lawful]]
+- [[Neutral]]
+
+## Class Traits
+- Can throw Mjollnir at 18/** strength or higher
+- Mjollnir returns to hand after having been thrown with a 100% chance
+
+## Intrinsics
+### Level 1
+- Stealth
+- 50% cold resistance
+
+### Level 7
+- Speed
+
+### Level 15
+- 50% shock resistance
+
+## Mana
+### Starting Mana
+
+1d2-1 (avg. 0.5)
+
+### Mana per Level
+
+1
+
+
+## Skills
+Starting skills / Maximum skill levels for Lawful Human Valkyrie. 
+
+### Combat Skills 
+- [[Bare handed combat]]: Basic/Grand Master
+- [[Two weapon combat]]: Basic/Grand Master
+- [[Shield|Shield (Skill)]]: Basic/Grand Master
+- [[Wand|Wand (Skill)]]: Unskilled/Basic
+- [[Dodge]]: Unskilled/Master
+
+### Weapon Skills 
+- [[Axe|Axe (Skill)]]: Basic/Grand Master
+- [[Bludgeoning weapon]]: Basic/Grand Master
+- [[Bow|Bow (Skill)]]: Unskilled/Expert 
+- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
+- [[Dagger|Dagger (Skill)]]: Basic/Grand Master
+- [[Polearm]]: Unskilled/Master 
+- [[Sword|Sword (Skill)]]: Basic/Grand Master
+- [[Thrown weapon]]: Unskilled/Expert 
+- [[Thrusting weapon]]: Basic/Master 
+
+### Non-Combat Skills 
+- [[Disarm trap]]: Unskilled/Skilled 
+- [[Riding]]: Unskilled/Skilled
+
+## Racial Adjustments
+### Dwarf
+- [[Digging]]: Basic/Grand Master

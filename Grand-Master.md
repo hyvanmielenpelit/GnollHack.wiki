@@ -1,4 +1,32 @@
-- Monsters deal 200% of normal damage
-- You deal 63% of normal damage
-- A [[scroll of identify]] in the starting inventory
-- Lindisse, elven bard, has a 1/220 chance of appearing in the game on each dungeon level (beyond the first), unless there is a shop on the level
+## Level 40 unique human or elf
+- **Hit dice:** 30
+- **Move:** 20"
+- **Armor class:** -10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 70%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 4
+1. Claw, physical 4d10
+2. Kick, physical 2d8
+3. Spell casting, celestial 2d8
+4. Spell casting, celestial 2d8
+## Attribute scores
+St:18/** Dx:18 Co:18 In:18 Wi:18 Ch:18
+## Innate abilities
+1. Sleep resistance
+2. Poison resistance
+3. See invisible
+4. Charm resistance
+5. Stun resistance
+6. 50% fire resistance
+7. 50% shock resistance
+## Classifications
+1. Humanoid
+2. Herbivore
+3. Human
+4. Speaking
+5. Monk
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

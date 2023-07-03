@@ -1,59 +1,25 @@
-## Description
-Strong Japanese warrior adept at both melee and ranged combat. Some item names show in Japanese, when playing the Samurai.
-
-## Allowed Races
-- [[Human]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Lawful]]
-
-## Class Traits
-- Starts with a faithful dog
-- Some item names are in Japanese
-
-## Intrinsics
-### Level 1
-- Speed
-
-### Level 15
-- Stealth
-
-## Mana
-### Starting Mana
-
-1
-
-### Mana per Level
-
-1
-
-
-## Skills
-Starting skills / Maximum skill levels for Lawful Human Samurai. 
-
-### Combat Skills 
-- [[Bare handed combat]]: Basic/Grand Master
-- [[Martial arts]]: Unskilled/Skilled 
-- [[Two weapon combat]]: Unskilled/Grand Master
-- [[Shield|Shield (Skill)]]: Unskilled/Expert
-- [[Wand|Wand (Skill)]]: Unskilled/Basic 
-- [[Dodge]]: Unskilled/Master
-
-### Weapon Skills 
-- [[Bow|Bow (Skill)]]: Basic/Grand Master
-- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
-- [[Dagger|Dagger (Skill)]]: Unskilled/Expert
-- [[Flail|Flail (Skill)]]: Unskilled/Grand Master
-- [[Polearm]]: Basic/Grand Master
-- [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Grand Master
-- [[Sword|Sword (Skill)]]: Basic/Grand Master
-- [[Thrown weapon]]: Basic/Expert
-- [[Thrusting weapon]]: Unskilled/Grand Master
-
-### Non-Combat Skills 
-- [[Disarm trap]]: Unskilled/Basic 
-- [[Riding]]: Unskilled/Skilled 
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 1%
+- **Alignment:** Lawful
+- **Size:** Medium-sized
+- **Number of attacks:** 2
+1. By weapon, physical 1d8
+2. By weapon, physical 1d8
+## Attribute scores
+St:17 Dx:15 Co:17 In:9 Wi:9 Ch:10
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Samurai
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

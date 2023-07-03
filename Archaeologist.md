@@ -1,70 +1,25 @@
-## Description
-Lightly equipped explorer. The archaeologist starts with a touchstone, which can be used to identify gems.
-
-## Allowed Races
-- [[Human]]
-- [[Dwarf]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Lawful]]
-- [[Neutral]]
-
-## Intrinsics
-### Level 1
-- Stealth
-- Speed
-
-### Level 10
-- Searching
-
-## Mana
-### Starting Mana
-
-1d8 (avg. 4.5)
-
-### Mana per Level
-
-1d4 (avg. 2.5)
-
-## Skills
-Starting skills / Maximum skill levels for Lawful Human Archaeologist. 
-
-### Combat Skills                                     
-* [[Bare handed combat]]: Unskilled/Master      
-* [[Two weapon combat]]: Unskilled/Master      
-* [[Wand|Wand (Skill)]]: Unskilled/Master      
-* [[Dodge]]: Unskilled/Expert
-
-### Weapon Skills                                     
-* [[Bludgeoning weapon]]: Unskilled/Master      
-* [[Crossbow|Crossbow (Skill)]]: Basic/Master      
-* [[Dagger|Dagger (Skill)]]: Unskilled/Master      
-* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Master      
-* [[Sling|Sling (Skill)]]: Unskilled/Master      
-* [[Sword|Sword (Skill)]]: Unskilled/Master      
-* [[Thrown weapon]]: Unskilled/Master      
-* [[Whip|Whip (Skill)]]: Basic/Grand Master
-
-### Spell Casting Skills                              
-* [[Abjuration spell]]: Unskilled/Master      
-* [[Arcane spell]]: Unskilled/Expert      
-* [[Divination spell]]: Basic/Master      
-* [[Healing spell]]: Unskilled/Expert      
-* [[Necromancy spell]]: Unskilled/Master      
-* [[Transmutation spell]]: Unskilled/Master      
-
-### Non-Combat Skills                                 
-* [[Digging]]: Basic/Grand Master
-* [[Disarm trap]]: Unskilled/Master      
-* [[Riding]]: Unskilled/Master      
-
-
-## Racial Adjustments
-
-### Dwarf
-
-- [[Digging]]: Skilled/Grand Master
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 1%
+- **Alignment:** Lawful
+- **Size:** Medium-sized
+- **Number of attacks:** 2
+1. By weapon, physical 1d6
+2. By weapon, physical 1d6
+## Attribute scores
+St:9 Dx:9 Co:9 In:15 Wi:12 Ch:10
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Archaeologist
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

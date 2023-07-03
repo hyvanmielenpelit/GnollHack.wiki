@@ -1,58 +1,24 @@
-## Description
-Rich physician, adept at healing spells.
-
-## Allowed Races
-- [[Human]]
-- [[Gnoll]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Neutral]]
-
-## Intrinsics
-### Level 1
-* Poison resistance
-
-### Level 7
-* Lycanthropy resistance
-
-### Level 14
-* Sickness resistance
-
-## Mana
-### Starting Mana
-
-2d6 (avg. 7.0)
-
-### Mana per Level
-
-1d6 (avg. 3.5)
-
-
-## Skills
-Starting skills / Maximum skill levels for Neutral Human Healer. 
-
-### Combat Skills                                    
-* [[Bare handed combat]]:  Basic/Basic       
-* [[Wand|Wand (Skill)]]: Basic/Master      
-* [[Dodge]]: Unskilled/Skilled
-
-### Weapon Skills                                    
-* [[Bludgeoning weapon]]: Unskilled/Skilled
-* [[Dagger|Dagger (Skill)]]: Skilled/Grand Master
-* [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Grand Master
-* [[Sling|Sling (Skill)]]: Unskilled/Skilled
-* [[Sword|Sword (Skill)]]: Unskilled/Skilled
-* [[Thrown weapon]]: Unskilled/Expert
-
-### Spell Casting Skills                             
-* [[Abjuration spell]]: Basic/Grand Master
-* [[Divination spell]]: Basic/Grand Master
-* [[Enchantment spell]]: Basic/Grand Master
-* [[Healing spell]]: Skilled/Grand Master
-
-### Non-Combat Skills                                
-* [[Disarm trap]]: Unskilled/Skilled
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 1%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 1d6
+## Attribute scores
+St:9 Dx:9 Co:9 In:10 Wi:16 Ch:12
+## Innate abilities
+1. Poison resistance
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Healer
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

@@ -1,0 +1,58 @@
+## Description
+Rich physician, adept at healing spells.
+
+## Allowed Races
+- [[Human]]
+- [[Gnoll]]
+
+## Allowed Genders
+- Male
+- Female
+
+## Allowed Alignments
+- [[Neutral]]
+
+## Intrinsics
+### Level 1
+* Poison resistance
+
+### Level 7
+* Lycanthropy resistance
+
+### Level 14
+* Sickness resistance
+
+## Mana
+### Starting Mana
+
+2d6 (avg. 7.0)
+
+### Mana per Level
+
+1d6 (avg. 3.5)
+
+
+## Skills
+Starting skills / Maximum skill levels for Neutral Human Healer. 
+
+### Combat Skills                                    
+* [[Bare handed combat]]:  Basic/Basic       
+* [[Wand|Wand (Skill)]]: Basic/Master      
+* [[Dodge]]: Unskilled/Skilled
+
+### Weapon Skills                                    
+* [[Bludgeoning weapon]]: Unskilled/Skilled
+* [[Dagger|Dagger (Skill)]]: Skilled/Grand Master
+* [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Grand Master
+* [[Sling|Sling (Skill)]]: Unskilled/Skilled
+* [[Sword|Sword (Skill)]]: Unskilled/Skilled
+* [[Thrown weapon]]: Unskilled/Expert
+
+### Spell Casting Skills                             
+* [[Abjuration spell]]: Basic/Grand Master
+* [[Divination spell]]: Basic/Grand Master
+* [[Enchantment spell]]: Basic/Grand Master
+* [[Healing spell]]: Skilled/Grand Master
+
+### Non-Combat Skills                                
+* [[Disarm trap]]: Unskilled/Skilled

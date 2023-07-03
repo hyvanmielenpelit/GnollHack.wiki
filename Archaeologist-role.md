@@ -1,0 +1,70 @@
+## Description
+Lightly equipped explorer. The archaeologist starts with a touchstone, which can be used to identify gems.
+
+## Allowed Races
+- [[Human]]
+- [[Dwarf]]
+
+## Allowed Genders
+- Male
+- Female
+
+## Allowed Alignments
+- [[Lawful]]
+- [[Neutral]]
+
+## Intrinsics
+### Level 1
+- Stealth
+- Speed
+
+### Level 10
+- Searching
+
+## Mana
+### Starting Mana
+
+1d8 (avg. 4.5)
+
+### Mana per Level
+
+1d4 (avg. 2.5)
+
+## Skills
+Starting skills / Maximum skill levels for Lawful Human Archaeologist. 
+
+### Combat Skills                                     
+* [[Bare handed combat]]: Unskilled/Master      
+* [[Two weapon combat]]: Unskilled/Master      
+* [[Wand|Wand (Skill)]]: Unskilled/Master      
+* [[Dodge]]: Unskilled/Expert
+
+### Weapon Skills                                     
+* [[Bludgeoning weapon]]: Unskilled/Master      
+* [[Crossbow|Crossbow (Skill)]]: Basic/Master      
+* [[Dagger|Dagger (Skill)]]: Unskilled/Master      
+* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Master      
+* [[Sling|Sling (Skill)]]: Unskilled/Master      
+* [[Sword|Sword (Skill)]]: Unskilled/Master      
+* [[Thrown weapon]]: Unskilled/Master      
+* [[Whip|Whip (Skill)]]: Basic/Grand Master
+
+### Spell Casting Skills                              
+* [[Abjuration spell]]: Unskilled/Master      
+* [[Arcane spell]]: Unskilled/Expert      
+* [[Divination spell]]: Basic/Master      
+* [[Healing spell]]: Unskilled/Expert      
+* [[Necromancy spell]]: Unskilled/Master      
+* [[Transmutation spell]]: Unskilled/Master      
+
+### Non-Combat Skills                                 
+* [[Digging]]: Basic/Grand Master
+* [[Disarm trap]]: Unskilled/Master      
+* [[Riding]]: Unskilled/Master      
+
+
+## Racial Adjustments
+
+### Dwarf
+
+- [[Digging]]: Skilled/Grand Master

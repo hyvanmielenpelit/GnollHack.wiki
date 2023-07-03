@@ -1,67 +1,25 @@
-## Description
-Strong female melee warrior, who starts with cold resistance and stealth.
-
-## Allowed Races
-- [[Human]]
-- [[Dwarf]]
-
-## Allowed Genders
-- Female
-
-## Allowed Alignments
-- [[Lawful]]
-- [[Neutral]]
-
-## Class Traits
-- Can throw Mjollnir at 18/** strength or higher
-- Mjollnir returns to hand after having been thrown with a 100% chance
-
-## Intrinsics
-### Level 1
-- Stealth
-- 50% cold resistance
-
-### Level 7
-- Speed
-
-### Level 15
-- 50% shock resistance
-
-## Mana
-### Starting Mana
-
-1d2-1 (avg. 0.5)
-
-### Mana per Level
-
-1
-
-
-## Skills
-Starting skills / Maximum skill levels for Lawful Human Valkyrie. 
-
-### Combat Skills 
-- [[Bare handed combat]]: Basic/Grand Master
-- [[Two weapon combat]]: Basic/Grand Master
-- [[Shield|Shield (Skill)]]: Basic/Grand Master
-- [[Wand|Wand (Skill)]]: Unskilled/Basic
-- [[Dodge]]: Unskilled/Master
-
-### Weapon Skills 
-- [[Axe|Axe (Skill)]]: Basic/Grand Master
-- [[Bludgeoning weapon]]: Basic/Grand Master
-- [[Bow|Bow (Skill)]]: Unskilled/Expert 
-- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
-- [[Dagger|Dagger (Skill)]]: Basic/Grand Master
-- [[Polearm]]: Unskilled/Master 
-- [[Sword|Sword (Skill)]]: Basic/Grand Master
-- [[Thrown weapon]]: Unskilled/Expert 
-- [[Thrusting weapon]]: Basic/Master 
-
-### Non-Combat Skills 
-- [[Disarm trap]]: Unskilled/Skilled 
-- [[Riding]]: Unskilled/Skilled
-
-## Racial Adjustments
-### Dwarf
-- [[Digging]]: Basic/Grand Master
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 1%
+- **Alignment:** Chaotic
+- **Size:** Medium-sized
+- **Number of attacks:** 2
+1. By weapon, physical 1d8
+2. By weapon, physical 1d8
+## Attribute scores
+St:17 Dx:14 Co:15 In:10 Wi:11 Ch:11
+## Innate abilities
+1. 50% cold resistance
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Valkyrie
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

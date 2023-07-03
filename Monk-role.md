@@ -1,0 +1,79 @@
+## Description
+Martial artist, adept at several spells.
+
+## Allowed Races
+- [[Human]]
+
+## Allowed Genders
+- Male
+- Female
+
+## Allowed Alignments
+- [[Lawful]]
+- [[Neutral]]
+- [[Chaotic]]
+
+## Class Traits                                          
+1. Vegetarianism
+2. AC and MC bonus if without weapon, shield, and suit
+3. No staggering blow when wearing a shield or suit
+4. -30 to-hit penalty when wearing a suit
+
+## Intrinsics
+### Level 1
+- Sleep resistance
+- Fast speed
+
+### Level 4
+- Half slower digestion
+
+### Level 7
+- Poison resistance
+
+### Level 10
+- Jumping
+
+### Level 16
+- Stealth
+
+### Level 22 
+- Searching
+
+### Level 28
+- Warning
+
+### Level 34
+- Teleport Control
+
+## Mana
+### Starting Mana
+
+1d10 (avg. 5.5)
+
+### Mana per Level
+
+1d5 (avg. 3.0)
+
+## Skills
+Starting skills / Maximum skill levels for Neutral Human Monk. 
+
+### Combat Skills   
+* [[Bare handed combat]]: Expert/Grand Master
+* [[Martial arts]]: Unskilled/Grand Master
+* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
+* [[Dodge]]: Basic/Grand Master
+
+### Weapon Skills   
+* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
+* [[Sling|Sling (Skill)]]: Unskilled/Expert 
+* [[Thrown weapon]]: Unskilled/Expert 
+
+### Spell Casting Skills  
+* [[Abjuration spell]]: Basic/Grand Master
+* [[Clerical spell]]: Unskilled/Grand Master
+* [[Divination spell]]: Unskilled/Grand Master
+* [[Healing spell]]: Unskilled/Grand Master
+* [[Movement spell]]: Basic/Grand Master
+
+### Non-Combat Skills
+* [[Disarm trap]]: Unskilled/Basic

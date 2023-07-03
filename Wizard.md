@@ -1,59 +1,24 @@
-## Description
-Powerful spell caster who can specialize in many spell schools.
-
-## Allowed Races
-- [[Human]]
-- [[Elf]]
-- [[Orc]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Neutral]]
-- [[Chaotic]]
-
-## Intrinsics
-### Level 14
-- Enhanced vision
-
-### Level 19
-- Teleport control
-
-## Mana
-### Starting Mana
-
-2d8 (avg. 9.0)
-
-### Mana per Level
-
-1d8 (avg. 4.5)
-
-
-## Skills
-Starting skills / Maximum skill levels for Chaotic Human Wizard. 
-
-### Combat Skills 
-- [[Bare handed combat]]: Unskilled/Basic 
-- [[Wand|Wand (Skill)]]: Basic/Grand Master
-- [[Dodge]]: Unskilled/Expert
-
-### Weapon Skills 
-- [[Dagger|Dagger (Skill)]]: Unskilled/Expert 
-- [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Expert 
-- [[Sword|Sword (Skill)]]: Unskilled/Basic
-- [[Thrown weapon]]: Unskilled/Skilled 
-
-### Spell Casting Skills 
-- [[Abjuration spell]]: Unskilled/Expert 
-- [[Arcane spell]]: Basic/Grand Master
-- [[Conjuration spell]]: Unskilled/Grand Master
-- [[Divination spell]]: Unskilled/Expert
-- [[Enchantment spell]]: Basic/Grand Master
-- [[Movement spell]]: Unskilled/Grand Master
-- [[Transmutation spell]]: Basic/Grand Master
-
-### Non-Combat Skills
-- [[Disarm trap]]: Unskilled/Basic
-- [[Riding]]: Unskilled/Basic
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 3%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 1d6
+## Attribute scores
+St:8 Dx:12 Co:9 In:18 Wi:11 Ch:11
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Wizard
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

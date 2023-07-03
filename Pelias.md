@@ -4,7 +4,7 @@
 - **Armor class:** 0
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 30%
-- **Alignment:** Chaotic
+- **Alignment:** Neutral
 - **Size:** Medium-sized
 - **Number of attacks:** 1
 1. By weapon, physical 1d6

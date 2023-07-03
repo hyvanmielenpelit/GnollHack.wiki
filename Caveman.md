@@ -1,70 +1,24 @@
-## Description
-Strong warrior that starts with a club and a sling. The caveman has also a random beneficial amulet in the start.
-
-## Allowed Races
-- [[Human]]
-- [[Dwarf]]
-- [[Gnoll]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Lawful]]
-- [[Neutral]]
-
-## Class Traits
-- Can practice cannibalism 
-
-## Intrinsics
-### Level 1
-- Stealth
-- Speed
-
-### Level 10
-- Searching
-
-## Mana
-### Starting Mana
-
-1d8-1 (avg. 3.5)
-
-### Mana per Level
-
-1d5-1 (avg. 2)
-
-## Skills
-Starting skills / Maximum skill levels for Lawful Human Caveman. 
-
-### Combat Skills                                    
-* [[Bare handed combat]]: Basic/Master      
-* [[Shield|Shield (Skill)]]: Unskilled/Expert
-* [[Wand|Wand (Skill)]]: Unskilled/Expert      
-* [[Dodge]]: Unskilled/Master
-
-### Weapon Skills                                    
-* [[Axe|Axe (Skill)]]: Unskilled/Expert      
-* [[Bludgeoning weapon]]: Skilled/Grand Master
-* [[Bow|Bow (Skill)]]: Unskilled/Skilled
-* [[Dagger|Dagger (Skill)]]: Unskilled/Expert      
-* [[Flail|Flail (Skill)]]: Unskilled/Grand Master
-* [[Polearm]]: Unskilled/Basic       
-* [[Quarterstaff|Quarterstaff (Skill)]]: Basic/Grand Master
-* [[Sling|Sling (Skill)]]: Basic/Grand Master
-* [[Thrown weapon]]: Basic/Master      
-* [[Thrusting weapon]]: Basic/Grand Master
-
-### Spell Casting Skills                             
-* [[Nature spell]]: Basic/Master
-
-### Non-Combat Skills                                
-* [[Digging]]: Unskilled/Master
-* [[Disarm trap]]: Unskilled/Basic       
-
-## Racial Adjustments
-### Dwarf
-- [[Digging]]: Basic/Grand Master
-
-### Gnoll
-- [[Flail|Flail (Skill)]]: Unskilled/Grand Master
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 0%
+- **Alignment:** Lawful
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 2d4
+## Attribute scores
+St:18 Dx:9 Co:16 In:7 Wi:10 Ch:7
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Cavaman
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

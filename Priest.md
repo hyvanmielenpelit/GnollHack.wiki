@@ -1,70 +1,24 @@
-## Description
-Armored clerical spell caster, who automatically identifies the beautitude of items.
-
-## Allowed Races
-- [[Human]]
-- [[Elf]]
-- [[Gnoll]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Lawful]]
-- [[Neutral]]
-- [[Chaotic]]
-
-## Class Traits
-1. Sees the beatitude of all objects
-2. Can pray twice as often as normal
-
-## Intrinsics
-### Level 7
-- Warning of undead
-
-### Level 10
-- Warning of demons
-
-### Level 13
-- Warning of angels
-
-### Level 16
-- Curse resistance
-
-### Level 19
-- Death resistance
-
-## Mana
-### Starting Mana
-
-2d6 (avg. 7.0)
-
-### Mana per Level
-
-1d6 (avg. 3.5)
-
-## Skills
-Starting skills / Maximum skill levels for Human Priest. 
-
-### Combat Skills 
-* [[Bare handed combat]]: Unskilled/Skilled
-* [[Shield|Shield (Skill)]]: Unskilled/Master
-* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
-* [[Dodge]]: Unskilled/Skilled
-
-### Weapon Skills 
-* [[Bludgeoning weapon]]: Basic/Expert 
-* [[Flail|Flail (Skill)]]: Unskilled/Expert 
-* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
-* [[Sling|Sling (Skill)]]: Unskilled/Expert 
-* [[Thrown weapon]]: Unskilled/Skilled 
-
-### Spell Casting Skills 
-* [[Abjuration spell]]: Unskilled/Grand Master
-* [[Celestial spell]]: Basic/Grand Master *(lawful priest only)*
-* [[Clerical spell]]: Basic/Grand Master
-* [[Divination spell]]: Unskilled/Grand Master
-* [[Healing spell]]: Basic/Grand Master
-* [[Nature spell]]: Basic/Grand Master *(neutral priest only)*
-* [[Necromancy spell]]: Basic/Grand Master *(chaotic priest only)*
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 2%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 1d6
+## Attribute scores
+St:9 Dx:9 Co:9 In:11 Wi:16 Ch:15
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Priest
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

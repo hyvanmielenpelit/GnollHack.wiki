@@ -1,19 +1,23 @@
-## Description
-Humans do not have any special abilities, but they can be of any character class and of any alignment.
-
-## Maximum Attribute Scores
-- **Strength:** 18/**
-- **Dexterity:** 18
-- **Constitution:** 18
-- **Intelligence:** 18
-- **Wisdom:** 18
-- **Charisma:** 18
-
-## Mana
-### Starting Mana
-
-1d4 (avg. 2.5)
-
-### Mana per Level
-
-1
+## Level 1 human or elf
+- **Hit dice:** 0
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 0%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 1d6
+## Attribute scores
+St:9 Dx:9 Co:9 In:10 Wi:10 Ch:10
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

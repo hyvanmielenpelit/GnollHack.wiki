@@ -1,79 +1,24 @@
-## Description
-Martial artist, adept at several spells.
-
-## Allowed Races
-- [[Human]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Lawful]]
-- [[Neutral]]
-- [[Chaotic]]
-
-## Class Traits                                          
-1. Vegetarianism
-2. AC and MC bonus if without weapon, shield, and suit
-3. No staggering blow when wearing a shield or suit
-4. -30 to-hit penalty when wearing a suit
-
-## Intrinsics
-### Level 1
-- Sleep resistance
-- Fast speed
-
-### Level 4
-- Half slower digestion
-
-### Level 7
-- Poison resistance
-
-### Level 10
-- Jumping
-
-### Level 16
-- Stealth
-
-### Level 22 
-- Searching
-
-### Level 28
-- Warning
-
-### Level 34
-- Teleport Control
-
-## Mana
-### Starting Mana
-
-1d10 (avg. 5.5)
-
-### Mana per Level
-
-1d5 (avg. 3.0)
-
-## Skills
-Starting skills / Maximum skill levels for Neutral Human Monk. 
-
-### Combat Skills   
-* [[Bare handed combat]]: Expert/Grand Master
-* [[Martial arts]]: Unskilled/Grand Master
-* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
-* [[Dodge]]: Basic/Grand Master
-
-### Weapon Skills   
-* [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
-* [[Sling|Sling (Skill)]]: Unskilled/Expert 
-* [[Thrown weapon]]: Unskilled/Expert 
-
-### Spell Casting Skills  
-* [[Abjuration spell]]: Basic/Grand Master
-* [[Clerical spell]]: Unskilled/Grand Master
-* [[Divination spell]]: Unskilled/Grand Master
-* [[Healing spell]]: Unskilled/Grand Master
-* [[Movement spell]]: Basic/Grand Master
-
-### Non-Combat Skills
-* [[Disarm trap]]: Unskilled/Basic
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 2%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 2
+1. Claw, physical 1d8
+2. Kick, physical 1d8
+## Attribute scores
+St:16 Dx:15 Co:15 In:9 Wi:10 Ch:9
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Herbivore
+3. Human
+4. Speaking
+5. Monk
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

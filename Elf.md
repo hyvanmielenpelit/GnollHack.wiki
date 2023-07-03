@@ -1,45 +1,26 @@
-## Description
-Elves are highly intelligent but physically fragile race. This makes them excellent spell casters.
-
-## Attribute Score Changes
-- -2 to Strength
-- -2 to Constitution
-- +2 to Intelligence
-- +2 to Wisdom
-
-## Maximum Attribute Scores
-- **Strength:** 18
-- **Dexterity:** 18
-- **Constitution:** 16
-- **Intelligence:** 20
-- **Wisdom:** 20
-- **Charisma:** 18
-
-## Mana
-### Starting Mana
-
-1d12 (avg. 6.5)
-
-### Mana per Level
-
-2
-
-## Racial Traits
-- Increased nutrition from elven waybread
-- Infravision
-- Elves may be peaceful to you
-
-## Racial Intrinsics
-### Level 3
-- Sleep resistance
-
-### Level 6
-- Free action
-
-## Allowed Alignments
-- [[Neutral]]
-
-## Character Classes
-- [[Priest]]
-- [[Ranger]]
-- [[Wizard]]
+## Level 6 long-living humanoid with sleep and charm resistance
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 2%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 1d8
+## Attribute scores
+St:8 Dx:10 Co:8 In:11 Wi:10 Ch:11
+## Innate abilities
+1. Sleep resistance
+2. See invisible
+3. Charm resistance
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Elf
+5. Infravision
+6. Speaking
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

@@ -1,79 +1,25 @@
-## Description
-Versatile traveller that can specialize in almost every combat and magic skill.
-
-## Allowed Races
-- [[Human]]
-
-## Allowed Genders
-- Male
-- Female
-
-## Allowed Alignments
-- [[Neutral]]
-
-## Class Traits
-- Worse prices in shops below level 15
-
-## Intrinsics
-### Level 9
-- Searching
-
-### Level 14
-- Sickness resistance
-
-### Level 19
-- Poison resistance
-
-### Level 24
-- See invisible
-
-## Mana
-### Starting Mana
-
-1d8 (avg. 4.5)
-
-### Mana per Level
-
-1d4 (avg. 2.5)
-
-
-## Skills
-Starting skills / Maximum skill levels for Neutral Human Tourist.
-
-### Combat Skills 
-- [[Bare handed combat]]: Unskilled/Expert
-- [[Two weapon combat]]: Unskilled/Expert
-- [[Shield|Shield (Skill)]]: Unskilled/Expert
-- [[Wand|Wand (Skill)]]: Unskilled/Expert 
-- [[Dodge]]: Unskilled/Expert
-
-### Weapon Skills 
-- [[Axe|Axe (Skill)]]: Unskilled/Expert 
-- [[Bludgeoning weapon]]: Basic/Master 
-- [[Bow|Bow (Skill)]]: Unskilled/Expert 
-- [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert 
-- [[Dagger|Dagger (Skill)]]: Unskilled/Expert 
-- [[Flail|Flail (Skill)]]: Unskilled/Expert 
-- [[Polearm]]: Unskilled/Expert 
-- [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
-- [[Sling|Sling (Skill)]]: Unskilled/Expert 
-- [[Sword|Sword (Skill)]]: Unskilled/Expert 
-- [[Thrown weapon]]: Basic/Grand Master
-- [[Thrusting weapon]]: Unskilled/Expert 
-- [[Whip|Whip (Skill)]]: Unskilled/Expert 
-
-### Spell Casting Skills 
-- [[Abjuration spell]]: Unskilled/Expert 
-- [[Arcane spell]]: Unskilled/Expert 
-- [[Clerical spell]]: Unskilled/Expert 
-- [[Conjuration spell]]: Unskilled/Expert 
-- [[Divination spell]]: Unskilled/Master 
-- [[Enchantment spell]]: Unskilled/Expert 
-- [[Healing spell]]: Unskilled/Expert 
-- [[Movement spell]]: Unskilled/Grand Master
-- [[Transmutation spell]]: Unskilled/Expert 
-
-### Non-Combat Skills 
-- [[Digging]]: Unskilled/Expert 
-- [[Disarm trap]]: Unskilled/Expert
-- [[Riding]]: Unskilled/Expert
+## Level 7 human or elf
+- **Hit dice:** 10
+- **Move:** 12"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 1%
+- **Alignment:** Neutral
+- **Size:** Medium-sized
+- **Number of attacks:** 2
+1. By weapon, physical 1d6
+2. By weapon, physical 1d6
+## Attribute scores
+St:8 Dx:14 Co:8 In:12 Wi:13 Ch:14
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Human
+5. Speaking
+6. Tourist
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

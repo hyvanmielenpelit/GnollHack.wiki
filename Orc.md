@@ -1,40 +1,24 @@
-## Description
-Orcs start with poison resistance and do not suffer penalty for cannibalism. However, they have reduced mental attribute scores.
-
-## Attribute Score Changes
-- -2 to Intelligence
-- -2 to Wisdom
-- -2 to Charisma
-
-## Maximum Attribute Scores
-- **Strength:** 18/50
-- **Dexterity:** 18
-- **Constitution:** 18
-- **Intelligence:** 16
-- **Wisdom:** 16
-- **Charisma:** 16
-
-## Mana
-### Starting Mana
-
-1
-
-### Mana per Level
-
-1d2-1 (avg. 0.5)
-
-## Racial Traits
-- Can practice cannibalism
-- Poison resistance
-- Reduced nutrition from elven waybread
-- Infravision
-- Orcs, goblins, and ogres may be peaceful to you
-
-## Allowed Alignments
-- [[Chaotic]]
-
-## Character Classes
-- [[Barbarian]]
-- [[Ranger]]
-- [[Rogue]]
-- [[Wizard]]
+## Level 3 medium-sized humanoid
+- **Hit dice:** 1
+- **Move:** 9"
+- **Armor class:** 10
+- **Magic cancellation:** 0 (0%)
+- **Magic resistance:** 0%
+- **Alignment:** Chaotic
+- **Size:** Medium-sized
+- **Number of attacks:** 1
+1. By weapon, physical 1d8
+## Attribute scores
+St:16 Dx:12 Co:15 In:8 Wi:7 Ch:7
+## Innate abilities
+(None)
+## Classifications
+1. Humanoid
+2. Carnivore
+3. Herbivore
+4. Orc
+5. Infravision
+6. Speaking
+## Notable
+1. Does not eschew cursed items
+2. Zombifiable and mummifiable corpse

@@ -1,0 +1,81 @@
+## Description
+Heavely armored melee warrior, adept at riding.
+
+## Allowed Races
+- [[Human]]
+- [[Dwarf]]
+
+## Allowed Genders
+- Male
+- Female
+
+## Allowed Alignments
+- [[Lawful]]
+
+## Class Traits
+- Knight's code of honor
+    - Alignment penalty if attacks disadvantaged monsters
+    - Alignment penalty if eats food satiated (gluttony)
+
+## Intrinsics
+### Level 7
+- Speed
+
+### Level 11
+- Warning of undead
+
+### Level 14
+- Warning of demons
+
+### Level 19
+- Curse resistance
+
+## Mana
+### Starting Mana
+
+1d6 (avg. 3.5)
+
+### Mana per Level
+
+1d3 (avg. 2.0)
+
+## Skills
+Starting skills / Maximum skill levels for Lawful Human Knight. 
+
+### Combat Skills                                    
+* [[Bare handed combat]]: Basic/Expert      
+* [[Two weapon combat]]: Unskilled/Grand Master      
+* [[Shield|Shield (Skill)]]: Basic/Grand Master
+* [[Wand|Wand (Skill)]]: Unskilled/Basic       
+* [[Dodge]]: Unskilled/Master
+
+### Weapon Skills                                    
+
+* [[Axe|Axe (Skill)]]: Unskilled/Master      
+* [[Bludgeoning weapon]]: Unskilled/Master      
+* [[Bow|Bow (Skill)]]: Unskilled/Expert      
+* [[Crossbow|Crossbow (Skill)]]: Unskilled/Expert      
+* [[Dagger|Dagger (Skill)]]: Unskilled/Expert
+* [[Flail|Flail (Skill)]]: Unskilled/Grand Master
+* [[Polearm]]: Unskilled/Grand Master
+* [[Sword|Sword (Skill)]]: Basic/Grand Master
+* [[Thrown weapon]]: Unskilled/Skilled     
+* [[Thrusting weapon]]: Basic/Grand Master
+
+### Spell Casting Skills                             
+
+* [[Abjuration spell]]: Unskilled/Skilled     
+* [[Celestial spell]]: Unskilled/Skilled     
+* [[Clerical spell]]: Unskilled/Skilled     
+* [[Healing spell]]: Unskilled/Skilled     
+
+### Non-Combat Skills                                
+
+* [[Disarm trap]]: Unskilled/Basic       
+* [[Riding]]: Basic/Expert      
+
+## Racial Adjustments
+
+### Dwarf
+
+- [[Digging]]: Basic/Expert
