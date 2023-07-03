@@ -40,6 +40,6 @@ Elves are highly intelligent but physically fragile race. This makes them excell
 - [[Neutral]]
 
 ## Character Classes
-- [[Priest]]
-- [[Ranger]]
-- [[Wizard]]
+- [[Priest role]]
+- [[Ranger role]]
+- [[Wizard role]]
