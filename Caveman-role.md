@@ -2,9 +2,9 @@
 Strong warrior that starts with a club and a sling. The caveman has also a random beneficial amulet in the start.
 
 ## Allowed Races
-- [[Human]]
-- [[Dwarf]]
-- [[Gnoll]]
+- [[Human race]]
+- [[Dwarf race]]
+- [[Gnoll race]]
 
 ## Allowed Genders
 - Male
