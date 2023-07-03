@@ -113,6 +113,7 @@ If you are playing the ASCII version of GnollHack on [public servers](#public-se
 * [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
 * [[Status Bar]] — Learn about what different acronyms and symbols mean in the status bar.
 * [[Skills]] — Learn about skills in GnollHack.
+* [[Monsters]] — Learn about monsters in GnollHack.
 * [[Items]] — Learn about items in GnollHack.
 * [[Artifacts]] — GnollHack artifacts.
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
