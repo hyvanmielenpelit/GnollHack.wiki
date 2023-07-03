@@ -37,9 +37,9 @@ Gnolls are a versatile race who can smell the rottenness of food items. They are
 - [[Chaotic]]
 
 ## Character Classes
-- [[Barbarian]]
-- [[Caveman]]
-- [[Healer]]
-- [[Priest]]
-- [[Ranger]]
-- [[Rogue]]
+- [[Barbarian role]]
+- [[Caveman role]]
+- [[Healer role]]
+- [[Priest role]]
+- [[Ranger role]]
+- [[Rogue role]]
