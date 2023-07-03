@@ -2,8 +2,8 @@
 Rich physician, adept at healing spells.
 
 ## Allowed Races
-- [[Human]]
-- [[Gnoll]]
+- [[Human race]]
+- [[Gnoll race]]
 
 ## Allowed Genders
 - Male
