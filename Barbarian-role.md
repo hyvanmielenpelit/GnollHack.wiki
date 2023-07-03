@@ -2,9 +2,9 @@
 Strong melee warrior with poison resistance.
 
 ## Allowed Races
-- [[Human]]
-- [[Gnoll]]
-- [[Orc]]
+- [[Human race]]
+- [[Gnoll race]]
+- [[Orc race]]
 
 ## Allowed Genders
 - Male
