@@ -2,7 +2,7 @@
 Martial artist, adept at several spells.
 
 ## Allowed Races
-- [[Human]]
+- [[Human race]]
 
 ## Allowed Genders
 - Male
