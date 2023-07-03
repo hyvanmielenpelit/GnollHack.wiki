@@ -2,7 +2,7 @@
 Versatile traveller that can specialize in almost every combat and magic skill.
 
 ## Allowed Races
-- [[Human]]
+- [[Human race]]
 
 ## Allowed Genders
 - Male
