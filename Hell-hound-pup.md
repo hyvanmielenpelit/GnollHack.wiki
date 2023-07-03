@@ -20,3 +20,5 @@ St:6 Dx:9 Co:9 In:2 Wi:2 Ch:1
 ## Notable
 1. Eschews cursed items
 2. Loves cursed food
+## Corpse properties
+1. May confer 50% fire resistance

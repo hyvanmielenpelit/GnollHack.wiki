@@ -30,3 +30,5 @@ St:18 Dx:15 Co:17 In:15 Wi:14 Ch:4
 7. Wooden
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Poisonous

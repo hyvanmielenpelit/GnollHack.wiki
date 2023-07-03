@@ -22,3 +22,5 @@ St:1 Dx:7 Co:16 In:15 Wi:1 Ch:1
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. May confer blind telepathy

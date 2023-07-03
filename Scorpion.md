@@ -22,3 +22,6 @@ St:9 Dx:12 Co:13 In:1 Wi:1 Ch:1
 5. Carnivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Poisonous
+2. May confer poison resistance

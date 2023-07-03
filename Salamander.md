@@ -24,3 +24,6 @@ St:15 Dx:14 Co:12 In:2 Wi:2 Ch:1
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. Poisonous
+2. May confer 50% fire resistance

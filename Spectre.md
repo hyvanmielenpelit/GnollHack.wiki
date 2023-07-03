@@ -29,3 +29,5 @@ St:13 Dx:15 Co:15 In:11 Wi:9 Ch:4
 2. Does not eschew cursed items
 3. Eschews blessed items
 4. Does not eat
+## Corpse properties
+1. May confer an experiance level

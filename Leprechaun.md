@@ -18,3 +18,5 @@ St:3 Dx:14 Co:14 In:15 Wi:9 Ch:14
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. May confer teleportation

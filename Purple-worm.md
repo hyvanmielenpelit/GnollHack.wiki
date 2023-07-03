@@ -22,3 +22,5 @@ St:25 Dx:7 Co:25 In:1 Wi:1 Ch:1
 6. Lithovore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

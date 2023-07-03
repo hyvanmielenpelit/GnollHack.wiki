@@ -22,3 +22,5 @@ St:1 Dx:10 Co:2 In:2 Wi:2 Ch:1
 7. Carnivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer dexterity

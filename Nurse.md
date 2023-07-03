@@ -22,3 +22,8 @@ St:8 Dx:15 Co:12 In:10 Wi:11 Ch:11
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Cures blindness
+2. Zombifiable
+3. Mummifiable
+4. May confer poison resistance

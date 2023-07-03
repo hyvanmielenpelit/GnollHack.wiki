@@ -23,3 +23,5 @@ St:18/** Dx:14 Co:16 In:3 Wi:20 Ch:6
 5. Priest
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer wisdom

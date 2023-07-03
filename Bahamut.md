@@ -41,3 +41,5 @@ St:25 Dx:20 Co:25 In:23 Wi:25 Ch:25
 1. Vulnerable to cursed weapons
 2. Eschews cursed items
 3. Does not eat
+## Corpse properties
+1. May confer disintegration resistance

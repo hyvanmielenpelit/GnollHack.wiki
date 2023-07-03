@@ -23,3 +23,5 @@ St:18 Dx:7 Co:14 In:4 Wi:4 Ch:1
 8. Headless
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

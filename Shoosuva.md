@@ -33,3 +33,7 @@ St:18/** Dx:12 Co:19 In:16 Wi:14 Ch:3
 5. Eschews blessed items
 6. Does not eat
 7. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Poisonous
+2. Zombifiable
+3. Mummifiable

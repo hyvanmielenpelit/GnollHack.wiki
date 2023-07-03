@@ -4,7 +4,7 @@
 - **Armor class:** 10
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 20%
-- **Alignment:** Neutral
+- **Alignment:** Chaotic
 - **Size:** Medium-sized
 - **Number of attacks:** 3
 1. Claw, physical 8d2
@@ -24,3 +24,6 @@ St:15 Dx:15 Co:15 In:16 Wi:16 Ch:16
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable

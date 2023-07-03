@@ -22,3 +22,5 @@ St:19 Dx:12 Co:19 In:12 Wi:3 Ch:5
 5. Speaking
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

@@ -32,3 +32,9 @@ St:18 Dx:9 Co:25 In:1 Wi:1 Ch:1
 8. Headless
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Acidic
+2. May confer 50% fire resistance
+3. May confer 50% cold resistance
+4. May confer sleep resistance
+5. May confer 50% shock resistance

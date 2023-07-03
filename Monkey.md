@@ -20,3 +20,5 @@ St:6 Dx:18 Co:7 In:5 Wi:5 Ch:3
 4. Herbivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer dexterity

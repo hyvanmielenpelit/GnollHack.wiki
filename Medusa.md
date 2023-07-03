@@ -28,3 +28,7 @@ St:18/** Dx:16 Co:20 In:14 Wi:11 Ch:7
 7. Speaking
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Touching petrifies
+2. Poisonous
+3. May confer poison resistance

@@ -28,3 +28,5 @@ St:19 Dx:17 Co:19 In:15 Wi:11 Ch:6
 2. Does not eschew cursed items
 3. Eschews blessed items
 4. Does not eat
+## Corpse properties
+(None)

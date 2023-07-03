@@ -34,3 +34,7 @@ St:18/** Dx:12 Co:25 In:2 Wi:2 Ch:1
 11. 9-headed
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Reviving corpse
+2. Poisonous
+3. May confer poison resistance

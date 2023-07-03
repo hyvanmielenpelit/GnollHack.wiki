@@ -20,3 +20,5 @@ St:18/** Dx:11 Co:22 In:9 Wi:8 Ch:13
 5. Lord
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer constitution

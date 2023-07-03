@@ -20,3 +20,6 @@ St:7 Dx:9 Co:9 In:18 Wi:12 Ch:7
 4. Speaking
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Causes uncertain velocity
+2. May confer teleportation

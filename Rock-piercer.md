@@ -22,3 +22,5 @@ St:8 Dx:10 Co:9 In:1 Wi:1 Ch:1
 7. Stony
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

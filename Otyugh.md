@@ -22,3 +22,5 @@ St:16 Dx:12 Co:14 In:8 Wi:8 Ch:1
 5. Pitwalking
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Infected with terminal illness

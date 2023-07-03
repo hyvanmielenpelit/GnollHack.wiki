@@ -21,3 +21,5 @@ St:7 Dx:17 Co:12 In:4 Wi:3 Ch:1
 5. Bird or bird-like monster
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

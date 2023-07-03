@@ -25,3 +25,5 @@ St:19 Dx:16 Co:19 In:19 Wi:15 Ch:5
 6. Wooden
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

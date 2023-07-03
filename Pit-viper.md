@@ -24,3 +24,7 @@ St:9 Dx:12 Co:9 In:2 Wi:2 Ch:1
 8. Infravision
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Poisonous
+2. May confer dexterity
+3. May confer poison resistance

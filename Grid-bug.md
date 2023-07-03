@@ -18,3 +18,5 @@ St:1 Dx:7 Co:1 In:1 Wi:1 Ch:1
 ## Notable
 1. Eschews cursed items
 2. Does not eat
+## Corpse properties
+(None)

@@ -20,3 +20,7 @@ St:8 Dx:17 Co:15 In:10 Wi:12 Ch:11
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. May confer poison resistance
+2. May confer teleportation
+3. May confer teleport control

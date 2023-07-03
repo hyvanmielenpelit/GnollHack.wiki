@@ -29,3 +29,7 @@ St:15 Dx:7 Co:16 In:1 Wi:1 Ch:1
 9. Regenerates lost body parts
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Touching turns into green slime
+2. Poisonous
+3. Acidic

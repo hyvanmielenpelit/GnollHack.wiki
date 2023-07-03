@@ -25,3 +25,6 @@ St:24 Dx:20 Co:25 In:25 Wi:25 Ch:20
 1. Does not eschew cursed items
 2. Does not eat
 3. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable

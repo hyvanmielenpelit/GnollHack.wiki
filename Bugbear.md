@@ -21,3 +21,5 @@ St:18/31 Dx:9 Co:15 In:7 Wi:8 Ch:6
 6. Bear or bear-like monster
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+(None)

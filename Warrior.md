@@ -4,7 +4,7 @@
 - **Armor class:** 10
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 10%
-- **Alignment:** Neutral
+- **Alignment:** Chaotic
 - **Size:** Medium-sized
 - **Number of attacks:** 2
 1. By weapon, physical 1d8
@@ -23,3 +23,6 @@ St:15 Dx:15 Co:15 In:10 Wi:10 Ch:9
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable

@@ -27,3 +27,5 @@ St:19 Dx:16 Co:19 In:4 Wi:4 Ch:3
 5. Three-headed
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

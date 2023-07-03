@@ -19,3 +19,5 @@ St:18 Dx:12 Co:18 In:2 Wi:2 Ch:1
 3. Carnivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer 50% cold resistance

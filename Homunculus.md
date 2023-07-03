@@ -24,3 +24,7 @@ St:3 Dx:12 Co:12 In:15 Wi:1 Ch:1
 4. Eschews silver items
 5. Eschews blessed items
 6. Does not eat
+## Corpse properties
+1. Poisonous
+2. May confer sleep resistance
+3. May confer poison resistance

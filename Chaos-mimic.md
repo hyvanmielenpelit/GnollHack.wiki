@@ -31,3 +31,5 @@ St:20 Dx:9 Co:23 In:13 Wi:9 Ch:1
 12. Headless
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Causes mimicking

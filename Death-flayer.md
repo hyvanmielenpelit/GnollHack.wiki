@@ -39,3 +39,8 @@ St:18 Dx:18 Co:19 In:24 Wi:18 Ch:8
 2. Does not eschew cursed items
 3. Eschews blessed items
 4. Does not eat
+## Corpse properties
+1. Infected with terminal illness
+2. May confer intelligence
+3. May confer 50% fire resistance
+4. May confer 50% cold resistance

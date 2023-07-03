@@ -23,3 +23,5 @@ St:18/76 Dx:12 Co:21 In:16 Wi:12 Ch:10
 6. Two-headed
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer constitution

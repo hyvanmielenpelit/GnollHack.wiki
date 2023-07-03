@@ -28,3 +28,5 @@ St:23 Dx:15 Co:23 In:15 Wi:15 Ch:19
 4. Eschews silver items
 5. Eschews blessed items
 6. Does not eat
+## Corpse properties
+1. Poisonous

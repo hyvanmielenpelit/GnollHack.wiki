@@ -19,3 +19,5 @@ St:1 Dx:15 Co:8 In:2 Wi:2 Ch:1
 4. Shapeshifter
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Causes polymorph

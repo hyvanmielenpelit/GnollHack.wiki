@@ -22,3 +22,5 @@ St:23 Dx:9 Co:24 In:14 Wi:24 Ch:20
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. May confer wisdom

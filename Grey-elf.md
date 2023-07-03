@@ -24,3 +24,7 @@ St:15 Dx:17 Co:14 In:13 Wi:12 Ch:15
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable
+3. May confer sleep resistance

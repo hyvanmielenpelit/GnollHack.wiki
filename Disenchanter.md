@@ -18,3 +18,5 @@ St:14 Dx:13 Co:13 In:4 Wi:4 Ch:1
 2. Carnivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Removes random intrinsic

@@ -21,3 +21,5 @@ St:18/** Dx:14 Co:17 In:3 Wi:18 Ch:3
 4. Bear or bear-like monster
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer wisdom

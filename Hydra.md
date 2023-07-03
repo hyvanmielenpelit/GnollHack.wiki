@@ -30,3 +30,5 @@ St:18/** Dx:12 Co:23 In:2 Wi:2 Ch:1
 9. 7-headed
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

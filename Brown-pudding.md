@@ -28,3 +28,8 @@ St:9 Dx:7 Co:16 In:1 Wi:1 Ch:1
 9. Regenerates lost body parts
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Acidic
+2. May confer 50% cold resistance
+3. May confer 50% shock resistance
+4. May confer poison resistance

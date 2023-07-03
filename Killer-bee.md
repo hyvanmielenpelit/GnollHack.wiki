@@ -19,3 +19,6 @@ St:1 Dx:18 Co:8 In:1 Wi:1 Ch:1
 ## Notable
 1. Eschews cursed items
 2. Does not eat
+## Corpse properties
+1. Poisonous
+2. May confer poison resistance

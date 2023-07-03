@@ -30,3 +30,6 @@ St:18 Dx:13 Co:17 In:25 Wi:20 Ch:18
 2. Does not eschew cursed items
 3. Eschews blessed items
 4. Does not eat
+## Corpse properties
+1. May confer 50% fire resistance
+2. May confer 50% cold resistance

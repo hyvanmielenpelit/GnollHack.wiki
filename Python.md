@@ -25,3 +25,5 @@ St:18 Dx:12 Co:15 In:2 Wi:2 Ch:1
 9. Constrictor
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer dexterity

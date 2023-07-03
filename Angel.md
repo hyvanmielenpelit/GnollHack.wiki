@@ -31,3 +31,5 @@ St:20 Dx:16 Co:19 In:18 Wi:21 Ch:22
 1. Vulnerable to cursed weapons
 2. Eschews cursed items
 3. Does not eat
+## Corpse properties
+1. May confer wisdom

@@ -45,3 +45,11 @@ St:24 Dx:14 Co:24 In:20 Wi:18 Ch:20
 8. 5-headed
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Poisonous
+2. May confer 50% fire resistance
+3. May confer 50% cold resistance
+4. May confer sleep resistance
+5. May confer disintegration resistance
+6. May confer 50% shock resistance
+7. May confer poison resistance

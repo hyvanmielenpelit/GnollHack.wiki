@@ -18,3 +18,5 @@ St:10 Dx:17 Co:16 In:2 Wi:2 Ch:2
 3. Carnivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

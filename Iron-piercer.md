@@ -22,3 +22,5 @@ St:10 Dx:10 Co:10 In:1 Wi:1 Ch:1
 7. Iron
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

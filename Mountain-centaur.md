@@ -21,3 +21,5 @@ St:18/76 Dx:15 Co:17 In:9 Wi:8 Ch:8
 4. Herbivore
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+(None)

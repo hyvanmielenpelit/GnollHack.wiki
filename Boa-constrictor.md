@@ -26,3 +26,5 @@ St:18/** Dx:14 Co:18 In:2 Wi:2 Ch:1
 10. Constrictor
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

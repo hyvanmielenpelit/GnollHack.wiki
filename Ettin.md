@@ -24,3 +24,6 @@ St:19 Dx:14 Co:18 In:9 Wi:9 Ch:5
 ## Notable
 1. Eschews cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable

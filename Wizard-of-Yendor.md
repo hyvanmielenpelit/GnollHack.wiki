@@ -34,3 +34,8 @@ St:18 Dx:18 Co:21 In:24 Wi:23 Ch:18
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable
+3. May confer 50% fire resistance
+4. May confer poison resistance

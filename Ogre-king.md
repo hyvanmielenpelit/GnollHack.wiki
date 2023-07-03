@@ -21,3 +21,5 @@ St:19 Dx:12 Co:23 In:9 Wi:8 Ch:15
 5. Prince
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer constitution

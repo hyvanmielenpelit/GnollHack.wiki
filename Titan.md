@@ -23,3 +23,9 @@ St:25 Dx:18 Co:24 In:19 Wi:19 Ch:24
 7. Wizard
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer strength
+2. May confer constitution
+3. May confer intelligence
+4. May confer wisdom
+5. May confer charisma

@@ -25,3 +25,6 @@ St:9 Dx:9 Co:9 In:1 Wi:1 Ch:1
 7. Bird or bird-like monster
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Touching petrifies
+2. May confer poison resistance

@@ -20,3 +20,5 @@ St:18/** Dx:7 Co:15 In:5 Wi:5 Ch:3
 2. Infravision
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+(None)

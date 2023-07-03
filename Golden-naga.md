@@ -23,3 +23,6 @@ St:19 Dx:16 Co:18 In:15 Wi:18 Ch:15
 7. Speaking
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer wisdom
+2. May confer poison resistance

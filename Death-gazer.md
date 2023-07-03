@@ -42,3 +42,5 @@ St:12 Dx:6 Co:22 In:19 Wi:16 Ch:6
 2. Does not eschew cursed items
 3. Eschews blessed items
 4. Does not eat
+## Corpse properties
+1. Infected with terminal illness

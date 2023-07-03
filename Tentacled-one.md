@@ -27,3 +27,5 @@ St:14 Dx:15 Co:15 In:20 Wi:16 Ch:10
 8. Wizard
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer intelligence

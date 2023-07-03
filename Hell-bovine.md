@@ -22,3 +22,5 @@ St:19 Dx:12 Co:16 In:12 Wi:3 Ch:5
 4. Infravision
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

@@ -20,3 +20,5 @@ St:7 Dx:9 Co:12 In:10 Wi:12 Ch:12
 5. Speaking
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+(None)

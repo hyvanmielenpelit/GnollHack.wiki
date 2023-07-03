@@ -23,3 +23,5 @@ St:24 Dx:15 Co:21 In:6 Wi:9 Ch:3
 5. Vorpal vulnerable
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

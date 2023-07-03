@@ -21,3 +21,5 @@ St:18/** Dx:13 Co:17 In:7 Wi:7 Ch:3
 4. Herbivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+(None)

@@ -19,3 +19,5 @@ St:7 Dx:13 Co:8 In:11 Wi:12 Ch:16
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. May confer charisma

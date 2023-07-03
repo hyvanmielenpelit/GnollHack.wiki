@@ -24,3 +24,6 @@ St:9 Dx:14 Co:16 In:12 Wi:9 Ch:8
 2. Does not eschew cursed items
 3. Eschews lit items
 4. Does not eat
+## Corpse properties
+1. Poisonous
+2. May confer poison resistance

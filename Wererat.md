@@ -25,3 +25,8 @@ St:12 Dx:9 Co:12 In:10 Wi:10 Ch:7
 2. Does not eschew cursed items
 3. Eschews silver items
 4. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Infected with lycanthropy
+2. Poisonous
+3. Zombifiable
+4. Mummifiable

@@ -25,3 +25,9 @@ St:18/51 Dx:7 Co:16 In:1 Wi:1 Ch:1
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. May confer 50% fire resistance
+2. May confer 50% cold resistance
+3. May confer sleep resistance
+4. May confer 50% shock resistance
+5. May confer poison resistance

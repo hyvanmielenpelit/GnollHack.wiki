@@ -20,3 +20,5 @@ St:15 Dx:22 Co:17 In:7 Wi:7 Ch:2
 5. Bat
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. Stunning

@@ -19,3 +19,5 @@ St:18/** Dx:14 Co:19 In:10 Wi:15 Ch:18
 3. Herbivore
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer poison resistance

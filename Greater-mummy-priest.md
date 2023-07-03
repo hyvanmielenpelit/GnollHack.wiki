@@ -29,3 +29,5 @@ St:18/** Dx:14 Co:16 In:10 Wi:18 Ch:10
 2. Does not eschew cursed items
 3. Eschews blessed items
 4. Does not eat
+## Corpse properties
+1. Infected with mummy rot

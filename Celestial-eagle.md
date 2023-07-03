@@ -24,3 +24,5 @@ St:14 Dx:16 Co:12 In:3 Wi:8 Ch:1
 1. Vulnerable to cursed weapons
 2. Eschews cursed items
 3. Does not eat
+## Corpse properties
+(None)

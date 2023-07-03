@@ -22,3 +22,6 @@ St:6 Dx:9 Co:9 In:12 Wi:9 Ch:12
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Zombifiable
+2. Mummifiable

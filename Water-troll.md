@@ -24,3 +24,5 @@ St:18/76 Dx:12 Co:19 In:6 Wi:4 Ch:4
 7. Revives from dead
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. Reviving corpse

@@ -23,3 +23,5 @@ St:18/** Dx:15 Co:15 In:1 Wi:1 Ch:1
 7. Carnivore
 ## Notable
 1. Eschews cursed items
+## Corpse properties
+1. May confer 50% shock resistance

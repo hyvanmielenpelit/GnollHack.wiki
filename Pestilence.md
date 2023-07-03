@@ -34,3 +34,7 @@ St:18/** Dx:10 Co:10 In:19 Wi:19 Ch:1
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. Non-rotting corpse
+2. Reviving corpse
+3. Instantly fatal

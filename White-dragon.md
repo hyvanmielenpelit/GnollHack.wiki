@@ -27,3 +27,5 @@ St:21 Dx:16 Co:20 In:19 Wi:16 Ch:18
 6. Speaking
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer 50% cold resistance

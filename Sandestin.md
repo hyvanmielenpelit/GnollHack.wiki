@@ -22,3 +22,5 @@ St:17 Dx:17 Co:17 In:17 Wi:17 Ch:17
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+1. Causes polymorph

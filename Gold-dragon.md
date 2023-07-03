@@ -35,3 +35,5 @@ St:24 Dx:18 Co:20 In:19 Wi:20 Ch:20
 1. Vulnerable to cursed weapons
 2. Eschews cursed items
 3. Does not eat
+## Corpse properties
+1. May confer 50% fire resistance

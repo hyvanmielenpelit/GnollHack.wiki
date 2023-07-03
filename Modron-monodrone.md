@@ -19,3 +19,5 @@ St:14 Dx:9 Co:9 In:3 Wi:3 Ch:3
 ## Notable
 1. Does not eschew cursed items
 2. Does not eat
+## Corpse properties
+(None)

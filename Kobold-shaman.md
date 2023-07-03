@@ -22,3 +22,7 @@ St:6 Dx:11 Co:11 In:12 Wi:13 Ch:7
 ## Notable
 1. Does not eschew cursed items
 2. Zombifiable and mummifiable corpse
+## Corpse properties
+1. Poisonous
+2. Zombifiable
+3. Mummifiable

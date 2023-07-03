@@ -26,3 +26,5 @@ St:20 Dx:15 Co:17 In:19 Wi:18 Ch:19
 6. Speaking
 ## Notable
 1. Does not eschew cursed items
+## Corpse properties
+1. May confer 50% shock resistance
