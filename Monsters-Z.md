@@ -1,2 +1,2 @@
 ## Z
-- [Zruty](monsters/Zruty.md)
+- [Zruty](monsters/Zruty.md?raw=0)
