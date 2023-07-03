@@ -2,9 +2,9 @@
 Armored clerical spell caster, who automatically identifies the beautitude of items.
 
 ## Allowed Races
-- [[Human]]
-- [[Elf]]
-- [[Gnoll]]
+- [[Human race]]
+- [[Elf race]]
+- [[Gnoll race]]
 
 ## Allowed Genders
 - Male
