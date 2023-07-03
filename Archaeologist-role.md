@@ -2,8 +2,8 @@
 Lightly equipped explorer. The archaeologist starts with a touchstone, which can be used to identify gems.
 
 ## Allowed Races
-- [[Human]]
-- [[Dwarf]]
+- [[Human race]]
+- [[Dwarf race]]
 
 ## Allowed Genders
 - Male
