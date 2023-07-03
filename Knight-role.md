@@ -2,8 +2,8 @@
 Heavely armored melee warrior, adept at riding.
 
 ## Allowed Races
-- [[Human]]
-- [[Dwarf]]
+- [[Human race]]
+- [[Dwarf race]]
 
 ## Allowed Genders
 - Male
