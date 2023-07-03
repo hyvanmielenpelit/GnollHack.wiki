@@ -2,9 +2,9 @@
 Versatile warrior, adept at melee and ranged combat and at disarming traps.
 
 ## Allowed Races
-- [[Human]]
-- [[Gnoll]]
-- [[Orc]]
+- [[Human race]]
+- [[Gnoll race]]
+- [[Orc race]]
 
 ## Allowed Genders
 - Male
