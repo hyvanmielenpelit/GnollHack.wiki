@@ -3,7 +3,7 @@
 - **Mana cost:** 4.0
 - **Casting time:** 1 round
 - **Cooldown:** None
-- **Targeting:** Ray that explodes on hit
+- **Targeting:** Ray in selected direction
 - **Range:** 50'
 - **Damage:** 3d5
 - **Level bonus:** 1d5 per 8 caster levels

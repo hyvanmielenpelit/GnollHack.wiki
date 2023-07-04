@@ -3,7 +3,7 @@
 - **Mana cost:** 10.0
 - **Casting time:** 1 round
 - **Cooldown:** None
-- **Targeting:** Ray that explodes on hit
+- **Targeting:** Ray in selected direction
 - **Range:** 50'
 - **Effect type:** Digs stone
 - **Train chance:** 100%

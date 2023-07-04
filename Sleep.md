@@ -3,7 +3,7 @@
 - **Mana cost:** 30.0
 - **Casting time:** 1 round
 - **Cooldown:** None
-- **Targeting:** Ray that explodes on hit
+- **Targeting:** Ray in selected direction
 - **Range:** 60'
 - **Effect type:** Sleeping
 - **Duration:** 2d6+7 rounds

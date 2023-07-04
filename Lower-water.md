@@ -3,7 +3,7 @@
 - **Mana cost:** 40.0
 - **Casting time:** 1 round
 - **Cooldown:** None
-- **Targeting:** Ray that explodes on hit
+- **Targeting:** Ray in selected direction
 - **Range:** 50'
 - **Damage:** 6d6
 - **Effect type:** Evaporates water

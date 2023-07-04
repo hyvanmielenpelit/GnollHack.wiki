@@ -3,7 +3,7 @@
 - **Mana cost:** 150
 - **Casting time:** 1 round
 - **Cooldown:** None
-- **Targeting:** Ray that explodes on hit
+- **Targeting:** Ray in selected direction
 - **Range:** 40'
 - **Effect type:** Disintegration
 - **Train chance:** 100%
