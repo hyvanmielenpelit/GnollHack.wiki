@@ -1,6 +1,6 @@
 ## Level 8 celestial spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 176
+- **Mana cost:** 160
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

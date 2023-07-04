@@ -1,6 +1,6 @@
 ## Level 2 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 35.2
+- **Mana cost:** 32.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

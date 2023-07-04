@@ -1,6 +1,6 @@
 ## Level 6 celestial spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 27.6
+- **Mana cost:** 25.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch

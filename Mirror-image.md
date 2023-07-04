@@ -1,6 +1,6 @@
 ## Level 1 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 6.6
+- **Mana cost:** 6.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

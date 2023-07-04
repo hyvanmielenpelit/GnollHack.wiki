@@ -1,6 +1,6 @@
 ## Level 4 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 33.0
+- **Mana cost:** 30.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

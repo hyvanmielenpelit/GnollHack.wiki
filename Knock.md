@@ -1,6 +1,6 @@
 ## Minor transmutation cantrip
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 4.4
+- **Mana cost:** 4.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

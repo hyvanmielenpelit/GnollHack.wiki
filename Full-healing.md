@@ -1,6 +1,6 @@
 ## Level 9 healing spell
 - **Attributes:** Wisdom
-- **Mana cost:** 165
+- **Mana cost:** 150
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction

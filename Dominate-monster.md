@@ -1,6 +1,6 @@
 ## Level 7 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 132
+- **Mana cost:** 120
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

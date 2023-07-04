@@ -1,6 +1,6 @@
 ## Major divination cantrip
 - **Attributes:** Higher of intelligence, wisdom, and charisma
-- **Mana cost:** 2.2
+- **Mana cost:** 2.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

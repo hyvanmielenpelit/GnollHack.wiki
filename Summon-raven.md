@@ -1,6 +1,6 @@
 ## Major nature cantrip
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 17.6
+- **Mana cost:** 16.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

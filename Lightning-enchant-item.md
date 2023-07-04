@@ -1,6 +1,6 @@
 ## Level 3 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 44.0
+- **Mana cost:** 40.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

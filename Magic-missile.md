@@ -1,6 +1,6 @@
 ## Major arcane cantrip
 - **Attributes:** Intelligence
-- **Mana cost:** 4.4
+- **Mana cost:** 4.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

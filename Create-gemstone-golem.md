@@ -1,6 +1,6 @@
 ## Level 5 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 88.0
+- **Mana cost:** 80.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

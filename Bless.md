@@ -1,6 +1,6 @@
 ## Level 3 clerical spell
 - **Attributes:** Wisdom
-- **Mana cost:** 22.0
+- **Mana cost:** 20.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
@@ -10,4 +10,4 @@
 1. a noncursed opal
 2. a noncursed holy symbol as a catalyst
 ## Description
-Blesses on object
+Blesses one object

@@ -1,6 +1,6 @@
 ## Level 5 clerical spell
 - **Attributes:** Wisdom
-- **Mana cost:** 22.0
+- **Mana cost:** 20.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Target selected on screen

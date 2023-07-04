@@ -1,6 +1,6 @@
 ## Level 2 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 8.8
+- **Mana cost:** 8.0
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction

@@ -1,6 +1,6 @@
 ## Level 12 celestial spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 660
+- **Mana cost:** 600
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

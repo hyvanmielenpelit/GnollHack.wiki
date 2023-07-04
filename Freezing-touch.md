@@ -1,6 +1,6 @@
 ## Level 4 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 16.5
+- **Mana cost:** 15.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch

@@ -1,6 +1,6 @@
 ## Level 4 divination spell
 - **Attributes:** Higher of intelligence, wisdom, and charisma
-- **Mana cost:** 33.0
+- **Mana cost:** 30.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

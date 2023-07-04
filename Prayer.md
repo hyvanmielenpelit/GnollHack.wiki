@@ -1,6 +1,6 @@
 ## Level 8 clerical spell
 - **Attributes:** Wisdom
-- **Mana cost:** 176
+- **Mana cost:** 160
 - **Casting time:** 1 round
 - **Cooldown:** 175 rounds
 - **Targeting:** None

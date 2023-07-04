@@ -1,6 +1,6 @@
 ## Level 9 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 55.1
+- **Mana cost:** 50.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

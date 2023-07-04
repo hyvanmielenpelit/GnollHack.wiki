@@ -1,6 +1,6 @@
 ## Level 6 nature spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 110
+- **Mana cost:** 100
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

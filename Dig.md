@@ -1,6 +1,6 @@
 ## Level 2 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 11.0
+- **Mana cost:** 10.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

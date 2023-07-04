@@ -1,6 +1,6 @@
 ## Level 1 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 6.6
+- **Mana cost:** 6.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

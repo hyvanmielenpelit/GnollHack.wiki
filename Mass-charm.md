@@ -1,6 +1,6 @@
 ## Level 10 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 165
+- **Mana cost:** 150
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Target selected on screen

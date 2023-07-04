@@ -1,6 +1,6 @@
 ## Level 11 nature spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 220
+- **Mana cost:** 200
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

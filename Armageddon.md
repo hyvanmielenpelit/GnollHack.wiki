@@ -1,6 +1,6 @@
 ## Level 12 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 660
+- **Mana cost:** 600
 - **Casting time:** 1 round
 - **Cooldown:** 50 rounds
 - **Targeting:** None

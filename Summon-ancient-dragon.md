@@ -1,6 +1,6 @@
 ## Level 8 conjuration spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 176
+- **Mana cost:** 160
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

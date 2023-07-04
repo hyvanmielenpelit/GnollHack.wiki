@@ -1,6 +1,6 @@
 ## Level 6 divination spell
 - **Attributes:** Higher of intelligence, wisdom, and charisma
-- **Mana cost:** 66.0
+- **Mana cost:** 60.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

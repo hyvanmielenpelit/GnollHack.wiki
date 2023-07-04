@@ -1,6 +1,6 @@
 ## Level 2 conjuration spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 17.6
+- **Mana cost:** 16.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Target selected on screen

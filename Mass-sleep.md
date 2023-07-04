@@ -1,6 +1,6 @@
 ## Level 6 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 55.1
+- **Mana cost:** 50.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

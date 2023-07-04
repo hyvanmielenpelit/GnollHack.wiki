@@ -1,6 +1,6 @@
 ## Level 2 clerical spell
 - **Attributes:** Wisdom
-- **Mana cost:** 16.5
+- **Mana cost:** 15.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

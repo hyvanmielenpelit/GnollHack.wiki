@@ -1,6 +1,6 @@
 ## Level 7 healing spell
 - **Attributes:** Wisdom
-- **Mana cost:** 49.6
+- **Mana cost:** 45.0
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction

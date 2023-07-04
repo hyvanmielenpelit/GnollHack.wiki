@@ -1,6 +1,6 @@
 ## Level 1 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 13.2
+- **Mana cost:** 12.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

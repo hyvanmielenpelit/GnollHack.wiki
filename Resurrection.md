@@ -1,6 +1,6 @@
 ## Level 6 clerical spell
 - **Attributes:** Wisdom
-- **Mana cost:** 55.1
+- **Mana cost:** 50.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

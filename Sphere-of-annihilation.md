@@ -1,6 +1,6 @@
 ## Level 12 conjuration spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 330
+- **Mana cost:** 300
 - **Casting time:** 1 round
 - **Cooldown:** 50 rounds
 - **Targeting:** None

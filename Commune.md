@@ -1,6 +1,6 @@
 ## Minor clerical cantrip
 - **Attributes:** Wisdom
-- **Mana cost:** 4.4
+- **Mana cost:** 4.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

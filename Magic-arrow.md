@@ -1,6 +1,6 @@
 ## Minor arcane cantrip
 - **Attributes:** Intelligence
-- **Mana cost:** 2.2
+- **Mana cost:** 2.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

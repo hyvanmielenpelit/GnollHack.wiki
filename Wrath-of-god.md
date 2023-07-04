@@ -1,6 +1,6 @@
 ## Level 9 celestial spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 55.1
+- **Mana cost:** 50.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

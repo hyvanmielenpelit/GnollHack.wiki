@@ -1,6 +1,6 @@
 ## Level 7 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 33.0
+- **Mana cost:** 30.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

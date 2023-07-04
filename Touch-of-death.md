@@ -1,6 +1,6 @@
 ## Level 8 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 88.0
+- **Mana cost:** 80.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch

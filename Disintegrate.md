@@ -1,6 +1,6 @@
 ## Level 10 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 165
+- **Mana cost:** 150
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

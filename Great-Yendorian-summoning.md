@@ -1,6 +1,6 @@
 ## Level 9 conjuration spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 220
+- **Mana cost:** 200
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None

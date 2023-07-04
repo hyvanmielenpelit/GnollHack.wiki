@@ -1,6 +1,6 @@
 ## Level 2 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 8.8
+- **Mana cost:** 8.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch

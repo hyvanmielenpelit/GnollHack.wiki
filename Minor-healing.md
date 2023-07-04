@@ -1,6 +1,6 @@
 ## Minor healing cantrip
 - **Attributes:** Wisdom
-- **Mana cost:** 3.3
+- **Mana cost:** 3.0
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction

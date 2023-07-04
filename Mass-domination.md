@@ -1,6 +1,6 @@
 ## Level 11 enchantment spell
 - **Attributes:** Higher of intelligence and charisma
-- **Mana cost:** 440
+- **Mana cost:** 400
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Target selected on screen

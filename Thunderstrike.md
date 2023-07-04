@@ -1,6 +1,6 @@
 ## Level 8 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 44.0
+- **Mana cost:** 40.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit

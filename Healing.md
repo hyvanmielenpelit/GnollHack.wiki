@@ -1,6 +1,6 @@
 ## Level 1 healing spell
 - **Attributes:** Wisdom
-- **Mana cost:** 9.9
+- **Mana cost:** 9.0
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction

@@ -1,6 +1,6 @@
 ## Level 6 transmutation spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 55.1
+- **Mana cost:** 50.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** 1/4/7 targets in selected direction depending on blessedness

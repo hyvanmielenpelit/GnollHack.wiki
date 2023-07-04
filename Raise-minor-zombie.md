@@ -1,6 +1,6 @@
 ## Major necromancy cantrip
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 8.8
+- **Mana cost:** 8.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

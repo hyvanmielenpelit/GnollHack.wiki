@@ -1,6 +1,6 @@
 ## Level 6 arcane spell
 - **Attributes:** Intelligence
-- **Mana cost:** 27.6
+- **Mana cost:** 25.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch

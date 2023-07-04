@@ -1,6 +1,6 @@
 ## Level 10 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 132
+- **Mana cost:** 120
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

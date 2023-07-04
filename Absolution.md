@@ -1,6 +1,6 @@
 ## Level 7 clerical spell
 - **Attributes:** Wisdom
-- **Mana cost:** 132
+- **Mana cost:** 120
 - **Casting time:** 1 round
 - **Cooldown:** 1000 rounds
 - **Targeting:** None

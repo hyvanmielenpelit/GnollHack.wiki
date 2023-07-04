@@ -1,6 +1,6 @@
 ## Level 4 necromancy spell
 - **Attributes:** Higher of wisdom and charisma
-- **Mana cost:** 16.5
+- **Mana cost:** 15.0
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction

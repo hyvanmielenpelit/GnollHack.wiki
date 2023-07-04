@@ -1,6 +1,6 @@
 ## Level 5 divination spell
 - **Attributes:** Higher of intelligence, wisdom, and charisma
-- **Mana cost:** 44.0
+- **Mana cost:** 40.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
