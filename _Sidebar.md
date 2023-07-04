@@ -5,4 +5,5 @@
 * [[Items]]
 * [[Artifacts]]
 * [[Spells]]
+* [[Monsters]]
 * [[Contact Information]]
