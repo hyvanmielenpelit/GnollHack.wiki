@@ -26,4 +26,4 @@ St:16 Dx:8 Co:16 In:8 Wi:9 Ch:7
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Dwarf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dwarf/dwarf.png)
+![Dwarf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dwarf/dwarf.png) ![Dwarf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dwarf/dwarf_female.png)

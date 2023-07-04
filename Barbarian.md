@@ -27,4 +27,4 @@ St:18 Dx:9 Co:16 In:7 Wi:10 Ch:7
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Barbarian](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/barbarian/barbarian.png)
+![Barbarian](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/barbarian/barbarian.png) ![Barbarian](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/barbarian/barbarian_female.png)

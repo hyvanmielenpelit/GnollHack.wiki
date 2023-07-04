@@ -26,4 +26,4 @@ St:18 Dx:14 Co:18 In:15 Wi:16 Ch:17
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Smith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/smith/smith.png)
+![Smith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/smith/smith.png) ![Smith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/smith/smith_female.png)

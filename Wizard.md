@@ -26,4 +26,4 @@ St:8 Dx:12 Co:9 In:18 Wi:11 Ch:11
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Wizard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wizard/wizard.png)
+![Wizard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wizard/wizard.png) ![Wizard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wizard/wizard_female.png)

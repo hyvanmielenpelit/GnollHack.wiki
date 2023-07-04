@@ -30,4 +30,4 @@ St:11 Dx:16 Co:14 In:17 Wi:17 Ch:19
 2. Mummifiable
 3. May confer sleep resistance
 ## Picture
-![Elven bard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elven_bard/elven_bard.png)
+![Elven bard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elven_bard/elven_bard.png) ![Elven bard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elven_bard/elven_bard_female.png)

@@ -30,4 +30,4 @@ St:19 Dx:16 Co:18 In:16 Wi:20 Ch:16
 2. May confer wisdom
 3. May confer poison resistance
 ## Picture
-![Guardian naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/guardian_naga/guardian_naga.png)
+![Guardian naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/guardian_naga/guardian_naga.png) ![Guardian naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/guardian_naga/guardian_naga_female.png)

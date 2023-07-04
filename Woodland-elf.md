@@ -29,4 +29,4 @@ St:12 Dx:15 Co:10 In:11 Wi:10 Ch:12
 2. Mummifiable
 3. May confer sleep resistance
 ## Picture
-![Woodland-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/woodland-elf/woodland-elf.png)
+![Woodland-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/woodland-elf/woodland-elf.png) ![Woodland-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/woodland-elf/woodland-elf_female.png)

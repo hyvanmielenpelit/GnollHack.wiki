@@ -36,4 +36,4 @@ St:18/** Dx:14 Co:15 In:15 Wi:13 Ch:16
 2. Zombifiable
 3. Mummifiable
 ## Picture
-![Vampire](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vampire/vampire.png)
+![Vampire](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vampire/vampire.png) ![Vampire](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vampire/vampire_female.png)

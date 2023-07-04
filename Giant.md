@@ -26,4 +26,4 @@ St:19 Dx:8 Co:16 In:8 Wi:8 Ch:9
 2. Mummifiable
 3. May confer strength
 ## Picture
-![Giant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant/giant.png)
+![Giant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant/giant.png) ![Giantess](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant/giant_female.png)

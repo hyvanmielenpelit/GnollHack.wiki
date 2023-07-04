@@ -32,4 +32,4 @@ St:19 Dx:13 Co:18 In:10 Wi:10 Ch:9
 3. Zombifiable
 4. Mummifiable
 ## Picture
-![Werebear](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/werebear/werebear.png)
+![Werebear](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/werebear/werebear.png) ![Werebear](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/werebear/werebear_female.png)

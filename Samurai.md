@@ -27,4 +27,4 @@ St:17 Dx:15 Co:17 In:9 Wi:9 Ch:10
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Samurai](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/samurai/samurai.png)
+![Samurai](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/samurai/samurai.png) ![Samurai](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/samurai/samurai_female.png)

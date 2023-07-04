@@ -27,4 +27,4 @@ St:18/76 Dx:14 Co:18 In:9 Wi:10 Ch:11
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Watch captain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/watch_captain/watch_captain.png)
+![Watch captain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/watch_captain/watch_captain.png) ![Watch captain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/watch_captain/watch_captain_female.png)

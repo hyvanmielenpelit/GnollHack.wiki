@@ -31,4 +31,4 @@ St:12 Dx:15 Co:15 In:17 Wi:14 Ch:18
 2. Mummifiable
 3. May confer sleep resistance
 ## Picture
-![Elf-lord](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf-lord/elf-lord.png)
+![Elf-lord](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf-lord/elf-lord.png) ![Elf-lady](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf-lord/elf-lord_female.png)

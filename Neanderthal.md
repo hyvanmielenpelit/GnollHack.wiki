@@ -26,4 +26,4 @@ St:15 Dx:9 Co:15 In:8 Wi:8 Ch:9
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Neanderthal](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neanderthal/neanderthal.png)
+![Neanderthal](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neanderthal/neanderthal.png) ![Neanderthal](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neanderthal/neanderthal_female.png)

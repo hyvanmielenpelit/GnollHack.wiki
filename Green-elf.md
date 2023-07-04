@@ -29,4 +29,4 @@ St:14 Dx:16 Co:12 In:11 Wi:10 Ch:13
 2. Mummifiable
 3. May confer sleep resistance
 ## Picture
-![Green-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/green-elf/green-elf.png)
+![Green-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/green-elf/green-elf.png) ![Green-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/green-elf/green-elf_female.png)

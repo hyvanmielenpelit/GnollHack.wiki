@@ -32,4 +32,4 @@ St:18 Dx:16 Co:18 In:14 Wi:10 Ch:5
 ## Corpse properties
 1. May confer an experiance level
 ## Picture
-![King wraith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/king_wraith/king_wraith.png)
+![King wraith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/king_wraith/king_wraith.png) ![Queen wraith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/king_wraith/king_wraith_female.png)

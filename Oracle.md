@@ -26,4 +26,4 @@ St:9 Dx:9 Co:18 In:20 Wi:20 Ch:18
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Oracle](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/oracle/oracle.png)
+![Oracle](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/oracle/oracle.png) ![Oracle](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/oracle/oracle_female.png)

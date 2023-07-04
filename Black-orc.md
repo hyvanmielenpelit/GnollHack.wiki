@@ -26,4 +26,4 @@ St:18 Dx:14 Co:17 In:9 Wi:8 Ch:7
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Black orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_orc/black_orc.png)
+![Black orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_orc/black_orc.png) ![Black orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_orc/black_orc_female.png)

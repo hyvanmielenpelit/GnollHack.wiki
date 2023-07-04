@@ -28,4 +28,4 @@ St:15 Dx:15 Co:15 In:16 Wi:16 Ch:16
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Abbot](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/abbot/abbot.png)
+![Abbot](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/abbot/abbot.png) ![Abbess](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/abbot/abbot_female.png)

@@ -27,4 +27,4 @@ St:18/76 Dx:14 Co:17 In:9 Wi:10 Ch:11
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Lieutenant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lieutenant/lieutenant.png)
+![Lieutenant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lieutenant/lieutenant.png) ![Lieutenant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lieutenant/lieutenant_female.png)

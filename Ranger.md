@@ -26,4 +26,4 @@ St:15 Dx:18 Co:15 In:9 Wi:11 Ch:9
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Ranger](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ranger/ranger.png)
+![Ranger](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ranger/ranger.png) ![Ranger](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ranger/ranger_female.png)

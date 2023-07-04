@@ -27,4 +27,4 @@ St:14 Dx:17 Co:13 In:10 Wi:10 Ch:9
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Hunter](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hunter/hunter.png)
+![Hunter](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hunter/hunter.png) ![Hunter](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hunter/hunter_female.png)

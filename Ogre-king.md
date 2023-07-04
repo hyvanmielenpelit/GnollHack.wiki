@@ -24,4 +24,4 @@ St:19 Dx:12 Co:23 In:9 Wi:8 Ch:15
 ## Corpse properties
 1. May confer constitution
 ## Picture
-![Ogre king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ogre_king/ogre_king.png)
+![Ogre king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ogre_king/ogre_king.png) ![Ogre queen](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ogre_king/ogre_king_female.png)

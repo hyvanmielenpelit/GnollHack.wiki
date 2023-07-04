@@ -24,4 +24,4 @@ St:15 Dx:15 Co:15 In:21 Wi:18 Ch:15
 1. Causes uncertain velocity
 2. May confer teleportation
 ## Picture
-![Elder quantum mechanic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elder_quantum_mechanic/elder_quantum_mechanic.png)
+![Elder quantum mechanic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elder_quantum_mechanic/elder_quantum_mechanic.png) ![Elder quantum mechanic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elder_quantum_mechanic/elder_quantum_mechanic_female.png)

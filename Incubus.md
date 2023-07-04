@@ -31,4 +31,4 @@ St:15 Dx:15 Co:15 In:16 Wi:13 Ch:18
 ## Corpse properties
 1. Poisonous
 ## Picture
-![Incubus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/incubus/incubus.png)
+![Incubus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/incubus/incubus.png) ![Succubus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/incubus/incubus_female.png)

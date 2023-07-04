@@ -26,4 +26,4 @@ St:18 Dx:17 Co:18 In:14 Wi:15 Ch:15
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Chieftain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/chieftain/chieftain.png)
+![Chieftain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/chieftain/chieftain.png) ![Chieftain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/chieftain/chieftain_female.png)

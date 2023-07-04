@@ -26,4 +26,4 @@ St:16 Dx:12 Co:15 In:8 Wi:7 Ch:7
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc/orc.png)
+![Orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc/orc.png) ![Orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc/orc_female.png)

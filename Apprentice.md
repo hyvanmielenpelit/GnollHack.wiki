@@ -4,7 +4,7 @@
 - **Armor class:** 10
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 30%
-- **Alignment:** Neutral
+- **Alignment:** Chaotic
 - **Size:** Medium-sized
 - **Number of attacks:** 2
 1. By weapon, physical 1d6
@@ -27,4 +27,4 @@ St:9 Dx:9 Co:9 In:15 Wi:15 Ch:11
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Apprentice](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/apprentice/apprentice.png)
+![Apprentice](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/apprentice/apprentice.png) ![Apprentice](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/apprentice/apprentice_female.png)

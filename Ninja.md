@@ -27,4 +27,4 @@ St:17 Dx:18 Co:15 In:11 Wi:10 Ch:9
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Ninja](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ninja/ninja.png)
+![Ninja](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ninja/ninja.png) ![Ninja](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ninja/ninja_female.png)

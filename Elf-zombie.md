@@ -31,4 +31,4 @@ St:17 Dx:3 Co:14 In:1 Wi:1 Ch:1
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Elf zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf_zombie/elf_zombie.png)
+![Elf zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf_zombie/elf_zombie.png) ![Elf zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf_zombie/elf_zombie_female.png)

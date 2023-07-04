@@ -27,4 +27,4 @@ St:17 Dx:14 Co:15 In:10 Wi:11 Ch:11
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Valkyrie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/valkyrie/valkyrie.png)
+![Valkyrie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/valkyrie/valkyrie.png) ![Valkyrie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/valkyrie/valkyrie_female.png)

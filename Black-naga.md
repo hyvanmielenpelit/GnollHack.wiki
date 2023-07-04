@@ -29,4 +29,4 @@ St:18/** Dx:16 Co:17 In:15 Wi:17 Ch:14
 2. May confer wisdom
 3. May confer poison resistance
 ## Picture
-![Black naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_naga/black_naga.png)
+![Black naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_naga/black_naga.png) ![Black naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_naga/black_naga_female.png)
