@@ -33,3 +33,5 @@ St:9 Dx:9 Co:9 In:10 Wi:3 Ch:6
 4. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Ghost](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ghost/ghost.png)

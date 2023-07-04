@@ -34,3 +34,5 @@ St:15 Dx:7 Co:17 In:1 Wi:1 Ch:1
 2. May confer 50% cold resistance
 3. May confer 50% shock resistance
 4. May confer poison resistance
+## Picture
+![Black pudding](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_pudding/black_pudding.png)

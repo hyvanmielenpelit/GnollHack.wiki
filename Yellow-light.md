@@ -35,3 +35,5 @@ St:1 Dx:12 Co:14 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Yellow light](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/yellow_light/yellow_light.png)

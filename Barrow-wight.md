@@ -29,3 +29,5 @@ St:17 Dx:11 Co:14 In:8 Wi:8 Ch:3
 4. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Barrow wight](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/barrow_wight/barrow_wight.png)

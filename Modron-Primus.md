@@ -32,3 +32,5 @@ St:23 Dx:23 Co:23 In:25 Wi:25 Ch:25
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Modron Primus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/modron_Primus/modron_Primus.png)

@@ -25,3 +25,5 @@ St:1 Dx:7 Co:14 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Flaming sphere](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/flaming_sphere/flaming_sphere.png)

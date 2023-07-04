@@ -31,3 +31,5 @@ St:22 Dx:3 Co:16 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Giant skeleton](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant_skeleton/giant_skeleton.png)

@@ -30,3 +30,5 @@ St:18 Dx:14 Co:18 In:6 Wi:2 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Air elemental](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/air_elemental/air_elemental.png)

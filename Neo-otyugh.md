@@ -26,3 +26,5 @@ St:18/50 Dx:14 Co:18 In:14 Wi:14 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. Infected with terminal illness
+## Picture
+![Neo-otyugh](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neo-otyugh/neo-otyugh.png)

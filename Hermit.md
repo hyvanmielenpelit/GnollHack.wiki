@@ -25,3 +25,5 @@ St:15 Dx:15 Co:15 In:15 Wi:18 Ch:15
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Hermit](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hermit/hermit.png)

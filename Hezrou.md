@@ -30,3 +30,5 @@ St:19 Dx:13 Co:19 In:7 Wi:6 Ch:4
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Hezrou](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hezrou/hezrou.png)

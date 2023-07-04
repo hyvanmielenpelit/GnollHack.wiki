@@ -25,3 +25,5 @@ St:13 Dx:7 Co:24 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Non-rotting corpse
 2. May confer intelligence
+## Picture
+![Black lichen](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_lichen/black_lichen.png)

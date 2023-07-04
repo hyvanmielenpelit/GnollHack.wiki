@@ -22,3 +22,5 @@ St:1 Dx:9 Co:1 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. May confer poison resistance
+## Picture
+![Centipede](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/centipede/centipede.png)

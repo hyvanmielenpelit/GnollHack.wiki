@@ -30,3 +30,5 @@ St:16 Dx:7 Co:15 In:20 Wi:16 Ch:12
 4. Does not eat
 ## Corpse properties
 1. May confer 50% cold resistance
+## Picture
+![Demilich](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/demilich/demilich.png)

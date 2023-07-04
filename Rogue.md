@@ -26,3 +26,5 @@ St:10 Dx:18 Co:10 In:10 Wi:9 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Rogue](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/rogue/rogue.png)

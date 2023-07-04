@@ -44,3 +44,5 @@ St:12 Dx:6 Co:22 In:19 Wi:16 Ch:6
 4. Does not eat
 ## Corpse properties
 1. Infected with terminal illness
+## Picture
+![Death gazer](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/death_gazer/death_gazer.png)

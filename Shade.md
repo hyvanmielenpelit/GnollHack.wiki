@@ -38,3 +38,5 @@ St:9 Dx:9 Co:9 In:10 Wi:3 Ch:3
 6. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Shade](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/shade/shade.png)

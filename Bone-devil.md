@@ -28,3 +28,5 @@ St:20 Dx:20 Co:20 In:12 Wi:9 Ch:11
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Bone devil](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/bone_devil/bone_devil.png)

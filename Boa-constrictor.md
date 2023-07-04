@@ -28,3 +28,5 @@ St:18/** Dx:14 Co:18 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Boa constrictor](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/boa_constrictor/boa_constrictor.png)

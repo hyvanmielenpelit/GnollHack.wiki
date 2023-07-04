@@ -22,3 +22,5 @@ St:6 Dx:9 Co:9 In:2 Wi:2 Ch:1
 2. Loves cursed food
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Hell hound pup](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hell_hound_pup/hell_hound_pup.png)

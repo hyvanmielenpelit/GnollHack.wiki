@@ -25,3 +25,5 @@ St:7 Dx:7 Co:18 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Non-rotting corpse
 2. May confer intelligence
+## Picture
+![White lichen](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/white_lichen/white_lichen.png)

@@ -20,3 +20,5 @@ St:6 Dx:17 Co:16 In:2 Wi:2 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Kitten](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kitten/kitten.png)

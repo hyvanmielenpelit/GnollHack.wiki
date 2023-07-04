@@ -26,3 +26,5 @@ St:12 Dx:13 Co:15 In:15 Wi:14 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Gnome king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gnome_king/gnome_king.png)

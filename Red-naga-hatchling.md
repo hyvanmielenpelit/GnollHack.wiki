@@ -26,3 +26,5 @@ St:18/31 Dx:15 Co:14 In:11 Wi:12 Ch:9
 1. May confer wisdom
 2. May confer 50% fire resistance
 3. May confer poison resistance
+## Picture
+![Red naga hatchling](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/red_naga_hatchling/red_naga_hatchling.png)

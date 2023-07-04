@@ -21,3 +21,5 @@ St:15 Dx:9 Co:15 In:2 Wi:1 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Ram](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ram/ram.png)

@@ -38,3 +38,5 @@ St:24 Dx:9 Co:24 In:14 Wi:10 Ch:10
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Yacc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/yacc/yacc.png)

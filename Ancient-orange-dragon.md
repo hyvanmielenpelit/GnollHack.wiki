@@ -29,3 +29,5 @@ St:23 Dx:15 Co:21 In:19 Wi:18 Ch:19
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer sleep resistance
+## Picture
+![Ancient orange dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ancient_orange_dragon/ancient_orange_dragon.png)

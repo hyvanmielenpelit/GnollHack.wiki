@@ -37,3 +37,5 @@ St:20 Dx:16 Co:18 In:24 Wi:18 Ch:15
 ## Corpse properties
 1. May confer 50% fire resistance
 2. May confer 50% cold resistance
+## Picture
+![Dracolich](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dracolich/dracolich.png)

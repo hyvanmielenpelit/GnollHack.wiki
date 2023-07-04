@@ -22,3 +22,5 @@ St:18/51 Dx:11 Co:16 In:2 Wi:2 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Horse](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/horse/horse.png)

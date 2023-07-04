@@ -26,3 +26,5 @@ St:18/** Dx:7 Co:16 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Clay golem](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/clay_golem/clay_golem.png)

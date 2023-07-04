@@ -26,3 +26,5 @@ St:18 Dx:15 Co:18 In:15 Wi:15 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Human king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/human_king/human_king.png)

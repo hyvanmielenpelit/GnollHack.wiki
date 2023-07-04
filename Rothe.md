@@ -24,3 +24,5 @@ St:15 Dx:9 Co:15 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Rothe](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/rothe/rothe.png)

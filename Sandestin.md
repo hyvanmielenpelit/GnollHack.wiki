@@ -24,3 +24,5 @@ St:17 Dx:17 Co:17 In:17 Wi:17 Ch:17
 2. Does not eat
 ## Corpse properties
 1. Causes polymorph
+## Picture
+![Sandestin](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/sandestin/sandestin.png)

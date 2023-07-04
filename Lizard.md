@@ -21,3 +21,5 @@ St:1 Dx:10 Co:8 In:2 Wi:2 Ch:1
 ## Corpse properties
 1. Non-rotting corpse
 2. Cures petrification
+## Picture
+![Lizard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lizard/lizard.png)

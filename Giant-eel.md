@@ -25,3 +25,5 @@ St:18/** Dx:15 Co:15 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Giant eel](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant_eel/giant_eel.png)

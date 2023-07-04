@@ -23,3 +23,5 @@ St:18/31 Dx:9 Co:15 In:7 Wi:8 Ch:6
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Bugbear](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/bugbear/bugbear.png)

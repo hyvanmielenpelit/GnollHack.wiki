@@ -30,3 +30,5 @@ St:24 Dx:15 Co:21 In:19 Wi:18 Ch:19
 ## Corpse properties
 1. Acidic
 2. May confer 50% acid resistance
+## Picture
+![Ancient yellow dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ancient_yellow_dragon/ancient_yellow_dragon.png)

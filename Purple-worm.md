@@ -24,3 +24,5 @@ St:25 Dx:7 Co:25 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Purple worm](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/purple_worm/purple_worm.png)

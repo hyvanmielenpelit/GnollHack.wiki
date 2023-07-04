@@ -28,3 +28,5 @@ St:8 Dx:10 Co:8 In:11 Wi:10 Ch:11
 1. Zombifiable
 2. Mummifiable
 3. May confer sleep resistance
+## Picture
+![Elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elf/elf.png)

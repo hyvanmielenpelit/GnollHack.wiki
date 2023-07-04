@@ -32,3 +32,5 @@ St:19 Dx:17 Co:20 In:10 Wi:7 Ch:6
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Glabrezu](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/glabrezu/glabrezu.png)

@@ -25,3 +25,5 @@ St:1 Dx:9 Co:9 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Poisonous
 2. May confer poison resistance
+## Picture
+![Jellyfish](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/jellyfish/jellyfish.png)

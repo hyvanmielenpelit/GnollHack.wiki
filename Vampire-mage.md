@@ -36,3 +36,5 @@ St:18/** Dx:14 Co:14 In:18 Wi:15 Ch:16
 1. Poisonous
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Vampire mage](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vampire_mage/vampire_mage.png)

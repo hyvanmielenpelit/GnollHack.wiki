@@ -25,3 +25,5 @@ St:18 Dx:9 Co:16 In:7 Wi:10 Ch:7
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Caveman](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/caveman/caveman.png)

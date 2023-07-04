@@ -24,3 +24,5 @@ St:18/** Dx:14 Co:18 In:6 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Gargoyle](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gargoyle/gargoyle.png)

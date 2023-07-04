@@ -31,3 +31,5 @@ St:18/** Dx:12 Co:24 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Pyrohydra](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/pyrohydra/pyrohydra.png)

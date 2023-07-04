@@ -21,3 +21,5 @@ St:18/76 Dx:9 Co:20 In:8 Wi:7 Ch:5
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer constitution
+## Picture
+![Ogre](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ogre/ogre.png)

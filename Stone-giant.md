@@ -26,3 +26,5 @@ St:21 Dx:14 Co:17 In:8 Wi:8 Ch:9
 1. Zombifiable
 2. Mummifiable
 3. May confer strength
+## Picture
+![Stone giant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/stone_giant/stone_giant.png)

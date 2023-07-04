@@ -26,3 +26,5 @@ St:12 Dx:10 Co:15 In:7 Wi:7 Ch:8
 1. Poisonous
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Kobold lord](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kobold_lord/kobold_lord.png)

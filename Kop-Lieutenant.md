@@ -23,3 +23,5 @@ St:18/31 Dx:12 Co:16 In:10 Wi:9 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Kop Lieutenant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kop_Lieutenant/kop_Lieutenant.png)

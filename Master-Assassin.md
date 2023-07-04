@@ -28,3 +28,5 @@ St:18/** Dx:22 Co:18 In:18 Wi:18 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Master Assassin](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/master_Assassin/master_Assassin.png)

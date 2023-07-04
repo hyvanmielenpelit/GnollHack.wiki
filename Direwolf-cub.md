@@ -20,3 +20,5 @@ St:10 Dx:14 Co:18 In:3 Wi:3 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Direwolf cub](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/direwolf_cub/direwolf_cub.png)

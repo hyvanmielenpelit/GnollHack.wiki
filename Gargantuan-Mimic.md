@@ -30,3 +30,5 @@ St:19 Dx:9 Co:22 In:11 Wi:9 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. Causes mimicking
+## Picture
+![Gargantuan Mimic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gargantuan_Mimic/gargantuan_Mimic.png)

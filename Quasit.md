@@ -28,3 +28,5 @@ St:7 Dx:15 Co:14 In:6 Wi:5 Ch:3
 6. Does not eat
 ## Corpse properties
 1. May confer poison resistance
+## Picture
+![Quasit](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/quasit/quasit.png)

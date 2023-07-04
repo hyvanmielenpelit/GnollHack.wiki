@@ -31,3 +31,5 @@ St:23 Dx:15 Co:23 In:12 Wi:10 Ch:14
 2. Mummifiable
 3. May confer strength
 4. May confer 50% fire resistance
+## Picture
+![Lord Surtur](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lord_Surtur/lord_Surtur.png)

@@ -33,3 +33,5 @@ St:18/** Dx:14 Co:18 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Skeleton lord](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/skeleton_lord/skeleton_lord.png)

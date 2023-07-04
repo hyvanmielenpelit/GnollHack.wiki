@@ -25,3 +25,5 @@ St:21 Dx:18 Co:22 In:4 Wi:4 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Kraken](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kraken/kraken.png)

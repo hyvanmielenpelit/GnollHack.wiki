@@ -30,3 +30,5 @@ St:24 Dx:18 Co:25 In:18 Wi:15 Ch:3
 2. Loves cursed food
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Cerberus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/cerberus/cerberus.png)

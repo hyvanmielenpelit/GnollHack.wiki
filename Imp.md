@@ -25,3 +25,5 @@ St:5 Dx:15 Co:12 In:10 Wi:9 Ch:13
 6. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Imp](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/imp/imp.png)

@@ -25,3 +25,5 @@ St:1 Dx:7 Co:12 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. Acidic
+## Picture
+![Green mold](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/green_mold/green_mold.png)

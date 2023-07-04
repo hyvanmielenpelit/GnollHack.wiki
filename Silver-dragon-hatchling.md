@@ -23,3 +23,5 @@ St:18 Dx:14 Co:18 In:14 Wi:14 Ch:9
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Silver dragon hatchling](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/silver_dragon_hatchling/silver_dragon_hatchling.png)

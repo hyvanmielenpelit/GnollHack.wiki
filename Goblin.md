@@ -25,3 +25,5 @@ St:14 Dx:9 Co:12 In:6 Wi:5 Ch:5
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Goblin](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/goblin/goblin.png)

@@ -26,3 +26,5 @@ St:12 Dx:13 Co:14 In:12 Wi:15 Ch:10
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Gnoll warden](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gnoll_warden/gnoll_warden.png)

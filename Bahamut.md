@@ -43,3 +43,5 @@ St:25 Dx:20 Co:25 In:23 Wi:25 Ch:25
 3. Does not eat
 ## Corpse properties
 1. May confer disintegration resistance
+## Picture
+![Bahamut](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/bahamut/bahamut.png)

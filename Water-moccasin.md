@@ -26,3 +26,5 @@ St:7 Dx:12 Co:7 In:2 Wi:2 Ch:1
 1. Poisonous
 2. May confer dexterity
 3. May confer poison resistance
+## Picture
+![Water moccasin](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/water_moccasin/water_moccasin.png)

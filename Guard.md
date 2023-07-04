@@ -24,3 +24,5 @@ St:18/51 Dx:12 Co:16 In:9 Wi:10 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Guard](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/guard/guard.png)

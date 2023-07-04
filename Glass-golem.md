@@ -26,3 +26,5 @@ St:18/** Dx:7 Co:17 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Glass golem](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/glass_golem/glass_golem.png)

@@ -24,3 +24,5 @@ St:9 Dx:12 Co:12 In:3 Wi:3 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Rust monster](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/rust_monster/rust_monster.png)

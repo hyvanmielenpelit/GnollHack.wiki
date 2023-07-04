@@ -27,3 +27,5 @@ St:15 Dx:18 Co:18 In:20 Wi:18 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Neferet the Green](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neferet_the_Green/neferet_the_Green.png)

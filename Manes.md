@@ -28,3 +28,5 @@ St:6 Dx:12 Co:12 In:3 Wi:3 Ch:3
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Manes](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/manes/manes.png)

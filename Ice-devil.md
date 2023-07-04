@@ -32,3 +32,5 @@ St:20 Dx:17 Co:20 In:14 Wi:11 Ch:12
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Ice devil](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ice_devil/ice_devil.png)

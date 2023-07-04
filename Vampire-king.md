@@ -36,3 +36,5 @@ St:20 Dx:15 Co:17 In:17 Wi:15 Ch:18
 1. Poisonous
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Vampire king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vampire_king/vampire_king.png)

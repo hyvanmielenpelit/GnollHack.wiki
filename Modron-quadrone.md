@@ -24,3 +24,5 @@ St:17 Dx:14 Co:14 In:12 Wi:12 Ch:12
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Modron quadrone](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/modron_quadrone/modron_quadrone.png)

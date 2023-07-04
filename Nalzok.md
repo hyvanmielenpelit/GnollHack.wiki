@@ -34,3 +34,5 @@ St:19 Dx:16 Co:19 In:18 Wi:16 Ch:16
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Nalzok](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/nalzok/nalzok.png)

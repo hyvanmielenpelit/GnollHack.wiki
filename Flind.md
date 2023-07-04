@@ -33,3 +33,5 @@ St:18/91 Dx:18 Co:20 In:15 Wi:12 Ch:14
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Flind](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/flind/flind.png)

@@ -22,3 +22,5 @@ St:8 Dx:14 Co:9 In:12 Wi:13 Ch:17
 2. Does not eat
 ## Corpse properties
 1. May confer charisma
+## Picture
+![Water nymph](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/water_nymph/water_nymph.png)

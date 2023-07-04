@@ -27,3 +27,5 @@ St:12 Dx:7 Co:12 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. May confer 50% cold resistance
 2. May confer poison resistance
+## Picture
+![Blue jelly](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/blue_jelly/blue_jelly.png)

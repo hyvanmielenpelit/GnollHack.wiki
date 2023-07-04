@@ -33,3 +33,5 @@ St:18 Dx:13 Co:17 In:25 Wi:20 Ch:18
 ## Corpse properties
 1. May confer 50% fire resistance
 2. May confer 50% cold resistance
+## Picture
+![Arch-lich](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/arch-lich/arch-lich.png)

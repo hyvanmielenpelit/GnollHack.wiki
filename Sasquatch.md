@@ -23,3 +23,5 @@ St:18/** Dx:13 Co:17 In:7 Wi:7 Ch:3
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Sasquatch](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/sasquatch/sasquatch.png)

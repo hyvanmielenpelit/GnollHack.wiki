@@ -27,3 +27,5 @@ St:18 Dx:12 Co:15 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. May confer dexterity
+## Picture
+![Python](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/python/python.png)

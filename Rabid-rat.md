@@ -20,3 +20,5 @@ St:3 Dx:9 Co:3 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. Infected with terminal illness
+## Picture
+![Rabid rat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/rabid_rat/rabid_rat.png)

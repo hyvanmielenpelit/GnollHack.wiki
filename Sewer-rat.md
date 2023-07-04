@@ -20,3 +20,5 @@ St:1 Dx:9 Co:2 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Sewer rat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/sewer_rat/sewer_rat.png)

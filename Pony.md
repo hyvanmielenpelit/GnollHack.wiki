@@ -22,3 +22,5 @@ St:18 Dx:9 Co:15 In:2 Wi:2 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Pony](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/pony/pony.png)

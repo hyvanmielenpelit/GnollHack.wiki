@@ -36,3 +36,5 @@ St:13 Dx:9 Co:15 In:1 Wi:1 Ch:1
 1. Infected with terminal illness
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Ghast](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ghast/ghast.png)

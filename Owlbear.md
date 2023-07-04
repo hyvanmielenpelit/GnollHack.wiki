@@ -23,3 +23,5 @@ St:18/** Dx:14 Co:17 In:3 Wi:18 Ch:3
 1. Eschews cursed items
 ## Corpse properties
 1. May confer wisdom
+## Picture
+![Owlbear](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/owlbear/owlbear.png)

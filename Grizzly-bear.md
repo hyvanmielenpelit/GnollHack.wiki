@@ -23,3 +23,5 @@ St:20 Dx:14 Co:18 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Grizzly bear](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/grizzly_bear/grizzly_bear.png)

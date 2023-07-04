@@ -26,3 +26,5 @@ St:18/** Dx:16 Co:18 In:18 Wi:13 Ch:17
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Croesus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/croesus/croesus.png)

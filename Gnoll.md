@@ -23,3 +23,5 @@ St:15 Dx:12 Co:14 In:9 Wi:8 Ch:7
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Gnoll](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gnoll/gnoll.png)

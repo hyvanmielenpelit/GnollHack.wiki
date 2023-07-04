@@ -30,3 +30,5 @@ St:17 Dx:12 Co:14 In:12 Wi:9 Ch:9
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Water demon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/water_demon/water_demon.png)

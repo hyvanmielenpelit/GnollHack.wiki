@@ -26,3 +26,5 @@ St:24 Dx:16 Co:22 In:15 Wi:15 Ch:16
 2. Mummifiable
 3. May confer strength
 4. May confer 50% shock resistance
+## Picture
+![Storm giant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/storm_giant/storm_giant.png)

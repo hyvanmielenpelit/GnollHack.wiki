@@ -24,3 +24,5 @@ St:23 Dx:9 Co:24 In:14 Wi:24 Ch:20
 2. Does not eat
 ## Corpse properties
 1. May confer wisdom
+## Picture
+![Elder treant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elder_treant/elder_treant.png)

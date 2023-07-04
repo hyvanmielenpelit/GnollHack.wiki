@@ -30,3 +30,5 @@ St:15 Dx:15 Co:15 In:16 Wi:13 Ch:18
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Incubus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/incubus/incubus.png)

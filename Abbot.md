@@ -4,7 +4,7 @@
 - **Armor class:** 10
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 20%
-- **Alignment:** Chaotic
+- **Alignment:** Neutral
 - **Size:** Medium-sized
 - **Number of attacks:** 3
 1. Claw, physical 8d2
@@ -27,3 +27,5 @@ St:15 Dx:15 Co:15 In:16 Wi:16 Ch:16
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Abbot](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/abbot/abbot.png)

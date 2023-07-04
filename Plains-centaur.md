@@ -22,3 +22,5 @@ St:18 Dx:15 Co:15 In:9 Wi:8 Ch:8
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Plains centaur](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/plains_centaur/plains_centaur.png)

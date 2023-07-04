@@ -28,3 +28,5 @@ St:15 Dx:17 Co:14 In:13 Wi:12 Ch:15
 1. Zombifiable
 2. Mummifiable
 3. May confer sleep resistance
+## Picture
+![Grey-elf](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/grey-elf/grey-elf.png)

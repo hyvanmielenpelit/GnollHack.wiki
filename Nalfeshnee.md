@@ -31,3 +31,5 @@ St:21 Dx:16 Co:23 In:15 Wi:15 Ch:15
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Nalfeshnee](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/nalfeshnee/nalfeshnee.png)

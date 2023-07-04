@@ -25,3 +25,5 @@ St:16 Dx:15 Co:15 In:9 Wi:10 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Monk](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/monk/monk.png)

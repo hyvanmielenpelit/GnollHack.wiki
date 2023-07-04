@@ -31,3 +31,5 @@ St:24 Dx:18 Co:25 In:19 Wi:19 Ch:19
 4. Does not eat
 ## Corpse properties
 1. Infected with mummy rot
+## Picture
+![Amonket](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/amonket/amonket.png)

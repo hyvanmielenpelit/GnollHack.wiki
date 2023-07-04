@@ -37,3 +37,5 @@ St:24 Dx:18 Co:20 In:19 Wi:20 Ch:20
 3. Does not eat
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Gold dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gold_dragon/gold_dragon.png)

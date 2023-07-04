@@ -24,3 +24,5 @@ St:19 Dx:12 Co:16 In:12 Wi:3 Ch:5
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Hell bovine](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hell_bovine/hell_bovine.png)

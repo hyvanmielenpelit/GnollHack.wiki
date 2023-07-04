@@ -28,3 +28,5 @@ St:19 Dx:12 Co:17 In:8 Wi:14 Ch:3
 4. Does not eat
 ## Corpse properties
 1. Infected with mummy rot
+## Picture
+![Greater mummy](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/greater_mummy/greater_mummy.png)

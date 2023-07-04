@@ -25,3 +25,5 @@ St:18/31 Dx:12 Co:15 In:9 Wi:10 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Soldier](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/soldier/soldier.png)

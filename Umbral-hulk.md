@@ -22,3 +22,5 @@ St:18/** Dx:7 Co:15 In:5 Wi:5 Ch:3
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Umbral hulk](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/umbral_hulk/umbral_hulk.png)

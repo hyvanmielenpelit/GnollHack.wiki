@@ -25,3 +25,5 @@ St:8 Dx:10 Co:12 In:6 Wi:5 Ch:5
 1. Poisonous
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Large kobold](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/large_kobold/large_kobold.png)

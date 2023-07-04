@@ -32,3 +32,5 @@ St:22 Dx:3 Co:15 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Ettin zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ettin_zombie/ettin_zombie.png)

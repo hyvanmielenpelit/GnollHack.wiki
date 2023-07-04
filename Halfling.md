@@ -22,3 +22,5 @@ St:7 Dx:9 Co:12 In:10 Wi:12 Ch:12
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Halfling](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/halfling/halfling.png)

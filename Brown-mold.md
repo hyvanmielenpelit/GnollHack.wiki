@@ -26,3 +26,5 @@ St:1 Dx:7 Co:6 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. May confer 50% cold resistance
 2. May confer poison resistance
+## Picture
+![Brown mold](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/brown_mold/brown_mold.png)

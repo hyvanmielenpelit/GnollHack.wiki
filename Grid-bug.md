@@ -20,3 +20,5 @@ St:1 Dx:7 Co:1 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Grid bug](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/grid_bug/grid_bug.png)

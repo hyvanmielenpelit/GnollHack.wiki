@@ -42,3 +42,5 @@ St:19 Dx:17 Co:20 In:19 Wi:17 Ch:17
 1. Poisonous
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Yeenaghu](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/yeenaghu/yeenaghu.png)

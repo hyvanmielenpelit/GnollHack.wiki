@@ -24,3 +24,5 @@ St:1 Dx:7 Co:14 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. May confer 50% cold resistance
+## Picture
+![Freezing sphere](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/freezing_sphere/freezing_sphere.png)

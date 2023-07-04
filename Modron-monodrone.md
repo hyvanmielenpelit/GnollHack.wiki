@@ -21,3 +21,5 @@ St:14 Dx:9 Co:9 In:3 Wi:3 Ch:3
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Modron monodrone](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/modron_monodrone/modron_monodrone.png)

@@ -29,3 +29,5 @@ St:18/76 Dx:18 Co:15 In:9 Wi:7 Ch:14
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Erinys](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/erinys/erinys.png)

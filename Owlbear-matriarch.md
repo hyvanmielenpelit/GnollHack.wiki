@@ -24,3 +24,5 @@ St:18/** Dx:14 Co:18 In:3 Wi:22 Ch:9
 1. Eschews cursed items
 ## Corpse properties
 1. May confer wisdom
+## Picture
+![Owlbear matriarch](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/owlbear_matriarch/owlbear_matriarch.png)

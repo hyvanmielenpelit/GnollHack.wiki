@@ -30,3 +30,5 @@ St:19 Dx:13 Co:18 In:11 Wi:8 Ch:12
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Barbed devil](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/barbed_devil/barbed_devil.png)

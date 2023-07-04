@@ -28,3 +28,5 @@ St:3 Dx:12 Co:12 In:15 Wi:1 Ch:1
 1. Poisonous
 2. May confer sleep resistance
 3. May confer poison resistance
+## Picture
+![Homunculus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/homunculus/homunculus.png)

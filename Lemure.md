@@ -27,3 +27,5 @@ St:10 Dx:7 Co:15 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Poisonous
 2. May confer sleep resistance
+## Picture
+![Lemure](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lemure/lemure.png)

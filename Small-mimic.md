@@ -28,3 +28,5 @@ St:12 Dx:9 Co:13 In:2 Wi:9 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. Causes mimicking
+## Picture
+![Small mimic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/small_mimic/small_mimic.png)

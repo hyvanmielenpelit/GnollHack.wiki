@@ -25,3 +25,5 @@ St:18/** Dx:15 Co:15 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. May confer 50% shock resistance
+## Picture
+![Electric eel](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/electric_eel/electric_eel.png)

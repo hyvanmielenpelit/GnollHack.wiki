@@ -20,3 +20,5 @@ St:14 Dx:13 Co:13 In:4 Wi:4 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. Removes random intrinsic
+## Picture
+![Disenchanter](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/disenchanter/disenchanter.png)

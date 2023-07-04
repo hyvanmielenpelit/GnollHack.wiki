@@ -22,3 +22,5 @@ St:18/76 Dx:10 Co:16 In:6 Wi:6 Ch:3
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Carnivorous ape](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/carnivorous_ape/carnivorous_ape.png)

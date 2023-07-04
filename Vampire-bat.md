@@ -26,3 +26,5 @@ St:9 Dx:18 Co:15 In:9 Wi:9 Ch:12
 1. Eschews cursed items
 ## Corpse properties
 1. Poisonous
+## Picture
+![Vampire bat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vampire_bat/vampire_bat.png)

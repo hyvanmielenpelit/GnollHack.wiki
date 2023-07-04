@@ -31,3 +31,5 @@ St:16 Dx:9 Co:14 In:10 Wi:10 Ch:8
 2. Poisonous
 3. Zombifiable
 4. Mummifiable
+## Picture
+![Werejackal](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/werejackal/werejackal.png)

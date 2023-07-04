@@ -29,3 +29,5 @@ St:21 Dx:16 Co:20 In:19 Wi:16 Ch:18
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer 50% cold resistance
+## Picture
+![White dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/white_dragon/white_dragon.png)

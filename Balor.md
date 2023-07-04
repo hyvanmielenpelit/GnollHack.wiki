@@ -31,3 +31,5 @@ St:25 Dx:18 Co:25 In:18 Wi:18 Ch:20
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Balor](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/balor/balor.png)

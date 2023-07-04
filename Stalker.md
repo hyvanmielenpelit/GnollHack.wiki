@@ -25,3 +25,5 @@ St:18/** Dx:12 Co:17 In:14 Wi:10 Ch:7
 1. Stunning
 2. May confer invisibility
 3. May confer see invisible
+## Picture
+![Stalker](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/stalker/stalker.png)

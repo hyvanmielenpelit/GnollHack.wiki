@@ -28,3 +28,5 @@ St:12 Dx:7 Co:11 In:1 Wi:1 Ch:1
 4. Does not eat
 ## Corpse properties
 1. Infected with mummy rot
+## Picture
+![Kobold mummy](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kobold_mummy/kobold_mummy.png)

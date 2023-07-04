@@ -38,3 +38,5 @@ St:25 Dx:17 Co:21 In:19 Wi:23 Ch:23
 3. Does not eat
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Ancient gold dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ancient_gold_dragon/ancient_gold_dragon.png)

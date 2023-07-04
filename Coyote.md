@@ -20,3 +20,5 @@ St:6 Dx:9 Co:9 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Coyote](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/coyote/coyote.png)

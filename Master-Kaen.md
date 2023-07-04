@@ -32,3 +32,5 @@ St:18/** Dx:19 Co:19 In:19 Wi:19 Ch:19
 1. Zombifiable
 2. Mummifiable
 3. May confer poison resistance
+## Picture
+![Master Kaen](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/master_Kaen/master_Kaen.png)

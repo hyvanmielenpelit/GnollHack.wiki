@@ -24,3 +24,5 @@ St:1 Dx:7 Co:6 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Gas spore](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gas_spore/gas_spore.png)

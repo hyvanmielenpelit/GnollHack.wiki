@@ -26,3 +26,5 @@ St:18/** Dx:15 Co:18 In:10 Wi:9 Ch:12
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Orc-captain](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc-captain/orc-captain.png)

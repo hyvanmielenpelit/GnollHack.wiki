@@ -29,3 +29,5 @@ St:19 Dx:16 Co:19 In:4 Wi:4 Ch:3
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Chimera](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/chimera/chimera.png)

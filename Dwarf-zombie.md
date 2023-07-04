@@ -31,3 +31,5 @@ St:18 Dx:3 Co:14 In:1 Wi:1 Ch:1
 1. Infected with terminal illness
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Dwarf zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dwarf_zombie/dwarf_zombie.png)

@@ -31,3 +31,5 @@ St:18/50 Dx:15 Co:15 In:7 Wi:6 Ch:4
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Vrock](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/vrock/vrock.png)

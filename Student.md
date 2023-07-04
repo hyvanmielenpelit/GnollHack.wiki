@@ -25,3 +25,5 @@ St:9 Dx:9 Co:9 In:15 Wi:15 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Student](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/student/student.png)

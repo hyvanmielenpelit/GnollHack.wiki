@@ -25,3 +25,5 @@ St:24 Dx:15 Co:21 In:6 Wi:9 Ch:3
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Jabberwock](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/jabberwock/jabberwock.png)

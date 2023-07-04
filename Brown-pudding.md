@@ -33,3 +33,5 @@ St:9 Dx:7 Co:16 In:1 Wi:1 Ch:1
 2. May confer 50% cold resistance
 3. May confer 50% shock resistance
 4. May confer poison resistance
+## Picture
+![Brown pudding](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/brown_pudding/brown_pudding.png)

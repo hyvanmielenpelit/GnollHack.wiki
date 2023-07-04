@@ -36,3 +36,5 @@ St:21 Dx:16 Co:24 In:14 Wi:16 Ch:16
 1. Infected with mummy rot
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Greater dwarven mummy geologist](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/greater_dwarven_mummy_geologist/greater_dwarven_mummy_geologist.png)

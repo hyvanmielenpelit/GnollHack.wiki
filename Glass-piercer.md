@@ -23,3 +23,5 @@ St:12 Dx:10 Co:12 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Glass piercer](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/glass_piercer/glass_piercer.png)

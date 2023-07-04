@@ -30,3 +30,5 @@ St:18 Dx:3 Co:14 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Human zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/human_zombie/human_zombie.png)

@@ -22,3 +22,5 @@ St:15 Dx:22 Co:17 In:7 Wi:7 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 1. Stunning
+## Picture
+![Hell bat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hell_bat/hell_bat.png)

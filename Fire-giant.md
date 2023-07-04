@@ -26,3 +26,5 @@ St:23 Dx:14 Co:19 In:7 Wi:7 Ch:8
 2. Mummifiable
 3. May confer strength
 4. May confer 50% fire resistance
+## Picture
+![Fire giant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/fire_giant/fire_giant.png)

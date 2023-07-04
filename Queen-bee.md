@@ -24,3 +24,5 @@ St:3 Dx:18 Co:8 In:1 Wi:1 Ch:3
 ## Corpse properties
 1. Poisonous
 2. May confer poison resistance
+## Picture
+![Queen bee](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/queen_bee/queen_bee.png)

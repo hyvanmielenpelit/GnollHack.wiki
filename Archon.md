@@ -40,3 +40,5 @@ St:21 Dx:17 Co:23 In:20 Wi:22 Ch:24
 3. Does not eat
 ## Corpse properties
 1. May confer wisdom
+## Picture
+![Archon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/archon/archon.png)

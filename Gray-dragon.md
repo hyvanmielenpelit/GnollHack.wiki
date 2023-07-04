@@ -28,3 +28,5 @@ St:23 Dx:16 Co:21 In:19 Wi:16 Ch:18
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Gray dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gray_dragon/gray_dragon.png)

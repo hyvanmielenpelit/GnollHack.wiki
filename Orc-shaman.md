@@ -27,3 +27,5 @@ St:12 Dx:13 Co:14 In:14 Wi:16 Ch:13
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Orc shaman](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc_shaman/orc_shaman.png)

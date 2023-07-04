@@ -29,3 +29,5 @@ St:22 Dx:16 Co:20 In:19 Wi:16 Ch:18
 ## Corpse properties
 1. Poisonous
 2. May confer poison resistance
+## Picture
+![Green dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/green_dragon/green_dragon.png)

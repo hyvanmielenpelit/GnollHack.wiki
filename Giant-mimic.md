@@ -30,3 +30,5 @@ St:18/** Dx:9 Co:19 In:8 Wi:9 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. Causes mimicking
+## Picture
+![Giant mimic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant_mimic/giant_mimic.png)

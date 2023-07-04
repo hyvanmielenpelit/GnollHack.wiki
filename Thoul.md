@@ -36,3 +36,5 @@ St:18/** Dx:9 Co:20 In:1 Wi:1 Ch:1
 ## Corpse properties
 1. Reviving corpse
 2. Infected with terminal illness
+## Picture
+![Thoul](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/thoul/thoul.png)

@@ -25,3 +25,5 @@ St:12 Dx:14 Co:18 In:2 Wi:2 Ch:2
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Medium luggage](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/medium_luggage/medium_luggage.png)

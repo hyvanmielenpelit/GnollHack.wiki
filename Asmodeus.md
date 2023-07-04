@@ -36,3 +36,5 @@ St:24 Dx:19 Co:24 In:25 Wi:24 Ch:25
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Asmodeus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/asmodeus/asmodeus.png)

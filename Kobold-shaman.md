@@ -26,3 +26,5 @@ St:6 Dx:11 Co:11 In:12 Wi:13 Ch:7
 1. Poisonous
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Kobold shaman](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kobold_shaman/kobold_shaman.png)

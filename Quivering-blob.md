@@ -24,3 +24,5 @@ St:6 Dx:7 Co:8 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. May confer poison resistance
+## Picture
+![Quivering blob](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/quivering_blob/quivering_blob.png)

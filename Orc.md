@@ -25,3 +25,5 @@ St:16 Dx:12 Co:15 In:8 Wi:7 Ch:7
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc/orc.png)

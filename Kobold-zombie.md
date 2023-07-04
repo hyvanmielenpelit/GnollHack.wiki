@@ -27,3 +27,5 @@ St:12 Dx:3 Co:11 In:1 Wi:1 Ch:1
 4. Does not eat
 ## Corpse properties
 1. Infected with terminal illness
+## Picture
+![Kobold zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/kobold_zombie/kobold_zombie.png)

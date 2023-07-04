@@ -27,3 +27,5 @@ St:18/** Dx:18 Co:18 In:15 Wi:15 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Norn](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/norn/norn.png)

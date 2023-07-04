@@ -30,3 +30,5 @@ St:25 Dx:13 Co:21 In:19 Wi:18 Ch:19
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Ancient red dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ancient_red_dragon/ancient_red_dragon.png)

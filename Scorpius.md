@@ -27,3 +27,5 @@ St:18/** Dx:20 Co:22 In:18 Wi:18 Ch:15
 1. Poisonous
 2. May confer poison resistance
 3. May confer free action
+## Picture
+![Scorpius](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/scorpius/scorpius.png)

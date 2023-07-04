@@ -20,3 +20,5 @@ St:8 Dx:17 Co:16 In:2 Wi:2 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Housecat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/housecat/housecat.png)

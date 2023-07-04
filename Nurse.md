@@ -27,3 +27,5 @@ St:8 Dx:15 Co:12 In:10 Wi:11 Ch:11
 2. Zombifiable
 3. Mummifiable
 4. May confer poison resistance
+## Picture
+![Nurse](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/nurse/nurse.png)

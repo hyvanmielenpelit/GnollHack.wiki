@@ -23,3 +23,5 @@ St:15 Dx:12 Co:14 In:10 Wi:9 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Keystone Kop](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/keystone_Kop/keystone_Kop.png)

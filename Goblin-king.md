@@ -27,3 +27,5 @@ St:18/** Dx:15 Co:18 In:11 Wi:10 Ch:16
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Goblin king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/goblin_king/goblin_king.png)

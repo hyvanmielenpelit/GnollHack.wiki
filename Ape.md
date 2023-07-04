@@ -23,3 +23,5 @@ St:18 Dx:11 Co:15 In:5 Wi:5 Ch:3
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Ape](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ape/ape.png)

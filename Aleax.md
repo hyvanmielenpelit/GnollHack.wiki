@@ -34,3 +34,5 @@ St:19 Dx:19 Co:25 In:19 Wi:19 Ch:19
 3. Does not eat
 ## Corpse properties
 1. May confer wisdom
+## Picture
+![Aleax](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/aleax/aleax.png)

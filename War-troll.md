@@ -25,3 +25,5 @@ St:18/** Dx:12 Co:20 In:7 Wi:5 Ch:4
 1. Does not eschew cursed items
 ## Corpse properties
 1. Reviving corpse
+## Picture
+![War troll](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/war_troll/war_troll.png)

@@ -27,3 +27,5 @@ St:15 Dx:14 Co:12 In:2 Wi:2 Ch:1
 ## Corpse properties
 1. Poisonous
 2. May confer 50% fire resistance
+## Picture
+![Salamander](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/salamander/salamander.png)

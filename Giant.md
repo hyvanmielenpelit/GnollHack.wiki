@@ -25,3 +25,5 @@ St:19 Dx:8 Co:16 In:8 Wi:8 Ch:9
 1. Zombifiable
 2. Mummifiable
 3. May confer strength
+## Picture
+![Giant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant/giant.png)

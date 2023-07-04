@@ -31,3 +31,5 @@ St:18/** Dx:14 Co:18 In:14 Wi:11 Ch:13
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Horned devil](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/horned_devil/horned_devil.png)

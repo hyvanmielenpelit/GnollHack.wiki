@@ -26,3 +26,5 @@ St:19 Dx:16 Co:18 In:15 Wi:18 Ch:15
 ## Corpse properties
 1. May confer wisdom
 2. May confer poison resistance
+## Picture
+![Golden naga](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/golden_naga/golden_naga.png)

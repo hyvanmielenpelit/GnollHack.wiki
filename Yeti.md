@@ -22,3 +22,5 @@ St:18/51 Dx:10 Co:17 In:7 Wi:7 Ch:4
 1. Eschews cursed items
 ## Corpse properties
 1. May confer 50% cold resistance
+## Picture
+![Yeti](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/yeti/yeti.png)

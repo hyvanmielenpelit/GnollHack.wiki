@@ -26,3 +26,5 @@ St:17 Dx:18 Co:15 In:11 Wi:10 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Roshi](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/roshi/roshi.png)

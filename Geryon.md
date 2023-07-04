@@ -37,3 +37,5 @@ St:24 Dx:17 Co:20 In:18 Wi:18 Ch:18
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Geryon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/geryon/geryon.png)

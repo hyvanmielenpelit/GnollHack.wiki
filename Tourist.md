@@ -26,3 +26,5 @@ St:8 Dx:14 Co:8 In:12 Wi:13 Ch:14
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Tourist](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/tourist/tourist.png)

@@ -32,3 +32,5 @@ St:18 Dx:15 Co:17 In:15 Wi:14 Ch:4
 1. Eschews cursed items
 ## Corpse properties
 1. Poisonous
+## Picture
+![Roper](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/roper/roper.png)

@@ -23,3 +23,5 @@ St:7 Dx:9 Co:9 In:18 Wi:12 Ch:7
 ## Corpse properties
 1. Causes uncertain velocity
 2. May confer teleportation
+## Picture
+![Quantum mechanic](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/quantum_mechanic/quantum_mechanic.png)

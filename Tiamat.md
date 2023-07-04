@@ -53,3 +53,5 @@ St:24 Dx:14 Co:24 In:20 Wi:18 Ch:20
 5. May confer disintegration resistance
 6. May confer 50% shock resistance
 7. May confer poison resistance
+## Picture
+![Tiamat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/tiamat/tiamat.png)

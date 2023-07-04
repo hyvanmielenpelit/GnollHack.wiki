@@ -24,3 +24,5 @@ St:8 Dx:10 Co:9 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Rock piercer](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/rock_piercer/rock_piercer.png)

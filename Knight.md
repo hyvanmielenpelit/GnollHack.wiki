@@ -26,3 +26,5 @@ St:18 Dx:14 Co:16 In:9 Wi:10 Ch:11
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Knight](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/knight/knight.png)

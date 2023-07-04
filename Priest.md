@@ -25,3 +25,5 @@ St:9 Dx:9 Co:9 In:11 Wi:16 Ch:15
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Priest](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/priest/priest.png)

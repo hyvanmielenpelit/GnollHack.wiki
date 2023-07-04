@@ -21,3 +21,5 @@ St:18/51 Dx:13 Co:18 In:2 Wi:1 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Warram](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/warram/warram.png)

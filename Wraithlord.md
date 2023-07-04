@@ -30,3 +30,5 @@ St:19 Dx:17 Co:19 In:15 Wi:11 Ch:6
 4. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Wraithlord](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wraithlord/wraithlord.png)

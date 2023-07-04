@@ -40,3 +40,5 @@ St:18/** Dx:10 Co:10 In:19 Wi:19 Ch:1
 1. Non-rotting corpse
 2. Reviving corpse
 3. Instantly fatal
+## Picture
+![Death](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/death/death.png)

@@ -26,3 +26,5 @@ St:18/76 Dx:12 Co:19 In:6 Wi:4 Ch:4
 1. Does not eschew cursed items
 ## Corpse properties
 1. Reviving corpse
+## Picture
+![Water troll](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/water_troll/water_troll.png)

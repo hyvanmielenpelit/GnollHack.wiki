@@ -21,3 +21,5 @@ St:9 Dx:15 Co:10 In:13 Wi:14 Ch:18
 2. Does not eat
 ## Corpse properties
 1. May confer charisma
+## Picture
+![Mountain nymph](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/mountain_nymph/mountain_nymph.png)

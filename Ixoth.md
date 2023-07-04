@@ -31,3 +31,5 @@ St:24 Dx:16 Co:22 In:18 Wi:16 Ch:18
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer 50% fire resistance
+## Picture
+![Ixoth](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ixoth/ixoth.png)

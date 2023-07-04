@@ -22,3 +22,5 @@ St:18 Dx:9 Co:18 In:12 Wi:18 Ch:16
 2. Does not eat
 ## Corpse properties
 1. May confer wisdom
+## Picture
+![Treant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/treant/treant.png)

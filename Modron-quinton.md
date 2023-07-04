@@ -34,3 +34,5 @@ St:19 Dx:19 Co:19 In:17 Wi:17 Ch:17
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Modron quinton](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/modron_quinton/modron_quinton.png)

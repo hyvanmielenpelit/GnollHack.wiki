@@ -25,3 +25,5 @@ St:18/51 Dx:13 Co:16 In:9 Wi:10 Ch:10
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Sergeant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/sergeant/sergeant.png)

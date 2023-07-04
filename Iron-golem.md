@@ -30,3 +30,5 @@ St:21 Dx:7 Co:21 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Iron golem](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/iron_golem/iron_golem.png)

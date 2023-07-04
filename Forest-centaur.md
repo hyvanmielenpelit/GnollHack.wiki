@@ -22,3 +22,5 @@ St:18/51 Dx:15 Co:16 In:9 Wi:8 Ch:8
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Forest centaur](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/forest_centaur/forest_centaur.png)

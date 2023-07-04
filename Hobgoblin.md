@@ -25,3 +25,5 @@ St:18 Dx:12 Co:15 In:7 Wi:6 Ch:6
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Hobgoblin](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hobgoblin/hobgoblin.png)

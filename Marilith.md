@@ -37,3 +37,5 @@ St:18/** Dx:18 Co:18 In:14 Wi:12 Ch:16
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Marilith](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/marilith/marilith.png)

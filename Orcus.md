@@ -35,3 +35,5 @@ St:24 Dx:19 Co:24 In:24 Wi:23 Ch:22
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Orcus](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orcus/orcus.png)

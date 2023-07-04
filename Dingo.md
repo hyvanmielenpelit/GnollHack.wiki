@@ -20,3 +20,5 @@ St:14 Dx:10 Co:14 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Dingo](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dingo/dingo.png)

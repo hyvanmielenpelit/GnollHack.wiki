@@ -30,3 +30,5 @@ St:19 Dx:14 Co:20 In:6 Wi:12 Ch:10
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Elder air elemental](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/elder_air_elemental/elder_air_elemental.png)

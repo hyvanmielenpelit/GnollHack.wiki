@@ -31,3 +31,5 @@ St:18 Dx:3 Co:13 In:1 Wi:1 Ch:1
 1. Infected with terminal illness
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Orc zombie](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/orc_zombie/orc_zombie.png)

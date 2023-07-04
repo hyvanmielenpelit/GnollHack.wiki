@@ -27,3 +27,5 @@ St:15 Dx:7 Co:15 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. Acidic
+## Picture
+![Ochre jelly](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ochre_jelly/ochre_jelly.png)

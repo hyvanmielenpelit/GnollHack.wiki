@@ -27,3 +27,5 @@ St:9 Dx:15 Co:9 In:2 Wi:2 Ch:1
 1. Poisonous
 2. May confer dexterity
 3. May confer poison resistance
+## Picture
+![Cobra](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/cobra/cobra.png)

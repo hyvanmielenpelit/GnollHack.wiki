@@ -33,3 +33,5 @@ St:6 Dx:7 Co:15 In:1 Wi:1 Ch:1
 2. May confer 50% fire resistance
 3. May confer 50% cold resistance
 4. May confer poison resistance
+## Picture
+![Gray ooze](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gray_ooze/gray_ooze.png)

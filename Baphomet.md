@@ -36,3 +36,5 @@ St:24 Dx:16 Co:21 In:18 Wi:13 Ch:15
 6. Does not eat
 ## Corpse properties
 1. Poisonous
+## Picture
+![Baphomet](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/baphomet/baphomet.png)

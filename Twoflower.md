@@ -26,3 +26,5 @@ St:9 Dx:18 Co:9 In:15 Wi:15 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Twoflower](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/twoflower/twoflower.png)

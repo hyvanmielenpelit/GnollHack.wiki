@@ -25,3 +25,5 @@ St:17 Dx:13 Co:16 In:8 Wi:7 Ch:7
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Hill orc](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/hill_orc/hill_orc.png)

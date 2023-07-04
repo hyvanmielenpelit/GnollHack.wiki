@@ -26,3 +26,5 @@ St:18/51 Dx:12 Co:19 In:6 Wi:4 Ch:4
 1. Does not eschew cursed items
 ## Corpse properties
 1. Reviving corpse
+## Picture
+![Rock troll](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/rock_troll/rock_troll.png)

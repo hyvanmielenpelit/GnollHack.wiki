@@ -27,3 +27,5 @@ St:19 Dx:7 Co:19 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Stone golem](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/stone_golem/stone_golem.png)

@@ -29,3 +29,5 @@ St:25 Dx:18 Co:24 In:19 Wi:19 Ch:24
 3. May confer intelligence
 4. May confer wisdom
 5. May confer charisma
+## Picture
+![Titan](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/titan/titan.png)

@@ -21,3 +21,5 @@ St:18/** Dx:12 Co:19 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Warg](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/warg/warg.png)

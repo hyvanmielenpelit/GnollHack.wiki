@@ -33,3 +33,5 @@ St:18 Dx:18 Co:18 In:15 Wi:18 Ch:18
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Arch Priest](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/arch_Priest/arch_Priest.png)

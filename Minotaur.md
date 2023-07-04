@@ -24,3 +24,5 @@ St:19 Dx:12 Co:19 In:12 Wi:3 Ch:5
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Minotaur](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/minotaur/minotaur.png)

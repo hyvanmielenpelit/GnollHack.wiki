@@ -26,3 +26,5 @@ St:18/91 Dx:13 Co:22 In:18 Wi:14 Ch:12
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer constitution
+## Picture
+![Ogre archmage](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ogre_archmage/ogre_archmage.png)

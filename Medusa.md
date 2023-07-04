@@ -32,3 +32,5 @@ St:18/** Dx:16 Co:20 In:14 Wi:11 Ch:7
 1. Touching petrifies
 2. Poisonous
 3. May confer poison resistance
+## Picture
+![Medusa](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/medusa/medusa.png)

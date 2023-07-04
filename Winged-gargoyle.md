@@ -27,3 +27,5 @@ St:19 Dx:16 Co:19 In:12 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Winged gargoyle](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/winged_gargoyle/winged_gargoyle.png)

@@ -22,3 +22,5 @@ St:19 Dx:7 Co:20 In:1 Wi:1 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Long worm](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/long_worm/long_worm.png)

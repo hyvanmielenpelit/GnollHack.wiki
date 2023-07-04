@@ -26,3 +26,5 @@ St:1 Dx:7 Co:9 In:1 Wi:1 Ch:1
 1. Poisonous
 2. Hallucinating
 3. May confer poison resistance
+## Picture
+![Yellow mold](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/yellow_mold/yellow_mold.png)

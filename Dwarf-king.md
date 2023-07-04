@@ -27,3 +27,5 @@ St:18/51 Dx:10 Co:19 In:10 Wi:11 Ch:14
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Dwarf king](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dwarf_king/dwarf_king.png)

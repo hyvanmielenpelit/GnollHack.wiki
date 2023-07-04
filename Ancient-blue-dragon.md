@@ -28,3 +28,5 @@ St:20 Dx:15 Co:17 In:19 Wi:18 Ch:19
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer 50% shock resistance
+## Picture
+![Ancient blue dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ancient_blue_dragon/ancient_blue_dragon.png)

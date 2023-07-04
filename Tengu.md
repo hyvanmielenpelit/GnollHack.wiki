@@ -24,3 +24,5 @@ St:8 Dx:17 Co:15 In:10 Wi:12 Ch:11
 1. May confer poison resistance
 2. May confer teleportation
 3. May confer teleport control
+## Picture
+![Tengu](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/tengu/tengu.png)

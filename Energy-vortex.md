@@ -33,3 +33,5 @@ St:18 Dx:9 Co:9 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 (None)
+## Picture
+![Energy vortex](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/energy_vortex/energy_vortex.png)

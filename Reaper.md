@@ -27,3 +27,5 @@ St:19 Dx:16 Co:19 In:19 Wi:15 Ch:5
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Reaper](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/reaper/reaper.png)

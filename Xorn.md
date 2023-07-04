@@ -26,3 +26,5 @@ St:18/** Dx:9 Co:14 In:6 Wi:6 Ch:3
 1. Does not eschew cursed items
 ## Corpse properties
 (None)
+## Picture
+![Xorn](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/xorn/xorn.png)

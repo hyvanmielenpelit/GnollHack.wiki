@@ -21,3 +21,5 @@ St:6 Dx:9 Co:9 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 1. May confer 50% cold resistance
+## Picture
+![Winter wolf cub](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/winter_wolf_cub/winter_wolf_cub.png)

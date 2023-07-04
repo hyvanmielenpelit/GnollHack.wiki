@@ -37,3 +37,5 @@ St:12 Dx:7 Co:20 In:1 Wi:1 Ch:1
 3. May confer 50% cold resistance
 4. May confer sleep resistance
 5. May confer 50% shock resistance
+## Picture
+![Gelatinous cube](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gelatinous_cube/gelatinous_cube.png)

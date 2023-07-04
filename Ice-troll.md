@@ -27,3 +27,5 @@ St:18 Dx:12 Co:20 In:6 Wi:4 Ch:4
 ## Corpse properties
 1. Reviving corpse
 2. May confer 50% cold resistance
+## Picture
+![Ice troll](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ice_troll/ice_troll.png)

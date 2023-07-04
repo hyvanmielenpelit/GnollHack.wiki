@@ -34,3 +34,5 @@ St:18 Dx:16 Co:18 In:16 Wi:19 Ch:20
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![High priest](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/high_priest/high_priest.png)

@@ -26,3 +26,5 @@ St:9 Dx:9 Co:9 In:15 Wi:15 Ch:11
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Apprentice](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/apprentice/apprentice.png)

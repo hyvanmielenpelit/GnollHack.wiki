@@ -4,7 +4,7 @@
 - **Armor class:** 10
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 10%
-- **Alignment:** Lawful
+- **Alignment:** Neutral
 - **Size:** Medium-sized
 - **Number of attacks:** 1
 1. By weapon, physical 1d6
@@ -25,3 +25,5 @@ St:9 Dx:9 Co:9 In:15 Wi:15 Ch:9
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Attendant](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/attendant/attendant.png)

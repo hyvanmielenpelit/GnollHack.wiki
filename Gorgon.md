@@ -23,3 +23,5 @@ St:18/** Dx:14 Co:18 In:2 Wi:2 Ch:2
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Gorgon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/gorgon/gorgon.png)

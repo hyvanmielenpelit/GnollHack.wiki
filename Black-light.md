@@ -37,3 +37,5 @@ St:1 Dx:12 Co:14 In:1 Wi:1 Ch:1
 2. Does not eat
 ## Corpse properties
 1. Hallucinating
+## Picture
+![Black light](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/black_light/black_light.png)

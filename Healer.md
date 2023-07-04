@@ -25,3 +25,5 @@ St:9 Dx:9 Co:9 In:10 Wi:16 Ch:12
 ## Corpse properties
 1. Zombifiable
 2. Mummifiable
+## Picture
+![Healer](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/healer/healer.png)

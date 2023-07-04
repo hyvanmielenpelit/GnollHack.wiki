@@ -32,3 +32,5 @@ St:18 Dx:8 Co:14 In:1 Wi:1 Ch:1
 1. Infected with mummy rot
 2. Zombifiable
 3. Mummifiable
+## Picture
+![Dwarf mummy](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/dwarf_mummy/dwarf_mummy.png)

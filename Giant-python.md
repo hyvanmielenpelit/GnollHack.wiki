@@ -28,3 +28,5 @@ St:19 Dx:15 Co:19 In:2 Wi:2 Ch:1
 1. Eschews cursed items
 ## Corpse properties
 (None)
+## Picture
+![Giant python](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/giant_python/giant_python.png)

@@ -30,3 +30,5 @@ St:25 Dx:15 Co:22 In:19 Wi:18 Ch:19
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer disintegration resistance
+## Picture
+![Ancient black dragon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ancient_black_dragon/ancient_black_dragon.png)

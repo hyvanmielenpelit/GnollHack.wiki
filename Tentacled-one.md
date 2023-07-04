@@ -29,3 +29,5 @@ St:14 Dx:15 Co:15 In:20 Wi:16 Ch:10
 1. Does not eschew cursed items
 ## Corpse properties
 1. May confer intelligence
+## Picture
+![Tentacled one](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/tentacled_one/tentacled_one.png)
