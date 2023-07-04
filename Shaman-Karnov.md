@@ -26,4 +26,4 @@ St:15 Dx:15 Co:15 In:18 Wi:18 Ch:18
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Shaman Karnov](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/shaman_Karnov/shaman_Karnov.png)
+![Shaman Karnov](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/shaman_karnov/shaman_karnov.png)

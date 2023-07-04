@@ -4,7 +4,7 @@
 - **Armor class:** 0
 - **Magic cancellation:** 10 (75%)
 - **Magic resistance:** 60%
-- **Alignment:** Chaotic
+- **Alignment:** Neutral
 - **Size:** Medium-sized
 - **Number of attacks:** 2
 1. By weapon, physical 1d6
@@ -28,4 +28,4 @@ St:15 Dx:18 Co:18 In:20 Wi:18 Ch:18
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Neferet the Green](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neferet_the_Green/neferet_the_Green.png)
+![Neferet the Green](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/neferet_the_green/neferet_the_green.png)

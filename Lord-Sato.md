@@ -27,4 +27,4 @@ St:18/** Dx:18 Co:18 In:18 Wi:18 Ch:18
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Lord Sato](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lord_Sato/lord_Sato.png)
+![Lord Sato](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lord_sato/lord_sato.png)

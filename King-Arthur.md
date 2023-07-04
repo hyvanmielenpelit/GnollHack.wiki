@@ -27,4 +27,4 @@ St:18/** Dx:18 Co:18 In:15 Wi:18 Ch:18
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![King Arthur](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/king_Arthur/king_Arthur.png)
+![King Arthur](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/king_arthur/king_arthur.png)

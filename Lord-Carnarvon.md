@@ -26,4 +26,4 @@ St:15 Dx:15 Co:17 In:18 Wi:18 Ch:18
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Lord Carnarvon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lord_Carnarvon/lord_Carnarvon.png)
+![Lord Carnarvon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/lord_carnarvon/lord_carnarvon.png)

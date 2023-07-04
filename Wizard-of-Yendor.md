@@ -40,4 +40,4 @@ St:18 Dx:18 Co:21 In:24 Wi:23 Ch:18
 3. May confer 50% fire resistance
 4. May confer poison resistance
 ## Picture
-![Wizard of Yendor](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wizard_of_Yendor/wizard_of_Yendor.png)
+![Wizard of Yendor](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wizard_of_yendor/wizard_of_yendor.png)

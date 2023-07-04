@@ -29,4 +29,4 @@ St:18/** Dx:18 Co:18 In:18 Wi:18 Ch:15
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Ashikaga Takauji](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ashikaga_Takauji/ashikaga_Takauji.png)
+![Ashikaga Takauji](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/ashikaga_takauji/ashikaga_takauji.png)

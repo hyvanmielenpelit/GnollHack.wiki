@@ -31,4 +31,4 @@ St:15 Dx:15 Co:18 In:23 Wi:18 Ch:17
 1. Zombifiable
 2. Mummifiable
 ## Picture
-![Thoth Amon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/thoth_Amon/thoth_Amon.png)
+![Thoth Amon](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/thoth_amon/thoth_amon.png)
