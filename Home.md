@@ -131,8 +131,10 @@ If you are playing the ASCII version of GnollHack on [public servers](#public-se
 * [[Maximum Mana]] — Learn about which things contribute to the maximum mana.
 * [[Spells]] — Learn about spells and magic schools in GnollHack.
 
-### Dungeon Features
+### Monsters
 * [[Monsters]] — Learn about monsters in GnollHack.
+
+### Dungeon Features
 * [[Fountains]] — Learn about new fountain types in GnollHack.
 
 ### Frequently Asked Questions
