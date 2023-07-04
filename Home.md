@@ -106,29 +106,45 @@ If you are playing the ASCII version of GnollHack on [public servers](#public-se
 
 
 ## Gameplay Information
+
+### Starting the Game
 * [[Difficulty Levels]] — See more information about difficulty levels.
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
 * [[Races]] — Learn about races in GnollHack.
 * [[Alignments]] — Learn about alignments in GnollHack.
+
+### Character Stats
 * [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
-* [[Status Bar]] — Learn about what different acronyms and symbols mean in the status bar.
 * [[Skills]] — Learn about skills in GnollHack.
-* [[Monsters]] — Learn about monsters in GnollHack.
+* [[Status Bar]] — Learn about what different acronyms and symbols mean in the status bar.
+
+### Items
 * [[Items]] — Learn about items in GnollHack.
 * [[Artifacts]] — GnollHack artifacts.
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Armor]] — Learn about armor quality modifiers.
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
 * [[Object Materials]] — Learn more about object materials in GnollHack.
-* [[Wishing Guide]] — Wishing rules for new items in GnollHack.
-* [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
-* [[Maximum Mana]] — Learn about which things contribute to the maximum mana.
+
+### Spell Casting
 * [[Spell Casting]] — Learn about how spell casting works in GnollHack.
+* [[Maximum Mana]] — Learn about which things contribute to the maximum mana.
 * [[Spells]] — Learn about spells and magic schools in GnollHack.
+
+### Dungeon Features
+* [[Monsters]] — Learn about monsters in GnollHack.
 * [[Fountains]] — Learn about new fountain types in GnollHack.
-* [[Scoring]] — Learn about the scoring system in GnollHack.
+
+### Frequently Asked Questions
 * [[How to Cure Various Conditions]] — For example, mummy rot and stoning.
+
+### Gameplay Tips
 * [[Tips for the Modron Planes]] — How to complete the Modron planes.
+
+### Advanced Topics
+* [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
+* [[Scoring]] — Learn about the scoring system in GnollHack.
+* [[Wishing Guide]] — Wishing rules for new items in GnollHack.
 
 
 ## Tutorials _(for keyboard-based versions)_
