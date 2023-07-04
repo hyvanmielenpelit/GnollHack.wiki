@@ -1,4 +1,3 @@
-# Conjuration Spells
 ## Minor Cantrip
 - [[Summoning call]]
 ## Level 1

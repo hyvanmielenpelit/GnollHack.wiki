@@ -1,4 +1,3 @@
-# Transmutation Spells
 ## Minor Cantrip
 - [[Create paper golem]]
 - [[Knock]]

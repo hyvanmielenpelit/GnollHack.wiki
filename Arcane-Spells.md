@@ -1,4 +1,3 @@
-# Arcane Spells
 ## Minor Cantrip
 - [[Magic arrow]]
 ## Major Cantrip

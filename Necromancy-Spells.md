@@ -1,4 +1,3 @@
-# Necromancy Spells
 ## Major Cantrip
 - [[Raise minor zombie]]
 ## Level 1

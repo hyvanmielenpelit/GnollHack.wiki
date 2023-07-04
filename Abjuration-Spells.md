@@ -1,4 +1,3 @@
-# Abjuration Spells
 ## Major Cantrip
 - [[Protection from lycanthropy]]
 ## Level 1

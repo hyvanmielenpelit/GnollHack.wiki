@@ -1,4 +1,3 @@
-# Nature Spells
 ## Minor Cantrip
 - [[Create wood golem]]
 - [[Stick to snake]]

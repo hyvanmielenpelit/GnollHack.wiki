@@ -1,4 +1,3 @@
-# Healing Spells
 ## Minor Cantrip
 - [[Minor healing]]
 ## Major Cantrip

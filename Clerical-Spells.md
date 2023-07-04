@@ -1,4 +1,3 @@
-# Clerical Spells
 ## Minor Cantrip
 - [[Commune]]
 ## Level 1

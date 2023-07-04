@@ -1,4 +1,3 @@
-# Celestial Spells
 ## Level 1
 - [[Celestial dove]]
 ## Level 2

@@ -1,4 +1,3 @@
-# Enchantment Spells
 ## Level 1
 - [[Mirror image]]
 ## Level 2

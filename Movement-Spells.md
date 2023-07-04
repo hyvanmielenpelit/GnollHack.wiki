@@ -1,4 +1,3 @@
-# Movement Spells
 ## Minor Cantrip
 - [[Jumping]]
 ## Level 1

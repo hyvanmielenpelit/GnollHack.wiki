@@ -1,4 +1,3 @@
-# Divination Spells
 ## Minor Cantrip
 - [[Detect food]]
 - [[Minor consultation]]
