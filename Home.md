@@ -108,10 +108,10 @@ If you are playing the ASCII version of GnollHack on [public servers](#public-se
 ## Gameplay Information
 
 ### Starting the Game
-* [[Difficulty Levels]] — See more information about difficulty levels.
 * [[Character Classes]] — Learn about character classes in GnollHack. They are called **roles** in NetHack.
 * [[Races]] — Learn about races in GnollHack.
 * [[Alignments]] — Learn about alignments in GnollHack.
+* [[Difficulty Levels]] — See more information about difficulty levels.
 
 ### Character Stats
 * [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
