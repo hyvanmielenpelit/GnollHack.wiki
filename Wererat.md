@@ -1,34 +1,28 @@
-## Level 4 lycanthrope capable of transforming into a rat and of summoning rats
+## Level 4 lycanthrope capable of summoning rats
 - **Hit dice:** 2
 - **Move:** 12"
-- **Armor class:** 10
+- **Armor class:** 6
 - **Magic cancellation:** 0 (0%)
 - **Magic resistance:** 10%
 - **Alignment:** Chaotic
-- **Size:** Medium-sized
-- **Number of attacks:** 2
-1. By weapon, physical 2d4
-2. Summoning, controlled creatures
+- **Size:** Tiny
+- **Number of attacks:** 1
+1. Bite, lycanthropy-infected 1d4
 ## Attribute scores
-St:12 Dx:9 Co:12 In:10 Wi:10 Ch:7
+St:9 Dx:10 Co:9 In:8 Wi:8 Ch:7
 ## Innate abilities
 1. Poison resistance
+2. Regeneration
 ## Classifications
-1. Humanoid
+1. Handless
 2. Carnivore
-3. Herbivore
-4. Lycanthrope
-5. Human
-6. Speaking
+3. Lycanthrope
 ## Notable
 1. Vulnerable to silver weapons
 2. Does not eschew cursed items
 3. Eschews silver items
-4. Zombifiable and mummifiable corpse
 ## Corpse properties
 1. Infected with lycanthropy
 2. Poisonous
-3. Zombifiable
-4. Mummifiable
 ## Picture
-![Wererat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wererat/wererat.png) ![Wererat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wererat/wererat_female.png)
+![Wererat](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/wererat/wererat.png)
