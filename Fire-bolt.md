@@ -7,7 +7,6 @@
 - **Range:** 50'
 - **Damage:** 4d6
 - **Level bonus:** 1d6 per 6 caster levels
-- **Level limit:** 0 (Unskilled at arcane spells)
 - **Damage type:** Fire
 - **Train chance:** 20%
 - **Components:** Verbal, Somatic, Material

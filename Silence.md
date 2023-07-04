@@ -8,7 +8,7 @@
 - **Radius:** 15'
 - **Duration:** 1d20+30 rounds
 - **Saving throw:** Against charisma
-- **Save adjustment:** +0 (+0 base, +0 basic skill)
+- **Save adjustment:** +0
 - **Train chance:** 100%
 - **Other:** Bypasses magic resistance for non-unique monsters
 - **Components:** Verbal, Material

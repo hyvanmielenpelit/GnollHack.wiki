@@ -7,7 +7,7 @@
 - **Radius:** 30'
 - **Duration:** 4d6+14 rounds
 - **Saving throw:** Against wisdom
-- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
+- **Save adjustment:** +0
 - **Train chance:** 100%
 - **Components:** Verbal, Material
 ## Material components - 8 castings

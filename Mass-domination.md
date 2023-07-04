@@ -7,7 +7,7 @@
 - **Range:** 50'
 - **Radius:** 10'
 - **Saving throw:** Against wisdom
-- **Save adjustment:** -1 (-4 base, +3 unskilled skill)
+- **Save adjustment:** -4
 - **Train chance:** 100%
 - **Components:** Verbal, Material
 ## Material components - 2 castings

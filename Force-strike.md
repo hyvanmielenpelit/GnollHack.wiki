@@ -7,7 +7,6 @@
 - **Range:** 60'
 - **Damage:** 12d6
 - **Level bonus:** 1d6 per 2 caster levels
-- **Level limit:** 0 (Unskilled at arcane spells)
 - **Damage type:** Magic
 - **Train chance:** 20%
 - **Components:** Verbal, Somatic, Material

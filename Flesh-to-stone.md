@@ -7,7 +7,7 @@
 - **Range:** 40'
 - **Effect type:**
 - **Saving throw:** Against dexterity
-- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
+- **Save adjustment:** +0
 - **Train chance:** 100%
 - **Components:** Verbal, Somatic, Material
 ## Material components - 2 castings

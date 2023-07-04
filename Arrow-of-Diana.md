@@ -7,7 +7,6 @@
 - **Range:** 120'
 - **Damage:** 12d6
 - **Level bonus:** 1d6 per caster level
-- **Level limit:** 0 (Unskilled at nature spells)
 - **Damage type:** Magic
 - **Train chance:** 20%
 - **Components:** Verbal, Material

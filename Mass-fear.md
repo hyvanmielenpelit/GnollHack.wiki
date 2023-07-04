@@ -6,7 +6,7 @@
 - **Targeting:** None
 - **Duration:** 1d50+100 rounds
 - **Saving throw:** Against wisdom
-- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
+- **Save adjustment:** +0
 - **Train chance:** 100%
 - **Components:** Verbal, Material
 ## Material components - 10 castings

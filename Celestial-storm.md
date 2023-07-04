@@ -7,7 +7,6 @@
 - **Range:** 90'
 - **Damage:** 16d6
 - **Level bonus:** 4d6 per 3 caster levels
-- **Level limit:** 0 (Unskilled at celestial spells)
 - **Damage type:** Celestial
 - **Train chance:** 50%
 - **Components:** Verbal, Material

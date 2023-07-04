@@ -7,7 +7,6 @@
 - **Range:** 5'
 - **Damage:** 20d6
 - **Level bonus:** 1d10 per 2 caster levels
-- **Level limit:** 0 (Unskilled at arcane spells)
 - **Damage type:** Electrical
 - **Train chance:** 20%
 - **Components:** Verbal, Somatic, Material

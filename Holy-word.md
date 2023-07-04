@@ -7,7 +7,7 @@
 - **Radius:** 25'
 - **Duration:** 5d10+50 rounds
 - **Saving throw:** Against constitution
-- **Save adjustment:** -7 (-10 base, +3 unskilled skill)
+- **Save adjustment:** -10
 - **Train chance:** 100%
 - **Components:** Verbal
 ## Description

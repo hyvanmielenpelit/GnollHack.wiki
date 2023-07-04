@@ -6,7 +6,7 @@
 - **Targeting:** Touch
 - **Range:** 5'
 - **Saving throw:** Against constitution
-- **Save adjustment:** -7 (-10 base, +3 unskilled skill)
+- **Save adjustment:** -10
 - **Train chance:** 100%
 - **Components:** Verbal, Material
 ## Material components - 4 castings

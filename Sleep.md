@@ -8,7 +8,7 @@
 - **Effect type:** Sleeping
 - **Duration:** 2d6+7 rounds
 - **Saving throw:** Against wisdom
-- **Save adjustment:** +3 (+0 base, +3 unskilled skill)
+- **Save adjustment:** +0
 - **Train chance:** 100%
 - **Components:** Verbal, Material
 ## Material components - 10 castings

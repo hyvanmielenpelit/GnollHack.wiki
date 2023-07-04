@@ -6,7 +6,7 @@
 - **Targeting:** One target in selected direction
 - **Range:** 30'
 - **Saving throw:** Against constitution
-- **Save adjustment:** -9 (-12 base, +3 unskilled skill)
+- **Save adjustment:** -12
 - **Train chance:** 10%
 - **Components:** Verbal
 ## Description
