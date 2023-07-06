@@ -8,7 +8,7 @@ Please follow these steps to send your progress to the `#player-log` channel on 
 
 1. Start **GnollHack**.
 2. Go to **Settings** and enable **Post Game Status**.
-    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/a8666319-3067-4030-9cef-29a8517f26ec)
+    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/78d90f36-dba1-4b44-9f1f-ef3f6e3c9b41)
 
 
 ## 2. Share Progress to Custom Discord Server and Channel
