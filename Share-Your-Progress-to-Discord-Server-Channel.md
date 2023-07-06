@@ -29,6 +29,8 @@ Please follow these steps to share your progress to a custom Discord server and 
 7. Change the name of the webhook and click **Copy Webhook URL**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/6698c5ab-e12f-4e49-85c1-baa084b1a565)
 8. Paste the webhook URL from your clipboard to somewhere, where you can access it on the mobile device.
+9. Save changes.
+    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/24176430-a912-4505-8bba-63c426bb50a3)
 
 
 ## 2.2. GnollHack Setup
