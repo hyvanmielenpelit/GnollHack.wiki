@@ -1,4 +1,15 @@
-## 1. Discord Setup
+## 1. Share Progress to GnollHack Discord
+
+Please follow these steps to send your progress to the `#player-log` channel on the GnollHack discord server.
+
+1. Start GnollHack.
+2. Go to Settings and enable **Post Game Status**.
+    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/a8666319-3067-4030-9cef-29a8517f26ec)
+
+
+## 2. Share Progress to Custom Discord Server and Channel
+
+### 2.1. Discord Setup
 
 *You need to be Discord administrator to do this. The instructions are for the Discord desktop client.*
 
@@ -15,5 +26,14 @@
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/20031f00-53f5-4299-beae-0ae6a49c674f)
 7. Change the name of the webhook and click **Copy Webhook URL**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/6698c5ab-e12f-4e49-85c1-baa084b1a565)
-8. Paste the webhook URL from your clipboard to somewhere, where you can access it on the mobile client.
+8. Paste the webhook URL from your clipboard to somewhere, where you can access it on the mobile device.
 
+
+## 2.2. GnollHack Setup
+
+1. Copy the webhook URL to the clipboard on the mobile device.
+2. Start GnollHack.
+3. Go to Settings and enable **Post Game Status**.
+    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/a8666319-3067-4030-9cef-29a8517f26ec)
+4. Click the **Add** button beside **Webhook Link**.
+5. Paste the webhook URL to the text box and click OK.
