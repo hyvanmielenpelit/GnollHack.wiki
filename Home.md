@@ -178,7 +178,7 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 * [[Mobile Version Development]] — The technologies and the history of the mobile version of GnollHack.
 
 ## Advanced Topics
-* [[Share Your Progress on Discord Server Channel]] — Mobile clients can share your progress to Discord.
+* [[Share Your Progress to Discord Server Channel]] — Mobile clients can share your progress to Discord.
 
 ## Community
 * [GnollHack Discord Server](https://discord.gg/cQuExnzUQy) — Chat about GnollHack
