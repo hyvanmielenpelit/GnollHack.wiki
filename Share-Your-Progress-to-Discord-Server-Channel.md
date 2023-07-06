@@ -2,8 +2,8 @@
 
 Please follow these steps to send your progress to the `#player-log` channel on the GnollHack discord server.
 
-1. Start GnollHack.
-2. Go to Settings and enable **Post Game Status**.
+1. Start **GnollHack**.
+2. Go to **Settings** and enable **Post Game Status**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/a8666319-3067-4030-9cef-29a8517f26ec)
 
 
@@ -32,8 +32,8 @@ Please follow these steps to send your progress to the `#player-log` channel on 
 ## 2.2. GnollHack Setup
 
 1. Copy the webhook URL to the clipboard on the mobile device.
-2. Start GnollHack.
-3. Go to Settings and enable **Post Game Status**.
+2. Start **GnollHack**.
+3. Go to **Settings** and enable **Post Game Status**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/a8666319-3067-4030-9cef-29a8517f26ec)
 4. Click the **Add** button beside **Webhook Link**.
 5. Paste the webhook URL to the text box and click OK.
