@@ -9,6 +9,8 @@ Please follow these steps to send your progress to the `#player-log` channel on 
 
 ## 2. Share Progress to Custom Discord Server and Channel
 
+Please follow these steps to share your progress to a custom Discord server and channel.
+
 ### 2.1. Discord Setup
 
 *You need to be Discord administrator to do this. The instructions are for the Discord desktop client.*
