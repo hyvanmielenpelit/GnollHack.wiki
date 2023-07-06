@@ -1,3 +1,7 @@
+## Disclaimer
+
+*These instructions pertain only to **GnollHack Android** and **GnollHack iOS**.*
+
 ## 1. Share Progress to GnollHack Discord
 
 Please follow these steps to send your progress to the `#player-log` channel on the GnollHack discord server.
