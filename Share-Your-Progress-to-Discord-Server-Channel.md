@@ -4,7 +4,7 @@
 
 ## 1. Share Progress to GnollHack Discord
 
-Please follow these steps to send your progress to the `#player-log` channel on the GnollHack discord server.
+Please follow these steps to send your progress to the `#player-log` channel on the GnollHack Discord server.
 
 1. Start **GnollHack**.
 2. Go to **Settings** and enable **Post Game Status**.
