@@ -9,9 +9,9 @@ Please follow these steps to send your progress to the `#player-log` channel on 
 1. Start **GnollHack**.
 2. Go to **Settings** and enable **Post Game Status**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/78d90f36-dba1-4b44-9f1f-ef3f6e3c9b41)
-3. Please ensure that the **Webhook Link** is at **Default**.
+3. Please ensure that **Webhook Link** is at **Default**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/fe27a6c8-8628-4071-8fac-b0c256b09c14)
-    - If not, click the **Add** button and **delete all text** in the popup text box. Then, click OK.
+    - If not, click the **Add button** and **delete all text** in the popup text box. Then, click OK.
 
 ## 2. Share Progress to Custom Discord Server and Channel
 
@@ -34,9 +34,9 @@ Please follow these steps to share your progress to a custom Discord server and 
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/20031f00-53f5-4299-beae-0ae6a49c674f)
 7. Change the name of the webhook and click **Copy Webhook URL**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/6698c5ab-e12f-4e49-85c1-baa084b1a565)
-8. Paste the webhook URL from your clipboard to somewhere, where you can access it on the mobile device.
-9. Save changes.
+8. Save changes.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/24176430-a912-4505-8bba-63c426bb50a3)
+9. Paste the webhook URL from your clipboard to somewhere, where you can access it on the mobile device.
 
 
 ## 2.2. GnollHack Setup
@@ -45,6 +45,6 @@ Please follow these steps to share your progress to a custom Discord server and 
 2. Start **GnollHack**.
 3. Go to **Settings** and enable **Post Game Status**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/78d90f36-dba1-4b44-9f1f-ef3f6e3c9b41)
-4. Click the **Add** button beside **Webhook Link**.
+4. Click the **Add button** beside **Webhook Link**.
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/fe27a6c8-8628-4071-8fac-b0c256b09c14)
 5. Paste the webhook URL to the text box and click OK.
