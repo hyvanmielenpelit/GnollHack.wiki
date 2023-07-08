@@ -19,7 +19,7 @@ You can download old APKs and AABs here. If you want to download a specific rele
 
 ### Major Issues Fixed
 
-- Connecting headphones to the mobile device no longer causes the game crash on start-up
+- Connecting headphones to the mobile device no longer causes the game crash on start-up.
 
 
 ## Build 63
