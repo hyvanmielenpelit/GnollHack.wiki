@@ -17,6 +17,10 @@ You can download old APKs and AABs here. If you want to download a specific rele
 - **AAB** — [65.aab](https://drive.google.com/file/d/1LS9d0atS9720AQDx0u7ikOM_RcrJ9ozF/view?usp=sharing)
 - **APK** — [65.apk](https://drive.google.com/file/d/1LTXKHRiA_cgPccIMx_7xQihsja3jQMS1/view?usp=sharing)
 
+### Major Issues Fixed
+
+- Connecting headphones to the mobile device no longer causes the game crash on the start-up
+
 
 ## Build 63
 
