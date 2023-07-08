@@ -10,7 +10,7 @@ You can download old APKs and AABs here. If you want to download a specific rele
 - **GnollHack Library Version:** 4.1.2 Build 4
 - **Android Version Code:** 65
 - **Android Version Name:** 1.10
-- **Release date:** 8th July, 2023
+- **Release Date:** 8th July, 2023
 
 ### Download
 
