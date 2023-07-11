@@ -67,10 +67,6 @@ The solution contains the following projects:
 - GnollHack C library for Windows
 - Compiles into a .dll file
 
-### GnollHackServer
-- Unused project for running GnollHack on a Windows server
-- ASP.NET Core 3.1 project
-
 ### GnollHackW
 - Graphical version of GnollHack on Windows
 - Win32 project using ComCtl32 controls
