@@ -106,5 +106,5 @@ The solution contains the following projects:
 - Crash recovery utility
 
 ### SourceFileTimeStamper
-- Unused C# project for time stamping source files
+- C# project for time stamping source files
 - C# console application
