@@ -64,22 +64,6 @@ Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
 
-## Troubleshooting Runtime Errors
-
-If there is a strange runtime error, you should:
-
-1. Open the GnollHack Solution in Visual Studio.
-2. Clean Solution.
-3. Undo all changes in GitHub Changes.
-4. Close Visual Studio.
-5. In File Explorer, delete all `obj`, `bin`, and `symbols` directories in the solution:
-    - Under the root directory.
-    - Under `win32` directory and its subdirectories.
-6. In File Explorer, delete `.vs` directory:
-    - Under the root directory.
-    - Under `win32\vs2017` directory.
-7. Delete the GnollHack app on the attached Android device.
-
 
 ## Creating APK/AAB Archive Package
 
