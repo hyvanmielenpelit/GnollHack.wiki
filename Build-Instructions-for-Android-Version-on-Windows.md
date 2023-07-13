@@ -75,6 +75,7 @@ If there is a strange runtime error, you should:
     - Under `win32` directory and its subdirectories.
 4. Delete `.vs` directory under the root directory.
 5. Restart Visual Studio.
+6. Delete the GnollHack app on the attached Android device.
 
 
 ## Creating APK/AAB Archive Package
