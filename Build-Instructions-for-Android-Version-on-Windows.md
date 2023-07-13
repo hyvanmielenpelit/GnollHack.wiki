@@ -64,6 +64,12 @@ Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
 
+## Troubleshooting Runtime Errors
+
+If there is a strange runtime error, you should **Clean Solution** and delete all `obj` and `bin` directories in the solution:
+- Under the root directory
+- Under `win32` directory and its subdirectories
+
 
 ## Creating APK/AAB Archive Package
 
