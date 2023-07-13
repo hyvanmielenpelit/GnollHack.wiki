@@ -70,6 +70,7 @@ If there is a strange runtime error, you should **Clean Solution** and delete al
 - Under the root directory
 - Under `win32` directory and its subdirectories
 
+Delete also `.vs` directory under the root directory.
 
 ## Creating APK/AAB Archive Package
 
