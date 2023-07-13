@@ -69,11 +69,13 @@ Debug.MIExec handle SIGXCPU nostop noprint
 If there is a strange runtime error, you should:
 
 1. **Clean Solution**
-2. Delete all `obj` and `bin` directories in the solution:
+2. Undo all changes in GitHub Changes
+3. Delete all `obj` and `bin` directories in the solution:
     - Under the root directory
     - Under `win32` directory and its subdirectories
-3. Delete `.vs` directory under the root directory.
-4. Restart Visual Studio
+4. Delete `.vs` directory under the root directory.
+5. Restart Visual Studio
+
 
 ## Creating APK/AAB Archive Package
 
