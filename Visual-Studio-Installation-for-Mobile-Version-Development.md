@@ -5,7 +5,7 @@
 
 ### Last Known Working Version
 
-If you run into problems building GnollHack, it might be that there's some problem with the Visual Studio version you are using. The last known working version **(this info might be old)** is **Visual Studio 2022 Community 17.6.5**. You can install it from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history). You need to download the Enterprise version installer, close the first window, and then select Visual Studio Community.
+If you run into problems building GnollHack, it might be that there's some problem with the Visual Studio version you are using. The last known working version ***(this info might be old)*** is **Visual Studio 2022 Community 17.6.5**. You can install it from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history). You need to download the Enterprise version installer, close the first window, and then select Visual Studio Community.
 
 You can also install this version side-by-side with your normal Visual Studio installation in the case you need the latest version of Visual Studio for some other tasks. The instructions for side-by-side installation can be found [here](https://learn.microsoft.com/en-us/visualstudio/install/install-visual-studio-versions-side-by-side?view=vs-2022).
 
