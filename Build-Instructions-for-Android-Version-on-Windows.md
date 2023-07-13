@@ -73,7 +73,9 @@ If there is a strange runtime error, you should:
 3. Delete all `obj` and `bin` directories in the solution:
     - Under the root directory.
     - Under `win32` directory and its subdirectories.
-4. Delete `.vs` directory under the root directory.
+4. Delete `.vs` directory:
+    - Under the root directory.
+    - Under `win32\vs2017` directory.
 5. Restart Visual Studio.
 6. Delete the GnollHack app on the attached Android device.
 
