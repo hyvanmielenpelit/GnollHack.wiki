@@ -1,1 +1,1 @@
-- Open **GnollHack.sln** in `win\win32\vs2017` in Visual Studio.
+- Open **GnollHack.sln** in `win\win32\vs` in Visual Studio.
