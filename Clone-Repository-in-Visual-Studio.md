@@ -1,4 +1,4 @@
-You need to clone the GnollHack repository and install it in a short path to circumvent problems that arise from having a long path. We recommend installing the repository to something like:
+You need to clone the GnollHack repository and install it in a short path to circumvent problems that arise from having a long path. We recommend installing the repository to:
 
 - `C:\hmp\GnollHack`
 
