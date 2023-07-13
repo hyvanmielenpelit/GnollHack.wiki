@@ -66,6 +66,7 @@ The solution contains the following projects:
 ### gnollhackwin
 - GnollHack C library for Windows
 - Compiles into a .dll file
+- Currently unused
 
 ### GnollHackW
 - Graphical version of GnollHack on Windows
