@@ -108,3 +108,22 @@ The solution contains the following projects:
 ### SourceFileTimeStamper
 - C# project for time stamping source files
 - C# console application
+
+# Folders
+
+Root
+- bin — Output files for GnollHack Windows
+- binary
+- dat — Data files
+- DEVEL
+- doc — Manuals
+- include — .h files
+- src — Source .c and .cpp files
+- sys — Operating system specific files
+- tools — Output files for tools on Windows
+- util — Source files for utilities
+- win — Source files for windowing systems
+   - win32 — Source files for Windows
+       - util — Source files for Windows utilities
+       - vs — Visual Studio related files
+       - xam — Source files for Android and iOS ports (Xamarin.Forms)
