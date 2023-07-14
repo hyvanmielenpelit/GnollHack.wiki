@@ -46,6 +46,7 @@ On the windows computer, do the following:
     - **AAB (bundle)** — It's slower to deploy but sound and music streaming has no noticeable lag.
 6. [[Rebuild Solution]].
 7. Hit the green **Start button** to start debugging.
+    - If the deployment succeeds but debugging does not start, please just try again. It works at some point.
 
 ### Notes
 #### Note 1
