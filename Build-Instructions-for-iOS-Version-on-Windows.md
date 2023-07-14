@@ -18,6 +18,7 @@ On the Windows computer, do the following:
 5. Create `C:\Xamarin\iOSArchive` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin → iOS Settings**.
 6. In Windows, browse for environmental variables. Change both `TEMP` to `C:\Temp` and `TMP` to `C:\Temp`. Create the `C:\Temp` directory.
 7. Restart Visual Studio 2022 and the computer.
+8. **NEW** — If you are using an old version of the repository, you may need to [[delete old directories]], because we have changed some paths.
 
 ### 1.3. Software Installation and Configuration on Mac Computer
 
