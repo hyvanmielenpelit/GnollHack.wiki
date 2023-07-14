@@ -35,22 +35,6 @@ The solution contains the following projects:
 - ASCII version of GnollHack on Windows
 - Win32 console application
 
-### GnollHackX
-- Xamarin.Forms common project (for Android and iOS)
-
-### GnollHackX.Android
-- Xamarin.Forms / Xamarin.Android project (main project for Android)
-
-### GnollHackX.Android.Bindings
-- Xamarin.Forms / Xamarin.Android Bindings project (for FMOD on Android)
-
-### GnollHackX.iOS
-- Xamarin.Forms / Xamarin.iOS project (main project for iOS)
-
-### GnollHackX.UWP
-- Xamarin.Forms / Xamarin.UWP project (main project for Universal Windows Platform)
-- Not implemented
-
 ### gnollhackdroid
 - GnollHack C library for Android
 - Compiles into a .so file
@@ -68,6 +52,22 @@ The solution contains the following projects:
 - Graphical version of GnollHack on Windows
 - Win32 project using ComCtl32 controls
 - See https://learn.microsoft.com/en-us/windows/win32/controls/window-controls
+
+### GnollHackX
+- Xamarin.Forms common project (for Android and iOS)
+
+### GnollHackX.Android
+- Xamarin.Forms / Xamarin.Android project (main project for Android)
+
+### GnollHackX.Android.Bindings
+- Xamarin.Forms / Xamarin.Android Bindings project (for FMOD on Android)
+
+### GnollHackX.iOS
+- Xamarin.Forms / Xamarin.iOS project (main project for iOS)
+
+### GnollHackX.UWP
+- Xamarin.Forms / Xamarin.UWP project (main project for Universal Windows Platform)
+- Not implemented
 
 ### levcomp
 - Special level compiler for Windows
