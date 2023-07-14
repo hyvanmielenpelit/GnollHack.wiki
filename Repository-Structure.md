@@ -124,6 +124,9 @@ Root
 - util — Source files for utilities
 - win — Source files for windowing systems
    - win32 — Source files for Windows
+       - bank — FMOD sound banks *(not included in the repository)*
+       - dll
+       - fmod — FMOD libraries and wrapper files
        - util — Source files for Windows utilities
        - vs — Visual Studio related files
        - xam — Source files for Android and iOS ports (Xamarin.Forms)
