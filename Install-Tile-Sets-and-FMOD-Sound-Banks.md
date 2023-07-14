@@ -48,6 +48,6 @@ The sound banks are **no longer** verified by their SHA-256 fingerprints.
 
 ## Installing the Files
 
-1. Copy the tile set files to the `win\win32` directory.
-2. Copy the sound banks to the `win\win32\bank` directory so that on the first level are `Desktop` and `Mobile` subdirectories.
+1. Copy the **tile set files** to the `win\win32` directory.
+2. Copy the **sound banks** to the `win\win32\bank` directory so that on the first level are `Desktop` and `Mobile` subdirectories.
 
