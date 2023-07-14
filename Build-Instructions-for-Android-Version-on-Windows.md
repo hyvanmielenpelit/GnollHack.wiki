@@ -15,6 +15,7 @@ On the windows computer, do the following:
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. [[Configure Visual Studio for Mobile Version Development]]
 5. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
+6. **NEW** — If you are using an old version of the repository, you may need to [[delete old directories]], because we have changed some paths.
 
 ### Android Device Preparation
 
