@@ -9,7 +9,7 @@ GnollHack is compiled on Windows using Visual Studio. The Visual Studio solution
 
 ## Solution File
 
-The Visual Studio 2022 solution `GnollHack.sln` is found under `win\win32\vs2017`.
+The Visual Studio 2022 solution `GnollHack.sln` is found under `win\win32\vs`.
 
 ## Projects
 
