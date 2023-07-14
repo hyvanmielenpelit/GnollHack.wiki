@@ -35,25 +35,21 @@ The solution contains the following projects:
 - ASCII version of GnollHack on Windows
 - Win32 console application
 
-### GnollHackClient
+### GnollHackX
 - Xamarin.Forms common project (for Android and iOS)
 
-### GnollHackClient.Android
+### GnollHackX.Android
 - Xamarin.Forms / Xamarin.Android project (main project for Android)
 
-### GnollHackClient.Android.Bindings
+### GnollHackX.Android.Bindings
 - Xamarin.Forms / Xamarin.Android Bindings project (for FMOD on Android)
 
-### GnollHackClient.iOS
+### GnollHackX.iOS
 - Xamarin.Forms / Xamarin.iOS project (main project for iOS)
 
-### GnollHackClient.UWP
+### GnollHackX.UWP
 - Xamarin.Forms / Xamarin.UWP project (main project for Universal Windows Platform)
 - Not implemented
-
-### GnollHackCommon
-- Shared code between GnollHack Xamarin projects
-- Originally was a shared project between GnollHack server and client
 
 ### gnollhackdroid
 - GnollHack C library for Android
