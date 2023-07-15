@@ -138,3 +138,4 @@ Root
                - GnollHackX.iOS — Xamarin.iOS project
                - GnollHackX.UWP — Xamarin.UWP project *(unused)*
                - libshare
+           - SourceFileTimeStamper — Console C# project, see above.
