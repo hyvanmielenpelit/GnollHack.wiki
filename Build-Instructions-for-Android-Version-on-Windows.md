@@ -48,6 +48,8 @@ On the windows computer, do the following:
 7. Hit the green **Start button** to start debugging.
     - If the deployment succeeds but debugging does not start, please just try again. It works at some point.
     - When you are about to start debugging, please ensure that the solution configuration is at `Android + Windows`. Visual Studio sometimes reverts it to `Any CPU` that is not what we want.
+    - If the build succeeds but the deployment fails promptly in an error, please restart Visual Studio.
+
 
 ### Notes
 #### Note 1
