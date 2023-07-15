@@ -126,5 +126,15 @@ Root
        - util — Source files for Windows utilities
        - vs — Visual Studio related files
        - xam — Source files for Android and iOS ports (Xamarin.Forms)
-           - GnollHackX
+           - GnollHackX — Xamarin.Forms solution folder
+               - gnollhackdroid
+               - gnollhackios
+               - GnollHackX — Xamarin.Forms common project
+               - GnollHackX.Android — Xamarin.Android project
+               - GnollHackX.Android.Bindings — Xamarin.Android bindigs project for FMOD Android
+               - GnollHackX.Android.GooglePlay — Tools and files needed for publishing GnollHack to Google Play
+               - GnollHackX.Common — Common library project for GnollHackX
                - GnollHackX.FMOD — FMOD libraries and wrapper files for Android and iOS
+               - GnollHackX.iOS — Xamarin.iOS project
+               - GnollHackX.UWP — Xamarin.UWP project *(unused)*
+               - libshare
