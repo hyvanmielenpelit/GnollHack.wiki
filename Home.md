@@ -188,12 +188,10 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 * [[Release Checklist]]
 * [[Mobile Version Development]] — The technologies and the history of the mobile version of GnollHack.
 
-## Advanced Topics
-* [[Share Your Progress to Discord Server Channel]] — Mobile clients can share your progress to Discord.
-
 ## Community
 * [GnollHack Discord Server](https://discord.gg/cQuExnzUQy) — Chat about GnollHack
 * [GnollHack Discussion Forum](https://community.soundmindgames.com/forums/gnollhack.18/) — Discuss GnollHack in our discussion forum.
+* [[Share Your Progress to Discord Server Channel]] — Mobile clients can share your progress to Discord.
 
 ## Privacy Policy
 * [[GnollHack Android App Privacy Policy]]
