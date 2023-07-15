@@ -122,7 +122,9 @@ Root
    - win32 — Source files for Windows
        - bank — FMOD sound banks *(not included in the repository)*
        - dll
-       - fmod — FMOD libraries and wrapper files
+       - fmod — FMOD libraries and wrapper files for Windows
        - util — Source files for Windows utilities
        - vs — Visual Studio related files
        - xam — Source files for Android and iOS ports (Xamarin.Forms)
+           - GnollHackX
+               - GnollHackX.FMOD — FMOD libraries and wrapper files for Android and iOS
