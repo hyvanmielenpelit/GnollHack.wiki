@@ -127,8 +127,8 @@ Root
        - vs — Visual Studio related files
        - xam — Source files for Android and iOS ports (Xamarin.Forms)
            - GnollHackX — Xamarin.Forms solution folder
-               - gnollhackdroid
-               - gnollhackios
+               - gnollhackdroid — GnollHack C library for Android
+               - gnollhackios – GnollHack C library for iOS
                - GnollHackX — Xamarin.Forms common project
                - GnollHackX.Android — Xamarin.Android project
                - GnollHackX.Android.Bindings — Xamarin.Android bindigs project for FMOD Android
