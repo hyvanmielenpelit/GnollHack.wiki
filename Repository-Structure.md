@@ -121,7 +121,7 @@ Root
 - win — Source files for windowing systems
    - win32 — Source files for Windows
        - bank — FMOD sound banks *(not included in the repository)*
-       - dll
+       - dll — GnollHack C library for Windows *unused*
        - fmod — FMOD libraries and wrapper files for Windows
        - util — Source files for Windows utilities
        - vs — Visual Studio related files
@@ -131,11 +131,11 @@ Root
                - gnollhackios – GnollHack C library for iOS
                - GnollHackX — Xamarin.Forms common project
                - GnollHackX.Android — Xamarin.Android project
-               - GnollHackX.Android.Bindings — Xamarin.Android bindigs project for FMOD Android
+               - GnollHackX.Android.Bindings — Xamarin.Android bindings project for FMOD Android
                - GnollHackX.Android.GooglePlay — Tools and files needed for publishing GnollHack to Google Play
-               - GnollHackX.Common — Common library project for GnollHackX
+               - GnollHackX.Common — Common source files shared by for GnollHackX.Android and GnollHack.iOS
                - GnollHackX.FMOD — FMOD libraries and wrapper files for Android and iOS
                - GnollHackX.iOS — Xamarin.iOS project
                - GnollHackX.UWP — Xamarin.UWP project *(unused)*
-               - libshare
+               - libshare — GnollHack C Library files shared by gnollhackdroid and gnollhackios
            - SourceFileTimeStamper — Console C# project, [see above](#sourcefiletimestamper).
