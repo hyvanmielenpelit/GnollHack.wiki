@@ -137,5 +137,5 @@ Root
                - GnollHackX.FMOD — FMOD libraries, wrapper files, and common source files for Android and iOS
                - GnollHackX.iOS — Xamarin.iOS project
                - GnollHackX.UWP — Xamarin.UWP project *(unused)*
-               - libshare — GnollHack C Library files shared by gnollhackdroid and gnollhackios
+               - libshare — GnollHack C library files shared by gnollhackdroid and gnollhackios
            - SourceFileTimeStamper — Console C# project, [see above](#sourcefiletimestamper).
