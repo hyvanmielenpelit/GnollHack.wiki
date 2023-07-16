@@ -121,7 +121,7 @@ Root
 - win — Source files for windowing systems
    - win32 — Source files for Windows
        - bank — FMOD sound banks *(not included in the repository)*
-       - dll — GnollHack C library for Windows *unused*
+       - dll — GnollHack C library for Windows *(unused)*
        - fmod — FMOD libraries and wrapper files for Windows
        - util — Source files for Windows utilities
        - vs — Visual Studio related files
