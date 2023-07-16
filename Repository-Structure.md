@@ -134,7 +134,7 @@ Root
                - GnollHackX.Android.Bindings — Xamarin.Android bindings project for FMOD Android
                - GnollHackX.Android.GooglePlay — Tools and files needed for publishing GnollHack to Google Play
                - GnollHackX.Common — Common source files shared by for GnollHackX.Android and GnollHack.iOS
-               - GnollHackX.FMOD — FMOD libraries and wrapper files for Android and iOS
+               - GnollHackX.FMOD — FMOD libraries, wrapper files, and common source files for Android and iOS
                - GnollHackX.iOS — Xamarin.iOS project
                - GnollHackX.UWP — Xamarin.UWP project *(unused)*
                - libshare — GnollHack C Library files shared by gnollhackdroid and gnollhackios
