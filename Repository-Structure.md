@@ -123,7 +123,6 @@ Root
        - bank — FMOD sound banks *(not included in the repository)*
        - dll — GnollHack C library for Windows *(unused)*
        - fmod — FMOD libraries and wrapper files for Windows
-       - util — Source files for Windows utilities
        - vs — Visual Studio related files
        - xam — Source files for Android and iOS ports (Xamarin.Forms)
            - GnollHackX — Xamarin.Forms solution folder
