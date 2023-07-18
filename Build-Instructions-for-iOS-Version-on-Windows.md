@@ -160,7 +160,7 @@ Include `UNITY_IPHONE` preprocessor definition in both Debug and Release configu
  
 ![image](https://user-images.githubusercontent.com/16661034/183247838-0b5e9509-f7d4-41ed-bd34-ee4f084f9536.png)
 
-Also, you should add the following lines to [fmod.cs](https://github.com/hyvanmielenpelit/GnollHack/blob/ddb9200d5f71bb0134bebf78918c3b4bd8d67b06/win/win32/winclisrv/GnollHackClient/GnollHackClient.FMOD/fmod.cs#L23) and [fmod_studio.cs](https://github.com/hyvanmielenpelit/GnollHack/blob/ddb9200d5f71bb0134bebf78918c3b4bd8d67b06/win/win32/winclisrv/GnollHackClient/GnollHackClient.FMOD/fmod_studio.cs#L18), if they are not there:
+Also, you should add the following lines to [fmod.cs](https://github.com/hyvanmielenpelit/GnollHack/blob/5d64ddb653363bf4e08380f3e6e2cb712e1211c7/win/win32/xam/GnollHackX/GnollHackX.FMOD/fmod.cs#L23) and [fmod_studio.cs](https://github.com/hyvanmielenpelit/GnollHack/blob/5d64ddb653363bf4e08380f3e6e2cb712e1211c7/win/win32/xam/GnollHackX/GnollHackX.FMOD/fmod_studio.cs#L18), if they are not there:
 
 ```
 #if (UNITY_IPHONE || UNITY_TVOS || UNITY_SWITCH || UNITY_WEBGL) && !UNITY_EDITOR
