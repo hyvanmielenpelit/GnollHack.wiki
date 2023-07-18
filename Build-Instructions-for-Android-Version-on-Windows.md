@@ -25,7 +25,7 @@ On the windows computer, do the following:
 
 1. [[Open GnollHack Solution in Visual Studio]].
 2. [[Install Tile Sets and FMOD Sound Banks]].
-3. Set **GnollHackClient.Android** as a startup project.
+3. Set **GnollHackX.Android** as a startup project.
 4. Select **Android+Windows** as your solution platform in the menu bar.
 5. Select the right solution configuration in the menu bar:
     - **Debugging** — Select **Debug**.
