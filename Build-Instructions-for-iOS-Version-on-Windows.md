@@ -138,7 +138,7 @@ On the Windows computer,
 2. [[Install Tile Sets and FMOD Sound Banks]].
 3. Start **Windows Subsystem for Linux (WSL)** from the start menu.
 4. In WSL, **start SSH** by typing `sudo service ssh start`.
-5. Set **GnollHackClient.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
+5. Set **GnollHackX.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
 6. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
 7. Select **Debug** as your solution configuration in the menu bar.
 8. Select your **iOS device** in the menu bar.
@@ -176,7 +176,7 @@ Otherwise, the iOS version does not work. It comes where this line is:
         public const string dll     = "fmodstudio";
 ```
 
-The two files that need to be changed are in this folder: `win/win32/winclisrv/GnollHackClient/GnollHackClient.FMOD`
+The two files that need to be changed are in this folder: `win/win32/xam/GnollHackX/GnollHackX.FMOD`
 
 
 #### 3.1.2. Other Libraries
@@ -189,12 +189,12 @@ On Windows,
 1. Follow the instructions for debugging steps 1–7.
 2. Select **Release** as your solution configuration in the menu bar.
 3. **Rebuild solution**.
-4. Create an archive on Visual Studio 2022 using **right-click on the GnollHackClient.iOS project** and select **Archive…**
+4. Create an archive on Visual Studio 2022 using **right-click on the GnollHackX.iOS project** and select **Archive…**
 5. Wait until the Archive process completes.
 
 On Mac,
 1. Start XCode. Then, open **XCode → Window → Organizer**. If Xcode was already open, please restart it.
 2. There should be a new archive under **Archives** in the left pane.
-3. Select **GnollHackClient**.
+3. Select **GnollHackX**.
 4. Press first **Validate App** on the right pane.
 5. If ok, then click **Distribute App** on the right pane.
