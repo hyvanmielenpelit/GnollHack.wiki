@@ -2,6 +2,20 @@
 
 You can download old APKs and AABs here. If you want to download a specific release, you should download the **AAB file** *(recommended)* or the **APK file** and install it on your device. If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
+## Build 66
+
+### Information
+
+- **GnollHack Library Version:** 4.1.2 Build 5
+- **Android Version Code:** 66
+- **Android Version Name:** 1.11
+- **Release Date:** 18th July, 2023
+
+### Download
+
+- **AAB** — [66.aab](https://drive.google.com/file/d/1LsiPeeCvvvCUmxJnd6-upN3BO7Hmx5zA/view?usp=sharing)
+- **APK** — [66.apk](https://drive.google.com/file/d/1Lz26SiHlRTm6KH49j0blMXYhri_FdwYI/view?usp=sharing)
+
 
 ## Build 65
 
