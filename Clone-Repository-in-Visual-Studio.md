@@ -11,3 +11,12 @@ You can do it as follows:
 4. Click "Clone" to download the sources from GitHub.
 
 Note that previously we recommended to have a slightly longer path, but starting from Visual Studio 17.6.5 the path needs to be really short.
+
+## Windows Long Path Support
+
+Another way to solve the long path errors is to enable **long path support** in Windows, which lengthens the maximum length of paths from 260 to 32,767. You need to be running **Windows 10 Version 1607 or later**. Then, you can enable paths as follows:
+
+1. Change the registry key `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\LongPathsEnabled` (Type: `REG_DWORD`) to **1**.
+2. Reboot your computer.
+
+You can do this using the **Registry Editor**, which comes installed with all Windows computers.
