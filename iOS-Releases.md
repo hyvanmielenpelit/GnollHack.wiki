@@ -12,7 +12,7 @@ If this page is missing the version you want to download, please [[contact us|Co
 - **GnollHack library version:** 4.1.2 Build 5
 - **iOS version number:** 1.11
 - **Release date:** 19th July, 2023
-- **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/158LYNbS-jOfXKH3-mBZFUQaUskNO5BVl/view?usp=sharing)
+- **Download:** [GnollHackX.ipa](https://drive.google.com/file/d/158LYNbS-jOfXKH3-mBZFUQaUskNO5BVl/view?usp=sharing)
 
 
 ## Build 65
