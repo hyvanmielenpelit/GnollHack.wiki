@@ -7,6 +7,14 @@ You can install the IPA files by:
 If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
 
+## Build 66
+
+- **GnollHack library version:** 4.1.2 Build 5
+- **iOS version number:** 1.11
+- **Release date:** 27th July, 2023
+- **Download:** [GnollHackClient.ipa](https://drive.google.com/file/d/158LYNbS-jOfXKH3-mBZFUQaUskNO5BVl/view?usp=sharing)
+
+
 ## Build 65
 
 - **GnollHack library version:** 4.1.2 Build 4
