@@ -19,4 +19,4 @@ Another way to solve the long path errors is to enable **long path support** in 
 1. Change the registry key `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\LongPathsEnabled` (Type: `REG_DWORD`) to **1**.
 2. Reboot your computer.
 
-You can do this by using the **Registry Editor**, which comes installed with all Windows computers.
+You can do this by using **Registry Editor**, which comes installed with all Windows computers.
