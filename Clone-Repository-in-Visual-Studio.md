@@ -14,7 +14,7 @@ Note that previously we recommended to have a slightly longer path, but starting
 
 ## Windows Long Path Support
 
-Another way to solve the long path errors is to enable **long path support** in Windows, which lengthens the maximum length of paths from 260 to 32,767. You need to be running **Windows 10 Version 1607 or later**. Then, you can enable long paths as follows:
+Another way to solve the long path errors is to enable **long path support** in Windows, which removes the maximum length limitation of paths, which is usually 260. You need to be running **Windows 10 Version 1607 or later**. Then, you can enable long paths as follows:
 
 1. Change the registry key `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\LongPathsEnabled` (Type: `REG_DWORD`) to **1**.
 2. Reboot your computer.
