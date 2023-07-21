@@ -35,3 +35,12 @@ These will convey you also a 13-turn stoning resistance. Because you need to act
 - Eat a [[sprig of wolfsbane]] *(but beware, it's poisonous)*
 - Drink a potion of holy water *(it's a blessed [[potion of water]])*
 - Pray *(if it is safe to pray)*
+
+## Polymorph (Self)
+
+- You will return back to your normal form when your hit points go to 0.
+- You can cancel yourself with a [[wand of cancellation]].
+
+## Polymorph (Pet)
+
+- You can cancel your pet with a [[wand of cancellation]] to return it to its normal form.
