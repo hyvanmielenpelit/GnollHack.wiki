@@ -13,11 +13,11 @@ Reagents are material components for spells.
 - [[Pinch of sulfurous ash]]
 - [[Feather]]
 
-## Modronite Reagents
-- Modronite sphere
-- Modronite monopole
-- Modronite tetrahedron
-- Modronite cube
-- Modronite octahedron
-- Modronite dodecahedron
-- Modronite icosahedron
+## Modronite Objects
+- [[Modronite sphere]]
+- [[Modronite monopole]]
+- [[Modronite tetrahedron]]
+- [[Modronite cube]]
+- [[Modronite octahedron]]
+- [[Modronite dodecahedron]]
+- [[Modronite icosahedron]]
