@@ -119,7 +119,7 @@ The following bows fire 1 shot per turn:
 - [[Elven long bow]]
 - [[Orcish short bow]]
 - [[Composite long bow]]
-- [[Yumi]] - Oriental long bow
+- [[Yumi]] — Oriental long bow
 
 Normal bows can be safely enchanted at +7 or below. Elven bows can be safely enchanted at +10 or below.
 
