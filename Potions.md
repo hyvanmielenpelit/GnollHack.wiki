@@ -5,24 +5,24 @@
 - [[Potion of blindness]]
 - [[Potion of paralysis]]
 - [[Potion of speed]]
-- Potion of levitation
-- Potion of hallucination
-- Potion of invisibility
-- Potion of see invisible
+- [[Potion of levitation]]
+- [[Potion of hallucination]]
+- [[Potion of invisibility]]
+- [[Potion of see invisible]]
 - [[Potion of healing]]
 - [[Potion of extra healing]]
 - [[Potion of full healing]]
-- Potion of gain level
+- [[Potion of gain level]]
 - [[Potion of enlightenment]]
-- Potion of monster detection
-- Potion of object detection
+- [[Potion of monster detection]]
+- [[Potion of object detection]]
 - [[Potion of gain energy]]
 - [[Potion of sleeping]]
 - [[Potion of polymorph]]
-- Potion of sickness
-- Potion of fruit juice
-- Potion of acid
-- Potion of oil
+- [[Potion of sickness]]
+- [[Potion of fruit juice]]
+- [[Potion of acid]]
+- [[Potion of oil]]
 - [[Potion of water]]
 
 ## New Potions
