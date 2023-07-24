@@ -1,0 +1,15 @@
+## Melee Weapon: Long Sword
+- **Weight:** 3.8 lbs
+- **Base value:** 1350 gold
+- **Base material:** Metal
+- **Skill:** Sword
+- **Target MC adjustment:** -2
+- **Charges:** Yes
+- **Maximum charges:** 0
+- **Recharging type:** Rechargeable up to nine times
+## Conferred powers
+1. Slays the target on hit (MC check applies)
+* Active when invoked
+* Expends a charge on successful hit
+## Item properties
+(None)

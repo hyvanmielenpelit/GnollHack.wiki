@@ -1,0 +1,8 @@
+## Spellbook - Level 1 abjuration spell
+- **Weight:** 3.1 lbs
+- **Base value:** 170 gold
+- **Base material:** Paper
+- **Skill:** Abjuration spell
+- **Level:** 1
+## Description
+Cuts magic resistance of the target by 25% and gives. 4 to ability saving throws

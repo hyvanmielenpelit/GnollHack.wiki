@@ -1,0 +1,15 @@
+## Armor: Gloves, Melee Weapon
+- **Weight:** 0.6 lbs
+- **Base value:** 1000 gold
+- **Base material:** Leather
+- **Skill:** Bare handed combat
+- **Spell casting penalty:** +0% (somatic spells only)
+## Conferred powers
+1. Very fast speed when worn
+2. Free action when worn
+3. Raises strength to 19 when worn
+## Item properties
+1. Fire resistant
+2. Polymorph resistant
+3. Rot-resistant
+4. Is weapon when worn

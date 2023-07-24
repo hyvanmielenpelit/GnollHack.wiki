@@ -1,0 +1,8 @@
+## Spellbook - Level 4 movement spell
+- **Weight:** 3.1 lbs
+- **Base value:** 425 gold
+- **Base material:** Paper
+- **Skill:** Movement spell
+- **Level:** 4
+## Description
+Slows down monsters with 15' radius

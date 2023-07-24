@@ -1,0 +1,7 @@
+## Ammunition: Quarrel
+- **Weight:** 0.1 lbs
+- **Base value:** 2 gold
+- **Base material:** Iron
+- **Ammunition for:** Weapons using crossbow skill
+- **Base damage - Small:** 1d3+1 (avg 3.0)
+- **Base damage - Large:** 1d4+1 (avg 3.5)

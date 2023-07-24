@@ -1,0 +1,10 @@
+## Wand
+- **Weight:** 0.4 lbs
+- **Base value:** 100 gold
+- **Base material:** Wood
+- **Skill:** Wand
+- **Charges:** Yes
+- **Maximum charges:** 0
+- **Recharging type:** Rechargeable normally as wand
+## Description
+Does absolutely nothing.

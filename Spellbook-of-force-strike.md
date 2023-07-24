@@ -1,0 +1,8 @@
+## Spellbook - Level 7 arcane spell
+- **Weight:** 3.1 lbs
+- **Base value:** 770 gold
+- **Base material:** Paper
+- **Skill:** Arcane spell
+- **Level:** 7
+## Description
+Shoots a powerful bolt of force

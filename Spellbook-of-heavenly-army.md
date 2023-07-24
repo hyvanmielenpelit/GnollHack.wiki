@@ -1,0 +1,8 @@
+## Spellbook - Level 12 celestial spell
+- **Weight:** 3.1 lbs
+- **Base value:** 1545 gold
+- **Base material:** Paper
+- **Skill:** Celestial spell
+- **Level:** 12
+## Description
+Summons 2d4 angelic beings for a duration

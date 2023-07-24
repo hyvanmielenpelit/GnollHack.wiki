@@ -1,0 +1,10 @@
+## Spellbook - Level 2 arcane spell
+- **Weight:** 3.1 lbs
+- **Base value:** 245 gold
+- **Base material:** Paper
+- **Skill:** Arcane spell
+- **Level:** 2
+## Item properties
+1. Fire resistant
+## Description
+Shoots a bolt of fire

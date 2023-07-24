@@ -1,0 +1,10 @@
+## Armor: Gloves, Melee Weapon
+- **Weight:** 1.9 lbs
+- **Base value:** 300 gold
+- **Base material:** Leather
+- **Skill:** Bare handed combat
+- **Base damage - Small:** 1d2 (avg 1.5)
+- **Base damage - Large:** 1d2 (avg 1.5)
+- **Base armor class bonus:** -1
+- **Magic cancellation:** +0
+- **Spell casting penalty:** -60% (somatic spells only)

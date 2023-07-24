@@ -1,0 +1,10 @@
+## Spellbook - Level 5 arcane spell
+- **Weight:** 3.1 lbs
+- **Base value:** 530 gold
+- **Base material:** Paper
+- **Skill:** Arcane spell
+- **Level:** 5
+## Item properties
+1. Cold resistant
+## Description
+Shoots a ray of cold

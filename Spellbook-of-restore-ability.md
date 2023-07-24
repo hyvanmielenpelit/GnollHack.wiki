@@ -1,0 +1,8 @@
+## Spellbook - Level 4 healing spell
+- **Weight:** 3.1 lbs
+- **Base value:** 425 gold
+- **Base material:** Paper
+- **Skill:** Healing spell
+- **Level:** 4
+## Description
+Restores lost ability points
