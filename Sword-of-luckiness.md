@@ -4,7 +4,7 @@
 - **Base material:** Metal
 - **Skill:** Sword
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 2
 - **Recharging type:** Not rechargeable
 ## Conferred powers
 1. Confers luck when wielded

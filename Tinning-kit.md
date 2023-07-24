@@ -3,5 +3,5 @@
 - **Base value:** 30 gold
 - **Base material:** Iron
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 100
 - **Recharging type:** Rechargeable as special magical tool

@@ -3,5 +3,5 @@
 - **Base value:** 20 gold
 - **Base material:** Iron
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 25
 - **Recharging type:** Rechargeable as can of grease

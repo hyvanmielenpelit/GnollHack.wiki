@@ -4,7 +4,7 @@
 - **Base material:** Bone
 - **Skill:** Bludgeoning weapon
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 7
 - **Recharging type:** Rechargeable up to seven times
 ## Conferred powers
 1. Slays the target on hit at 15% chance (MC check applies)

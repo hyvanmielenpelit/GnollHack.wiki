@@ -8,7 +8,7 @@
 - **Base damage - Large:** 2d4 (avg 5.0)
 - **Extra damage:** 2d4 (avg 5.0, by eligible wielders)
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 7
 - **Recharging type:** Rechargeable up to seven times
 ## Extra damage is conferred only to
 1. Gnolls

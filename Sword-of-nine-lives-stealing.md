@@ -5,7 +5,7 @@
 - **Skill:** Sword
 - **Target MC adjustment:** -2
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 9
 - **Recharging type:** Rechargeable up to nine times
 ## Conferred powers
 1. Slays the target on hit (MC check applies)

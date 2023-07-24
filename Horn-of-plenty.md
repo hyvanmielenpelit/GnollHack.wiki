@@ -3,6 +3,6 @@
 - **Base value:** 50 gold
 - **Base material:** Bone
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 20
 - **Recharging type:** Rechargeable as special tool
 - **Cooldown time:** 300 rounds

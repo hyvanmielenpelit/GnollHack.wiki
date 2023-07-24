@@ -3,7 +3,7 @@
 - **Base value:** 5000 gold
 - **Base material:** Silver
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 3
 - **Recharging type:** Rechargeable as an artifact bell
 ## Item properties
 1. Indestructible

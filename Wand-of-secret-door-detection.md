@@ -4,7 +4,7 @@
 - **Base material:** Iron
 - **Skill:** Wand
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 15
 - **Recharging type:** Rechargeable normally as wand
 ## Description
 Reveals nearby secrets doors.

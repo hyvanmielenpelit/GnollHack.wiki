@@ -1,6 +1,6 @@
 ## Magical Ring
 - **Weight:** 0.1 lbs
 - **Base value:** 150 gold
-- **Base material:** Wood
+- **Base material:** Stone
 ## Conferred powers
 1. Invisibility when worn

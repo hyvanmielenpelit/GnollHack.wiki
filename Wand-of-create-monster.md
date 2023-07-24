@@ -1,10 +1,10 @@
 ## Wand
 - **Weight:** 0.4 lbs
 - **Base value:** 200 gold
-- **Base material:** Wood
+- **Base material:** Platinum
 - **Skill:** Wand
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 15
 - **Recharging type:** Rechargeable normally as wand
 ## Description
 Creates one or more creatures.

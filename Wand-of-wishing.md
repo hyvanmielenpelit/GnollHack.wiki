@@ -1,10 +1,10 @@
 ## Wand
 - **Weight:** 0.4 lbs
 - **Base value:** 500 gold
-- **Base material:** Wood
+- **Base material:** Iron
 - **Skill:** Wand
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 3
 - **Recharging type:** Rechargeable once as wand
 ## Item properties
 1. Lightning resistant

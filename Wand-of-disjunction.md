@@ -7,7 +7,7 @@
 - **Wand effect range:** 60'
 - **Other:** Bypasses magic resistance for all monsters
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 5
 - **Recharging type:** Rechargeable normally as wand
 ## Item properties
 1. Disintegration resistant

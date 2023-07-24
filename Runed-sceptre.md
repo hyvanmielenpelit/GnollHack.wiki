@@ -7,5 +7,5 @@
 - **Base damage - Small:** 1d6 (avg 3.5)
 - **Base damage - Large:** 1d6 (avg 3.5)
 - **Charges:** Yes
-- **Maximum charges:** 0
+- **Maximum charges:** 9
 - **Recharging type:** Rechargeable normally
