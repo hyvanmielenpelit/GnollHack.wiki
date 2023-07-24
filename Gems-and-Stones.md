@@ -39,7 +39,7 @@ Gems are the same as in NetHack:
 - [[Loadstone]]
 - [[Touchstone]]
 - [[Flint stone]]
-- Rock
+- [[Rock]]
 
 ## New Gray Stones
 - [[Jinxstone]]
