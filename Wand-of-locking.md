@@ -1,7 +1,6 @@
 ## Wand
 - **Weight:** 0.4 lbs
 - **Base value:** 150 gold
-- **Base material:** Metal
 - **Skill:** Wand
 - **Wand effect range:** 60'
 - **Charges:** Yes

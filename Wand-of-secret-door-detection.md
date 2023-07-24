@@ -1,7 +1,7 @@
 ## Wand
 - **Weight:** 0.4 lbs
 - **Base value:** 150 gold
-- **Base material:** Iron
+- **Base material:** Wood
 - **Skill:** Wand
 - **Charges:** Yes
 - **Maximum charges:** 15

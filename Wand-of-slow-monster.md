@@ -1,7 +1,6 @@
 ## Wand
 - **Weight:** 0.4 lbs
 - **Base value:** 150 gold
-- **Base material:** Wood
 - **Skill:** Wand
 - **Wand effect duration:** 1d10+100 rounds
 - **Wand effect range:** 60'
