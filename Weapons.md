@@ -1,55 +1,48 @@
 ## Melee Weapons
 ### Simple Melee Weapons
 These are mostly unchanged from NetHack and new ones don't have many special properties, except for 1d20 silver damage.
-- Spear — *See note 1 below*
-- Elven spear — *See note 1 below*
-- Orcish spear — *See note 1 below*
-- Dwarvish spear — *See note 1 below*
-- Silver spear — *See note 1 below*, 1d20 silver damage
-- Trident — This is a spear, *see note 1 below*
-- Silver fork — This is a spear, *see note 1 below*, 1d20 silver damage
-- Dagger — *See note 2 below*
-- Elven dagger — *See note 2 below*
-- Orcish dagger — *See note 2 below*
-- Bone dagger — *See note 2 below*, can be death-enchanted
-- Silver dagger — *See note 2 below*, 1d20 silver damage
-- Main-gauche — Left-hand dagger, *see note 2 below*
-- Athame — Dagger, can be used for engraving without dulling, can be thrown
-- Scalpel — Dagger, [[healer]] starting weapon
-- Knife – Dagger, *see note 2 below*
-- Silver knife – Dagger, *see note 2 below*, 1d20 silver damage
-- Stiletto – Dagger, *see note 2 below*
-- Worm tooth — Dagger, can be enchanted to crysknife, *see note 2 below*
-- Crysknife — Dagger, can be enchanted from worm tooth, does not revert back to worm tooth in GnollHack, *see note 2 below*
-- Axe – *See note 3 below*
-- Dwarvish axe – *See note 3 below*
-- Battle-axe – *See note 3 below*
-- Short sword
-- Elven short sword
-- Orcish short sword
-- Dwarvish short sword
-- Scimitar
-- Silver saber — 1d20 silver damage
-- Broadsword
-- Elven broadsword
-- Long sword
-- Silver long sword — 1d20 silver damage
-- Two-handed sword
-- Katana
-- Lance — Lance use the *spear skill*, it can be applied to joust while riding
-- Dwarvish mattock — This is a two-handed pick-axe, it can be applied to cut rock
-- Pick-axe — Can be applied to cut rock
-- Mace
-- Silver mace — 1d20 silver damage
-- Morning star — Uses the *flail skill*
-- War hammer
-- Club
-- Jagged-toothed club
-- Rubber hose
-- Quarterstaff
-- Flail
-- Silver flail — 1d20 silver damage
-- Bullwhip — Can be applied to disarm opponents
+- [[Spear]] — *See note 1 below*
+- [[Elven spear]] — *See note 1 below*
+- [[Orcish spear]] — *See note 1 below*
+- [[Dwarvish spear]] — *See note 1 below*
+- [[Trident]] — This is a spear, *see note 1 below*
+- [[Fork]] — This is a spear, *see note 1 below*, 1d20 silver damage
+- [[Dagger]] — *See note 2 below*
+- [[Elven dagger]] — *See note 2 below*
+- [[Orcish dagger]] — *See note 2 below*
+- [[Main-gauche]] — Left-hand dagger, *see note 2 below*
+- [[Athame]] — Dagger, can be used for engraving without dulling, can be thrown
+- [[Scalpel]] — Dagger, [[healer]] starting weapon
+- [[Knife]] – Dagger, *see note 2 below*
+- [[Stiletto]] – Dagger, *see note 2 below*
+- [[Worm tooth]] — Dagger, can be enchanted to crysknife, *see note 2 below*
+- [[Crysknife]] — Dagger, can be enchanted from worm tooth, does not revert back to worm tooth in GnollHack, *see note 2 below*
+- [[Axe]] – *See note 3 below*
+- [[Dwarvish axe]] – *See note 3 below*
+- [[Battle-axe]] – *See note 3 below*
+- [[Short sword]]
+- [[Elven short sword]]
+- [[Orcish short sword]]
+- [[Dwarvish short sword]]
+- [[Scimitar]]
+- [[Silver saber]] — 1d20 silver damage
+- [[Broadsword]]
+- [[Elven broadsword]]
+- [[Long sword]]
+- [[Two-handed sword]]
+- [[Katana]]
+- [[Lance]] — Lance use the *spear skill*, it can be applied to joust while riding
+- [[Dwarvish mattock]] — This is a two-handed pick-axe, it can be applied to cut rock
+- [[Pick-axe]] — Can be applied to cut rock
+- [[Mace]]
+- [[Morning star]] — Uses the *flail skill*
+- [[War hammer]]
+- [[Club]]
+- [[Jagged-toothed club]]
+- [[Rubber hose]]
+- [[Quarterstaff]]
+- [[Flail]]
+- [[Bullwhip]] — Can be applied to disarm opponents
 
 #### Simple Melee Weapon Modifiers
 
@@ -94,19 +87,19 @@ Polearms can be applied to hit targets *SQRT(8)* squares away on all skill level
 
 ### Simple Polearms
 These polearms are mostly unchanged from NetHack.
-- Partisan
-- Ranseur
-- Spetum
-- Glaive
-- Halberd
-- Bardiche
-- Voulge
-- Fauchard
-- Guisarme
-- Bill-guisarme
-- Ancus
-- Lucern hammer
-- Bec de corbin
+- [[Partisan]]
+- [[Ranseur]]
+- [[Spetum]]
+- [[Glaive]]
+- [[Halberd]]
+- [[Bardiche]]
+- [[Voulge]]
+- [[Fauchard]]
+- [[Guisarme]]
+- [[Bill-guisarme]]
+- [[Ancus]]
+- [[Lucern hammer]]
+- [[Bec de corbin]]
 
 ### Polearm Modifiers
 
@@ -121,12 +114,12 @@ In GnollHack, launchers, such as a bow or a crossbow, add their damage and damag
 
 ### Bows
 The following bows fire 1 shot per turn:
-- Bow
-- Short bow
-- Elven long bow
-- Orcish short bow
-- Composite long bow
-- Yumi / Oriental long bow
+- [[Bow]]
+- [[Short bow]]
+- [[Elven long bow]]
+- [[Orcish short bow]]
+- [[Composite long bow]]
+- [[Yumi]] — Oriental long bow
 
 Normal bows can be safely enchanted at +7 or below. Elven bows can be safely enchanted at +10 or below.
 
@@ -155,19 +148,13 @@ The following crossbows fire 2 shots per turn:
 
 ## Ammunition
 These are mostly unchanged from NetHack, and the new ones don't have any special properties, except for 1d20 silver damage.
-- Arrow
-- Elven arrow
-- Orcish arrow
-- Silver arrow — 1d20 silver damage
-- Ya — Japanese arrow
-- Bone arrow — Can be death-enchanted
-- Crossbow bolt
-- Gnollish quarrel
-- Silver crossbow bolt — 1d20 silver damage
-- Bone quarrel — Can be death-enchanted
-- Leaden sling-bullet
-- Iron sling-bullet
-- Silver sling-bullet — 1d20 silver damage
+- [[Arrow]]
+- [[Elven arrow]]
+- [[Orcish arrow]]
+- [[Ya]] — Japanese arrow
+- [[Crossbow bolt]]
+- [[Gnollish quarrel]]
+- [[Sling-bullet]]
 
 ### Ammunition Modifiers
 
@@ -176,12 +163,12 @@ These are mostly unchanged from NetHack, and the new ones don't have any special
 
 ## Thrown weapons
 These are mostly unchanged from NetHack.
-- Dart
-- Shuriken
-- Boomerang
-- Javelin
-- Throwing axe
-- Aklys — Returns to hand after being thrown
+- [[Dart]]
+- [[Shuriken]]
+- [[Boomerang]]
+- [[Javelin]]
+- [[Throwing axe]]
+- [[Aklys]] — Returns to hand after being thrown
 
 ### Thrown Weapon Modifiers
 

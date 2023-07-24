@@ -1,29 +1,29 @@
 ## Old Comestibles
 ### Meat
-- Tripe ration
-- Egg
+- [[Tripe ration]]
+- [[Egg]]
 
 ### Vegetables
-- Kelp frond
+- [[Kelp frond]]
 - [[Eucalyptus leaf]]
-- Apple
-- Orange
-- Pear
+- [[Apple]]
+- [[Orange]]
+- [[Pear]]
 - [[Carrot]]
-- Slime mold — Name can be changed in options
+- [[Slime mold]] — Name can be changed in options
 
 ### People Food
-- Lump of royal jelly
-- Cream pie
-- Candy bar
-- Fortune cookie
-- Pancake
-- Elven waybread — Previously known as lembas waver
-- Cram ration
-- Food ration
-- K-ration
-- C-ration
-- Tin
+- [[Lump of royal jelly]]
+- [[Cream pie]]
+- [[Candy bar]]
+- [[Fortune cookie]]
+- [[Pancake]]
+- [[Elven waybread]] — Previously known as lembas waver
+- [[Cram ration]]
+- [[Food ration]]
+- [[K-ration]]
+- [[C-ration]]
+- [[Tin]]
 
 ## New Comestibles
 ### Vegetables

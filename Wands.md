@@ -1,24 +1,24 @@
 ## Old Wands
 
 These wands appear also in NetHack.
-- Wand of light
-- Wand of secret door detection
-- Wand of enlightenment
-- Wand of create monster
-- Wand of wishing
-- Wand of nothing
+- [[Wand of light]]
+- [[Wand of secret door detection]]
+- [[Wand of enlightenment]]
+- [[Wand of create monster]]
+- [[Wand of wishing]]
+- [[Wand of nothing]]
 - [[Wand of striking]]
 - [[Wand of make invisible]]
-- Wand of slow monster
-- Wand of speed monster
+- [[Wand of slow monster]]
+- [[Wand of speed monster]]
 - [[Wand of undead turning]]
 - [[Wand of polymorph]]
 - [[Wand of cancellation]]
-- Wand of teleportation
-- Wand of opening
-- Wand of locking
+- [[Wand of teleportation]]
+- [[Wand of opening]]
+- [[Wand of locking]]
 - [[Wand of probing]]
-- Wand of digging
+- [[Wand of digging]]
 - [[Wand of magic missile]]
 - [[Wand of fire]]
 - [[Wand of cold]]

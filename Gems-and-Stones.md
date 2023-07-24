@@ -1,45 +1,45 @@
 ## Gems
 Gems are the same as in NetHack:
-- Dilithium crystal
-- Diamond
-- Black pearl
-- Ruby
-- Jacinth
-- Sapphire
-- Black opal
-- Emerald
-- Turquoise
-- Citrine
-- Aquamarine
-- Amber
-- Topaz
-- Jet stone
-- Opal
-- Chrysoberyl
-- Garnet
-- Amethyst
-- Jasper
-- Fluorite
-- Pearl
-- Obsidian stone
-- Agate
-- Jade
-- Worthless piece of white glass
-- Worthless piece of blue glass
-- Worthless piece of red glass
-- Worthless piece of yellowish brown glass
-- Worthless piece of orange glass
-- Worthless piece of yellow glass
-- Worthless piece of black glass
-- Worthless piece of green glass
-- Worthless piece of violet glass
+- [[Dilithium crystal]]
+- [[Diamond]]
+- [[Black pearl]]
+- [[Ruby]]
+- [[Jacinth]]
+- [[Sapphire]]
+- [[Black opal]]
+- [[Emerald]]
+- [[Turquoise]]
+- [[Citrine]]
+- [[Aquamarine]]
+- [[Amber]]
+- [[Topaz]]
+- [[Jet]]
+- [[Opal]]
+- [[Chrysoberyl]]
+- [[Garnet]]
+- [[Amethyst]]
+- [[Jasper]]
+- [[Fluorite]]
+- [[Pearl]]
+- [[Obsidian]]
+- [[Agate]]
+- [[Jade]]
+- [[Worthless piece of white glass]]
+- [[Worthless piece of blue glass]]
+- [[Worthless piece of red glass]]
+- [[Worthless piece of yellowish brown glass]]
+- [[Worthless piece of orange glass]]
+- [[Worthless piece of yellow glass]]
+- [[Worthless piece of black glass]]
+- [[Worthless piece of green glass]]
+- [[Worthless piece of violet glass]]
 
 ## Old Gray Stones
-- Luckstone
-- Loadstone
+- [[Luckstone]]
+- [[Loadstone]]
 - [[Touchstone]]
 - [[Flint stone]]
-- Rock
+- [[Rock]]
 
 ## New Gray Stones
 - [[Jinxstone]]
