@@ -15,4 +15,4 @@ You will find here the items that are new or changed in GnollHack. Also items th
 - **[[Wands]]**
 - **[[Weapons]]**
 
-**Miscellaneous items** and **reagents** are new categories in GnollHack.
+**Art objects**, **miscellaneous items**, and **reagents** are new categories in GnollHack.
