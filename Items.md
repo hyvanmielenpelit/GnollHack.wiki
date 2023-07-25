@@ -3,6 +3,7 @@ You will find here the items that are new or changed in GnollHack. Also items th
 ## Item Categories
 - **[[Amulets]]**
 - **[[Armor]]**
+- **[[Art Objects]]**
 - **[[Comestibles]]**
 - **[[Gems and Stones]]**
 - **[[Miscellaneous Items]]**
