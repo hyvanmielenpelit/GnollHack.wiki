@@ -9,6 +9,6 @@ Open the **View → Output window** and set **Show output from** to **Build** an
 ## Runtime Error
 
 1. After the project is deployed, open the **View → Output window**, and set Show output from to Deploy (also for Build).
-2. Make sure the Output window is selected, and then choose **File → Save Output As** to save the contents to a text file.
+2. Make sure the **Output window** is selected, and then choose **File → Save Output As** to save the contents to a text file.
 3. In the **View → Output window**, change **Show output from** to **Xamarin Diagnostics**.
 4. Once again make sure the **Output window** is selected, and then choose **File → Save Output As** to save the contents to a text file.
