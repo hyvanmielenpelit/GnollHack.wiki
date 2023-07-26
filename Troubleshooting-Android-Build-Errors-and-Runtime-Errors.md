@@ -4,14 +4,11 @@ In Visual Studio, set **Tools → Options → Project and Solutions _[section]_ 
 
 ## Compile Time Error
 
-Open the **View → Output window** and set **Show output from** to **Build** and then choose **File → Save Output As**.
+Open the **View → Output window** and set **Show output from** to **Build** and then choose **File → Save Output As**. This saves the output log to a file.
 
 ## Runtime Error
 
-After the project is deployed, open the **View → Output window**, and set Show output from to Deploy (also for Build).
-
-Make sure the Output window is selected, and then choose **File → Save Output As** to save the contents to a text file. Or copy and paste the build output into a text file.
-
-In the **View → Output window**, change **Show output from** to **Xamarin Diagnostics**.
-
-Once again make sure the **Output window** is selected, and then choose **File → Save Output As** to save the contents to a text file.
+1. After the project is deployed, open the **View → Output window**, and set Show output from to Deploy (also for Build).
+2. Make sure the Output window is selected, and then choose **File → Save Output As** to save the contents to a text file.
+3. In the **View → Output window**, change **Show output from** to **Xamarin Diagnostics**.
+4. Once again make sure the **Output window** is selected, and then choose **File → Save Output As** to save the contents to a text file.
