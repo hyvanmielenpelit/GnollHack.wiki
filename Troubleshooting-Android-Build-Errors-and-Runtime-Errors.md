@@ -8,7 +8,7 @@ Select the Build Output window and then **File → Save Output As**.
 
 ## Runtime Error
 
-After the project is deployed, open the View > Output window, and set Show output from to Deploy (also for Build).
+After the project is deployed, open the **View → Output window**, and set Show output from to Deploy (also for Build).
 
 Make sure the Output window is selected, and then choose **File → Save Output As** to save the contents to a text file. Or copy and paste the build output into a text file.
 
