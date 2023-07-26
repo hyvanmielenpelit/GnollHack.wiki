@@ -69,7 +69,11 @@ Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
 
-## [[Troubleshooting Android Build Errors and Runtime Errors]]
+## Troubleshooting Android Build Errors and Runtime Errors
+
+If you run into a strange compile time error or a runtime error, where the game does not find a Java wrapper class, you can see the following instructions:
+
+- [[Troubleshooting Android Build Errors and Runtime Errors]]
 
 
 ## Creating APK/AAB Archive Package
