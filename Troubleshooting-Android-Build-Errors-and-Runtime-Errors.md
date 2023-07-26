@@ -1,6 +1,6 @@
 If rebuilding fails with a _compile time error_ or there is a _runtime error_, in which the runtime does not find a Java wrapper class, this may be caused by your GnollHack repository path being too long. To be sure, you can set your build output verbosity to Diagnostics as follows:
 
-In Visual Studio, set **Tools → Options → Project and Solutions [section] → Build and Run [subsection] → MSBuild project build output verbosity** to **Diagnostic**.
+In Visual Studio, set **Tools → Options → Project and Solutions _[section]_ → Build and Run _[subsection]_ → MSBuild project build output verbosity** to **Diagnostic**.
 
 ## Compile Time Error
 
