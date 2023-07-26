@@ -4,7 +4,7 @@ In Visual Studio, set **Tools → Options → Project and Solutions [section] �
 
 ## Compile Time Error
 
-Select the Build Output window and then **File → Save Output As**.
+Open the **View → Output window** and set **Show output from** to **Build** and then choose **File → Save Output As**.
 
 ## Runtime Error
 
