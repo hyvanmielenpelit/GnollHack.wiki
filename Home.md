@@ -180,6 +180,7 @@ You need an SSH client to connect to the servers. You can use [PuTTY](https://ww
 * [[Build Instructions for ASCII Version on Windows]]
 * [[Build Instructions for Windows GUI Version on Windows]]
 * [[Build Instructions for Android Version on Windows]]
+* [[Android Version Building Checklist]]
 * [[Build Instructions for iOS Version on Windows]]
 
 ### Miscellaneous Info
