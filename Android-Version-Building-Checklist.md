@@ -5,4 +5,4 @@
 5. Set GnollHackX.Android as the startup project.
 6. Select `Android+Windows` as your solution platform in the menu bar.
 7. Rebuild the solution.
-8. Start Debugging.
+8. Start debugging.
