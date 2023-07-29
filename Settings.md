@@ -11,6 +11,7 @@
     - Hides Travel Mode and Alternate Zoom Mode buttons in the upper right corner of the game screen.
 
 ## Graphics
+
 - Tiles: Shows the game graphics. _(Default)_
 - ASCII: Shows the game in text (ASCII graphics).
 
@@ -20,20 +21,25 @@ _(ASCII graphics Only)_
 
 Determines the way how the player character is identified in the game.
 
-- Green Block _(default)_
+- Green Block _(Default)_
 - Blinking Underline
 
 ## Max FPS
 
-Options range from 20 FPS to 120 FPS. _Default: 60._
-
 Determines the max refresh rate of the game. This can be used to save battery or to make the game smoother.
+
+Options range from 20 FPS to 120 FPS.
+
+_Default: 60_
 
 ## Messages
 
-Options range from 1 to 50. _Default: 5._
-
 Determines the number of messages shown in the bottom left corner of the screen.
+
+Options range from 1 to 50. 
+
+_Default: 5_
+
 
 ### Show All
 
@@ -41,86 +47,128 @@ Determines the number of messages shown in the bottom left corner of the screen.
 
 ## Hide Navigation
 
-Determines whether to hide the operating system navigation buttons in the bottom of the screen. _(Default: On)_
+Determines whether to hide the operating system navigation buttons in the bottom of the screen. 
+
+_Default: On_
+
 
 ## Hide Status Bar
 
-- Off: Shows the top status bar of the operating system. 
-- On: Hides the top status bar of the operating system. _(Default)_
+Determines if the top status bar of the operating system is hidden.
+
+_Default: On_
+
 
 ## Silent Mode
 
-- Off: Plays game sounds and music. _(Default)_
-- On: Disables game sounds and music.
+- Off: The game plays game sounds and music. _(Default)_
+- On: Game sounds and music are not played.
+
 
 ## Default Auto-Center
 
-- Off: The Auto-Center button in the game screen is disabled by default.
-- On: The Auto-Center button in the game screen is enabled by default. _(Default)_
+Determines if the Auto-Center button in the game screen is enabled by default.
+
+_Default: On — Enabled_
+
 
 ## Grid
 
-- Off: Does not show the grid. _(Default)_
-- On: Shows grid lines in the game for easier tile position discernment.
+Determines if the game shows grid lines in the game for easier tile position discernment.
+
+_Default: Off_
+
 
 ## Hit Point Bars
 
-- Off: Does not show hit point bars. _(Default)_
-- On: Shows hit point bars under the player character, NPCS, pets, and monsters.
+Determines if the game shows hit point bars under the player character, NPCs, pets, and monsters.
+
+_Default: Off_
+
 
 ## Classic Status Bar
 
 - Off: Shows the modern graphical game status bar in the game. _(Default)_
 - On: Shows the game status bar in text in the NetHack style.
 
+
 ## Show Status Screen
 
-- ???
+???
+
 
 ## Show Pets
 
-- Off: Does not show pet icons in the top of the game screen (under the game status bar).
-- On: Shows pet icons in the top of the game screen (under the game status bar).
+Determines if the game shows pet icons in the top of the game screen (under the game status bar).
+
+_Default: On_
+
 
 ## Pet Rows
 
-Options range from 1 to 4. _Default: 2._
-
 Determines how many rows of pet icons are allowed in the top of the screen.
+
+Options range from 1 to 4.
+
+_Default: 2_
+
 
 ## Orbs
 
-Determines if health and mana orbs are shown in the top left corner of the screen. _(Default: On)_
+Determines if health and mana orbs are shown in the top left corner of the screen.
+
+_Default: On_
+
 
 ## Show Max Hit Points
 
-Determines if maximum hit points are shown under the current hit points in the health orb. _(Default: Off)_
+Determines if maximum hit points are shown under the current hit points in the health orb.
+
+_Default: Off_
+
 
 ## Show Max Mana
 
-Determines if maximum mana is shown under the current mana in the mana orb. _(Default: Off)_
+Determines if maximum mana is shown under the current mana in the mana orb. 
+
+_Default: Off_
+
 
 ## Player Mark
 
-Determines if a green targeting icon is displayed above the player character. _(Default: Off)_
+Determines if a green targeting icon is displayed above the player character. 
+
+_Default: Off_
+
 
 ## Targeting
 
-Determines if a red targeting icon is display above hostile monsters. _(Default: Off)_
+Determines if a red targeting icon is display above hostile monsters. 
+
+_Default: Off_
+
 
 ## Walk Arrows
 
-Determines if there are walk arrows when Travel Mode is disabled. _(Default: On)_
+Determines if there are walk arrows when Travel Mode is disabled.
+
+_Default: On_
+
 
 ## Lighter Unlit Areas
 
-Determines the shading level of unlit areas. _(Default: On)_
-- On: Lighter
+Determines the shading level of unlit areas. 
+
+- On: Lighter _(Default)_
 - Off: Darker
+
 
 ## Draw Wall Ends
 
-Determines if the game draws wall end graphics. Can be disabled to save processor time. _(Default: On)_
+Determines if the game draws wall end graphics. Can be disabled to save processor time.
+
+_Default: On_
+
 
 ## Volume
 
@@ -131,6 +179,7 @@ Determines if the game draws wall end graphics. Can be disabled to save processo
 - Effects Volume — Changes the volume of sound effects
 - Interface Volume — Changes the volume of interface sounds, such as button clicks
 
+
 ## Developer Mode
 
 Activates [[Developer Mode]], which does the following things:
@@ -138,22 +187,28 @@ Activates [[Developer Mode]], which does the following things:
 - Enables choosing of [[Wizard Mode]].
 - Enables editing of the [[options]] file.
 
-_Default: Off._
+_Default: Off_
+
 
 ## Show Memory
 
-Shows the current managed memory usage on the game screen. _(Default: Off)_
+Shows the current managed memory usage on the game screen.
+
+_Default: Off_
+
 
 ## Show FPS
 
-Shows the current FPS on the game screen. _(Default: Off)_
+Shows the current FPS on the game screen.
+
+_Default: Off_
 
 
 ## Game GPU Acceleration
 
 Enables and disables the GPU acceleration of the game. If disabled, the game uses CPU for rendering graphics.
 
-_(Default: On)_
+_Default: On_
 
 Note that GPU acceleration can cause crashes on some systems.
 
@@ -162,7 +217,7 @@ Note that GPU acceleration can cause crashes on some systems.
 
 Determines if FMOD sound banks are loaded. Can be disabled to save memory. However, if disabled, the game will have no sounds.
 
-_(Default: On)_
+_Default: On_
 
 
 ## Streaming Bank to Memory
@@ -171,6 +226,7 @@ Determines if streaming sound banks are loaded to memory.
 
 - Off: Streaming sound banks are streamed from inside the AAB file (or wherever it is unpacked). This uses less memory. _(Default)_
 - On: Streaming sound banks are read to memory and streamed from there. This uses more memory, which can lead to out-of-memory crashes.
+
 
 ## Streaming Bank to Disk
 
@@ -181,28 +237,37 @@ Determines if streaming banks are copied to the disk.
 
 ## Allow Ghost Levels
 
-Determines if the game uses so called bones files of dead characters. _(Default: Off)_
+Determines if the game uses so called bones files of dead characters.
+
+_Default: Off_
+
 
 ## Post Game Status
 
 If enabled, the game will send live reports to a Discord server channel about important events in a game.
 
-_(Default: Off)_
+_Default: Off_
+
 
 ### Webhook Link
 
 The link used to send the game status updates. If empty, status updates are sent to the **player-log** channel of the GnollHack Discord server.
 
-_(Default: Empty)_
+_Default: Empty_
+
 
 ## Post Diagnostic Data
 
-If enabled, diagnostic data about the game is sent to a private channel of the GnollHack Discord server. _(Default: Off)_
+If enabled, diagnostic data about the game is sent to a private channel of the GnollHack Discord server.
+
+_Default: Off_
+
 
 ## Use HTML Dumplogs
 
 - Off: The game writes a plain text dumplog at the end of a game.
 - On: The game writes a HTML dumplog at the end of a game. _(Default)_
+
 
 ## Use Single Dumplog
 
