@@ -75,7 +75,7 @@ _Default: On_
 
 Determines if the Auto-Center button in the game screen is enabled by default.
 
-_Default: On — Enabled_
+_Default: On_
 
 
 ## Grid
