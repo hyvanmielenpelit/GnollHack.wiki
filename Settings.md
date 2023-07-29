@@ -45,7 +45,7 @@ _Default: 5_
 
 ### Show All
 
-???
+Toggle for showing all messages. The same as tapping the message area in the game screen.
 
 ## Hide Navigation
 
