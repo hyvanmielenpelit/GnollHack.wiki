@@ -12,3 +12,8 @@ The options file is located in your home folder (~) and is named `.gnollhackrc`.
 
 The options file is in the same folder as the executable and is named `defaults.gnh`. It is a text file.
 
+## Old Options from NetHack
+
+- [NetHack options on NetHack wiki](https://nethackwiki.com/wiki/Options)
+
+## New Options in GnollHack
