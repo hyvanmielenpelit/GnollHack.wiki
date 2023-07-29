@@ -100,7 +100,7 @@ _Default: Off_
 
 ## Show Status Screen
 
-Toggle for showing the status screen. The same as middle tapping the status bar in the top of the screen.
+Toggle for showing the status screen. The same as tapping the middle area of the status bar at the top of the screen.
 
 
 ## Show Pets
