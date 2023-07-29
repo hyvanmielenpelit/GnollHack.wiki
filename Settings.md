@@ -12,8 +12,8 @@
 
 ## Graphics
 
-- **Tiles:** Shows the game graphics. _(Default)_
-- **ASCII:** Shows the game in text (ASCII graphics).
+- **Tiles:** Shows the game in 2D tile graphics. _(Default)_
+- **ASCII:** Shows the game in ASCII graphics, i.e. in text.
 
 
 ## Cursor Style
