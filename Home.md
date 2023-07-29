@@ -158,6 +158,12 @@ These tutorials pertain to the **text-based (ASCII) version** and the **Windows 
 * [[Quick Guide to Text-Based User Interface]] — A quick look to the basics of the traditional text-based user interface, also called TTY or ASCII graphics.
 
 
+## Game Configuration
+
+* [[Options]] — You can configure GnollHack via the NetHack-style Options file. On Android and iOS, you need to enable Developer Mode to do this.
+* [[Settings]] — Android and iOS clients have also settings, which can be used to configure the game.
+
+
 ## Public Servers
 You can play the text version of GnollHack on public servers over SSH. Two types of servers are available:
 * [[GnollHack Servers]] — We have proprietary GnollHack servers for a streamlined online play experience.
