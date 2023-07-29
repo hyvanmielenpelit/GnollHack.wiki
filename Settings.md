@@ -49,12 +49,16 @@ _Default: 5_
 
 ## Hide Navigation
 
+_Android only_
+
 Determines whether to hide the operating system navigation buttons in the bottom of the screen. 
 
 _Default: On_
 
 
 ## Hide Status Bar
+
+_iOS only_
 
 Determines if the top status bar of the operating system is hidden.
 
