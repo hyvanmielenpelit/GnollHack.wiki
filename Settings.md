@@ -12,8 +12,9 @@
 
 ## Graphics
 
-- Tiles: Shows the game graphics. _(Default)_
-- ASCII: Shows the game in text (ASCII graphics).
+- **Tiles:** Shows the game graphics. _(Default)_
+- **ASCII:** Shows the game in text (ASCII graphics).
+
 
 ## Cursor Style
 
@@ -21,8 +22,9 @@ _(ASCII graphics Only)_
 
 Determines the way how the player character is identified in the game.
 
-- Green Block _(Default)_
-- Blinking Underline
+- **Green Block** _(Default)_
+- **Blinking Underline**
+
 
 ## Max FPS
 
@@ -61,8 +63,8 @@ _Default: On_
 
 ## Silent Mode
 
-- Off: The game plays game sounds and music. _(Default)_
-- On: Game sounds and music are not played.
+- **Off:** The game plays game sounds and music. _(Default)_
+- **On:** Game sounds and music are not played.
 
 
 ## Default Auto-Center
@@ -88,8 +90,8 @@ _Default: Off_
 
 ## Classic Status Bar
 
-- Off: Shows the modern graphical game status bar in the game. _(Default)_
-- On: Shows the game status bar in text in the NetHack style.
+- **Off:** Shows the modern graphical game status bar in the game. _(Default)_
+- **On:** Shows the game status bar in text in the NetHack style.
 
 
 ## Show Status Screen
@@ -159,8 +161,8 @@ _Default: On_
 
 Determines the shading level of unlit areas. 
 
-- On: Lighter _(Default)_
-- Off: Darker
+- **Off:** Darker
+- **On:** Lighter _(Default)_
 
 
 ## Draw Wall Ends
@@ -224,16 +226,16 @@ _Default: On_
 
 Determines if streaming sound banks are loaded to memory.
 
-- Off: Streaming sound banks are streamed from inside the AAB file (or wherever it is unpacked). This uses less memory. _(Default)_
-- On: Streaming sound banks are read to memory and streamed from there. This uses more memory, which can lead to out-of-memory crashes.
+- **Off:** Streaming sound banks are streamed from inside the AAB file (or wherever it is unpacked). This uses less memory. _(Default)_
+- **On:** Streaming sound banks are read to memory and streamed from there. This uses more memory, which can lead to out-of-memory crashes.
 
 
 ## Streaming Bank to Disk
 
 Determines if streaming banks are copied to the disk.
 
-- Off: Streaming sound banks are streamed from inside the AAB file (or wherever it is unpacked). This uses less storage space. _(Default)_
-- On: Streaming sound banks are copied to the storage and streamed from there. This uses consideraebly more storage space, since streaming banks are large in size.
+- **Off:** Streaming sound banks are streamed from inside the AAB file (or wherever it is unpacked). This uses less storage space. _(Default)_
+- **On:** Streaming sound banks are copied to the storage and streamed from there. This uses consideraebly more storage space, since streaming banks are large in size.
 
 ## Allow Ghost Levels
 
@@ -265,11 +267,11 @@ _Default: Off_
 
 ## Use HTML Dumplogs
 
-- Off: The game writes a plain text dumplog at the end of a game.
-- On: The game writes a HTML dumplog at the end of a game. _(Default)_
+- **Off:** The game writes a plain text dumplog at the end of a game.
+- **On:** The game writes a HTML dumplog at the end of a game. _(Default)_
 
 
 ## Use Single Dumplog
 
-- Off: The game writes both plain text and HTML dumplogs.
-- On: The game writes only the selected dumplog (plain text or HTML). _(Default)_
+- **Off:** The game writes both plain text and HTML dumplogs.
+- **On:** The game writes only the selected dumplog (plain text or HTML). _(Default)_
