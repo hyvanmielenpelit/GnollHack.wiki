@@ -245,7 +245,7 @@ Determines if streaming banks are copied to the disk.
 
 Determines if the game uses so called bones files of dead characters.
 
-_Default: Off_
+_Default: On_
 
 
 ## Post Game Status
