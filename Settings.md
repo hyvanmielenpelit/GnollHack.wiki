@@ -18,7 +18,7 @@
 
 ## Cursor Style
 
-_(ASCII graphics Only)_
+_ASCII graphics only_
 
 Determines the way how the player character is identified in the game.
 
