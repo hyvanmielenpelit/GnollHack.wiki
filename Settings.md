@@ -2,7 +2,7 @@
 
 ## Simple Command Layout
 - Off: Advanced Command Layout
-    - Shows two rows of commands in bottom of the game screen.
+    - Shows two rows of commands in the bottom of the game screen.
     - Shows extra commands in more commands.
     - Shows Travel Mode and Alternate Zoom Mode buttons in the upper right corner of the game screen.
 - On: Simple Command Layout _(Default)_
