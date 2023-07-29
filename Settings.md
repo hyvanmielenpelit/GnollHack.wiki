@@ -69,3 +69,38 @@ Determines the number of messages shown in the bottom left corner of the screen.
 - Off: Does not show hit point bars. _(Default)_
 - On: Shows hit point bars under the player character, NPCS, pets, and monsters.
 
+## Classic Status Bar
+
+- Off: Shows the modern graphical game status bar in the game. _(Default)_
+- On: Shows the game status bar in text in the NetHack style.
+
+## Show Status Screen
+
+- ???
+
+## Show Pets
+
+- Off: Does not show pet icons in the top of the game screen (under the game status bar).
+- On: Shows pet icons in the top of the game screen (under the game status bar).
+
+## Pet Rows
+
+Options range from 1 to 4. _Default: 2._
+
+Determines how many rows of pet icons are allowed in the top of the screen.
+
+## Orbs
+
+Determines if health and mana orbs are shown in the top left corner of the screen. _(Default: On)_
+
+## Show Max Hit Points
+
+Determines if maximum hit points are shown under the current hit points in the health orb. _(Default: Off)_
+
+## Show Max Mana
+
+Determines if maximum mana is shown under the current mana in the mana orb. _(Default: Off)_
+
+## Player Mark
+
+Determines if a green targeting icon is displayed above the player character. _(Default: Off)_
