@@ -41,8 +41,7 @@ Determines the number of messages shown in the bottom left corner of the screen.
 
 ## Hide Navigation
 
-- Off: Shows the operating system navigation buttons in the bottom of the screen.
-- On: Hides the operating system navigation buttons in the bottom of the screen. _(Default)_
+Determines whther to hide the operating system navigation buttons in the bottom of the screen. _(Default: On)_
 
 ## Hide Status Bar
 
