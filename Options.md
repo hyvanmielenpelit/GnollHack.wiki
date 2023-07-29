@@ -17,3 +17,5 @@ The options file is in the same folder as the executable and is named `defaults.
 - [NetHack options on NetHack wiki](https://nethackwiki.com/wiki/Options)
 
 ## New Options in GnollHack
+
+- TBD
