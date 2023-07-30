@@ -1,9 +1,24 @@
 # GnollHack
+
 ![GnollHack Logo](https://hyvanmielenpelit.fi/media/1555/gnollhack-icon-v2-256.png)
 
 A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
+## Overview
+
+GnollHack is aimed at making NetHack more beginner-friendly while at the same time trying to keep the game interesting for veterans, especially in the late game. Therefore, GnollHack introduces:
+
+- Difficulty Levels
+- Graphics
+- Animations
+- Sounds
+- Music
+- Voice Overs
+- Mobile touch-based UI on Android and iOS
+
+
 ## Highlights
+
 * **[[Improved Graphical Interface]]** — Large 64x96 tiles with many advanced features. Monsters can be up to 192x192 pixels in size.
 * **[[Animations]]** — All characters have attack and kick animations, and spellcasters have also spell casting animations. Spell effects and traps have been animated.
 * **[[Advanced Sound System]]** — Over 1100 game sounds that are played using [FMOD](https://www.fmod.com/) and an internal sound set system.
