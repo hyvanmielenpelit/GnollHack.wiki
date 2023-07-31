@@ -1,4 +1,4 @@
-## Accessing the Options file
+## Accessing the Options File
 
 ### Android and iOS
 
