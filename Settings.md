@@ -272,14 +272,14 @@ _Default: Off_
 ## Use Single Dumplog
 
 - **Off:** The game asks whether the user wants to open the plain test dumplog or the HTML dumplog in the top scores screen.
-- **On:** The game opens the plain text dumplog or the Html dumplog based on the **Use HTML Dumplogs** setting. _(Default)_
+- **On:** The game opens the plain text dumplog or the Html dumplog based on the **Use HTML Dumplog** setting. _(Default)_
 
 
-### Use HTML Dumplogs
+### Use HTML Dumplog
 
 If **Use Single Dumplog** is **On**, this setting does the following:
 
-- **Off:** The game opens a plain text dumplog in the top scores screen.
-- **On:** The game opens a HTML dumplog in the top scores screen. _(Default)_
+- **Off:** The game opens a **plain text dumplog** in the top scores screen.
+- **On:** The game opens a **HTML dumplog** in the top scores screen. _(Default)_
 
 If **Use Single Dumplog** is **Off**, this setting does nothing.
