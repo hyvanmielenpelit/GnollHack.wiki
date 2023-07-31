@@ -233,7 +233,7 @@ Determines if FMOD sound banks are loaded. Can be disabled to save memory. Howev
 _Default: On_
 
 
-## Streaming Bank to Memory
+## Streaming Banks to Memory
 
 Determines if streaming sound banks are loaded to memory.
 
@@ -241,7 +241,7 @@ Determines if streaming sound banks are loaded to memory.
 - **On:** Streaming sound banks are read to memory and streamed from there. This uses more memory, which can lead to out-of-memory crashes.
 
 
-## Streaming Bank to Disk
+## Streaming Banks to Disk
 
 Determines if streaming banks are copied to the disk.
 
