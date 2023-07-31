@@ -76,7 +76,7 @@ The options file is in the same folder as the executable and is named `defaults.
 - ramname — The name of your (first) ram (e.g., ramname:Silver)
 - sound_volume_ambient — Ambient volume
 - sound_volume_dialogue — Dialogue volume
-- sound_volume_effects — Sound effects volume
+- sound_volume_effects — Sound effect volume
 - sound_volume_general — Master volume
 - sound_volume_music — Music volume
 - sound_volume_ui — User interface sound volume
