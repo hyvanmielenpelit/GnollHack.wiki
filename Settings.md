@@ -10,6 +10,15 @@
     - Shows only most important extra commands in more commands.
     - Hides Travel Mode and Alternate Zoom Mode buttons in the upper right corner of the game screen.
 
+## GPU Acceleration
+
+Enables and disables the GPU acceleration of the game. If disabled, the game uses CPU for rendering graphics.
+
+_Default: On_
+
+Note that GPU acceleration can cause crashes on some systems.
+
+
 ## Graphics
 
 - **Tiles:** Shows the game in 2D tile graphics. _(Default)_
@@ -196,6 +205,13 @@ Activates [[Developer Mode]], which does the following things:
 _Default: Off_
 
 
+## Debug Log Messages
+
+Shows message boxes that contain debug information whenever appropriate.
+
+_Default: Off_
+
+
 ## Show Memory
 
 Shows the current managed memory usage on the game screen.
@@ -208,15 +224,6 @@ _Default: Off_
 Shows the current FPS on the game screen.
 
 _Default: Off_
-
-
-## Game GPU Acceleration
-
-Enables and disables the GPU acceleration of the game. If disabled, the game uses CPU for rendering graphics.
-
-_Default: On_
-
-Note that GPU acceleration can cause crashes on some systems.
 
 
 ## Load Sound Banks
