@@ -269,13 +269,17 @@ If enabled, diagnostic data about the game is sent to a private channel of the G
 _Default: Off_
 
 
-## Use HTML Dumplogs
-
-- **Off:** The game writes a plain text dumplog at the end of a game.
-- **On:** The game writes a HTML dumplog at the end of a game. _(Default)_
-
-
 ## Use Single Dumplog
 
-- **Off:** The game writes both plain text and HTML dumplogs.
-- **On:** The game writes only the selected dumplog (plain text or HTML). _(Default)_
+- **Off:** The game asks whether the user wants to open the plain test dumplog or the HTML dumplog in the top scores screen.
+- **On:** The game opens the plain text dumplog or the Html dumplog based on the **Use HTML Dumplogs** setting. _(Default)_
+
+
+### Use HTML Dumplogs
+
+If **Use Single Dumplog** is **On**, this setting does the following:
+
+- **Off:** The game opens a plain text dumplog in the top scores screen.
+- **On:** The game opens a HTML dumplog in the top scores screen. _(Default)_
+
+If **Use Single Dumplog** is **Off**, this setting does nothing.
