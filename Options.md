@@ -60,27 +60,27 @@ The options file is in the same folder as the executable and is named `defaults.
 - underline_peaceful — Underline peaceful monsters
 
 ### Compound options
-- animation_interval
-- catbreed
-- catgender
-- crawl_interval
-- dogbreed
-- doggender
-- here_window_size
-- horsegender
-- last_item_show_duration
-- luggagename
-- max_hint_difficulty
-- move_interval
-- ramgender
-- ramname
-- sound_volume_ambient
-- sound_volume_dialogue
-- sound_volume_effects
-- sound_volume_general
-- sound_volume_music
-- sound_volume_ui
-- spellorder
-- talk_effect_length
-- wolfgender
-- wolfname
+- animation_interval — Animation frame interval in milliseconds
+- catbreed — The breed of your (first) cat (e.g., catbreed:white persian)
+- catgender — The gender of your (first) cat (e.g., catgender:female)
+- crawl_interval — Crawl movement interval in milliseconds
+- dogbreed — The breed of your (first) dog (e.g., dogbreed:black labrador)
+- doggender — The gender of your (first) dog (e.g., doggender:male)
+- here_window_size — Number of rows in the here window
+- horsegender — The gender of your (first) horse (e.g., horsegender:female)
+- last_item_show_duration — Duration for showing last item in context menu
+- luggagename — The name of your (first) luggage (e.g., luggagename:Albert)
+- max_hint_difficulty — Maximum difficulty level for showing hints
+- move_interval — Normal movement interval in milliseconds
+- ramgender — The gender of your (first) ram (e.g., ramgender:male)
+- ramname — The name of your (first) ram (e.g., ramname:Silver)
+- sound_volume_ambient — Ambient volume
+- sound_volume_dialogue — Dialogue volume
+- sound_volume_effects — Sound effects volume
+- sound_volume_general — Master volume
+- sound_volume_music — Music volume
+- sound_volume_ui — User interface sound volume
+- spellorder — Default spell sorting
+- talk_effect_length — Talk effect length
+- wolfgender — The gender of your (first) direwolf (e.g., wolfgender:female)
+- wolfname — The name of your (first) direwolf (e.g., wolfname:Shadow)
