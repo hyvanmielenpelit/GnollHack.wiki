@@ -18,7 +18,7 @@ The options file is in the same folder as the executable and is named `defaults.
 
 ## New Options in GnollHack
 ### Boolean options
-- autostatuslines – Automatically adjust message lines and status lines in the curses interface.
+- autostatuslines — Automatically adjust message lines and status lines in the curses interface.
 - autounlock
 - baseacasbonus
 - blinking_cursor_on_tiles
