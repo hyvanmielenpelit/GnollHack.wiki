@@ -1,4 +1,4 @@
-## Overview
+## Downgrade iOS Installation Here
 
 You can downgrade your GnollHack installation by following instructions on this page.
 
