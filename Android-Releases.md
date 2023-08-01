@@ -6,7 +6,7 @@ You can downgrade your GnollHack installation by following instructions on this 
 
 ## APK/AAB Installation Instructions
 
-You can download old APKs and AABs here. If you want to download a specific release, you should download the **AAB file** or the **APK file** and install it on your device. If this page is missing the version you want to download, please [[contact us|Contact Information]].
+You can download old APKs and AABs here. If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
 - APK can be sideloaded on your Android device straight up.
 - AAB cannot be installed right away, but you need first to convert it to an APK using [bundletool](https://developer.android.com/tools/bundletool) or another app.
