@@ -17,7 +17,7 @@ The options file is in the same folder as the executable and is named `defaults.
 - [NetHack options on NetHack wiki](https://nethackwiki.com/wiki/Options)
 
 ## New Options in GnollHack
-### Boolean options
+### Boolean Options
 - autostatuslines — Automatically adjust message lines and status lines in the curses interface.
 - autounlock — Automatically unlock a locked door or chest
 - baseacasbonus — Display base armor class as a bonus rather than a number starting at 10
@@ -59,7 +59,7 @@ The options file is in the same folder as the executable and is named `defaults.
 - tellexp — Report experience points gained
 - underline_peaceful — Underline peaceful monsters
 
-### Compound options
+### Compound Options
 - animation_interval — Animation frame interval in milliseconds
 - catbreed — The breed of your (first) cat (e.g., catbreed:white persian)
 - catgender — The gender of your (first) cat (e.g., catgender:female)
