@@ -12,6 +12,7 @@ You can install the IPA files by:
 
 If this page is missing the version you want to download, please [[contact us|Contact Information]].
 
+# Releases
 
 ## Build 69
 
