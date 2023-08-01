@@ -2,7 +2,7 @@
 
 ### Android and iOS
 
-You need to enable **Developer Mode** in the settings. Then **Options** will appaear in the main menu.
+You need to enable **Developer Mode** in the settings. Then **Options** will appear in the main menu.
 
 ### Linux
 
