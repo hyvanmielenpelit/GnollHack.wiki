@@ -1,5 +1,11 @@
 ## Overview
 
+You can downgrade your GnollHack installation by following instructions on this page.
+
+**Please export your saved games before downgrading, or you will lose them. You need to import them to the game after downgrading.**
+
+## IPA File Installation Instructions
+
 You can install the IPA files by:
 - [Using a Mac or Windows computer](https://support.youreka.io/hc/en-us/articles/4409699986967-Installing-an-IPA-File-on-an-Apple-Device)
 - [Using InstallOnAir](https://installonair.com)
