@@ -2,6 +2,8 @@
 - **Weight:** 0.2 lbs
 - **Base value:** 1 gold
 - **Base material:** Cloth
+- **Base armor class bonus:** +0
+- **Magic cancellation:** +0
 - **Spell casting penalty:** +0% (somatic spells only)
 ## Conferred powers
 1. Lowers intelligence to 6 when worn

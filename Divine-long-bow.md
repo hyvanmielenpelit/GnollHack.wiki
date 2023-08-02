@@ -3,3 +3,8 @@
 - **Base value:** 300 gold
 - **Base material:** Wood
 - **Skill:** Bow
+- **Hands to use:** Two-handed
+- **Shots per round:** 1+1/4 per skill level after basic when firing
+- **Ammunition range:** Based on strength
+- **Base damage - Small:** 1d4 (avg 2.5)
+- **Base damage - Large:** 1d6 (avg 3.5)

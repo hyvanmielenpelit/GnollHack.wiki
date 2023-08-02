@@ -3,6 +3,10 @@
 - **Base value:** 1000 gold
 - **Base material:** Wood
 - **Skill:** Bludgeoning weapon
+- **Hands to use:** Single-handed
+- **Base damage - Small:** 1d6 (avg 3.5)
+- **Base damage - Large:** 1d6 (avg 3.5)
+- **To hit bonus:** +1
 ## Conferred powers
 1. Causes lethal physical damage at chance equal to 100% less 5% per hit die (MC check applies)
 ## Permitted targets

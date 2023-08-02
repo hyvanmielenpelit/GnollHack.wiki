@@ -2,6 +2,7 @@
 - **Weight:** 0.2 lbs
 - **Base value:** 100 gold
 - **Base material:** Paper
+- **Base write cost:** 12 charges
 - **Scroll effect duration:** 1d20+20 rounds
 - **Saving throw:** Against wisdom
 ## Description

@@ -3,6 +3,8 @@
 - **Base value:** 60 gold
 - **Base material:** Stone
 - **Ammunition for:** Weapons using sling skill
+- **Base damage - Small:** 1d3 (avg 2.0)
+- **Base damage - Large:** 1d3 (avg 2.0)
 ## Conferred powers
 1. Confers luck when carried
 ## Description

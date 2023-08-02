@@ -3,4 +3,8 @@
 - **Base value:** 16 gold
 - **Base material:** Iron
 - **Skill:** Martial arts
+- **Base damage - Small:** 1d3 (avg 2.0)
+- **Base damage - Large:** 1d3 (avg 2.0)
+- **Base armor class bonus:** -2
+- **Magic cancellation:** +0
 - **Spell casting penalty:** -30% (somatic spells only)

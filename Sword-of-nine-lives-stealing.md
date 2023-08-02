@@ -3,6 +3,9 @@
 - **Base value:** 1350 gold
 - **Base material:** Metal
 - **Skill:** Sword
+- **Hands to use:** Single-handed
+- **Base damage - Small:** 1d8 (avg 4.5)
+- **Base damage - Large:** 1d12 (avg 6.5)
 - **Target MC adjustment:** -2
 - **Charges:** Yes
 - **Maximum charges:** 9

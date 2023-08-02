@@ -3,6 +3,9 @@
 - **Base value:** 1000 gold
 - **Base material:** Iron
 - **Skill:** Bludgeoning weapon
+- **Hands to use:** Single-handed
+- **Base damage - Small:** 1d8 (avg 4.5)
+- **Base damage - Large:** 1d8 (avg 4.5)
 ## Powers are conferred only to
 1. Valkyries
 ## Item properties

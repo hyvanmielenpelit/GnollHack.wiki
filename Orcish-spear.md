@@ -3,3 +3,7 @@
 - **Base value:** 3 gold
 - **Base material:** Iron
 - **Skill:** Thrusting weapon
+- **Hands to use:** Single-handed
+- **Appliable:** Yes, for a ranged attack
+- **Base damage - Small:** 1d5 (avg 3.0)
+- **Base damage - Large:** 1d8 (avg 4.5)

@@ -3,3 +3,6 @@
 - **Base value:** 4 gold
 - **Base material:** Steel
 - **Ammunition for:** Weapons using bow skill
+- **Base damage - Small:** 1d7 (avg 4.0)
+- **Base damage - Large:** 1d7 (avg 4.0)
+- **To hit bonus:** +1

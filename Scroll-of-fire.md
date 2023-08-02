@@ -2,6 +2,7 @@
 - **Weight:** 0.2 lbs
 - **Base value:** 100 gold
 - **Base material:** Paper
+- **Base write cost:** 8 charges
 - **Scroll effect damage:** 5d6+10 (blessed only)
 ## Item properties
 1. Fire resistant

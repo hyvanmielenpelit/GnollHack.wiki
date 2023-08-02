@@ -3,6 +3,10 @@
 - **Base value:** 1000 gold
 - **Base material:** Leather
 - **Skill:** Bare handed combat
+- **Base damage - Small:** 1d3 (avg 2.0)
+- **Base damage - Large:** 1d3 (avg 2.0)
+- **Base armor class bonus:** -1
+- **Magic cancellation:** +0
 - **Spell casting penalty:** +0% (somatic spells only)
 ## Conferred powers
 1. Very fast speed when worn
