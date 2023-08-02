@@ -5,3 +5,5 @@
 - **Ammunition for:** Weapons using crossbow skill
 - **Base damage - Small:** 1d2+1 (avg 2.5)
 - **Base damage - Large:** 1d3+1 (avg 3.0)
+- **Enchantable:** Yes
+- **Safe enchantable level:** +5 or below

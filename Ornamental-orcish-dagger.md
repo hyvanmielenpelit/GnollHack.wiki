@@ -8,3 +8,5 @@
 - **Base damage - Small:** 3d3 (avg 6.0)
 - **Base damage - Large:** 3d3 (avg 6.0)
 - **To hit bonus:** +2
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below

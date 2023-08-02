@@ -5,3 +5,5 @@
 - **Base armor class bonus:** -2
 - **Magic cancellation:** +3
 - **Spell casting penalty:** -60% (somatic spells only)
+- **Enchantable:** Yes
+- **Safe enchantable level:** +5 or below

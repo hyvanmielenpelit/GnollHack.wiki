@@ -7,3 +7,5 @@
 - **Appliable:** Yes, for chopping wood
 - **Base damage - Small:** 1d6+1 (avg 4.5)
 - **Base damage - Large:** 1d8+1 (avg 5.5)
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below

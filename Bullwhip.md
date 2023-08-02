@@ -7,3 +7,5 @@
 - **Appliable:** Yes, for disarming weapons
 - **Base damage - Small:** 1d2 (avg 1.5)
 - **Base damage - Large:** 1d1 (avg 1.0)
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below

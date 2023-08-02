@@ -10,6 +10,9 @@
 - **Charges:** Yes
 - **Maximum charges:** 9
 - **Recharging type:** Rechargeable up to nine times
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below
+- **Mythic status:** Cannot be mythic
 ## Conferred powers
 1. Slays the target on hit (MC check applies)
 * Active when invoked

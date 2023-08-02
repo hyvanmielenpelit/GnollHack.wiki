@@ -3,6 +3,7 @@
 - **Base value:** 1 gold
 - **Base material:** Stone
 - **Hands to use:** Single-handed
+- **Throws per round:** 1
 - **Base damage - Small:** 1d10 (avg 5.5)
 - **Base damage - Large:** 1d10 (avg 5.5)
 ## Item properties

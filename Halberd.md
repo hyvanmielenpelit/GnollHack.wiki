@@ -7,3 +7,5 @@
 - **Appliable:** Yes, for a ranged attack
 - **Base damage - Small:** 2d5 (avg 6.0)
 - **Base damage - Large:** 3d5 (avg 9.0)
+- **Enchantable:** Yes
+- **Safe enchantable level:** +15 or below

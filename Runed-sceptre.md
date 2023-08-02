@@ -9,3 +9,5 @@
 - **Charges:** Yes
 - **Maximum charges:** 9
 - **Recharging type:** Rechargeable normally
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below

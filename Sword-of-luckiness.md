@@ -9,5 +9,8 @@
 - **Charges:** Yes
 - **Maximum charges:** 2
 - **Recharging type:** Not rechargeable
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below
+- **Mythic status:** Cannot be mythic
 ## Conferred powers
 1. Confers luck when wielded

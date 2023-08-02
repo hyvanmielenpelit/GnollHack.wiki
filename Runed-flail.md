@@ -10,6 +10,9 @@
 - **Charges:** Yes
 - **Maximum charges:** 7
 - **Recharging type:** Rechargeable up to seven times
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below
+- **Mythic status:** Cannot be mythic
 ## Extra damage is conferred only to
 1. Gnolls
 ## Item properties

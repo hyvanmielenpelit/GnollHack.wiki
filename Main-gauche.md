@@ -10,5 +10,7 @@
 - **Base armor class bonus:** -1
 - **Magic cancellation:** +0
 - **Spell casting penalty:** +0% (somatic spells only)
+- **Enchantable:** Yes
+- **Safe enchantable level:** +10 or below
 ## Item properties
 1. Is armor when wielded
