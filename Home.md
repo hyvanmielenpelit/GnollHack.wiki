@@ -17,7 +17,7 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - Mobile touch-based UI on Android and iOS
 
 
-## Information Categories
+## Information
 
 - **[[Features]]** — Main features of GnollHack
 - **[[Download]]** — Downloading GnollHack and installation instructions
