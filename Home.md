@@ -154,6 +154,7 @@ If you are playing the ASCII version of GnollHack on [public servers](#public-se
 
 ### Frequently Asked Questions
 * [[How to Cure Various Conditions]] — For example, mummy rot and stoning.
+* [[Changing Between Two Sets of Weapon and Shield]] — Using Swap Weapons and Handedness commands.
 
 ### Gameplay Tips
 * [[Tips for the Modron Planes]] — How to complete the Modron planes.
