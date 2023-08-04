@@ -28,6 +28,19 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 
 See [[Detailed Features]] for more information. You may also want to read [[How GnollHack differs from NetHack]].
 
+## Sections
+
+- **[[Download]]** — Downloading GnollHack and installation instructions
+- **[[Choosing the Right Gameplay Mode]]** *(Mobile Only)*
+- **[[Choosing the Right Difficulty Level]]**
+- **[[Gameplay Information]]**
+- **[[Tutorials]]** _(for keyboard-based versions)_
+- **[[Game Configuration]]**
+- **[[Public Servers]]**
+- **[[Development Information]]**
+- **[[Community]]**
+- **[[Privacy Policy]]**
+- **[[Credits]]**
 
 ## Download
 ### Android
