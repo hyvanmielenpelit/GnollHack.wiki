@@ -1,4 +1,4 @@
-> Mobile Only
+*Mobile Only*
 
 There are two toggles in the mobile user interface that control in what mode you will play your game:
 1. **Classic Mode toggle**
