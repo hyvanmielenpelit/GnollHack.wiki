@@ -31,13 +31,13 @@ See [[Detailed Features]] for more information. You may also want to read [[How 
 ## Wiki Sections
 
 - **[[Download]]** — Downloading GnollHack and installation instructions
-- **[[Choosing the Right Gameplay Mode]]** *(Mobile Only)*
+- **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
 - **[[Choosing the Right Difficulty Level]]**
-- **[[Gameplay Information]]**
+- **[[Gameplay Information]]** — Everything from items to monsters
 - **[[Tutorials]]** _(for keyboard-based versions)_
-- **[[Game Configuration]]**
-- **[[Public Servers]]**
-- **[[Development Information]]**
-- **[[Community]]**
+- **[[Game Configuration]]** — Everything about settings and options
+- **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
+- **[[Development Information]]** — Build instructions and similar stuff
+- **[[Community]]** — GnollHack Discord server, forum, and more
 - **[[Privacy Policy]]**
 - **[[Credits]]**
