@@ -17,7 +17,7 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - Mobile touch-based UI on Android and iOS
 
 
-## Wiki Sections
+## Information Categories
 
 - **[[Features]]** — Main features of GnollHack
 - **[[Download]]** — Downloading GnollHack and installation instructions
@@ -27,7 +27,7 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - **[[Tutorials]]** _(for keyboard-based versions)_
 - **[[Game Configuration]]** — Everything about settings and options
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
-- **[[Development Information]]** — Build instructions and similar stuff
+- **[[Development Information]]** — Build instructions and similar information
 - **[[Community]]** — GnollHack Discord server, forum, and more
 - **[[Privacy Policy]]**
 - **[[Credits]]**
