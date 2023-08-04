@@ -124,10 +124,8 @@ Root
        - dll — GnollHack C library for Windows *(unused)*
        - fmod — FMOD libraries and wrapper files for Windows
        - vs — Visual Studio related files
-       - xam — Source files for Android and iOS ports (Xamarin.Forms)
+       - xpl — Source files for Android and iOS ports
            - GnollHackX — Xamarin.Forms solution folder
-               - gnollhackdroid — GnollHack C library for Android
-               - gnollhackios – GnollHack C library for iOS
                - GnollHackX — Xamarin.Forms common project
                - GnollHackX.Android — Xamarin.Android project
                - GnollHackX.Android.Bindings — Xamarin.Android bindings project for FMOD Android
@@ -136,5 +134,7 @@ Root
                - GnollHackX.FMOD — FMOD libraries, wrapper files, and common source files for Android and iOS
                - GnollHackX.iOS — Xamarin.iOS project
                - GnollHackX.UWP — Xamarin.UWP project *(unused)*
-               - libshare — GnollHack C library files shared by gnollhackdroid and gnollhackios
+           - gnollhackdroid — GnollHack C library for Android
+           - gnollhackios – GnollHack C library for iOS
+           - libshare — GnollHack C library files shared by gnollhackdroid and gnollhackios
            - SourceFileTimeStamper — Console C# project, [see above](#sourcefiletimestamper).
