@@ -4,7 +4,7 @@ You can contract mummy rot from mummies in the game. If their melee attack bypas
 
 - Eat a [[fig]] _(cures disease)_
 - Use a [[jar of medicinal salve]]
-- Cast a [[cure disease]] spell
+- Cast a [[cure sickness]] spell
 - Pray _(if it is safe to pray)_
 - Apply a noncursed [[unicorn horn]]
 - Talk to a priest and ask for cure sickness
