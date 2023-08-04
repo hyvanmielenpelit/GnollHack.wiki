@@ -6,4 +6,4 @@ You can change between the sets by using **Swap** command (the keyboard command 
 
 ## Using Handedness Command
 
-Sometimes you have a situation where you have a weapon and a shield in one set and another single hand weapon, such as a sling, in another set, and you want to use the same shield in both sets. In such a case, you can use **Handedness** command (the keyboard command is Alt-h) to tell the game that you want to change only the right hand weapon and keep using the left hand shield in both sets.
+Sometimes you have a situation where you have a weapon and a shield in one set and another single hand weapon, such as a sling, in another set, and you want to use the same shield in both sets. In such a case, you can use **Handedness** command (the keyboard command is 'Alt-h') to tell the game that you want to change only the right hand weapon and keep using the left hand shield in both sets.
