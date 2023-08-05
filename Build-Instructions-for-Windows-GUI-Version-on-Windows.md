@@ -7,7 +7,7 @@
 ## Build
 
 1. [[Open GnollHack Solution in Visual Studio]].
-2. [[Install Tile Sets and FMOD Sound Banks]]
+2. [[Install Tile Sets, FMOD Sound Banks, and Secrets File]] — Secrets file is needed only for mobile platforms, though.
 3. Choose the **x64** solution platform in the menu bar.
 4. Select **Debug** as your solution configuration. You can also use **Release**, when you plan to build a release build.
 5. Right click on the GnollHackW project and choose **Rebuild**.
