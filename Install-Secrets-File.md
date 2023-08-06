@@ -2,10 +2,11 @@
 
 Secrets file is json file called `ghsecrets.sjson`. It is used for storing private webhook links. You can create a new file containing the following text:
 
-> {
->   "EncodedDefaultGamePostAddress": "",
->   "EncodedDefaultDiagnosticDataPostAddress": ""
-> }
+`{
+   "EncodedDefaultGamePostAddress": "",
+   "EncodedDefaultDiagnosticDataPostAddress": ""
+}`
+
 
 ## Installing the File
 
