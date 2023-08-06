@@ -33,11 +33,14 @@ Game starts with a dark gray GnollHack logo but then the main screen does not ap
 
 Saved games have become incompatible.
 
-#### Reason: You have upgraded the installation to incompatible version. (This may be caused by auto-update.)
+#### Reason: You have upgraded the installation to an incompatible version. (This may be caused by auto-update.)
 
 - **Fix:** Downgrade your GnollHack installation.
     - **Android** — [[Android Releases]]
     - **iOS** — [[iOS Releases]]
+- **Pre-emptive fix:** To prevent this happening in the future, please disable **auto-update**.
+    - **Android** — Go to **Google Play Store → GnollHack** and click **three dots in the right top corner** and disable **Enable auto udate**.
+    - **iOS** — Go to **Settings → App Store** and disable **App Updates**.
 
 ## Tools
 
