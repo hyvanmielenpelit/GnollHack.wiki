@@ -33,8 +33,33 @@ Game starts with a dark gray GnollHack logo but then the main screen does not ap
 
 ## Tools
 
+### View Panic Log
+
+View the panic log in **About → View Panic Log**. It may contain some diagnostic data.
+
 ### Activate *Send Diagnostic Data* in Settings
 
 This enables the mobile client to send diagnostic data to a private channel on the GnollHack Discord server.
 
+### Send Crash Report
+
+You can send us a crash report by clicking **About → Crash Report**.
+
+### Export and Import Saved Games
+
+You can export and import your saved games by clicking:
+
+- **About → Export Saved Games**
+- **About → Import Saved Games
+
+This will make the saved games non-scoring, though.
+
+### Downgrade
+
+You can downgrade your installation here:
+- **Android** — [[Android Releases]]
+- **iOS** — [[iOS Releases]]
+
 # Windows
+
+TBD
