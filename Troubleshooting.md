@@ -63,7 +63,7 @@ You can send us a crash report by clicking **About → Crash Report**.
 You can export and import your saved games by clicking:
 
 - **About → Export Saved Games**
-- **About → Import Saved Games
+- **About → Import Saved Games**
 
 This will make the saved games non-scoring, though.
 
