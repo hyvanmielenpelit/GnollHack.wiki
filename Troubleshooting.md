@@ -29,7 +29,15 @@ Game starts with a dark gray GnollHack logo but then the main screen does not ap
 
     If you do not have **Developer options** enabled, you can follow [these instructions](https://developer.android.com/studio/debug/dev-options#enable) to get them enabled, even though in that case it is unlikely that these settings are not at their default values. Note that the location of Developer Options varies by phone, so that it sometimes is in the root level of the settings and sometimes under **Settings → System**.​
 
+### Problem 3
 
+Saved games have become incompatible.
+
+#### Reason: You have upgraded the installation to incompatible version. (This may be caused by auto-update.)
+
+- **Fix:** Downgrade your GnollHack installation.
+    - **Android** — [[Android Releases]]
+    - **iOS** — [[iOS Releases]]
 
 ## Tools
 
@@ -54,12 +62,7 @@ You can export and import your saved games by clicking:
 
 This will make the saved games non-scoring, though.
 
-### Downgrade
-
-You can downgrade your installation here:
-- **Android** — [[Android Releases]]
-- **iOS** — [[iOS Releases]]
 
 # Windows
 
-TBD
+*TBD*
