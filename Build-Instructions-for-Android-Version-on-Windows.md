@@ -15,24 +15,24 @@ On the windows computer, do the following:
 3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
 4. [[Configure Visual Studio for Mobile Version Development]]
 5. Create `C:\Xamarin\Archives` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin**.
-6. **NEW** — If you are using an old version of the repository, you may need to [[delete old directories]], because we have changed some paths.
+6. If you are using an old version of the repository, you may need to [[delete old directories]], because we have changed some paths.
+7. [[Install Tile Sets and FMOD Sound Banks]].
+8. [[Install Secrets File]].
 
 ### Android Device Preparation
 
 1. Enable **Developer Mode** and **USB Debugging** — [Configure on-device developer options in Android](https://developer.android.com/studio/debug/dev-options)
 
-## Startting Debugging or Creating Archive
+## Starting Debugging or Creating Archive
 
 1. [[Open GnollHack Solution in Visual Studio]].
-2. [[Install Tile Sets and FMOD Sound Banks]].
-3. [[Install Secrets File]].
-4. Set **GnollHackX.Android** as a startup project.
-5. Select **Android+Windows** as your solution platform in the menu bar.
-6. Select the right solution configuration in the menu bar:
+2. Set **GnollHackX.Android** as a startup project.
+3. Select **Android+Windows** as your solution platform in the menu bar.
+4. Select the right solution configuration in the menu bar:
     - **Debugging** — Select **Debug**.
     - **Archiving** — Select **Release**.
-7. Start Windows Subsystem for Linux (WSL) from the start menu.
-8. In WSL, start SSH by typing `sudo service ssh start`.
+5. Start Windows Subsystem for Linux (WSL) from the start menu.
+6. In WSL, start SSH by typing `sudo service ssh start`.
 
 ## Debugging
 
