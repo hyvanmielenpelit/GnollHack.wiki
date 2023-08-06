@@ -4,7 +4,7 @@
 
 ### Problem 1
 
-Game Crashes
+Game crashes
 
 #### Reason 1: GPU acceleration on some devices causes crashes.
 
