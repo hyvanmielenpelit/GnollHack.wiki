@@ -158,7 +158,7 @@ _Default: Off_
 
 ## Targeting
 
-Determines if a red targeting icon is display above hostile monsters. 
+Determines if a red targeting icon is displayed above hostile monsters. 
 
 _Default: Off_
 
