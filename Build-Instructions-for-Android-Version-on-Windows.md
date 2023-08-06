@@ -24,14 +24,15 @@ On the windows computer, do the following:
 ## Startting Debugging or Creating Archive
 
 1. [[Open GnollHack Solution in Visual Studio]].
-2. [[Install Tile Sets, FMOD Sound Banks, and Secrets File]].
-3. Set **GnollHackX.Android** as a startup project.
-4. Select **Android+Windows** as your solution platform in the menu bar.
-5. Select the right solution configuration in the menu bar:
+2. [[Install Tile Sets and FMOD Sound Banks]].
+3. [[Install Secrets File]].
+4. Set **GnollHackX.Android** as a startup project.
+5. Select **Android+Windows** as your solution platform in the menu bar.
+6. Select the right solution configuration in the menu bar:
     - **Debugging** — Select **Debug**.
     - **Archiving** — Select **Release**.
-6. Start Windows Subsystem for Linux (WSL) from the start menu.
-7. In WSL, start SSH by typing `sudo service ssh start`.
+7. Start Windows Subsystem for Linux (WSL) from the start menu.
+8. In WSL, start SSH by typing `sudo service ssh start`.
 
 ## Debugging
 
