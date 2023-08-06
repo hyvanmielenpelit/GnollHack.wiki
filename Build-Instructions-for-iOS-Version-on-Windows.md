@@ -49,6 +49,13 @@ In Visual Studio, go to **Options → Cross Platform → C++ → iOS → Pairing
 - [[Install PuTTY and PSCP and Create Download Scripts for Static iOS Library Project]]
 - Note that you need to create new Download Scripts and store them into the cache everytime your network environment changes.
 
+#### 1.4.3. Install Tile Sets, Sound Banks, and the Secrets File
+
+Some files are not directly in the repository, because they are too big or they contain nonpublic information.
+
+1. [[Install Tile Sets and FMOD Sound Banks]].
+2. [[Install Secrets File]].
+
 ### 1.5. Create Development Certificate and Profile
 
 You should use **Manual Provisioning** in the Xamarin iOS project, found in Project Properties page’s iOS Bundle Signing tab on the Windows computer.
@@ -135,16 +142,14 @@ On the Mac computer,
 On the Windows computer,
 
 1. [[Open GnollHack Solution in Visual Studio]].
-2. [[Install Tile Sets and FMOD Sound Banks]].
-3. [[Install Secrets File]].
-4. Start **Windows Subsystem for Linux (WSL)** from the start menu.
-5. In WSL, **start SSH** by typing `sudo service ssh start`.
-6. Set **GnollHackX.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
-7. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
-8. Select **Debug** as your solution configuration in the menu bar.
-9. Select your **iOS device** in the menu bar.
-10. [[Rebuild Solution]].
-11. Hit the green **Start button** to start debugging.
+2. Start **Windows Subsystem for Linux (WSL)** from the start menu.
+3. In WSL, **start SSH** by typing `sudo service ssh start`.
+4. Set **GnollHackX.iOS** as a startup project. If you need to do this, you need also restart Visual Studio.
+5. Select **iPhone** or **Any CPU** as your solution platform in the menu bar. Any CPU will also [[build the Android project|Build Instructions for Android Version on Windows]].
+6. Select **Debug** as your solution configuration in the menu bar.
+7. Select your **iOS device** in the menu bar.
+8. [[Rebuild Solution]].
+9. Hit the green **Start button** to start debugging.
 
 Note that C++ debugging does not work with the iOS project (but you get good stack traces, though). The Xamarin debugger works also with iOS projects. If you want to debug C++, you need to use the Android project.
 
