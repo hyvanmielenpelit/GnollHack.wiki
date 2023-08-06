@@ -42,18 +42,9 @@ You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) 2.0
 
 You can find prebuilt sound banks in the [Releases](https://github.com/hyvanmielenpelit/GnollHackSoundSet/releases) section of the GnollHackSoundSet repository. However, please note that the prebuilt sound banks may only work for GnollHack releases and not for the latest commit of code. Code and sound banks need always be aligned.
 
-## Secrets File
-
-Secrets file is json file called `ghsecrets.sjson`. It is used for storing private webhook links. You can create a new file containing the following text:
-
-`{
-  "EncodedDefaultGamePostAddress": "",
-  "EncodedDefaultDiagnosticDataPostAddress": ""
-}`
 
 ## Installing the Files
 
 1. Copy the **tile set files** to the `win\win32` directory.
 2. Copy the **sound banks** to the `win\win32\bank` directory so that on the first level are `Desktop` and `Mobile` subdirectories.
-3. Copy the **secrets file** to the `win\win32\xpl\GnollHackX\GnollHackX\Assets` directory.
 
