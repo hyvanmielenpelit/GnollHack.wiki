@@ -66,8 +66,3 @@ You can export and import your saved games by clicking:
 - **About → Import Saved Games**
 
 This will make the saved games non-scoring, though.
-
-
-# Windows
-
-*TBD*
