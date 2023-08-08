@@ -42,7 +42,7 @@
 
 #### Android
 
-Go to **Settings → Apps → GnollHack → Battery** and set it to **Unrestricted**.
+- **Fix**: Go to **Settings → Apps → GnollHack → Battery** and set it to **Unrestricted**.
 
 # Android & iOS Tools
 
