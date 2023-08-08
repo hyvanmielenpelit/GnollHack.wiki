@@ -38,7 +38,7 @@
 
 ## GnollHack is killed when on the background
 
-### Reason: You have not disable battery optimization for GnollHack
+### Reason: You have not disabled battery optimization for GnollHack
 
 #### Android
 
