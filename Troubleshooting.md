@@ -36,13 +36,14 @@
     - **Android:** Go to **Google Play Store → GnollHack** and click **three dots in the right top corner** and disable **Enable auto udate**.
     - **iOS:** Go to **Settings → App Store** and disable **App Updates**.
 
-## GnollHack is killed when on the background
+## GnollHack is killed while on the background
 
 ### Reason: You have not disabled battery optimization for GnollHack
 
 #### Android
 
 - **Fix**: Go to **Settings → Apps → GnollHack → Battery** and set it to **Unrestricted**.
+- **Test Results**: It's been tested on Samsung Galaxy A52s that the game is not killed in the first 10 minutes while on the background, when using the Unrestricted battery mode.
 
 # Android & iOS Tools
 
