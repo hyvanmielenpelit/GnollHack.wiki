@@ -152,7 +152,7 @@ In the mobile UI, the game shows the inventory icons of the right-hand weapon an
 
 ### Values
 
-Windows and Linux version use letters and numbers to describe what type of weapons/shields are equipped.
+Windows and Linux versions of the game use letters and numbers to describe what type of weapons/shields are equipped.
 
 - **-** — Empty handed
 - **M** — Melee weapon
