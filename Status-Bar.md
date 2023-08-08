@@ -151,6 +151,9 @@ There can be one or two values/icons. If there is only one value/icon, it means 
 In the mobile UI, the game shows the inventory icons of the right-hand weapon and the left-hand weapon/shield in the weapon style.
 
 ### Values
+
+Windows and Linux version use letters and numbers to describe what type of weapons/shields are equipped.
+
 - **-** — Empty handed
 - **M** — Melee weapon
 - **2hM** — Two-handed melee weapon
