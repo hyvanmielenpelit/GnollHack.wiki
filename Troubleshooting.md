@@ -42,8 +42,9 @@
 
 #### Android
 
-- **Fix**: Go to **Settings → Apps → GnollHack → Battery** and set it to **Unrestricted**.
-- **Test Results**: It's been tested on Samsung Galaxy A52s that the game is not killed within the first 20 minutes while on the background, when using the Unrestricted battery optimization mode. However, the game is in danger to be killed after that time due to excessive CPU usage.
+- **Fix 1**: Go to **Settings → Apps → GnollHack → Battery** and set it to **Unrestricted**.
+- **Fix 2**: Plug your device into power.
+- **Test Results**: It's been tested on Samsung Galaxy A52s that the game is not killed within the first 10 minutes while on the background, when using the Unrestricted battery optimization mode. However, the game is in danger to be killed after that time due to excessive CPU usage.
 
 # Android & iOS Tools
 
