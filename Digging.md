@@ -6,7 +6,7 @@ Increases digging speed. Also increases to-hit, damage, and the chance of a crit
 
 * Digging speed increased by +0%
 * To-hit bonus -4
-* Damage bonus -3
+* Damage bonus -2
 * Critical strike chance 0%
  
 ## Basic
@@ -24,7 +24,7 @@ Increases digging speed. Also increases to-hit, damage, and the chance of a crit
 * 80 training to advance
 * Digging speed increased by +100%
 * To-hit bonus +4
-* Damage bonus +3
+* Damage bonus +2
 * Critical strike chance 10%
  
 ## Expert
@@ -33,7 +33,7 @@ Increases digging speed. Also increases to-hit, damage, and the chance of a crit
 * 180 training to advance
 * Digging speed increased by +150%
 * To-hit bonus +8
-* Damage bonus +6
+* Damage bonus +4
 * Critical strike chance 20%
  
 ## Master
@@ -42,8 +42,8 @@ Increases digging speed. Also increases to-hit, damage, and the chance of a crit
 * 320 training to advance
 * Digging speed increased by +200%
 * To-hit bonus +12
-* Damage bonus +9
-* Critical strike chance 40%
+* Damage bonus +6
+* Critical strike chance 35%
  
 ## Grand Master
 
@@ -51,5 +51,5 @@ Increases digging speed. Also increases to-hit, damage, and the chance of a crit
 * 500 training to advance
 * Digging speed increased by +250%
 * To-hit bonus +16
-* Damage bonus +12
-* Critical strike chance 70%
+* Damage bonus +8
+* Critical strike chance 50%
