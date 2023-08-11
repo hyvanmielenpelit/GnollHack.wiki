@@ -13,6 +13,22 @@ You can download old **APKs** and **AABs** here. If this page is missing the ver
 
 # Releases
 
+
+## Build 76
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 2
+- **Android Version Code:** 76
+- **Android Version Name:** 1.20
+- **Release Date:** 10th August, 2023
+
+### Download
+
+- **AAB** — [76.aab](https://drive.google.com/file/d/1b0TZJufmBaY-MxmAO6RH45FtDn1iw1Ab/view?usp=sharing)
+- **APK** — [76.apk](https://drive.google.com/file/d/1b29x_iXc713VWj8qsBLepG-y8JhOSx8Y/view?usp=sharing)
+
+
 ## Build 73
 
 ### Information
