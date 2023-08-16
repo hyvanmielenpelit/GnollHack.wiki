@@ -6,13 +6,22 @@
 
 * [[Build Instructions for ASCII Version on Linux]]
 
-## Windows Development Machine + Windows, Android and iOS Development Targets
+## Windows Development Machine + Windows Targets (Win32)
 
-* [[Build Instructions for ASCII Version on Windows]]
-* [[Build Instructions for Windows GUI Version on Windows]]
+* [[Build Instructions for ASCII Version on Windows]] — Win32 Console Application
+* [[Build Instructions for Windows GUI Version on Windows]] — Win32 Application with ComCtl32 Controls
+
+## Windows Development Machine + Android and iOS Development 
+
+### Xamarin.Forms
+
 * [[Build Instructions for Android Version on Windows]]
 * [[Android Version Building Checklist]]
 * [[Build Instructions for iOS Version on Windows]]
+
+### .NET MAUI
+
+* [[Build Instructions for Android Version on Windows (.NET MAUI)]]
 
 ## Miscellaneous Info
 
