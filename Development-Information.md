@@ -11,7 +11,7 @@
 * [[Build Instructions for ASCII Version on Windows]] — Win32 Console Application
 * [[Build Instructions for Windows GUI Version on Windows]] — Win32 Application with ComCtl32 Controls
 
-## Windows Development Machine + Android and iOS Development 
+## Windows Development Machine + Android and iOS Targets
 
 ### Xamarin.Forms
 
