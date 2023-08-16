@@ -26,7 +26,7 @@ On the Windows computer, do the following:
 
 1. [[Open GnollHack Solution in Visual Studio]].
 
-**TBD**
+_TBD_
 
 ## Debugging
 
@@ -34,4 +34,4 @@ On the Windows computer, do the following:
 2. Allow **USB debugging** on the device if asked.
 3. Select your **Android device** in the menu bar.
 
-**TBD**
+_TBD_
