@@ -24,14 +24,11 @@ On the Windows computer, do the following:
 
 ## Starting Debugging or Creating Archive
 
-1. [[Open GnollHack Solution in Visual Studio]].
-
 _TBD_
 
 ## Debugging
 
 1. Attach your Android device to your computer using a USB cable.
 2. Allow **USB debugging** on the device if asked.
-3. Select your **Android device** in the menu bar.
 
 _TBD_
