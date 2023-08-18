@@ -8,8 +8,9 @@ You need the following devices to follow these instructions:
 
 ### Software Installation
 
-1. Follow the instructions to build Xamarin.Forms version of the game using [[Build Instructions for Android Version on Windows]].
-2. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
+1. Install the latest Visual Studio version with up-to-date support for .NET MAUI.
+2. Follow the instructions to build Xamarin.Forms version of the game using [[Build Instructions for Android Version on Windows]].
+3. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
 
 ### Android Device Preparation
 
