@@ -8,15 +8,8 @@ You need the following devices to follow these instructions:
 
 ### Software Installation
 
-On the Windows computer, do the following:
-
-1. Install Visual Studio — [[Visual Studio Installation for Mobile Version Development]]
-2. Clone Repository — [[Clone Repository in Visual Studio]]
-3. Install WSL and Required Programs — [[Install Windows Subsystem for Linux]]
-4. [[Configure Visual Studio for Mobile Version Development]]
-5. If you are using an old version of the repository, you may need to [[delete old directories]], because we have changed some paths.
-6. [[Install Tile Sets and FMOD Sound Banks]].
-7. [[Install Secrets File]].
+1. Follow the instructions to build Xamarin.Forms version of the game using [[[Build Instructions for Android Version on Windows]].
+2. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
 
 ### Android Device Preparation
 
