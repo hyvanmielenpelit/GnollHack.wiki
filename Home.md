@@ -32,10 +32,14 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - **[[Tutorials]]** _(for keyboard-based versions)_
 - **[[Game Configuration]]** — Everything about settings and options
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
-- **[[Community]]** — GnollHack Discord server, forum, and more
 - **[[Privacy Policy]]**
 - **[[Credits]]**
 
 ## Development
 
 - **[[Development Information]]** — Build instructions and similar information
+
+## Contact Us
+
+- **[[Community]]** — GnollHack Discord server, forum, and more
+- **[[Contact Information]]**
