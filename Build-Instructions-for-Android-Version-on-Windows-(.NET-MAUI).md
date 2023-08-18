@@ -26,7 +26,7 @@ You need the following devices to follow these instructions:
 
 1. Attach your Android device to your computer using a USB cable.
 2. Allow **USB debugging** on the device if asked.
-3. Select your **Local Android device** in the menu bar.
+3. Select your Android device from the **Android local devices** menu of the device dropdown list with a green start button in the menu bar.
 4. [[Rebuild Solution]].
 5. Hit the green **Start button** to start debugging.
     - If the deployment succeeds but debugging does not start, please just try again. It works at some point.
