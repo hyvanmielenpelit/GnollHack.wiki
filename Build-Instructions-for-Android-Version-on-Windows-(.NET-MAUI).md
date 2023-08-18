@@ -17,7 +17,10 @@ You need the following devices to follow these instructions:
 
 ## Starting Debugging or Creating Archive
 
-_TBD_
+1. [[Open GnollHackM Solution in Visual Studio]]. This is different from normal GnollHack solution.
+2. Select the right solution configuration in the menu bar:
+    - **Debugging** — Select **Debug**.
+    - **Archiving** — Select **Release**.
 
 ## Debugging
 
