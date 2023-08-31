@@ -13,6 +13,21 @@ You can download old **APKs** and **AABs** here. If this page is missing the ver
 
 # Releases
 
+## Version 1.23
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 5
+- **Android Version Code:** 79
+- **Release Date:** 26th August, 2023
+
+### Download
+
+- **AAB** — [79.aab](https://drive.google.com/file/d/1g-Hv5PAip_IvIT1rydM4PUPr26dpx55e/view?usp=sharing)
+- **APK** — [79.apk](https://drive.google.com/file/d/1g0B_hNOjWDMzCFr1ZdLP3uqwJRERosHr/view?usp=sharing)
+
+
+
 ## Version 1.21
 
 ### Information
