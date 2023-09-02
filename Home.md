@@ -14,6 +14,7 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - Sounds
 - Music
 - Voice Overs
+- Cross-platform support for modern OSs: Android and iOS
 - Mobile touch-based UI on Android and iOS
 
 
