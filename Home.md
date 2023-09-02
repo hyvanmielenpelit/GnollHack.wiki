@@ -17,6 +17,8 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - Cross-platform support for modern OSs: Android and iOS
 - Mobile touch-based UI on Android and iOS
 
+Since GnollHack adds modern graphics and sounds to NetHack, it can be considered as a **NetHack remaster** to some degree. However, there are several gameplay changes, wherefore it can also be considered as a separate game.
+
 
 ## Getting Started
 
