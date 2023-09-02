@@ -4,12 +4,20 @@
 
 Google Play and the Google Play logo are trademarks of Google LLC.
 
+**Please [[disable auto-update|Disable Auto-Update on Android]] for GnollHack in Google Play Store.**
+
+### Additional Information
+
 - View [[Supported Android Devices]].
 - [[Android Releases]] — Rollback to a previous release here.
 - [[Game performance in CPU rendering on Android devices]] — Discover how fast GnollHack renders on CPU.
 
 ## iOS
 <a href="https://apps.apple.com/app/gnollhack/id1626979951" style="height:80px;"><img alt="Download on the App Store" src="https://user-images.githubusercontent.com/16661034/226737460-9a57591a-9ca6-4a01-ae4e-14ed454c3d02.jpg" height="80" /></a>
+
+**Please [[disable auto-update|Disable App Updates on iOS]] in the iOS Phone Settings.**
+
+### Additional Information
 
 - Requires 3 GB RAM but may work with 2 GB RAM. View [[supported iPhones and iPads]].
 - Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
