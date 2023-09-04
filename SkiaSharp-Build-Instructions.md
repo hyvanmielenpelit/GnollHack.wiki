@@ -53,10 +53,10 @@ This will also download git submodules.
 1. Right-click the **Windows Start** button and select **System**.
 2. Click **Advanced system settings**.
 3. Click **Environment Variables...**.
-4. Click **New...** for User variables or System variables (it does not matter).
-5. Variable name is **ANDROID_NDK_HOME** and Variable value is `C:\Microsoft\AndroidNDK\android-ndk-r23c`. _(If you have a different version or a different location for Android NDK, please use that instead.)_
-6. Click **New...** for User variables or System variables again.
-7. Variable name is **LLVM_HOME** and Variable value is the installation path of LLVM.
+4. Click **New...** for user variables or system variables (it does not matter).
+5. The variable name is **ANDROID_NDK_HOME** and the variable value is `C:\Microsoft\AndroidNDK\android-ndk-r23c`. _(If you have a different version or a different location for Android NDK, please use that instead.)_
+6. If the **LLVM_HOME** environment variable is unset, please click **New...** for user variables or system variables again.
+7. The variable name is **LLVM_HOME** and the variable value is the installation path of LLVM.
 8. Restart Visual Studio and all command/PowerShell prompts.
 
 ## 4. Build Native Assets
