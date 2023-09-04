@@ -47,6 +47,7 @@ This will also download git submodules.
 1. Open PowerShell.
 2. Go to the `scripts` folder under the SkiaSharp repository.
 3. Run the `install-llvm.ps1` script.
+4. Set `LLVM_HOME` to the path of the installation.
 
 ### 3.5 Set ANDROID_NDK_HOME Environment Variable
 
