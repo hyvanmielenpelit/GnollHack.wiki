@@ -3,8 +3,8 @@
 
 1. Open Visual Studio 2022.
 2. Use **Clone Repository** to clone `https://github.com/mono/SkiaSharp.git`. You can clone the repository to `C:\repos\mono\SkiaSharp`.
-3. Open `C:\repos\mono\SkiaSharp` in PowerShell.
-4. Run `git submodule update --init --recursive` in the SkiaSharp root directory.
+3. Open the `C:\repos\mono\SkiaSharp` root directory in PowerShell.
+4. Run `git submodule update --init --recursive` (in the root directory).
 
 ### Using GitHub Desktop
 
