@@ -19,7 +19,7 @@ This will also download git submodules.
 1. Open PowerShell.
 2. Go to the `native\android` folder in the SkiaSharp repository.
 3. Run `dotnet cake`.
-4. This will build native android assets — **libSkiaSharp.so** and **libHarfBuzz.so** — to `output\native\android\{abi}}\`.
+4. This will build native android assets — **libSkiaSharp.so** and **libHarfBuzz.so** — to `output\native\android\{abi}\`.
 
 ## 3. Build Managed Code (C#)
 
