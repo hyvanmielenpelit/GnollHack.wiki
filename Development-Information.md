@@ -27,4 +27,8 @@
 
 * [[Debugging Linux Version in WSL using Visual Studio Code]]
 * [[Release Checklist]]
+* [[SkiaSharp Build Instructions]]
+
+## Articles
+
 * [[Mobile Version Development]] — The technologies and the history of the mobile version of GnollHack.
