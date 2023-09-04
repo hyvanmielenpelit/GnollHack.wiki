@@ -49,7 +49,7 @@ This will also download git submodules.
 3. Click **Environment Variables...**.
 4. Click **New...** for User variables or System variables (it does not matter).
 5. Variable name is **ANDROID_NDK_HOME** and Variable value is `C:\Microsoft\AndroidNDK\android-ndk-r23c`. _(If you have a different version or a different location for Android NDK, please use that instead.)_
-6. Restart Visual Studio.
+6. Restart Visual Studio and all command/PowerShell prompts.
 
 ## 3. Build Native Assets
 
