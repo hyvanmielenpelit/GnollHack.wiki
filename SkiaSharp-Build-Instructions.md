@@ -51,7 +51,7 @@ This will also download git submodules.
 2. Go to the SkiaSharp repository root directory.
 3. Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to grant rights to run the script.
 4. Run `.\scripts\install-7zip.ps1`.
-5. Add `C:\Program Files\7-Zip` to your [[PATH environmental variable|Add New Path to PATH Environmenta Variable on Windows]].
+5. Add `C:\Program Files\7-Zip` to your [[PATH environment variable|Add New Path to PATH Environment Variable on Windows]].
 6. Run `.\scripts\install-llvm.ps1`.
 7. Add [[New Environment Variable|How to Add Environment Variable on Windows]]:
     - Variable Name: LLVM_HOME
