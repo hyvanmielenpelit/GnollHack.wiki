@@ -53,7 +53,9 @@ This will also download git submodules.
 4. Run `.\scripts\install-7zip.ps1`.
 5. Add `C:\Program Files\7-Zip` to your [[PATH environmental variable|Add New Path to PATH Environmenta Variable on Windows]].
 6. Run `.\scripts\install-llvm.ps1`.
-7. Add [[LLVM_HOME Environment Variable|How to Add Environment Variable on Windows]].
+7. Add [[New Environment Variable|How to Add Environment Variable on Windows]]:
+    - Variable Name: LLVM_HOME
+    - Variable Value: 
 
 ### 3.5 Set ANDROID_NDK_HOME and LLVM_HOME Environment Variables
 
