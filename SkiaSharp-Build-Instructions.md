@@ -2,7 +2,7 @@
 
 You should have Visual Studio 2022 installed for GnollHack mobile version development.
 
-- See [build instructions for Android](https://github.com/hyvanmielenpelit/GnollHack/wiki/Build-Instructions-for-Android-Version-on-Windows).
+- See the [[build instructions for Android version on Windows]].
 
 ## 2. Clone Repository
 ### Using Visual Studio 2022
