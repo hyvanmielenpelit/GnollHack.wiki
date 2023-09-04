@@ -45,11 +45,15 @@ This will also download git submodules.
 6. Open **Tizen Package Manager**.
 7. Install the **7.0 Mobile** package.
 
-### 3.4 Install LLVM
+### 3.4 Install 7-zip and LLVM
 
 1. Open PowerShell.
-2. Go to the `scripts` folder under the SkiaSharp repository.
-3. Run the `install-llvm.ps1` script.
+2. Go to the SkiaSharp repository root directory.
+3. Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to grant rights to run the script.
+4. Run `.\scripts\install-7zip.ps1`.
+5. Add `C:\Program Files\7-Zip` to your [[PATH environmental variable|Add New Path to PATH Environmenta Variable on Windows]].
+6. Run `.\scripts\install-llvm.ps1`.
+7. Add [[LLVM_HOME Environment Variable|How to Add Environment Variable on Windows]].
 
 ### 3.5 Set ANDROID_NDK_HOME and LLVM_HOME Environment Variables
 
