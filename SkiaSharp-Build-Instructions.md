@@ -9,7 +9,7 @@ You should have Visual Studio 2022 installed for GnollHack mobile version develo
 
 1. Open Visual Studio 2022.
 2. Use **Clone Repository** to clone `https://github.com/mono/SkiaSharp.git`. You can clone the repository to `C:\repos\mono\SkiaSharp`.
-3. Open Developer in PowerShell.
+3. Open **Developer PowerShell** (View → Terminal).
 4. You should be automatically in `C:\repos\mono\SkiaSharp` (repository root directory).
 5. Run `git submodule update --init --recursive`.
 
