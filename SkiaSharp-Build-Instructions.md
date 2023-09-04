@@ -35,7 +35,7 @@ This will also download git submodules.
 ### 3.3. Install Tizen
 
 1. Open Visual Studio.
-2. Open Manage Extensions...
+2. Open **Extensions → Manage Extensions**.
 3. Install **Visual Studio Tools for Tizen**.
 4. Go to **Tools → Tizen → Tizen Package Manager**.
 5. Install **Tizen Package Manager**.
