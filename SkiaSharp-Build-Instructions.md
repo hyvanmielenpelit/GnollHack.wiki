@@ -60,6 +60,8 @@ This will also download git submodules.
 
 ## 4. Build Native Assets
 
+### 4.1 Android
+
 1. Open PowerShell.
 2. Go to the `native\android` folder in the SkiaSharp repository.
 3. Run `dotnet cake`.
