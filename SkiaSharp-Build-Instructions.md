@@ -1,4 +1,10 @@
-## 1. Clone Repository
+## 1. Prerequisites
+
+You should have Visual Studio 2022 installed for GnollHack mobile version development.
+
+- See [build instructions for Android](https://github.com/hyvanmielenpelit/GnollHack/wiki/Build-Instructions-for-Android-Version-on-Windows).
+
+## 2. Clone Repository
 ### Using Visual Studio 2022
 
 1. Open Visual Studio 2022.
@@ -14,19 +20,19 @@
 
 This will also download git submodules.
 
-## 2. Install Tools
-### 2.1 Install dotnet cake
+## 3. Install Tools
+### 3.1 Install dotnet cake
 
 1. Open PowerShell.
 2. Run `dotnet tool install -g cake.tool`
 
-### 2.2 Install Python 3
+### 3.2 Install Python 3
 
 1. Open PowerShell.
 2. Type `python3`.
 3. Install **python3** from Microsoft Store. (Do not download it from the Internet.)
 
-### 2.3. Install Tizen
+### 3.3. Install Tizen
 
 1. Open Visual Studio.
 2. Open Manage Extensions...
@@ -36,13 +42,13 @@ This will also download git submodules.
 6. Open **Tizen Package Manager**.
 7. Install the **7.0 Mobile** package.
 
-### 2.4 Install LLVM
+### 3.4 Install LLVM
 
 1. Open PowerShell.
 2. Go to the `scripts` folder under the SkiaSharp repository.
 3. Run the `install-llvm.ps1` script.
 
-### 2.5 Set ANDROID_NDK_HOME Environment Variable
+### 3.5 Set ANDROID_NDK_HOME Environment Variable
 
 1. Right-click the **Windows Start** button and select **System**.
 2. Click **Advanced system settings**.
@@ -51,14 +57,14 @@ This will also download git submodules.
 5. Variable name is **ANDROID_NDK_HOME** and Variable value is `C:\Microsoft\AndroidNDK\android-ndk-r23c`. _(If you have a different version or a different location for Android NDK, please use that instead.)_
 6. Restart Visual Studio and all command/PowerShell prompts.
 
-## 3. Build Native Assets
+## 4. Build Native Assets
 
 1. Open PowerShell.
 2. Go to the `native\android` folder in the SkiaSharp repository.
 3. Run `dotnet cake`.
 4. This will build native android assets — **libSkiaSharp.so** and **libHarfBuzz.so** — to the `output\native\android\{abi}\` folders.
 
-## 4. Build Managed Code (C#)
+## 5. Build Managed Code (C#)
 
 1. Open PowerShell.
 2. Go to the `source` folder in the SkiaSharp repository.
