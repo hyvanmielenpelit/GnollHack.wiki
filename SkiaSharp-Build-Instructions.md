@@ -4,6 +4,8 @@ You should have Visual Studio 2022 installed for GnollHack mobile version develo
 
 - See the [[build instructions for Android version on Windows]].
 
+Note that in the instructions below, when it says to open "PowerShell", you can either use Visual Studio's **Developer PowerShell** (View → Terminal) or you can start **Windows PowerShell** using the Windows Start button.
+
 ## 2. Clone Repository
 ### Using Visual Studio 2022
 
