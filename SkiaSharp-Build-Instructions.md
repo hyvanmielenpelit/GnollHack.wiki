@@ -48,7 +48,7 @@ This will also download git submodules.
 2. Go to the `scripts` folder under the SkiaSharp repository.
 3. Run the `install-llvm.ps1` script.
 
-### 3.5 Set ANDROID_NDK_HOME and LLVM_HOME Environment Variable
+### 3.5 Set ANDROID_NDK_HOME and LLVM_HOME Environment Variables
 
 1. Right-click the **Windows Start** button and select **System**.
 2. Click **Advanced system settings**.
