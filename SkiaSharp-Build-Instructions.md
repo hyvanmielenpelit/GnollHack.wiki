@@ -47,21 +47,21 @@ This will also download git submodules.
 
 ### 3.4 Install 7-zip and LLVM
 
-1. Open PowerShell.
+1. Open PowerShell with Administrator rights. _(You can do this at least when you start PowerShell using the Windows Start button.)_
 2. Go to the SkiaSharp repository root directory.
-3. Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to grant rights to run the script.
+3. Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to grant rights to run the script. Answer Y if asked.
 4. Run `.\scripts\install-7zip.ps1`.
 5. Add `C:\Program Files\7-Zip` to your [[PATH environment variable|Add New Path to PATH Environment Variable on Windows]].
 6. Run `.\scripts\install-llvm.ps1`.
 7. [[Add New Environment Variable|How to Add Environment Variable on Windows]]:
-    - Variable Name: LLVM_HOME
-    - Variable Value: 
+    - **Variable Name:** `LLVM_HOME`
+    - **Variable Value:** `C:\Program Files\LLVM`
 
 ### 3.5 Set ANDROID_NDK_HOME Environment Variable
 
 1. [[Add New Environment Variable|How to Add Environment Variable on Windows]]:
-    - Variable Name: ANDROID_NDK_HOME
-    - Variable Value: `C:\Microsoft\AndroidNDK\android-ndk-r23c` _(If you have a different version or a different location for Android NDK, please use that instead.)_
+    - **Variable Name:** `ANDROID_NDK_HOME`
+    - **Variable Value:** `C:\Microsoft\AndroidNDK\android-ndk-r23c` _(If you have a different version or a different location for Android NDK, please use that instead.)_
 
 ## 4. Build Native Assets
 
