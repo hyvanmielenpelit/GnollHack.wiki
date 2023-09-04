@@ -14,14 +14,36 @@
 
 This will also download git submodules.
 
-## 2. Build Native Assets
+## 2. Install Tools
+### 2.1 Install dotnet cake
+
+1. Open PowerShell.
+2. Run `dotnet tool install -g cake.tool`
+
+### 2.2 Install Python 3
+
+1. Open PowerShell.
+2. Type `python3`.
+3. Install **python3** from Microsoft Store. (Do not download it from the Internet.)
+
+### 2.3. Install Tizen
+
+1. Open Visual Studio.
+2. Open Manage Extensions...
+3. Install **Visual Studio Tools for Tizen**.
+4. Go to **Tools → Tizen → Tizen Package Manager.
+5. Install **Tizen Package Manager**.
+6. Open **Tizen Package Manager**.
+7. Install the **7.0 Mobile** package.
+
+## 3. Build Native Assets
 
 1. Open PowerShell.
 2. Go to the `native\android` folder in the SkiaSharp repository.
 3. Run `dotnet cake`.
 4. This will build native android assets — **libSkiaSharp.so** and **libHarfBuzz.so** — to the `output\native\android\{abi}\` folders.
 
-## 3. Build Managed Code (C#)
+## 4. Build Managed Code (C#)
 
 1. Open PowerShell.
 2. Go to the `source` folder in the SkiaSharp repository.
