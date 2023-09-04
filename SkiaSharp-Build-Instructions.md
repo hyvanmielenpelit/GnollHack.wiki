@@ -47,16 +47,17 @@ This will also download git submodules.
 1. Open PowerShell.
 2. Go to the `scripts` folder under the SkiaSharp repository.
 3. Run the `install-llvm.ps1` script.
-4. Set `LLVM_HOME` to the path of the installation.
 
-### 3.5 Set ANDROID_NDK_HOME Environment Variable
+### 3.5 Set ANDROID_NDK_HOME and LLVM_HOME Environment Variable
 
 1. Right-click the **Windows Start** button and select **System**.
 2. Click **Advanced system settings**.
 3. Click **Environment Variables...**.
 4. Click **New...** for User variables or System variables (it does not matter).
 5. Variable name is **ANDROID_NDK_HOME** and Variable value is `C:\Microsoft\AndroidNDK\android-ndk-r23c`. _(If you have a different version or a different location for Android NDK, please use that instead.)_
-6. Restart Visual Studio and all command/PowerShell prompts.
+6. Click **New...** for User variables or System variables again.
+7. Variable name is **LLVM_HOME** and Variable value is the installation path of LLVM.
+8. Restart Visual Studio and all command/PowerShell prompts.
 
 ## 4. Build Native Assets
 
