@@ -10,7 +10,7 @@
 
 1. Download and install **GitHub Desktop** app from https://desktop.github.com/.
 2. Start the app.
-3. Use **Clone a repository from the Internet...** to clone `https://github.com/mono/SkiaSharp.git`to `C:\repos\mono\SkiaSharp`.
+3. Use **Clone a repository from the Internet...** to clone `https://github.com/mono/SkiaSharp.git` to `C:\repos\mono\SkiaSharp`.
 
 This will also download git submodules.
 
