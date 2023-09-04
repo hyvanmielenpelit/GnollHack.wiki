@@ -61,6 +61,8 @@ This will also download git submodules.
 6. If the **LLVM_HOME** environment variable is unset, please click **New...** for user variables or system variables again.
 7. The variable name is **LLVM_HOME** and the variable value is the installation path of LLVM.
 8. Restart Visual Studio and all command/PowerShell prompts.
+9. Open PowerShell.
+10. Write `echo $Env:ANDROID_NDK_HOME` to check that ANDROID_NDK_HOME is set. Write `echo $Env:LLVM_HOME` to check that ANDROID_NDK_HOME is set. If they return nothing, there is some problem. Please try setting the environment variables again or reboot your machine.
 
 ## 4. Build Native Assets
 
