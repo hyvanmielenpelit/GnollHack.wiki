@@ -31,10 +31,25 @@ This will also download git submodules.
 1. Open Visual Studio.
 2. Open Manage Extensions...
 3. Install **Visual Studio Tools for Tizen**.
-4. Go to **Tools → Tizen → Tizen Package Manager.
+4. Go to **Tools → Tizen → Tizen Package Manager**.
 5. Install **Tizen Package Manager**.
 6. Open **Tizen Package Manager**.
 7. Install the **7.0 Mobile** package.
+
+### 2.4 Install LLVM
+
+1. Open PowerShell.
+2. Go to the `scripts` folder under the SkiaSharp repository.
+3. Run the `install-llvm.ps1` script.
+
+### 2.5 Set ANDROID_NDK_HOME Environment Variable
+
+1. Right-click the **Windows Start** button and select **System**.
+2. Click **Advanced system settings**.
+3. Click **Environment Variables...**.
+4. Click **New...** for User variables or System variables (it does not matter).
+5. Variable name is **ANDROID_NDK_HOME** and Variable value is `C:\Microsoft\AndroidNDK\android-ndk-r23c`. _(If you have a different version or a different location for Android NDK, please use that instead.)_
+6. Restart Visual Studio.
 
 ## 3. Build Native Assets
 
