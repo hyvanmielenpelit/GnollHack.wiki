@@ -2,7 +2,7 @@
 ### 1.1 Visual Studio
 You should have Visual Studio 2022 installed for GnollHack mobile version development.
 
-- See the [[build instructions for Android version on Windows]].
+- [[Visual Studio Installation for Mobile Version Development]]
 
 In addition to the workloads installed in the above instructions, you need to install the following workload:
 
