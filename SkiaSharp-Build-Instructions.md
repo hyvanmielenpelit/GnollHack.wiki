@@ -8,7 +8,7 @@ In addition to the workloads installed in the above instructions, you need to in
 
 - ASP.NET and web development
 
-### 1.2 Notes
+### 1.2 PowerShell
 
 Note that in the instructions below, when it says to open "PowerShell", you can either use Visual Studio's **Developer PowerShell** (View → Terminal) or you can start **Windows PowerShell** using the Windows Start button.
 
