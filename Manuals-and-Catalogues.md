@@ -20,7 +20,7 @@
 - Guide to Essential Resistances, Vol. I
 - Guide to Essential Resistances, Vol. II
 
-## Found on Special Levels and with NPCs 
+### Found on Special Levels and with NPCs 
 - Guide to Dragon Scale Mails
 - Guide to Altars and Sacrifice
 - Secrets of Scare Monster
