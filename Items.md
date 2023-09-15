@@ -16,3 +16,6 @@ You will find here the items that are new or changed in GnollHack. Also items th
 - **[[Weapons]]**
 
 **Art objects**, **miscellaneous items**, and **reagents** are new categories in GnollHack.
+
+## Manuals
+- **[[Manuals and Catalogues]]**
