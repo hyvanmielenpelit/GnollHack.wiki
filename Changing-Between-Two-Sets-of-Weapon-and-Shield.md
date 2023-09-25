@@ -10,4 +10,4 @@ Sometimes you have a situation where you have a weapon and a shield in one set a
 
 ## Auto-Swap
 
-Mobile versions of GnollHack have an auto-swap feature. If you have two sets of weapons equipped, one for melee and one for ranged combat, the game will automatically change between the sets depending on if the target is in melee range or far away. That is, the player character will automatically attack with the melee weapon the monsters that are in the melee range and fire the ranged weapon at the monsters which are far away.
+Mobile versions of GnollHack have an auto-swap feature. If you have two sets of weapons equipped, one for melee and one for ranged combat, the game will automatically change between the sets depending on if the target is in melee range or far away. That is, when you tap on a hostile monster, the player character will automatically attack with the melee weapon a monster that is in the melee range and fire the ranged weapon at a monster which is far away.
