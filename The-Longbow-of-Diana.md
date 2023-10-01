@@ -23,9 +23,7 @@
     * Mana cost is 25
     * Repowers over 100 rounds
 7. Intelligent
-8. Stealth when wielded
-9. Reflection when wielded
-10. Telepathy when carried
+8. Telepathy when carried
 
 ## Notes
 The Longbow of Diana is Ranger Quest Artifact.
