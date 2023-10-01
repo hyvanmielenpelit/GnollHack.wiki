@@ -8,9 +8,9 @@
 - **Shots per round:**        1+1/4 per skill level after basic when firing
 - **Ammunition range:**       75'
 - **Throw distance:**         20'
-- **Quality:**      Exceptional (double base damage)
-- **Base damage - Small:**    2d4 (avg 5.0)
-- **Base damage - Large:**    2d6 (avg 7.0)
+- **Quality:**      Elite (triple base damage)
+- **Base damage - Small:**    3d4 (avg 7.5)
+- **Base damage - Large:**    3d6 (avg 10.5)
 - **Safe enchantable level:** +7 or below
 
 ## Artifact properties
