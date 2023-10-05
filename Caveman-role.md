@@ -18,12 +18,11 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 - Can practice cannibalism 
 
 ## Intrinsics
-### Level 1
-- Stealth
+### Level 7
 - Speed
 
-### Level 10
-- Searching
+### Level 15
+- Warning
 
 ## Mana
 ### Starting Mana
