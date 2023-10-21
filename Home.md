@@ -28,14 +28,14 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be considered
 ## Playing
 
 - **[[Gameplay Information]]** — Everything from items to monsters
-
-## Information
-
-- **[[Features]]** — Main features of GnollHack
 - **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
 - **[[Choosing the Right Difficulty Level]]**
 - **[[Tutorials]]** _(for keyboard-based versions)_
 - **[[Game Configuration]]** — Everything about settings and options
+
+## Information
+
+- **[[Features]]** — Main features of GnollHack
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Privacy Policy]]**
 - **[[Credits]]**
