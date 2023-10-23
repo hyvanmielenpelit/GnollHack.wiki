@@ -2,7 +2,7 @@ To install Windows Subsystem for Linux and reequired programs, please do the fol
 
 1. [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install)
     - We recommend installing the latest Ubuntu LTS from Microsoft Store.
-    - You may need to install a kernel package from here: https://aka.ms/wsl2kernel
+    - You may need to install a Linux kernel update package from here: https://aka.ms/wsl2kernel
     - Please write down your **WSL user name** and **password**. You will need them later.
 2. Start WSL from the start menu.
 3. Upgrade WSL with `sudo apt update && sudo apt upgrade`.
