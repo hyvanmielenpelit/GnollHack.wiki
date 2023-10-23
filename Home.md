@@ -24,6 +24,7 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 
 - **[[Download]]** — Downloading GnollHack and installation instructions
 - **[[Troubleshooting]]** — How to solve various technical problems
+- **[[Tutorials]]** _(for keyboard-based versions)_
 
 ## Playing
 
@@ -31,7 +32,6 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 - **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
 - **[[Choosing the Right Difficulty Level]]**
 - **[[Game Configuration]]** — Everything about settings and options
-- **[[Tutorials]]** _(for keyboard-based versions)_
 
 ## Information
 
