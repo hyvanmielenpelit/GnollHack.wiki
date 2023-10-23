@@ -12,7 +12,15 @@ Note that WSL can accept this connection,  SSH in WSL must be configured to allo
 
 ## Set Up Visual Studio Linux Remote Debugger for Linux Projects
 
+There are 4 Linux projects in the GnollHack solution:
+- dgncompdroid
+- dlbdroid
+- levcompdroid
+- makedefsdroid
+
+In these projects:
 - Debugging settings are not saved in the project file.
+- Go to the project properties page of each project.
 - **Debugging → Program** must be set to: `$(RemoteProjectDir)/./tools/$(TargetFileName)`
 - There is a bug with expanding the string, hence `/./` and also otherwise written out in detail, rather than using `$(TargetPath)`.
 
