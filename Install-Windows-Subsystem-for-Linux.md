@@ -2,6 +2,7 @@ To install Windows Subsystem for Linux and reequired programs, please do the fol
 
 1. [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install)
     - We recommend installing the latest Ubuntu LTS from Microsoft Store.
+    - Please write down your **WSL user name** and **password**. You will need them later.
 2. Start WSL from the start menu.
 3. Upgrade WSL with `sudo apt update && sudo apt upgrade`.
 4. Install essential building software with `sudo apt install -y build-essential gdb rsync zip openssh-server`.
@@ -15,5 +16,3 @@ To install Windows Subsystem for Linux and reequired programs, please do the fol
 11. `sudo systemctl enable ssh` *(SSH starts on boot)*
 
 We recommend using WSL 1 over WSL 2, since it requires less configuration.
-
-Please write down your **WSL user name** and **password**. You will need them later.
