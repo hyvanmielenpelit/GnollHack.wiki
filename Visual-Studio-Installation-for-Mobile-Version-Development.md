@@ -31,6 +31,7 @@ Click on **Installation details → .NET Multi-platform App UI development** on 
 
 Install the following individual components:
 
-1. Windows 11 SDK 10.0.22621
-2. .NET Core 3.1 Runtime (LTS)
-3. C++ iOS development tools *(under Development activities)*
+1. Windows 10 SDK 10.0.19041.0
+2. Windows 11 SDK 10.0.22621
+3. .NET Core 3.1 Runtime (LTS)
+4. C++ iOS development tools *(under Development activities)*
