@@ -74,7 +74,7 @@ Starting skills / Maximum skill levels for Neutral Human Tourist.
 - [[Movement spell]]: Unskilled/Grand Master
 - [[Transmutation spell]]: Unskilled/Expert 
 
-### Non-Combat Skills 
+### Miscellaneous Skills 
 - [[Digging]]: Unskilled/Expert 
 - [[Disarm trap]]: Unskilled/Expert
 - [[Riding]]: Unskilled/Expert
