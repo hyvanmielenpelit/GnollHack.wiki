@@ -36,8 +36,8 @@ Starting skills / Maximum skill levels for Chaotic Human Wizard.
 
 ### Combat Skills 
 - [[Bare handed combat]]: Unskilled/Basic 
-- [[Wand|Wand (Skill)]]: Basic/Grand Master
 - [[Dodge]]: Unskilled/Expert
+- [[Wand|Wand (Skill)]]: Basic/Grand Master
 
 ### Weapon Skills 
 - [[Dagger|Dagger (Skill)]]: Unskilled/Expert 
@@ -46,7 +46,7 @@ Starting skills / Maximum skill levels for Chaotic Human Wizard.
 - [[Thrown weapon]]: Unskilled/Skilled 
 
 ### Spell Casting Skills 
-- [[Abjuration spell]]: Unskilled/Expert 
+- [[Abjuration spell]]: Unskilled/Expert
 - [[Arcane spell]]: Basic/Grand Master
 - [[Conjuration spell]]: Unskilled/Grand Master
 - [[Divination spell]]: Unskilled/Expert
