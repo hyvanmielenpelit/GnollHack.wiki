@@ -43,11 +43,12 @@ Heavely armored melee warrior, adept at riding.
 Starting skills / Maximum skill levels for Lawful Human Knight. 
 
 ### Combat Skills                                    
-* [[Bare handed combat]]: Basic/Expert      
-* [[Two weapon combat]]: Unskilled/Grand Master      
-* [[Shield|Shield (Skill)]]: Basic/Grand Master
-* [[Wand|Wand (Skill)]]: Unskilled/Basic       
+* [[Bare handed combat]]: Basic/Expert
 * [[Dodge]]: Unskilled/Master
+* [[Dual wielding]]: Unskilled/Grand Master      
+* [[Shield|Shield (Skill)]]: Basic/Grand Master
+* [[Two-handed weapon]]: Unskilled/Grand Master
+* [[Wand|Wand (Skill)]]: Unskilled/Basic       
 
 ### Weapon Skills                                    
 
@@ -72,7 +73,7 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 ### Non-Combat Skills                                
 
 * [[Disarm trap]]: Unskilled/Basic       
-* [[Riding]]: Basic/Expert      
+* [[Riding]]: Basic/Grand Master
 
 ## Racial Adjustments
 
