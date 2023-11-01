@@ -54,6 +54,6 @@ Starting skills / Maximum skill levels for Chaotic Human Wizard.
 - [[Movement spell]]: Unskilled/Grand Master
 - [[Transmutation spell]]: Basic/Grand Master
 
-### Non-Combat Skills
+### Miscellaneous Skills
 - [[Disarm trap]]: Unskilled/Basic
 - [[Riding]]: Unskilled/Basic
