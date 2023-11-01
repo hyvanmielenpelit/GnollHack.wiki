@@ -57,7 +57,7 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
 * [[Necromancy spell]]: Unskilled/Master      
 * [[Transmutation spell]]: Unskilled/Master      
 
-### Non-Combat Skills                                 
+### Miscellaneous Skills                                 
 * [[Digging]]: Basic/Grand Master
 * [[Disarm trap]]: Unskilled/Master
 
