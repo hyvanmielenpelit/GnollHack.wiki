@@ -34,10 +34,10 @@ Lightly equipped explorer. The archaeologist starts with a touchstone, which can
 Starting skills / Maximum skill levels for Lawful Human Archaeologist. 
 
 ### Combat Skills                                     
-* [[Bare handed combat]]: Unskilled/Master      
-* [[Dual wielding]]: Unskilled/Master      
-* [[Wand|Wand (Skill)]]: Unskilled/Master      
+* [[Bare handed combat]]: Unskilled/Master
 * [[Dodge]]: Unskilled/Expert
+* [[Dual wielding]]: Unskilled/Master      
+* [[Wand|Wand (Skill)]]: Basic/Master      
 
 ### Weapon Skills                                     
 * [[Bludgeoning weapon]]: Unskilled/Master      
@@ -46,7 +46,7 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
 * [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Master      
 * [[Sling|Sling (Skill)]]: Unskilled/Master      
 * [[Sword|Sword (Skill)]]: Unskilled/Master      
-* [[Thrown weapon]]: Unskilled/Master      
+* [[Thrown weapon]]: Unskilled/Master
 * [[Whip|Whip (Skill)]]: Basic/Grand Master
 
 ### Spell Casting Skills                              
@@ -59,8 +59,7 @@ Starting skills / Maximum skill levels for Lawful Human Archaeologist.
 
 ### Non-Combat Skills                                 
 * [[Digging]]: Basic/Grand Master
-* [[Disarm trap]]: Unskilled/Master      
-* [[Riding]]: Unskilled/Master      
+* [[Disarm trap]]: Unskilled/Master
 
 
 ## Racial Adjustments
