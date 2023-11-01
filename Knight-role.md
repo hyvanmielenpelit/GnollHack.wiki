@@ -70,7 +70,7 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 * [[Clerical spell]]: Unskilled/Skilled     
 * [[Healing spell]]: Unskilled/Skilled     
 
-### Non-Combat Skills                                
+### Miscellaneous Skills                                
 
 * [[Disarm trap]]: Unskilled/Basic       
 * [[Riding]]: Basic/Grand Master
