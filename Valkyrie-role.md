@@ -42,10 +42,11 @@ Starting skills / Maximum skill levels for Lawful Human Valkyrie.
 
 ### Combat Skills 
 - [[Bare handed combat]]: Basic/Grand Master
-- [[Two weapon combat]]: Basic/Grand Master
-- [[Shield|Shield (Skill)]]: Basic/Grand Master
-- [[Wand|Wand (Skill)]]: Unskilled/Basic
 - [[Dodge]]: Unskilled/Master
+- [[Dual wielding]]: Basic/Grand Master
+- [[Shield|Shield (Skill)]]: Basic/Grand Master
+- [[Two-handed weapon]]: Unskilled/Master
+- [[Wand|Wand (Skill)]]: Unskilled/Basic
 
 ### Weapon Skills 
 - [[Axe|Axe (Skill)]]: Basic/Grand Master
@@ -60,7 +61,7 @@ Starting skills / Maximum skill levels for Lawful Human Valkyrie.
 
 ### Non-Combat Skills 
 - [[Disarm trap]]: Unskilled/Skilled 
-- [[Riding]]: Unskilled/Skilled
+- [[Riding]]: Unskilled/Expert
 
 ## Racial Adjustments
 ### Dwarf
