@@ -37,11 +37,12 @@ Starting skills / Maximum skill levels for Lawful Human Samurai.
 
 ### Combat Skills 
 - [[Bare handed combat]]: Basic/Grand Master
-- [[Martial arts]]: Unskilled/Skilled 
-- [[Two weapon combat]]: Unskilled/Grand Master
-- [[Shield|Shield (Skill)]]: Unskilled/Expert
-- [[Wand|Wand (Skill)]]: Unskilled/Basic 
 - [[Dodge]]: Unskilled/Master
+- [[Dual wielding]]: Unskilled/Grand Master
+- [[Martial arts]]: Unskilled/Skilled
+- [[Shield|Shield (Skill)]]: Unskilled/Expert
+- [[Two-handed weapon]]: Unskilled/Grand Master
+- [[Wand|Wand (Skill)]]: Unskilled/Basic
 
 ### Weapon Skills 
 - [[Bow|Bow (Skill)]]: Basic/Grand Master
@@ -56,4 +57,4 @@ Starting skills / Maximum skill levels for Lawful Human Samurai.
 
 ### Non-Combat Skills 
 - [[Disarm trap]]: Unskilled/Basic 
-- [[Riding]]: Unskilled/Skilled 
+- [[Riding]]: Unskilled/Expert
