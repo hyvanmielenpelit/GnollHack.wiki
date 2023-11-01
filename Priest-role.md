@@ -69,5 +69,5 @@ Starting skills / Maximum skill levels for Human Priest.
 * [[Nature spell]]: Basic/Grand Master *(neutral priest only)*
 * [[Necromancy spell]]: Basic/Grand Master *(chaotic priest only)*
 
-### Non-Combat Skills
+### Miscellaneous Skills
 * [[Riding]]: Unskilled/Skilled
