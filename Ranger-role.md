@@ -61,7 +61,7 @@ Starting skills / Maximum skill levels for Neutral Human Ranger.
 * [[Healing spell]]: Unskilled/Skilled
 * [[Nature spell]]: Unskilled/Skilled
 
-### Non-Combat Skills
+### Miscellaneous Skills
 * [[Digging]]: Unskilled/Basic 
 * [[Disarm trap]]: Basic/Master
 * [[Riding]]: Unskilled/Grand Master
