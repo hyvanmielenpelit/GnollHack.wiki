@@ -38,9 +38,11 @@ Starting skills / Maximum skill levels for Chaotic Human Barbarian.
 
 ### Combat Skills                                                
 * [[Bare handed combat]]: Basic/Master
-* [[Two weapon combat]]: Unskilled/Expert
-* [[Shield|Shield (Skill)]]: Unskilled/Expert
 * [[Dodge]]: Unskilled/Master
+* [[Dual wielding]]: Unskilled/Master
+* [[Shield|Shield (Skill)]]: Unskilled/Expert
+* [[Two-handed weapon]]: Unskilled/Grand Master
+
 
 ### Weapon Skills                                                
 * [[Axe|Axe (Skill)]]: Basic/Grand Master
@@ -50,6 +52,7 @@ Starting skills / Maximum skill levels for Chaotic Human Barbarian.
 * [[Dagger|Dagger (Skill)]]: Unskilled/Master
 * [[Flail|Flail (Skill)]]: Unskilled/Master
 * [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert
+* [[Sling|Sling (Skill)]]: Unskilled/Expert
 * [[Sword|Sword (Skill)]]: Basic/Grand Master
 * [[Thrown weapon]]: Unskilled/Expert
 * [[Thrusting weapon]]: Unskilled/Expert
@@ -57,7 +60,7 @@ Starting skills / Maximum skill levels for Chaotic Human Barbarian.
 ### Non-Combat Skills                                            
 * [[Digging]]: Unskilled/Expert
 * [[Disarm trap]]: Unskilled/Skilled
-* [[Riding]]: Unskilled/Basic                   
+* [[Riding]]: Unskilled/Master
 
 ## Racial Adjustments
 ### Gnoll
