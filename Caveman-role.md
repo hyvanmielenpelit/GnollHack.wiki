@@ -59,7 +59,7 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 ### Spell Casting Skills                             
 * [[Nature spell]]: Basic/Master
 
-### Non-Combat Skills                                
+### Miscellaneous Skills                                
 * [[Digging]]: Unskilled/Master
 * [[Disarm trap]]: Unskilled/Basic       
 
