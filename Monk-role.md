@@ -75,5 +75,5 @@ Starting skills / Maximum skill levels for Neutral Human Monk.
 * [[Healing spell]]: Unskilled/Grand Master
 * [[Movement spell]]: Basic/Grand Master
 
-### Non-Combat Skills
+### Miscellaneous Skills
 * [[Disarm trap]]: Unskilled/Basic
