@@ -38,27 +38,25 @@ Starting skills / Maximum skill levels for Chaotic Human Rogue.
 
 ### Combat Skills 
 - [[Bare handed combat]]: Unskilled/Master 
-- [[Two weapon combat]]: Unskilled/Master 
+- [[Dodge]]: Unskilled/Grand Master
+- [[Dual wielding]]: Unskilled/Master 
 - [[Shield|Shield (Skill)]]: Unskilled/Skilled
-- [[Wand|Wand (Skill)]]: Unskilled/Master 
-- [[Dodge]]: Basic/Grand Master
+- [[Wand|Wand (Skill)]]: Unskilled/Expert
 
 ### Weapon Skills 
 - [[Bludgeoning weapon]]: Unskilled/Expert 
-- [[Bow|Bow (Skill)]]: Unskilled/Grand Master
-- [[Crossbow|Crossbow (Skill)]]: Basic/Grand Master
+- [[Bow|Bow (Skill)]]: Unskilled/Master
+- [[Crossbow|Crossbow (Skill)]]: Basic/Master
 - [[Dagger|Dagger (Skill)]]: Basic/Grand Master
 - [[Flail|Flail (Skill)]]: Unskilled/Expert
-- [[Polearm]]: Unskilled/Expert 
-- [[Sling|Sling (Skill)]]: Unskilled/Grand Master
+- [[Sling|Sling (Skill)]]: Unskilled/Master
 - [[Sword|Sword (Skill)]]: Basic/Master
-- [[Thrown weapon]]: Basic/Grand Master
-- [[Thrusting weapon]]: Unskilled/Expert 
+- [[Thrown weapon]]: Basic/Master
 
 ### Spell Casting Skills 
-- [[Divination spell]]: Unskilled/Expert 
-- [[Movement spell]]: Unskilled/Expert 
-- [[Transmutation spell]]: Unskilled/Expert
+- [[Divination spell]]: Unskilled/Skilled
+- [[Movement spell]]: Unskilled/Skilled
+- [[Transmutation spell]]: Unskilled/Skilled
 
 ### Non-Combat Skills 
 - [[Disarm trap]]: Basic/Grand Master
