@@ -49,9 +49,9 @@ Starting skills / Maximum skill levels for Human Priest.
 
 ### Combat Skills 
 * [[Bare handed combat]]: Unskilled/Skilled
-* [[Shield|Shield (Skill)]]: Unskilled/Master
-* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
 * [[Dodge]]: Unskilled/Skilled
+* [[Shield|Shield (Skill)]]: Basic/Master
+* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
 
 ### Weapon Skills 
 * [[Bludgeoning weapon]]: Basic/Expert 
@@ -68,3 +68,6 @@ Starting skills / Maximum skill levels for Human Priest.
 * [[Healing spell]]: Basic/Grand Master
 * [[Nature spell]]: Basic/Grand Master *(neutral priest only)*
 * [[Necromancy spell]]: Basic/Grand Master *(chaotic priest only)*
+
+### Non-Combat Skills
+* [[Riding]]: Unskilled/Skilled
