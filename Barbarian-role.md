@@ -57,7 +57,7 @@ Starting skills / Maximum skill levels for Chaotic Human Barbarian.
 * [[Thrown weapon]]: Unskilled/Expert
 * [[Thrusting weapon]]: Unskilled/Expert
 
-### Non-Combat Skills                                            
+### Miscellaneous Skills                                            
 * [[Digging]]: Unskilled/Expert
 * [[Disarm trap]]: Unskilled/Skilled
 * [[Riding]]: Unskilled/Master
