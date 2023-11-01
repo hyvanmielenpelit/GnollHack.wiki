@@ -59,7 +59,7 @@ Starting skills / Maximum skill levels for Lawful Human Valkyrie.
 - [[Thrown weapon]]: Unskilled/Expert 
 - [[Thrusting weapon]]: Basic/Master 
 
-### Non-Combat Skills 
+### Miscellaneous Skills 
 - [[Disarm trap]]: Unskilled/Skilled 
 - [[Riding]]: Unskilled/Expert
 
