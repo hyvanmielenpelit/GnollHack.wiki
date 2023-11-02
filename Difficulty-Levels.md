@@ -38,7 +38,7 @@
 
 ## Expert
 - Combat difficulty 100%
-    - Monsters and you deal normal damage
+    - Monsters deal normal damage
     - You deal normal damage
 - Starts with a scroll of identify
 
