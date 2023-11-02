@@ -13,6 +13,20 @@ You can download old **APKs** and **AABs** here. If this page is missing the ver
 
 # Releases
 
+## Version 1.34
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 16
+- **Android Version Code:** 90
+- **Release Date:** 2nd October, 2023
+
+### Download
+
+- **AAB** — [90.aab](https://drive.google.com/file/d/1-JqZTLVkg4lUvP2gGg-MvCZ10dYPdksd/view?usp=sharing)
+- **APK** — [90.apk](https://drive.google.com/file/d/1-KQyzruUZqpqPc0hge6l-aHdikV0y1W8/view?usp=sharing)
+
+
 ## Version 1.32
 
 ### Information
