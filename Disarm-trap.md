@@ -76,7 +76,7 @@
 * 320 training to advance
 * Simple trap untrap chance 100%
 * Complex trap untrap chance 100%
-* Simple magical trap untrap chance 100%
+* Minor magical trap untrap chance 100%
 * Major magical trap untrap chance 66%
 
 
@@ -86,5 +86,5 @@
 * 500 training to advance
 * Simple trap untrap chance 100%
 * Complex trap untrap chance 100%
-* Simple magical trap untrap chance 100%
+* Minor magical trap untrap chance 100%
 * Major magical trap untrap chance 100%
