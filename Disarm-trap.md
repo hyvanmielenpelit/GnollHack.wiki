@@ -9,8 +9,8 @@
 * Squeaky board
 
 #### Complex mechanical traps
+* Falling rock trap
 * Land mine
-* Rock trap
 * Rolling boulder trap
 * Rust trap
 * Sleep gas trap
