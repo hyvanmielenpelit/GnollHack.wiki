@@ -26,6 +26,13 @@
 * Magic trap
 * Polymorph trap
 
+### Training Given On Successful Disarming
+* Simple mechanical traps: 10
+* Complex mechanical traps: 20
+* Simple magical traps: 30
+* Complex mechanical traps: 40
+
+
 ### Skill Levels
 #### Unskilled
 
