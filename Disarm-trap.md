@@ -10,21 +10,21 @@
 
 #### Complex mechanical traps
 * Land mine
-* Rust trap
-* Sleep gas trap
 * Rock trap
 * Rolling boulder trap
+* Rust trap
+* Sleep gas trap
 
 #### Simple magical traps
 * Anti-magic trap
-* Teleport trap
 * Level teleport trap
 * Statue trap
+* Teleport trap
 
 #### Complex magical traps
+* Fire trap
 * Magic trap
 * Polymorph trap
-* Fire trap
 
 ### Skill Levels
 #### Unskilled
