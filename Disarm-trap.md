@@ -6,9 +6,11 @@
 * Bear trap
 * Crossbow bolt trap
 * Dart trap
+* Door trap
 * Squeaky board
 
 #### Complex mechanical traps
+* Chest trap
 * Falling rock trap
 * Land mine
 * Rolling boulder trap
