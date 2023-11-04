@@ -1,6 +1,6 @@
 ## Miscellanous Skill
 
-* Simple mechanical traps are dart trap, arrow trap, crossbow bolt trap, bear trap, and squeaky board.
+* **Simple mechanical traps** are _dart trap_, _arrow trap_, _crossbow bolt trap_, _bear trap_, and _squeaky board_.
 * Complex mechanical traps are land mine, rust trap, sleep gas trap, rock trap, and rolling boulder trap.
 * Simple magical traps are anti-magic trap, teleport trap, level teleport trap, and statue trap.
 * Complex magical traps are magic trap, polymorph trap, and fire trap.
