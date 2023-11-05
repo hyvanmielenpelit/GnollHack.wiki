@@ -28,3 +28,4 @@ These scrolls appear also in NetHack.
 - [[Scroll of enchant accessory]]
 - [[Scroll of conflict]]
 - [[Scroll of retraining]]
+- [[Scroll of supreme diabolism]]
