@@ -40,8 +40,8 @@ Starting skills / Maximum skill levels for Neutral Human Ranger.
 
 ### Combat Skills 
 * [[Bare handed combat]]: Unskilled/Skilled 
-* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
 * [[Dodge]]: Unskilled/Skilled
+* [[Wand|Wand (Skill)]]: Unskilled/Skilled 
 
 ### Weapon Skills 
 * [[Axe|Axe (Skill)]]: Unskilled/Expert 
@@ -57,11 +57,11 @@ Starting skills / Maximum skill levels for Neutral Human Ranger.
 * [[Whip|Whip (Skill)]]: Unskilled/Basic 
 
 ### Spell Casting Skills 
-* [[Divination spell]]: Unskilled/Expert 
-* [[Healing spell]]: Unskilled/Expert 
-* [[Nature spell]]: Unskilled/Grand Master
+* [[Divination spell]]: Unskilled/Skilled
+* [[Healing spell]]: Unskilled/Skilled
+* [[Nature spell]]: Unskilled/Skilled
 
-### Non-Combat Skills
+### Miscellaneous Skills
 * [[Digging]]: Unskilled/Basic 
 * [[Disarm trap]]: Basic/Master
 * [[Riding]]: Unskilled/Grand Master

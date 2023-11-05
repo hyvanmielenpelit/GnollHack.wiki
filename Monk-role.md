@@ -59,9 +59,9 @@ Starting skills / Maximum skill levels for Neutral Human Monk.
 
 ### Combat Skills   
 * [[Bare handed combat]]: Expert/Grand Master
+* [[Dodge]]: Unskilled/Grand Master
 * [[Martial arts]]: Unskilled/Grand Master
 * [[Wand|Wand (Skill)]]: Unskilled/Skilled 
-* [[Dodge]]: Basic/Grand Master
 
 ### Weapon Skills   
 * [[Quarterstaff|Quarterstaff (Skill)]]: Unskilled/Expert 
@@ -75,5 +75,5 @@ Starting skills / Maximum skill levels for Neutral Human Monk.
 * [[Healing spell]]: Unskilled/Grand Master
 * [[Movement spell]]: Basic/Grand Master
 
-### Non-Combat Skills
+### Miscellaneous Skills
 * [[Disarm trap]]: Unskilled/Basic

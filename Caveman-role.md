@@ -18,12 +18,11 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 - Can practice cannibalism 
 
 ## Intrinsics
-### Level 1
-- Stealth
+### Level 7
 - Speed
 
-### Level 10
-- Searching
+### Level 15
+- Warning
 
 ## Mana
 ### Starting Mana
@@ -39,9 +38,11 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 
 ### Combat Skills                                    
 * [[Bare handed combat]]: Basic/Master      
-* [[Shield|Shield (Skill)]]: Unskilled/Expert
-* [[Wand|Wand (Skill)]]: Unskilled/Expert      
 * [[Dodge]]: Unskilled/Master
+* [[Shield|Shield (Skill)]]: Unskilled/Expert
+* [[Two-handed weapon]]: Unskilled/Grand Master
+* [[Wand|Wand (Skill)]]: Unskilled/Expert      
+
 
 ### Weapon Skills                                    
 * [[Axe|Axe (Skill)]]: Unskilled/Expert      
@@ -58,7 +59,7 @@ Starting skills / Maximum skill levels for Lawful Human Caveman.
 ### Spell Casting Skills                             
 * [[Nature spell]]: Basic/Master
 
-### Non-Combat Skills                                
+### Miscellaneous Skills                                
 * [[Digging]]: Unskilled/Master
 * [[Disarm trap]]: Unskilled/Basic       
 

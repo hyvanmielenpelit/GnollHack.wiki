@@ -4,10 +4,12 @@
 * [[Alignments]] — Learn about alignments in GnollHack.
 * [[Difficulty Levels]] — See more information about difficulty levels.
 
+## User Interface
+* [[Status Bar]] — Learn about what different acronyms and symbols mean in the status bar.
+
 ## Character Stats
 * [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
 * [[Skills]] — Learn about skills in GnollHack.
-* [[Status Bar]] — Learn about what different acronyms and symbols mean in the status bar.
 
 ## Items
 * [[Items]] — Learn about items in GnollHack.

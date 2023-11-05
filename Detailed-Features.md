@@ -154,6 +154,9 @@
 * Higher level monsters appear quicker in GnollHack than in NetHack.
 * Fountains are safer to drink from. Bad effects happen only on lower dungeon levels.
 * There are also several different fountain types, including a fountain of poison, a fountain of healing, a fountain of mana, and a fountain of power. The old fountain is renamed magic fountain.
+* Slightly shorter Dungeons of Doom.
+* Slightly shorter Gehennom with no mazes except on special levels.
+* New dungeon branches
 
 ## Spells
 * 14 different spell levels: Minor cantrip, major cantrip, and levels 1–12.

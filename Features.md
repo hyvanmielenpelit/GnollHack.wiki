@@ -1,4 +1,4 @@
-* **[[Improved Graphical Interface]]** — Large 64x96 tiles with many advanced features. Monsters can be up to 192x192 pixels in size.
+* **[[Improved Graphical Interface]]** — Large 64x96 tiles with many advanced features. Monsters can be up to 192x192 pixels in size. The game has over 23000 tiles.
 * **[[Animations]]** — All characters have attack and kick animations, and spellcasters have also spell casting animations. Spell effects and traps have been animated.
 * **[[Advanced Sound System]]** — Over 1100 game sounds that are played using [FMOD](https://www.fmod.com/) and an internal sound set system.
 * **[[Voice Acting]]** — Voice acting for various game characters and relevant game events. The game features 97 voice actors in 110 roles and over 5000 voice over lines.

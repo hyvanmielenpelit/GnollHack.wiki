@@ -37,8 +37,8 @@ Starting skills / Maximum skill levels for Neutral Human Healer.
 
 ### Combat Skills                                    
 * [[Bare handed combat]]:  Basic/Basic       
-* [[Wand|Wand (Skill)]]: Basic/Master      
 * [[Dodge]]: Unskilled/Skilled
+* [[Wand|Wand (Skill)]]: Basic/Master
 
 ### Weapon Skills                                    
 * [[Bludgeoning weapon]]: Unskilled/Skilled
@@ -54,5 +54,5 @@ Starting skills / Maximum skill levels for Neutral Human Healer.
 * [[Enchantment spell]]: Basic/Grand Master
 * [[Healing spell]]: Skilled/Grand Master
 
-### Non-Combat Skills                                
+### Miscellaneous Skills                                
 * [[Disarm trap]]: Unskilled/Skilled

@@ -29,7 +29,7 @@ Gnolls are a versatile race who can smell the rottenness of food items. They are
 - Immune to lycanthropy
 - Can smell rotten food
 - Can smell underground roots
-- Gnolls and dwarves may be peaceful to you
+- Gnolls may be peaceful to you
 - Yeenaghu will be peaceful and grant a wish to a chaotic gnoll when met
 
 ## Allowed Alignments

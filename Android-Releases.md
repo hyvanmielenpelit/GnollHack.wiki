@@ -13,6 +13,149 @@ You can download old **APKs** and **AABs** here. If this page is missing the ver
 
 # Releases
 
+## Version 1.34
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 16
+- **Android Version Code:** 90
+- **Release Date:** 2nd October, 2023
+
+### Download
+
+- **AAB** — [90.aab](https://drive.google.com/file/d/1-JqZTLVkg4lUvP2gGg-MvCZ10dYPdksd/view?usp=sharing)
+- **APK** — [90.apk](https://drive.google.com/file/d/1-KQyzruUZqpqPc0hge6l-aHdikV0y1W8/view?usp=sharing)
+
+
+## Version 1.32
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 14
+- **Android Version Code:** 88
+- **Release Date:** 15th October, 2023
+
+### Download
+
+- **AAB** — [88.aab](https://drive.google.com/file/d/1qkeO7WizDb0S5pbB-NZ0iUZK2hsv5hRx/view?usp=sharing)
+- **APK** — [88.apk](https://drive.google.com/file/d/1qvK_GOqJ6bRy7fk2Z3JKE0LPIqF7__cE/view?usp=sharing)
+
+
+## Version 1.31
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 13
+- **Android Version Code:** 87
+- **Release Date:** 13th October, 2023
+
+### Download
+
+- **AAB** — [87.aab](https://drive.google.com/file/d/1qerTnOJTNBZTcQbZYr0AaGPWMpz4W-6L/view?usp=sharing)
+- **APK** — [87.apk](https://drive.google.com/file/d/1qhwGJ8PE9SFqdWSOsp5POfGrqWETYpEL/view?usp=sharing)
+
+
+## Version 1.28
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 10
+- **Android Version Code:** 84
+- **Release Date:** 30th September, 2023
+
+### Download
+
+- **AAB** — [84.aab](https://drive.google.com/file/d/1nYqQ-mw8iEzDlZCuF5SNlYzKdSwR1hrN/view?usp=sharing)
+- **APK** — [84.apk](https://drive.google.com/file/d/1nbLxQ_FCPpTbR01onIYNhNt_35l_HBCk/view?usp=sharing)
+
+
+## Version 1.27
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 9
+- **Android Version Code:** 83
+- **Release Date:** 21st September, 2023
+
+### Download
+
+- **AAB** — [83.aab](https://drive.google.com/file/d/1nQVsmTuYdJEmQlrxfACmY1gR4rM6B74M/view?usp=sharing)
+- **APK** — [83.apk](https://drive.google.com/file/d/1nRVLhr3BYM9lus1w1NoKczyzomeDhruG/view?usp=sharing)
+
+
+
+## Version 1.25
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 7
+- **Android Version Code:** 81
+- **Release Date:** 9th September, 2023
+
+### Download
+
+- **AAB** — [81.aab](https://drive.google.com/file/d/1iwAPfK_cOH4VTwCYblNhn27O6ZlZA1nO/view?usp=sharing)
+- **APK** — [81.apk](https://drive.google.com/file/d/1j2D0U0VhsRurClrugZLL1sg_vN3Tierd/view?usp=sharing)
+
+
+## Version 1.24
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 6
+- **Android Version Code:** 80
+- **Release Date:** 1st September, 2023
+
+### Download
+
+- **AAB** — [80.aab](https://drive.google.com/file/d/1gfTGF9vT1vcNBptqJdyjbnjKLKywcddI/view?usp=sharing)
+- **APK** — [80.apk](https://drive.google.com/file/d/1gjYb8x2pJZ40ubfvJj4yxPZSuEW3kfLO/view?usp=sharing)
+
+
+## Version 1.23
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 5
+- **Android Version Code:** 79
+- **Release Date:** 26th August, 2023
+
+### Download
+
+- **AAB** — [79.aab](https://drive.google.com/file/d/1g-Hv5PAip_IvIT1rydM4PUPr26dpx55e/view?usp=sharing)
+- **APK** — [79.apk](https://drive.google.com/file/d/1g0B_hNOjWDMzCFr1ZdLP3uqwJRERosHr/view?usp=sharing)
+
+
+
+## Version 1.21
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 3
+- **Android Version Code:** 77
+- **Release Date:** 13th August, 2023
+
+### Download
+
+- **AAB** — [77.aab](https://drive.google.com/file/d/1bxrtKNWHbYLehJ66IT45Hh-bh6dmJziH/view?usp=sharing)
+- **APK** — [77.apk](https://drive.google.com/file/d/1c-NRN7gty-jGthDYnXXp_NwW0OLtAI5i/view?usp=sharing)
+
+
+## Build 76
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 2
+- **Android Version Code:** 76
+- **Android Version Name:** 1.20
+- **Release Date:** 10th August, 2023
+
+### Download
+
+- **AAB** — [76.aab](https://drive.google.com/file/d/1b0TZJufmBaY-MxmAO6RH45FtDn1iw1Ab/view?usp=sharing)
+- **APK** — [76.apk](https://drive.google.com/file/d/1b29x_iXc713VWj8qsBLepG-y8JhOSx8Y/view?usp=sharing)
+
+
 ## Build 73
 
 ### Information

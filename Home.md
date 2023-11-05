@@ -14,25 +14,37 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - Sounds
 - Music
 - Voice Overs
+- Cross-platform support for modern OSs: Android and iOS
 - Mobile touch-based UI on Android and iOS
 
+Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as a **NetHack remaster**. However, there are several gameplay changes, wherefore it can also be regarded as a separate game.
+
+
+## Getting Started
+
+- **[[Download]]** — Downloading GnollHack and installation instructions
+- **[[Troubleshooting]]** — How to solve various technical problems
+- **[[Tutorials]]** _(for keyboard-based versions)_
 
 ## Playing
 
-- **[[Download]]** — Downloading GnollHack and installation instructions
 - **[[Gameplay Information]]** — Everything from items to monsters
-
+- **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
+- **[[Choosing the Right Difficulty Level]]**
+- **[[Game Configuration]]** — Everything about settings and options
 
 ## Information
 
 - **[[Features]]** — Main features of GnollHack
-- **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
-- **[[Choosing the Right Difficulty Level]]**
-- **[[Tutorials]]** _(for keyboard-based versions)_
-- **[[Game Configuration]]** — Everything about settings and options
-- **[[Troubleshooting]]** — How to solve various technical problems
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
-- **[[Development Information]]** — Build instructions and similar information
-- **[[Community]]** — GnollHack Discord server, forum, and more
 - **[[Privacy Policy]]**
 - **[[Credits]]**
+
+## Development
+
+- **[[Development Information]]** — Build instructions and similar information
+
+## Contact Us
+
+- **[[Community]]** — GnollHack Discord server, forum, and more
+- **[[Contact Information]]**
