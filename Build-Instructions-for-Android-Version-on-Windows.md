@@ -3,8 +3,8 @@
 ### Devices
 
 You need the following devices to follow these instructions:
-1. **Windows computer** — Windows 10 or later, 16 GB or 32 GB RAM, 512 GB or 1 TB SSD space.
-2. **Android device** — Android 5.0 or later but preferably Android 12 or later, 3 GB or more RAM, 4 GB or more free storage space.
+1. **Windows computer** — Windows 10 or later, 16 GB or more RAM, 512 GB or more SSD space.
+2. **Android device** — Android with Android 12 or later, 4 GB or more RAM, 8 GB or more free storage space.
 
 ### Software Installation
 
