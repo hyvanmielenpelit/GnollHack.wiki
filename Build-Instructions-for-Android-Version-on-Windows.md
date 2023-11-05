@@ -70,6 +70,11 @@ Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
 
+#### Note 3
+
+FMOD sounds do not work correctly while debugging or when running a debug build. To make them work normally, you need to enable **Stream Banks from Memory** in GnollHack settings.
+
+
 ## Troubleshooting Android Build Errors and Runtime Errors
 
 If you run into a strange compile time error or a runtime error, where the game does not find a Java wrapper class, you can see the following instructions:
