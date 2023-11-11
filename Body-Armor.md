@@ -26,7 +26,7 @@ Dragon scale mails are changed from NetHack. They are heavier and incur a spell 
 - [[Orange dragon scale mail]]
 - [[Red dragon scale mail]]
 - [[Silver dragon scale mail]]
-- [[White dragon scale mail]] -- No spell-casting penalty
+- [[White dragon scale mail]] — No spell-casting penalty
 - [[Yellow dragon scale mail]]
 
 Dragon scale mails *cannot* be mythic or legendary.
