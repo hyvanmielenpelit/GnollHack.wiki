@@ -2,18 +2,25 @@
 
 Combat skills give different kinds of bonuses to combat.
 
-- [[Bare-handed combat]]
-- [[Dodge]]
+### Full Cost Skills
+
 - [[Dual wielding]]
-- [[Martial arts]]
-- [[Shield|Shield (Skill)]]
 - [[Two-handed weapon]]
 - [[Wand|Wand (Skill)]]
 
-### Notes
+These skills cost 1/2/3/4/5 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
-- Increasing all combat skills except [[wand|Wand (Skill)]], [[dual wielding]], and [[two-handed weapon]] costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
-- Increasing the [[wand|Wand (Skill)]] skill, the [[dual wielding]] skill, and the [[two-handed weapon]] skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+### Half Cost Skills
+
+- [[Dodge]]
+- [[Shield|Shield (Skill)]]
+
+These skills cost 1/1/2/2/3 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels '.
+
+### Martial Arts
+
+- [[Bare-handed combat]] — Costs 1/1/2/2/3 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- [[Martial arts]] — Costs 3/4/4/5/5 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
 ## Weapon Skills
 
