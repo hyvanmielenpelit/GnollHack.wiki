@@ -14,6 +14,14 @@ If this page is missing the version you want to download, please [[contact us|Co
 
 # Releases
 
+## Build 93
+
+- **GnollHack library version:** 4.1.3 Build 19
+- **iOS version number:** 1.37
+- **Release date:** 18th November, 2023
+- **Download:** [GnollHackX.ipa](https://drive.google.com/file/d/16p0HzDCGCRP_NUkyOZs2HX5RGDKGYVg_/view?usp=sharing)
+
+
 ## Build 91
 
 - **GnollHack library version:** 4.1.3 Build 17
