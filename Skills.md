@@ -56,7 +56,7 @@ Spell casting skills increase the chance of successfully casting a spell of that
 
 ### Notes
 
-- Increasing any spell casting skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- Increasing any spell casting skill costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
 ## Miscellaneous Skills
 
