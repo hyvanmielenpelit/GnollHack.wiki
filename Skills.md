@@ -19,8 +19,6 @@ These skills cost 1/1/2/2/3 skill slots to advance on Unskilled/Basic/Skilled/Ex
 
 ### Martial Arts Skills
 
-Starting from GnollHack 4.1.3 Build 20 (1.38):
-
 - [[Bare-handed combat]] — Costs 1/1/1/2/2 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
 - [[Martial arts]] — Costs 2/3/3/3/4 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
