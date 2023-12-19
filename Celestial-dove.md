@@ -29,4 +29,4 @@ St:** 7 Dx:16 Co:12 In:3 Wi:4 Ch:1
 ## Corpse properties
 (None)
 ## Picture
-![Celestial dove](https:** //github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/celestial_dove/celestial_dove.png)
+![Celestial dove](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Monsters/celestial_dove/celestial_dove.png)
