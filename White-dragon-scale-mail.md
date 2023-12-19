@@ -5,7 +5,7 @@
 - **Material:** Dragonhide
 - **Base armor class bonus:** -9
 - **Magic cancellation:** +4
-- **Spell casting penalty:** -150% (somatic spells only)
+- **Spell casting penalty:** 0% (somatic spells only)
 - **Safe enchantable level:** +3 or below
 - **Mythic status:** Cannot be mythic
 
@@ -19,3 +19,4 @@
 
 ## Notes
 Full cold resistance protects from item destruction from cold attacks.
+White dragon scale mails have no spell casting penalty.

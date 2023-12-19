@@ -65,10 +65,6 @@ The solution contains the following projects:
 ### GnollHackX.iOS
 - Xamarin.Forms / Xamarin.iOS project (main project for iOS)
 
-### GnollHackX.UWP
-- Xamarin.Forms / Xamarin.UWP project (main project for Universal Windows Platform)
-- Not implemented
-
 ### levcomp
 - Special level compiler for Windows
 
@@ -133,7 +129,6 @@ Root
                - GnollHackX.Common — Common source files shared by for GnollHackX.Android and GnollHack.iOS
                - GnollHackX.FMOD — FMOD libraries, wrapper files, and common source files for Android and iOS
                - GnollHackX.iOS — Xamarin.iOS project
-               - GnollHackX.UWP — Xamarin.UWP project *(unused)*
            - gnollhackdroid — GnollHack C library for Android
            - gnollhackios – GnollHack C library for iOS
            - libshare — GnollHack C library files shared by gnollhackdroid and gnollhackios

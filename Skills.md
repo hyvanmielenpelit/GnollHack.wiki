@@ -2,18 +2,27 @@
 
 Combat skills give different kinds of bonuses to combat.
 
-- [[Bare-handed combat]]
-- [[Dodge]] — -3 AC per level
+### Full Cost Skills
+
 - [[Dual wielding]]
-- [[Martial arts]]
-- [[Shield|Shield (Skill)]] — -2 AC and +1 MC per level, plus bonuses to combat with weapon shields
 - [[Two-handed weapon]]
 - [[Wand|Wand (Skill)]]
 
-### Notes
+These skills cost 1/2/3/4/5 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
-- Increasing all combat skills except [[wand|Wand (Skill)]], [[dual wielding]], and [[two-handed weapon]] costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
-- Increasing the [[wand|Wand (Skill)]] skill, the [[dual wielding]] skill, and the [[two-handed weapon]] skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+### Half Cost Skills
+
+- [[Dodge]]
+- [[Shield|Shield (Skill)]]
+
+These skills cost 1/1/2/2/3 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels '.
+
+### Martial Arts Skills
+
+- [[Bare-handed combat]] — Costs 1/1/1/2/2 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- [[Martial arts]] — Costs 2/3/3/3/4 skill slots to advance on Unskilled/Basic/Skilled/Expert/Master skill levels.
+
+You need to have Bare-handed combat at Grand Master level to advance Martial Arts.
 
 ## Weapon Skills
 
@@ -56,11 +65,9 @@ Spell casting skills increase the chance of successfully casting a spell of that
 
 ### Notes
 
-- Increasing any spell casting skill costs 1/2/3/4/5 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- Increasing any spell casting skill costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 
-## Non-Combat Skills
-
-Non-combat skills give bonuses to various non-combat activities.
+## Miscellaneous Skills
 
 - [[Digging]]
 - [[Disarm trap]]
@@ -68,6 +75,5 @@ Non-combat skills give bonuses to various non-combat activities.
 
 ### Notes
 
-- Even though these are named non-combat skills, the [[digging]] skill increases to-hit and damage of pick-axes and [[riding]] increases to-hit and damage of melee attacks while riding.
-- Increasing any non-combat skill costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
+- Increasing any miscellaneous skill costs 1/1/2/2/3 skill slots on Unskilled/Basic/Skilled/Expert/Master skill levels.
 

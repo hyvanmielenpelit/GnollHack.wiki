@@ -17,7 +17,7 @@
 All simple body armor can be mythic and legendary.
 
 ## Dragon scale mails
-Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty. Thus, they are not a very good choice for a wizard.
+Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty, except for white dragon scale mails that are conductive of magic and incur no such penalty. Thus, they are not a very good choice for a wizard.
 
 - [[Black dragon scale mail]]
 - [[Blue dragon scale mail]]
@@ -26,7 +26,7 @@ Dragon scale mails are changed from NetHack. They are heavier and incur a spell 
 - [[Orange dragon scale mail]]
 - [[Red dragon scale mail]]
 - [[Silver dragon scale mail]]
-- [[White dragon scale mail]]
+- [[White dragon scale mail]] — No spell casting penalty
 - [[Yellow dragon scale mail]]
 
 Dragon scale mails *cannot* be mythic or legendary.

@@ -3,8 +3,8 @@
 ### Devices
 
 You need the following devices to follow these instructions:
-1. **Windows computer** — Windows 10 or later, 16 GB or 32 GB RAM, 512 GB or 1 TB SSD space.
-2. **Android device** — Android 5.0 or later but preferably Android 12 or later, 3 GB or more RAM, 4 GB or more free storage space.
+1. **Windows computer** — Windows 10 or later, 16 GB or more RAM, 512 GB or more SSD space.
+2. **Android device** — Android 12 or later, 4 GB or more RAM, 8 GB or more free storage space.
 
 ### Software Installation
 
@@ -69,6 +69,11 @@ If the C++ debugger crashes with `SIGPWR`, you need to stop the debugging proces
 Debug.MIExec handle SIGPWR nostop noprint
 Debug.MIExec handle SIGXCPU nostop noprint
 ```
+
+#### Note 3
+
+FMOD sounds do not work correctly while debugging or when running a debug build. To make them work normally, you need to enable **Streaming Banks to Memory** in GnollHack's settings. This will consume some 500 MB of RAM. FMOD sounds work fine in release builds, though.
+
 
 ## Troubleshooting Android Build Errors and Runtime Errors
 

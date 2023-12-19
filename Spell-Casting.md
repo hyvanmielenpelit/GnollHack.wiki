@@ -46,7 +46,7 @@ The whole spell casting success formula is as follows:
 ```
 -130%
 + -50% x Spell_Level
-+ 80% x Skill_Level
++ 100% x Skill_Level
 + (Skill_Level + 1) x Character_Level x 0.25%
 + 15% x Highest_Appropriate_Attribute
 - Armor_Penalty_For_Somatic_Spells_Only
