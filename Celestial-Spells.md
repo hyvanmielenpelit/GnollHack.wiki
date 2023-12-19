@@ -1,9 +1,9 @@
 ## Level 1
-- [[Celestial dove]]
+- [[Summon celestial dove]]
 ## Level 2
 - [[Heavenly touch]]
 ## Level 3
-- [[Celestial eagle]]
+- [[Summon celestial eagle]]
 - [[Sunlight beam]]
 - [[Turn undead]]
 ## Level 4
