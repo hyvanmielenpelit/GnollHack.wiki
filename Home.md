@@ -36,6 +36,7 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 ## Information
 
 - **[[Features]]** — Main features of GnollHack
+- **[[GnollHack Account]]** — Top scores and bones sharing online
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Privacy Policy]]**
 - **[[Credits]]**
