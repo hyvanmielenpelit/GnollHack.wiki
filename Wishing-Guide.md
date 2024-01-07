@@ -13,7 +13,7 @@ If the probability check fails, you will get a normal quality item instead.
 If the probability check fails, you will get a normal quality item instead.
 
 ## Mythic and Legendary Items
-- **Mythic item (one prefix or suffix power):** 100% chance to get
-- **Legendary item (one prefix and one suffix power):** 33% chance to get, if you have positive luck
+- **Mythic item (one prefix or suffix power):** 100% chance to get, except for Elemental Protection and Jotunheimian qualities that have 33% chance if you have positive luck (otherwise 0%); if fails, no affix is gained.
+- **Legendary item (one prefix and one suffix power):** 33% chance to get two affixes if you have positive luck, otherwise an item with just one affix is given. For each affix, the wish is successful at 100% chance, except for Elemental Protection or Jotunheimian qualities that have 33% chance if you have positive luck (and otherwise 0%); if fails, no affix is gained.
 
 If the legendary item's probability check fails, you will get a mythic item instead (with either a prefix or suffix power).
