@@ -121,6 +121,7 @@ You can use 'N' or Alt-n for naming objects and monsters, if you used 'C' for th
 - Figurines have been removed from the game.
 - Missiles, such as arrows, break very rarely. Uncursed missiles break at a 5% chance and blessed missiles do not break at all.
 - Cleaver is safer to use. Its arc attack does not hit peaceful and tame monsters.
+- Excalibur can be obtained only from magic fountains (original NetHack fountains)
 - Stormbringer does not hit tame creatures.
 - Conflict has been nerfed so that it does not come as a permanent extrinsic but items with conflict have now charges.
 - Unicorn horns have now charges, but have 100% chance to work.
