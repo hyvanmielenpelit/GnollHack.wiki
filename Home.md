@@ -47,5 +47,5 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 
 ## Contact Us
 
-- **[[Community]]** — GnollHack Discord server, forum, and more
+- **[[Community]]** — GnollHack Discord server
 - **[[Contact Information]]**
