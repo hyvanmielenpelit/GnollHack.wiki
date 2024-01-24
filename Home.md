@@ -22,6 +22,8 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 
 ## Getting Started
 
+![DungeonsOfDoom-4k-rounded-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/202613eb-6f1a-474c-8783-f610402241b4)
+
 - **[[Download]]** — Downloading GnollHack and installation instructions
 - **[[Troubleshooting]]** — How to solve various technical problems
 - **[[Tutorials]]** _(for keyboard-based versions)_
