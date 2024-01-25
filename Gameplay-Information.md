@@ -12,6 +12,9 @@
 * [[Skills]] — Learn about skills in GnollHack.
 
 ## Items
+
+![gnoll-treasure-chest-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/d6b524cc-90fb-4951-8408-0ae3fb7671cf)
+
 * [[Items]] — Learn about items in GnollHack.
 * [[Artifacts]] — GnollHack artifacts.
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Weapons]] — Learn about weapon quality modifiers.
