@@ -45,6 +45,8 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 
 ## Development
 
+![gnoll-developer-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4776b936-c013-47b4-8bee-636f9dc5120d)
+
 - **[[Development Information]]** — Build instructions and similar information
 
 ## Contact Us
