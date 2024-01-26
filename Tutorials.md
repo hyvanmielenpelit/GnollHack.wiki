@@ -1,3 +1,5 @@
+![gnoll-guide-tour-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4a8a5932-1afa-424e-b39f-fba464c10272)
+
 _Keyboard-Based Versions_
 
 These tutorials pertain to the **text-based (ASCII) version** and the **Windows GUI version** of GnollHack. Some information in them, though, is relevant to the mobile versions of the game.
