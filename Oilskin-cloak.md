@@ -9,5 +9,8 @@
 - **Safe enchantable level:** +3 or below
 - **Mythic status:** Cannot be mythic
 
+## Item properties
+1. Permanently greased
+
 ## Notes
-This cloak prevents sea monsters from grabbling and drowning you.
+This cloak prevents snakes, owlbears, sea monsters, and other similar creatures from grabbling you.
