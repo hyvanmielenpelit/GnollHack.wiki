@@ -35,7 +35,7 @@ Since GnollHack adds modern graphics and sounds to NetHack, it can be viewed as 
 - **[[Choosing the Right Difficulty Level]]**
 - **[[Game Configuration]]** — Everything about settings and options
 
-## Information
+## Additional Information
 
 - **[[Features]]** — Main features of GnollHack
 - **[[GnollHack Account]]** — Top scores and bones sharing online *(mobile only)*
