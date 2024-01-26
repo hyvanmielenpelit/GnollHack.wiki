@@ -16,6 +16,7 @@
 - **Hallowed:** Curse resistance
 - **Hyperborean:** +25% max mana
 - **Jotunheimian:** Triple base damage and can be enchanted 50% more than normal, life draining
+- **Melnibonean:** Vampiric, mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
 - **Olympian:** Triple base damage and can be enchanted 50% more than normal, curse resistance, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
@@ -46,10 +47,12 @@
 ### Prefixes
 - **Asgardian:** +25% max hit points
 - **Atlantean:** Mana regeneration
+- **Cimmerian:** Constitution 18 + Enchantment bonus *(Body armor only)*
 - **Elysian:** Hit point regeneration
 - **Hallowed:** Curse resistance
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
 - **Hyperborean:** +25% max mana
+- **Melnibonean:** Death resistance, mana regeneration, hit point regeneration
 - **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix on legendary items)*
 - **Stygian:** Death and drain resistance
 - **Witch king's:** +25% max hit points, +25% max mana
