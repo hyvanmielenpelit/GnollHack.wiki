@@ -19,7 +19,7 @@ Thus, there are four different gameplay modes in the mobile version of the game.
 3. **[[Casual Mode]] (C)**
     - **Classic Mode toggle:** Off
     - **Casual Mode toggle:** On
-4. **[[Casual-Classic Mode]] (R)**
+4. **[[Casual-Classic Mode]] (or Reloadable Mode) (R)**
     - **Classic Mode toggle:** On
     - **Casual Mode toggle:** On
 
