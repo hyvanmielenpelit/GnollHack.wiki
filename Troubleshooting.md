@@ -1,3 +1,5 @@
+![gnoll-crystal-ball-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/8d5b7790-2a74-4cbf-8185-6b4158ced305)
+
 # Android & iOS Problems
 
 ## Game crashes
