@@ -1,3 +1,7 @@
+## Alternative Name
+
+Reloadable Mode
+
 ## Effect
 
 - Permadeath
