@@ -21,7 +21,7 @@
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
 - **Vampiric:** Restores 2d6 + Enchantment bonus hit points on hit
-- **Witch king's:** (W) Level drain, can be enchanted 50% more than normal
+- **Witch king's:** (W) Drains a level, can be enchanted 50% more than normal
 
 ### Suffixes
 - **of banishment:** Triple damage against undead and demons
