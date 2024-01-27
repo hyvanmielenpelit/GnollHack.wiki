@@ -11,17 +11,17 @@
 
 ## Weapons
 ### Prefixes
-- **Asgardian:** Double base damage
+- **Asgardian:** Confers +5 + enchantment bonus to hit and damage
 - **Cyclopean:** Triple base damage and can be enchanted 50% more than normal
 - **Hallowed:** Cannot be cursed, counts as silver against silver-vulnerable monsters (+1d20 damage)
-- **Hyperborean:** Can be enchanted 50% more than normal
+- **Hyperborean:** Confers +50% plus 5% per enchantment level to all spell casting, can be enchanted 50% more than normal
 - **Jotunheimian:** (W) Drains a level, triple base damage and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Restores 2d6 + Enchantment bonus hit points on hit, mana regeneration, and can be enchanted 50% more than normal
 - **Olympian:** Triple base damage and can be enchanted 50% more than normal, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
 - **Vampiric:** Restores 2d6 + Enchantment bonus hit points on hit
-- **Witch king's:** (W) Drains a level, can be enchanted 50% more than normal
+- **Witch king's:** (W) Drains a level, confers +50% plus 5% per enchantment level to all spell casting, can be enchanted 50% more than normal
 
 ### Suffixes
 - **of banishment:** Triple damage against undead and demons
@@ -51,11 +51,11 @@
 - **Elysian:** Hit point regeneration
 - **Hallowed:** Curse resistance, cannot be cursed, counts as silver against silver-vulnerable monsters
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
-- **Hyperborean:** +25% max mana, and can be enchanted 50% more than normal
+- **Hyperborean:** +25% max mana, confers +50% plus 5% per enchantment level to all spell casting, and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
 - **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix on legendary items)*
 - **Stygian:** Death and drain resistance
-- **Witch king's:** (W) +25% max hit points, +25% max mana, and can be enchanted 50% more than normal
+- **Witch king's:** (W) +25% max hit points, +25% max mana, confers +50% plus 5% per enchantment level to all spell casting, and can be enchanted 50% more than normal
 
 ### Suffixes
 - **of cold resistance:** Cold immunity
