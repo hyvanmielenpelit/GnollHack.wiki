@@ -15,13 +15,13 @@
 - **Cyclopean:** Triple base damage and can be enchanted 50% more than normal
 - **Hallowed:** Curse resistance
 - **Hyperborean:** +25% max mana
-- **Jotunheimian:**(1) Triple base damage and can be enchanted 50% more than normal, life draining
-- **Melnibonean:**(1) Vampiric, mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
+- **Jotunheimian:** (W) Triple base damage and can be enchanted 50% more than normal, life draining
+- **Melnibonean:** (W) Vampiric, mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
 - **Olympian:** Triple base damage and can be enchanted 50% more than normal, curse resistance, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
 - **Vampiric:** Restores 2d6 + Enchantment bonus hit points on hit
-- **Witch king's:**(1) Level drain, +25% max hit points, +25% max mana
+- **Witch king's:**(W) Level drain, +25% max hit points, +25% max mana
 
 ### Suffixes
 - **of banishment:** Triple damage against undead and demons
@@ -52,14 +52,14 @@
 - **Hallowed:** Curse resistance
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
 - **Hyperborean:** +25% max mana
-- **Melnibonean:**(1) Mana regeneration, hit point regeneration
+- **Melnibonean:** (W) Mana regeneration, hit point regeneration
 - **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix on legendary items)*
 - **Stygian:** Death and drain resistance
-- **Witch king's:**(1) +25% max hit points, +25% max mana
+- **Witch king's:** (W) +25% max hit points, +25% max mana
 
 ### Suffixes
 - **of cold resistance:** Cold immunity
-- **of elemental protection:**(1) Fire, cold, and shock immunity
+- **of elemental protection:** (W) Fire, cold, and shock immunity
 - **of eyes:** Searching and see invisible
 - **of fire resistance:** Fire immunity
 - **of free action:** Confers free action
@@ -69,6 +69,6 @@
 - **of sorcery:** Sets the spell casting penalty to 0% *(cannot appear with the Sorcerer's prefix on legendary items)*
 
 ## Notes
-- (1) indicates 33% of chance to obtain the affix when wished for if luck is nonnegative, and otherwise 0%.
+- (W) indicates 33% of chance to obtain the affix when wished for if luck is nonnegative, and otherwise 0%.
 - **Cyclopean**, **Olympian**, and **Jotunheimian** prefixes stack with the weapon quality modifiers (exceptional, elite, celestial/primordial/infernal) in a linear fashion. These prefixes add +2 to the *base damage multiplier* while the quality modifiers add +1/+2/+3 to the *base damage multiplier*. Thus, a Cyclopean elite weapon deals 5x base damage (1+2+2=5).
 - Mythic affixes cannot appear on double-headed and triple-headed flails.
