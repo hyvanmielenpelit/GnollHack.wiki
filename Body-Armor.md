@@ -1,6 +1,8 @@
 ## Simple body armor
 - [[Banded mail]]
 - [[Chain mail]]
+- [[Field plate mail]]
+- [[Full plate mail]]
 - [[Gnollish bone mail]]
 - [[Gnollish leather armor]]
 - [[Gnollish studded leather armor]]
@@ -17,7 +19,7 @@
 All simple body armor can be mythic and legendary.
 
 ## Dragon scale mails
-Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty, except for white dragon scale mails that are conductive of magic and incur no such penalty. Thus, they are not a very good choice for a wizard.
+Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty, except for white dragon scale mails that are conductive of magic and incur no such penalty. Thus, except for the white variant, dragon scale mails are not a very good choice for a wizard.
 
 - [[Black dragon scale mail]]
 - [[Blue dragon scale mail]]
@@ -37,15 +39,9 @@ Dragon scale mails *cannot* be mythic or legendary.
 
 Mithril-coats can be mythic or legendary.
 
-## Non-magical body armor
-- [[Field plate mail]]
-- [[Full plate mail]]
-
-Non-magical body armor can be mythic or legendary.
-
 ## Armor Quality
 
-Simple body armor, non-magical body armor, mithril-coats, and semi-magical body armor can be exceptional, elite, or celestial/primordial/infernal.
+Simple body armor and mithril-coats can be exceptional, elite, or celestial/primordial/infernal.
 
 - **Exceptional:** -4 AC, +1 MC
 - **Elite:** -8 AC, +2 MC
