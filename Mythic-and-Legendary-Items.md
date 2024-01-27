@@ -13,7 +13,7 @@
 ### Prefixes
 - **Asgardian:** Double base damage
 - **Cyclopean:** Triple base damage and can be enchanted 50% more than normal
-- **Hallowed:** Curse resistance
+- **Hallowed:** Cannot be cursed, +1d20 against silver-vulnerable creatures
 - **Hyperborean:** Can be enchanted 50% more than normal
 - **Jotunheimian:** (W) Drains a level, triple base damage and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Restores 2d6 + Enchantment bonus hit points on hit, mana regeneration, and can be enchanted 50% more than normal
