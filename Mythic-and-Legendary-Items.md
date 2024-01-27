@@ -16,11 +16,11 @@
 - **Hallowed:** Cannot be cursed, counts as silver against silver-vulnerable monsters (+1d20 damage)
 - **Hyperborean:** Confers +50% plus 5% per enchantment level to all spell casting, can be enchanted 50% more than normal
 - **Jotunheimian:** (W) Drains a level, triple base damage and can be enchanted 50% more than normal
-- **Melnibonean:** (W) Restores 2d6 + Enchantment bonus hit points on hit, confers +5 + enchantment bonus to hit and damage, and can be enchanted 50% more than normal
+- **Melnibonean:** (W) Restores 2d6 + enchantment bonus hit points on hit, confers +5 + enchantment bonus to hit and damage, and can be enchanted 50% more than normal
 - **Olympian:** Triple base damage and can be enchanted 50% more than normal, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
-- **Vampiric:** Restores 2d6 + Enchantment bonus hit points on hit
+- **Vampiric:** Restores 2d6 + enchantment bonus hit points on hit
 - **Witch king's:** (W) Drains a level, confers +50% plus 5% per enchantment level to all spell casting, can be enchanted 50% more than normal
 
 ### Suffixes
