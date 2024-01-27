@@ -1,4 +1,4 @@
-## Simple body armor
+## Ordinary body armor
 - [[Banded mail]]
 - [[Chain mail]]
 - [[Field plate mail]]
@@ -16,7 +16,7 @@
 - [[Splint mail]]
 - [[Studded leather armor]]
 
-All simple body armor can be mythic and legendary.
+All ordinary body armor can be mythic and legendary.
 
 ## Dragon scale mails
 Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty, except for white dragon scale mails that are conductive of magic and incur no such penalty. Thus, except for the white variant, dragon scale mails are not a very good choice for a wizard.
@@ -41,7 +41,7 @@ Mithril-coats can be mythic or legendary.
 
 ## Armor Quality
 
-Simple body armor and mithril-coats can be exceptional, elite, or celestial/primordial/infernal.
+Ordinary body armor and mithril-coats can be exceptional, elite, or celestial/primordial/infernal.
 
 - **Exceptional:** -4 AC, +1 MC
 - **Elite:** -8 AC, +2 MC
