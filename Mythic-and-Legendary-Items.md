@@ -17,7 +17,7 @@
 - **Hyperborean:** Can be enchanted 50% more than normal
 - **Jotunheimian:** (W) Drains a level, triple base damage and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Restores 2d6 + Enchantment bonus hit points on hit, mana regeneration, and can be enchanted 50% more than normal
-- **Olympian:** Triple base damage and can be enchanted 50% more than normal, curse resistance, cannot be cursed
+- **Olympian:** Triple base damage and can be enchanted 50% more than normal, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
 - **Vampiric:** Restores 2d6 + Enchantment bonus hit points on hit
