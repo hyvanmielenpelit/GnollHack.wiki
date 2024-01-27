@@ -13,7 +13,7 @@
 ### Prefixes
 - **Asgardian:** Double base damage
 - **Cyclopean:** Triple base damage and can be enchanted 50% more than normal
-- **Hallowed:** Cannot be cursed, +1d20 against silver-vulnerable creatures
+- **Hallowed:** Cannot be cursed, counts as silver against silver-vulnerable monsters (+1d20 damage)
 - **Hyperborean:** Can be enchanted 50% more than normal
 - **Jotunheimian:** (W) Drains a level, triple base damage and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Restores 2d6 + Enchantment bonus hit points on hit, mana regeneration, and can be enchanted 50% more than normal
@@ -49,7 +49,7 @@
 - **Atlantean:** Mana regeneration
 - **Cimmerian:** Constitution 18 + Enchantment bonus *(Body armor only)*
 - **Elysian:** Hit point regeneration
-- **Hallowed:** Curse resistance
+- **Hallowed:** Curse resistance, cannot be cursed, counts as silver against silver-vulnerable monsters
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
 - **Hyperborean:** +25% max mana, and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
