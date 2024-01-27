@@ -11,12 +11,12 @@
 
 ## Weapons
 ### Prefixes
-- **Asgardian:** +25% max hit points
+- **Asgardian:** Double base damage
 - **Cyclopean:** Triple base damage and can be enchanted 50% more than normal
 - **Hallowed:** Curse resistance
-- **Hyperborean:** +25% max mana
-- **Jotunheimian:** (W) Triple base damage and can be enchanted 50% more than normal, life draining
-- **Melnibonean:** (W) Vampiric, mana regeneration, and can be enchanted 50% more than normal
+- **Hyperborean:** Can be enchanted 50% more than normal
+- **Jotunheimian:** (W) Drains a level, triple base damage and can be enchanted 50% more than normal
+- **Melnibonean:** (W) Restores 2d6 + Enchantment bonus hit points on hit, mana regeneration, and can be enchanted 50% more than normal
 - **Olympian:** Triple base damage and can be enchanted 50% more than normal, curse resistance, cannot be cursed
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
@@ -51,7 +51,7 @@
 - **Elysian:** Hit point regeneration
 - **Hallowed:** Curse resistance
 - **Herculean:** Strength 18/** + Enchantment bonus *(Body armor only)*
-- **Hyperborean:** +25% max mana
+- **Hyperborean:** +25% max mana, and can be enchanted 50% more than normal
 - **Melnibonean:** (W) Mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
 - **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix on legendary items)*
 - **Stygian:** Death and drain resistance
