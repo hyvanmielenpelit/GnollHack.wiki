@@ -1,3 +1,5 @@
+![gnoll-orc-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/cfe0cf72-1b11-484e-a8b1-aabceced962f)
+
 In GnollHack, you can choose one of the following 13 character classes:
 
 * [[Archaeologist role]] — Lightly equipped explorer
