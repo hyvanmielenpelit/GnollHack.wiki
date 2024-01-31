@@ -1,3 +1,5 @@
+![spells-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/1cecbf3c-4640-4833-8b3e-3313d2fd66a2)
+
 ## Spell Schools
 * [[Abjuration Spells]] — Int/Wis, Non-somatic
 * [[Arcane Spells]] — Int, Somatic
