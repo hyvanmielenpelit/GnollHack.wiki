@@ -1,3 +1,5 @@
+![gnoll-artifact-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e5e9635-de66-468a-b9b4-9cb2a0949c14)
+
 GnollHack has the following artifacts:
 
 ## Wishable artifacts
