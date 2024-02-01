@@ -1,4 +1,4 @@
-![gnoll-artifact-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e5e9635-de66-468a-b9b4-9cb2a0949c14)
+![artifacts-female-angel-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/f6bdc6fd-e442-4e83-816d-b15354b66366)
 
 GnollHack has the following artifacts:
 
