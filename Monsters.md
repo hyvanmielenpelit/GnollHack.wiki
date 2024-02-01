@@ -1,3 +1,5 @@
+![monsters-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/56927496-c9d8-4df3-8f5a-36913ee2b535)
+
 - [[Monsters starting with A]]
 - [[Monsters starting with B]]
 - [[Monsters starting with C]]
