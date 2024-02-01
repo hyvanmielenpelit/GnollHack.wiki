@@ -1,3 +1,5 @@
+![gameplay-mode-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/dc6592a0-6844-4b95-8f81-09aed2f192c7)
+
 *Mobile Only*
 
 There are two toggles in the mobile user interface that control in what mode you will play your game:
