@@ -1,3 +1,5 @@
+![difficulty-levels-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/edddbf49-03d1-4013-a57e-7dc697fba067)
+
 GnollHack has 7 [[difficulty levels]]:
 
 * [[Standard]] — You are new to GnollHack
