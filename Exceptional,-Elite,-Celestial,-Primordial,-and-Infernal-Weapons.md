@@ -1,3 +1,5 @@
+![male-gnoll-hero-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/56a46cfe-a2c6-4382-a8af-ad74ef78771f)
+
 In GnollHack, a weapon can have a quality modifier. The quality modifier increases the weapon's base damage.
 - **Exceptional** weapons deal 2x base damage
 - **Elite** weapons deal 3x base damage
