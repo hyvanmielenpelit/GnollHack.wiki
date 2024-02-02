@@ -1,3 +1,5 @@
+![female-gnoll-hero-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/5315c75a-633a-4e83-ae9a-3cee2c3b5a47)
+
 ## Overview
 - **Mythic items** get *one* special prefix or suffix power.
 - **Legendary items** have *two* special powers: one prefix power and one suffix power.
