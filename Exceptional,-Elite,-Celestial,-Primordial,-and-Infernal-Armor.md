@@ -1,3 +1,5 @@
+![gnoll-elite-armor-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/62b01d3a-ba63-4a2d-8420-b598b33a968e)
+
 In GnollHack, a piece of armor can have a quality modifier. The quality modifier gives bonus to the armor's AC and MC. The following armor can have quality modifiers:
 
 - [[Body armor]] — Non-magical and semi-magical body armor only
