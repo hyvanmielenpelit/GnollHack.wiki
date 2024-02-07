@@ -6,4 +6,5 @@
 * [[Artifacts]]
 * [[Spells]]
 * [[Monsters]]
+* [[Community]]
 * [[Contact Information]]
