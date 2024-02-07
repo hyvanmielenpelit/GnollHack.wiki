@@ -1,3 +1,5 @@
+![gnoll-spell-casting-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/7d1cdcde-d5b0-484f-9047-9e2fc1bfa3d9)
+
 ## Spell Levels
 Spells have 14 different levels:
 - Minor cantrip, denoted by the letter "c", equals to level -1
