@@ -1,3 +1,5 @@
+![fountain-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/ca2e6033-2431-4387-94ab-2b25b3693163)
+
 ## Overview
 There are six types of fountains in GnollHack:
 1. Magic fountain — The fountain from NetHack
