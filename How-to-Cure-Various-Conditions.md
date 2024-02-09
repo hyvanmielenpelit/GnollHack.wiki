@@ -1,3 +1,5 @@
+![gnoll-mummy-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/0f262e3f-5a78-4148-b1f2-2384b09f1424)
+
 ## Mummy Rot
 
 You can contract mummy rot from mummies in the game. If their melee attack bypasses your [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation), you contract the mummy rot. It can be cured like any other disease in the game.
