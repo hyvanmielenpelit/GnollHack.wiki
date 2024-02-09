@@ -1,3 +1,5 @@
+![gnoll-resistances-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/0817ad8b-2d2e-48bc-a77f-ff439f88164d)
+
 ## Overview
 GnollHack has seven kinds of resistances to magical attacks:
 1. Full Resistances
