@@ -18,7 +18,7 @@ This the [same fountain as in NetHack](https://nethackwiki.com/wiki/Fountain). H
 
 ### Drinking
 1. If wounded, cures 30–50% of max hit points.
-2. If at max health, increases maximum hit points by 1d3.
+2. If at max health, increases maximum hit points by 1d2.
 
 ### Potion Alchemy
 When dipped into the fountain:
@@ -42,7 +42,7 @@ No effect
 ## Fountain of Mana
 ### Drinking
 1. If at less than max mana, restores mana equal to 30–50% of max mana.
-2. If at max mana, increases maximum mana by 1d3.
+2. If at max mana, increases maximum mana by 1d2.
 
 ### Potion Alchemy
 
