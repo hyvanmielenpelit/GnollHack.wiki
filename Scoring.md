@@ -1,3 +1,5 @@
+![gnoll-loot-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/ac830e66-6142-4509-8a50-872edab8c381)
+
 ## 1. Overview
 
 The score determines how well your GnollHack run went. The scoring system in GnollHack differs greatly from that of NetHack.
