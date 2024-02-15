@@ -1,3 +1,5 @@
+![modron-primus-4k-artwork-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/788a2f14-3250-438e-9b53-ac31eef5c162)
+
 The Modron planes can be pretty tough in GnollHack, but the rewards are great. Here are some tips how to complete the Modron planes.
 
 ## 1. Skip the Planes as Priest or Valkyrie
