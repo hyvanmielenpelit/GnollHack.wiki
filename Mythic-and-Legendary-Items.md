@@ -23,10 +23,10 @@
 - **Radiant:** Acts as a light source
 - **Stygian:** Drains a level
 - **Vampiric:** Restores 2d6 + enchantment bonus hit points on hit
-- **Witch king's:** (W) Drains a level, confers +50% plus 5% per enchantment level to all spell casting, can be enchanted 50% more than normal
+- **Witch-king's:** (W) Drains a level, confers +50% plus 5% per enchantment level to all spell casting, can be enchanted 50% more than normal
 
 ### Suffixes
-- **of banishment:** Triple damage against undead and demons
+- **of banishment:** (W) Triple damage against undead and demons
 - **of cockatrice slaying:** Triple damage against cockatrices
 - **of defense:** Enchantment provides AC and MC bonus
 - **of demon slaying:** Triple damage against demons
@@ -41,7 +41,7 @@
 - **of returning:** Returns to hand after being thrown *(thrown weapons only)*
 - **of sharpness:** Has 15% chance of dealing damage equal to 15% of max HP
 - **of speed:** Very fast speed
-- **of the Last Alliance:** Triple damage against orcs, ogres, giants, and trolls, and prevents troll revival
+- **of the Last Alliance:** (W) Triple damage against orcs, ogres, giants, and trolls, and prevents troll revival
 - **of troll slaying:** Triple damage against trolls, prevents troll revival
 - **of wounding:** Causes permanent damage equal to 1d4 + enchantment
 
@@ -57,7 +57,7 @@
 - **Melnibonean:** (W) Mana regeneration, hit point regeneration, and can be enchanted 50% more than normal
 - **Sorcerer's:** Sets the spell casting penalty to 0% *(cannot appear with the of sorcery suffix on legendary items)*
 - **Stygian:** Death and drain resistance
-- **Witch king's:** (W) +25% max hit points, +25% max mana, confers +50% plus 5% per enchantment level to all spell casting, and can be enchanted 50% more than normal
+- **Witch-king's:** (W) +25% max hit points, +25% max mana, confers +50% plus 5% per enchantment level to all spell casting, and can be enchanted 50% more than normal
 
 ### Suffixes
 - **of cold resistance:** Cold immunity
