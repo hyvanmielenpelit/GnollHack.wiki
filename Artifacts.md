@@ -15,6 +15,7 @@ GnollHack has the following artifacts:
 * [[Grimtooth]]
 * [[Howling Flail]]
 * [[Magicbane]]
+* [[Mattock of the Titans]]
 * [[Mjollnir]]
 * [[Mournblade]] — Twin blade to Stormbringer
 * [[Ogresmasher]]
@@ -42,7 +43,6 @@ GnollHack has the following artifacts:
 
 ## Non-wishable artifacts
 * [[Luck Blade]] — Can be invoked for wishing. Cannot be recharged.
-* [[The Ark of the Covenant]]
 * [[The Gauntlets of Yin and Yang]] – Artifact gauntlets for a monk from crowning.
 * [[The Prime Codex]] — Prize for defeating Primus.
 * [[The Ring of Three Wishes]] – Must be worn and then it can be invoked for wishing. Cannot be recharged.
