@@ -1,5 +1,6 @@
-GnollHack works in many ways differently than NetHack and therefore you might need to adjust your gameplay habits accordingly.
+![gnoll-advanced-gnollhack-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/ced1f3b5-da71-493b-b6fe-64f7591f11c6)
 
+GnollHack works in many ways differently than NetHack and therefore you might need to adjust your gameplay habits accordingly.
 
 ## General Advice
 
