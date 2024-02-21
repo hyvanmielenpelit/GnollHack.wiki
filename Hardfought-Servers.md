@@ -1,3 +1,5 @@
+![hardfought-servers-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/d7dbd456-16be-41ba-889d-1b1d027306f4)
+
 GnollHack is also available on Hardfought servers. You can play there over SSH:
 * **North America:** nethack@hardfought.org (port 22)
 * **Europe:** nethack@eu.hardfought.org (port 22)
