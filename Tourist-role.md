@@ -1,3 +1,5 @@
+![tourist-and-medusa-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/e84cdac3-2739-4cf7-a9a1-5822c979d579)
+
 ## Description
 Versatile traveller that can specialize in almost every combat and magic skill.
 
