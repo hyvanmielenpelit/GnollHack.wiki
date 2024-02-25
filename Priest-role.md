@@ -18,6 +18,7 @@ Armored clerical spell caster, who automatically identifies the beautitude of it
 ## Class Traits
 1. Sees the beatitude of all objects
 2. Can pray twice as often as normal
+3. Special achievement is to successfully cast a spell of level 10 or higher
 
 ## Intrinsics
 ### Level 7
