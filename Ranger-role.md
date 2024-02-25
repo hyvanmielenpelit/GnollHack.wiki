@@ -15,6 +15,9 @@ Potent archer, adept at ranged combat.
 - [[Neutral]]
 - [[Chaotic]]
 
+## Class Traits
+- Special achievement is to attain the level of Grand Master in Bows or Crossbows
+
 ## Intrinsics
 ### Level 1
 - Searching
