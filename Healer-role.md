@@ -12,6 +12,9 @@ Rich physician, adept at healing spells.
 ## Allowed Alignments
 - [[Neutral]]
 
+## Class Traits
+- Special achievement is to successfully cast a healing or abjuration spell of level 9 or higher
+
 ## Intrinsics
 ### Level 1
 * Poison resistance
