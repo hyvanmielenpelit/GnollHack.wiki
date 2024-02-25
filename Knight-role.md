@@ -16,6 +16,7 @@ Heavely armored melee warrior, adept at riding.
 - Knight's code of honor
     - Alignment penalty if attacks disadvantaged monsters
     - Alignment penalty if eats food satiated (gluttony)
+- Special achievement is to defeat Asmodeus, Ruler of Nine Hells
 
 ## Intrinsics
 ### Level 7
