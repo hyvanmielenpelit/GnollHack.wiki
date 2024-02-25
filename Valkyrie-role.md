@@ -15,6 +15,7 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 ## Class Traits
 - Can throw Mjollnir at 18/** strength or higher
 - Mjollnir returns to hand after having been thrown with a 100% chance
+- Special achievement is to attain the level of Grand Master in dual wielding
 
 ## Intrinsics
 ### Level 1
