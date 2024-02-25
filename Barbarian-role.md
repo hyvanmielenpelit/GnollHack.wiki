@@ -14,6 +14,9 @@ Strong melee warrior with poison resistance.
 - [[Neutral]]
 - [[Chaotic]]
 
+## Class Traits
+- Special achievement is to find Stormbringer and Mournblade (Chaotic) or Vorpal Blade and Cleaver (Neutral)
+
 ## Intrinsics
 ### Level 1
 - Poison resistance
