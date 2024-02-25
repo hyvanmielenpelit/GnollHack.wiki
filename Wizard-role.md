@@ -14,6 +14,9 @@ Powerful spell caster who can specialize in many spell schools.
 - [[Neutral]]
 - [[Chaotic]]
 
+## Class Traits
+- Special achievement is to successfully cast a spell of level 10 or higher
+
 ## Intrinsics
 ### Level 14
 - Enhanced vision
