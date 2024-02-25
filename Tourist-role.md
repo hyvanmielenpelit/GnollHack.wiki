@@ -15,6 +15,8 @@ Versatile traveller that can specialize in almost every combat and magic skill.
 
 ## Class Traits
 - Worse prices in shops below level 15
+- Starts with a luggage as pet
+- Gains extra score by taking selfies with different types of monsters
 
 ## Intrinsics
 ### Level 9
