@@ -15,6 +15,8 @@ Versatile warrior, adept at melee and ranged combat and at disarming traps.
 
 ## Class Traits
 - Can backstab fleeing monsters
+- Gains extra score from gold and gems
+- Special achievement is to defeat Croesus
 
 ## Intrinsics
 ### Level 1
