@@ -15,7 +15,8 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 - [[Neutral]]
 
 ## Class Traits
-- Can practice cannibalism 
+- Can practice cannibalism
+- Special achievement is to attain the level of Grand Master in Bludgeoning Weapons
 
 ## Intrinsics
 ### Level 7
