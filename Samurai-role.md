@@ -14,6 +14,7 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 ## Class Traits
 - Starts with a faithful dog
 - Some item names are in Japanese
+- Special achievement is to find the Kusanagi and Katana of Masamune
 
 ## Intrinsics
 ### Level 1
