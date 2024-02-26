@@ -19,7 +19,7 @@
 2. Cannot be cursed
 
 ## Artifact properties
-1. Alignment is neutral
+1. Alignment is lawful
 2. Artifact is associated with priests
 3. Full fire resistance when carried
 4. Mana replenishment when invoked
