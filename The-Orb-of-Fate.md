@@ -8,7 +8,7 @@
 - **Cooldown time:**          25 rounds
 
 ## Artifact properties
-1. Alignment is lawful
+1. Alignment is neutral
 2. Artifact is associated with valkyries
 3. Level teleportation when invoked
     * Repowers over 40 rounds
