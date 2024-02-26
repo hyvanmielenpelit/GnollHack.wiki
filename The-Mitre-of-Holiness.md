@@ -17,6 +17,7 @@
 ## Mythic powers - Hallowed
 1. Curse resistance
 2. Cannot be cursed
+3. Counts as silver against silver-vulnerable monsters
 
 ## Artifact properties
 1. Alignment is lawful
