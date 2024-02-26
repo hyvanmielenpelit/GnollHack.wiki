@@ -8,7 +8,7 @@
 1. Grants +120% bonus to casting unrestricted school spells when worn
 
 ## Artifact properties
-1. Alignment is chaotic
+1. Alignment is neutral
 2. Artifact is associated with wizards
 3. Magic resistance when worn
 4. Portal creation when invoked
