@@ -1,4 +1,4 @@
-![cavewoman-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/b9e32a76-da07-435a-b355-cbe88a32509a)
+![cavewoman512-v2](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/ac1ce86f-ff9d-494e-85b3-7401087d5c41)
 
 ## Description
 Strong warrior that starts with a club and a sling. The caveman has also a random beneficial amulet in the start.
