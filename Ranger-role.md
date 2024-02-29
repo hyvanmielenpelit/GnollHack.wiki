@@ -1,3 +1,5 @@
+![ranger-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/dac012e9-5fae-4456-bef1-5c4f5ca77d18)
+
 ## Description
 Potent archer, adept at ranged combat.
 
