@@ -1,3 +1,5 @@
+![monk-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/675a9363-bd29-4cbb-a373-404891c93e73)
+
 ## Description
 Martial artist, adept at several spells.
 
