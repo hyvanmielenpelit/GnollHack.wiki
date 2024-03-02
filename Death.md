@@ -25,6 +25,7 @@ St:18/** Dx:10 Co:10 In:19 Wi:19 Ch:1
 11. Death resistance
 12. Charm resistance
 13. Stun resistance
+14. Wounding resistance
 ## Classifications
 1. Flying
 2. Humanoid
