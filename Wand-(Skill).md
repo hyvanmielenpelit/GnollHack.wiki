@@ -29,7 +29,7 @@ Increases to-hit and damage of wands. Also, incurs a saving throw penalty.
 * 3 skill slots to advance
 * 180 training to advance
 * To-hit bonus +12
-* Damage bonus 3.0x
+* Damage bonus 2.5x
 * Saving throw modifier -6
 
 ## Master
@@ -37,7 +37,7 @@ Increases to-hit and damage of wands. Also, incurs a saving throw penalty.
 * 4 skill slots to advance
 * 320 training to advance
 * To-hit bonus +16
-* Damage bonus 4.0x
+* Damage bonus 3.0x
 * Saving throw modifier -8
 
 ## Grand Master
@@ -45,5 +45,5 @@ Increases to-hit and damage of wands. Also, incurs a saving throw penalty.
 * 5 skill slots to advance
 * 500 training to advance
 * To-hit bonus +20
-* Damage bonus 6.0x
+* Damage bonus 4.0x
 * Saving throw modifier -10
