@@ -10,4 +10,4 @@
 Does absolutely nothing.
 
 ## Notes
-- May be generated exceptional (2x damage) and elite (3x damage).
+- May be generated exceptional and elite. Quality modifier also does absolutely nothing.
