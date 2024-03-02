@@ -17,4 +17,4 @@ Shoots a ray of lightning which also causes monsters on its way to be blinded.
 
 ## Notes
 - If applied to a weapon, the weapon becomes *lightning-enchanted*.
-- May be generated exceptional (2x damage) and elite (3x damage)
+- May be generated exceptional (2x damage) and elite (3x damage).
