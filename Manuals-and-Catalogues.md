@@ -44,3 +44,4 @@
 - Catalogue of Comestibles
 - Catalogue of Gems and Stones
 - Catalogue of Artifacts
+- Catalogue of Amulets
