@@ -18,3 +18,4 @@ Shoots a ray of cold.
 ## Notes
 - Applying a wand of cold to a weapon, makes the weapon *cold-enchanted*.
 - Can be used to freeze water.
+- May be generated exceptional (2x damage) and elite (3x damage)
