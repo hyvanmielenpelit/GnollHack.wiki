@@ -14,3 +14,4 @@ Strikes at one target.
 
 ## Notes
 - The effect can be resisted by magic missile resistance.
+- May be generated exceptional (2x damage) and elite (3x damage)
