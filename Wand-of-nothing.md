@@ -8,3 +8,6 @@
 - **Recharging type:** Rechargeable normally as wand
 ## Description
 Does absolutely nothing.
+
+## Notes
+- May be generated exceptional (2x damage) and elite (3x damage).
