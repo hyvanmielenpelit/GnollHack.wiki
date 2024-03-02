@@ -30,6 +30,7 @@ St:25 Dx:18 Co:25 In:3 Wi:3 Ch:1
 12. 50% fire resistance
 13. 50% cold resistance
 14. 50% shock resistance
+15. Wounding resistance
 ## Classifications
 1. Swimming
 2. Amphibious
