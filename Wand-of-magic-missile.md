@@ -14,3 +14,4 @@ Shoots a ray of magic missiles.
 
 ## Notes
 - Resisted by Magic Missile Resistance.
+- May be generated exceptional (2x damage) and elite (3x damage).
