@@ -1,4 +1,4 @@
-![gnoll-registration-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/230241f3-2ef4-4f2f-b1a9-bcbedf074f50)
+![gnoll-account-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/971adc2b-cc6c-4af3-a0b2-f76014b7e071)
 
 If you register for a [GnollHack Account](https://account.gnollhack.com/), you can post your top scores to an online server, and also share [[Bones Files]] with other players.
 
