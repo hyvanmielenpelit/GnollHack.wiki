@@ -1,3 +1,5 @@
+![samurai-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/6c125154-bf78-4613-bea4-4f7f904baf15)
+
 ## Description
 Strong Japanese warrior adept at both melee and ranged combat. Some item names show up in Japanese when playing the Samurai.
 
