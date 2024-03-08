@@ -38,7 +38,8 @@ Most typical special materials give the following effects:
 - Adamantium: 
     - -5 AC for body armors
     - -4 AC for other armor types
-    - Disintegration and bisection resistance for body armors
+    - Disintegration resistance for body armors and shields
+    - Bisection resistance for body armors
     - 5/4 added enchantability
 
 ## Weapons
