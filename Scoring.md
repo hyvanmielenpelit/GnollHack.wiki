@@ -43,8 +43,8 @@ The score is calculated as follows:
 - `Achievements_Count` is the number of achievements
 - `Small_Achievements_Count` is the number of small achievements
 - `Conduct_Score` is the sum of conduct values *(see below)*
-- `Rogue_Loot_Score ` is, for a [[Rogue role]], the sum gold piece value of all gold and gems *(see below)*
-- `Tourist_Selfie_Score` is, for a [[Tourist role]], the score earned from taking selfies with different monster types *(see below)*
+- `Rogue_Loot_Score ` is, for the [[Rogue role]], the sum gold piece value of all gold and gems *(see below)*
+- `Tourist_Selfie_Score` is, for the [[Tourist role]], the score earned from taking selfies with different monster types *(see below)*
 
 ### 2.2. Ascension Multiplier
 
