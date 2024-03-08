@@ -126,4 +126,4 @@ Rogue gains score equal to the gold piece value of all gold and gems carried in 
 
 Tourist gains score from taking selfies (with his/her camera) together with different monster types as follows:
 
-`Tourist_Selfie_Score = 100 * (Monster_Difficulty_Level + 1)`
+`Tourist_Selfie_Score = For each monster type, 100 * (Monster_Difficulty_Level + 1)`
