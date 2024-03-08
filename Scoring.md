@@ -117,7 +117,7 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 **Modern_Multiplier** is exponential until 6 deaths and beyond that it become linear as follows:
 
 `Modern_Multiplier =`
-- **If Number_of_Deaths <= 6:** `1 / (3 ^ (1 + Number_of_Deaths))`
+- **If Number_of_Deaths ≤ 6:** `1 / (3 ^ (1 + Number_of_Deaths))`
 - **Else:** `1 / ((Number_of_Deaths - 5) * (3 ^ 7))`
 
 Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score.
