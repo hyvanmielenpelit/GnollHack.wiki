@@ -33,7 +33,7 @@ Contrary to NetHack, you do not get score from:
 
 The score is calculated as follows:
 
-`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier`
+`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier * Modern_Multiplier`
 
 ### 2.1. Base Score
 
@@ -111,3 +111,9 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 - **Master:** 3.162 *(=√(10))*
 - **Grand Master:** 10.0
 
+
+### 2.5 Modern mode modifier
+
+**Modern_Multiplier** is exponential until 6 deaths and beyond that it become linear as follows:
+
+`Modern_Multiplier = If Number_of_Deaths <= 6, 3 ^ (1 + Number_of_Deaths), else (Number_of_Deaths - 5) * 3 ^ 7`
