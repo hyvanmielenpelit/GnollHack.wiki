@@ -33,11 +33,11 @@ Contrary to NetHack, unless you are a Rogue, you do not get score from:
 
 The score is calculated as follows:
 
-`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier * Modern_Multiplier + Rogue_Loot_Score + Tourist_Selfie_Score`
+`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier * Modern_Multiplier`
 
 ### 2.1. Base Score
 
-`Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000`
+`Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000 + Rogue_Loot_Score + Tourist_Selfie_Score`
 
 - `Deepest_Dungeon_Level` is the max dungeon depth the character has reached
 - `Achievements_Count` is the number of achievements
