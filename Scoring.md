@@ -116,13 +116,13 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 
 ### 2.5 Modern Mode Multiplier
 
-**Modern_Multiplier** is exponential until 6 deaths and beyond that it become linear as follows:
+Until 6 deaths, **Modern_Multiplier** penalizes each character death by dividing the score by 3. Beyond 6 deaths, it becomes linear.
 
 `Modern_Multiplier =`
 - **If Number_of_Deaths ≤ 6:** `1 / (3 ^ (1 + Number_of_Deaths))`
 - **Else:** `1 / ((Number_of_Deaths - 5) * (3 ^ 7))`
 
-Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score.
+Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score. The multiplier starts at 1/3 at 0 deaths, which is the scoring difference between classic and modern modes if the character survives without being killed.
 
 ### 2.6 Rogue Loot Score
 
