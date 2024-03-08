@@ -118,6 +118,8 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 
 `Modern_Multiplier = If Number_of_Deaths <= 6, 1 / (3 ^ (1 + Number_of_Deaths)), else 1 / ((Number_of_Deaths - 5) * (3 ^ 7))`
 
+Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score.
+
 ### 2.6 Rogue Loot Score
 
 Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags.
