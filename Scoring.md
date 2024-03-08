@@ -22,7 +22,7 @@ The scoring system has been designed so that your current score can be shown at 
 
 ### 1.2. You Do Not Gain Score From
 
-Contrary to NetHack, you do not get score from:
+Contrary to NetHack, unless you are a Rogue, you do not get score from:
 
 1. Artifacts
 2. Amulets
@@ -33,7 +33,7 @@ Contrary to NetHack, you do not get score from:
 
 The score is calculated as follows:
 
-`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier * Modern_Multiplier`
+`Score = Base_Score * Ascension_Multiplier * Difficulty_Multiplier * Modern_Multiplier + Rogue_Loot_Score + Tourist_Selfie_Score`
 
 ### 2.1. Base Score
 
@@ -112,8 +112,18 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 - **Grand Master:** 10.0
 
 
-### 2.5 Modern mode modifier
+### 2.5 Modern Mode Multiplier
 
 **Modern_Multiplier** is exponential until 6 deaths and beyond that it become linear as follows:
 
 `Modern_Multiplier = If Number_of_Deaths <= 6, 3 ^ (1 + Number_of_Deaths), else (Number_of_Deaths - 5) * 3 ^ 7`
+
+### 2.6 Rogue Loot Score
+
+Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags.
+
+### 2.7 Tourist Selfie Score
+
+Tourist gains score from taking selfies (with his/her camera) together with different monster types as follows:
+
+`Tourist_Selfie_Score = 100 * (Monster_Difficulty_Level + 1)`
