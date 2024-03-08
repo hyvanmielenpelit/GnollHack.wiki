@@ -116,7 +116,7 @@ Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty le
 
 **Modern_Multiplier** is exponential until 6 deaths and beyond that it become linear as follows:
 
-`Modern_Multiplier = If Number_of_Deaths <= 6, 3 ^ (1 + Number_of_Deaths), else (Number_of_Deaths - 5) * 3 ^ 7`
+`Modern_Multiplier = If Number_of_Deaths <= 6, 1 / (3 ^ (1 + Number_of_Deaths)), else 1 / ((Number_of_Deaths - 5) * (3 ^ 7))`
 
 ### 2.6 Rogue Loot Score
 
