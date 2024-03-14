@@ -1,3 +1,5 @@
+![elf-race-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/be4c2299-60a7-44fd-8006-3669f6cee578)
+
 ## Description
 Elves are highly intelligent but physically fragile race. This makes them excellent spell casters.
 
