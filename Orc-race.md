@@ -1,3 +1,5 @@
+![orc-race-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/7554387f-ab81-4898-901f-8fc2a1a32b38)
+
 ## Description
 Orcs start with poison resistance and do not suffer penalty for cannibalism. However, they have reduced mental attribute scores.
 
