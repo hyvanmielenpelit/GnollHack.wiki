@@ -1,3 +1,5 @@
+![dwarf-race-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/96169f64-7cd2-4b22-ad66-547fc79bc00e)
+
 ## Description
 Dwarves are sturdy, gaining bonus to physical attribute scores but having disadvantage at mental attributes. This makes them excellent combatants in character classes that focus on physical combat.
 
