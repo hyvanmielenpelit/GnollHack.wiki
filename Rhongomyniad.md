@@ -17,7 +17,7 @@
 2. Artifact is associated with knights
 3. Artifact damage type is physical damage
 4. Artifact to-hit bonus is 1d5
-5. Artifact deals triple normal damage
+5. Artifact deals 2.5x normal damage
 6. Full magic missile resistance when wielded
 7. Curse resistance when carried
 
