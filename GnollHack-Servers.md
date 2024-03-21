@@ -1,4 +1,4 @@
-![gnollhack-servers-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/0c6dc616-df36-47a7-8346-4036e19e6e62)
+![gnollhack-servers-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/b2a33e50-656f-4ef8-baf4-faeb58c203b2)
 
 You can play the ASCII version of GnollHack on our proprietary public servers through SSH:
 * `play@server.gnollhack.com` (Ohio, USA)
