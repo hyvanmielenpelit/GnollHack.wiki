@@ -1,3 +1,5 @@
+### [[Gameplay Information]]
+
 * [[Character Classes]]
 * [[Races]]
 * [[Alignments]]
@@ -6,5 +8,7 @@
 * [[Artifacts]]
 * [[Spells]]
 * [[Monsters]]
+
+### Contact
 * [[Community]]
 * [[Contact Information]]
