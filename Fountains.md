@@ -76,21 +76,22 @@ Usually, dipping a potion into a fountain of power improves the power of the pot
 2. A [[potion of extra-healing]] becomes a [[potion of greater healing]].
 3. A [[potion of greater healing]] becomes a [[potion of full healing]].
 4. A [[potion of full healing]] — No effect.
-5. A [[potion of gain energy]] becomes a [[potion of greater energy]].
-6. A [[potion of greater energy]] becomes a [[potion of full energy]].
-7. A [[potion of full energy]] — No effect.
-8. A [[potion of lesser rejuvenation]] becomes a [[potion of rejuvenation]].
-9. A [[potion of rejuvenation]] becomes a [[potion of greater rejuvenation]].
-10. A [[potion of greater rejuvenation]] — No effect.
-11. A [[potion of lesser regeneration]] becomes a [[potion of regeneration]].
-12. A [[potion of regeneration]] becomes a [[potion of greater regeneration]].
-13. A [[potion of greater regeneration]] — No effect.
-14. A [[potion of restore ability]] becomes a [[potion of gain ability]].
-15. A [[potion of gain ability]]— No effect.
-16. A [[potion of speed]] becomes a [[potion of greater speed]].
-17. A [[potion of greater speed]] becomes a [[potion of lightning speed]].
-18. A [[potion of lightning speed]] — No effect.
-19. Any other potion becomes a [[potion of enlightenment]].
+5. A [[potion of gain energy]] becomes a [[potion of extra energy]].
+6. A [[potion of extra energy]] becomes a [[potion of greater energy]].
+7. A [[potion of greater energy]] becomes a [[potion of full energy]].
+8. A [[potion of full energy]] — No effect.
+9. A [[potion of lesser rejuvenation]] becomes a [[potion of rejuvenation]].
+10. A [[potion of rejuvenation]] becomes a [[potion of greater rejuvenation]].
+11. A [[potion of greater rejuvenation]] — No effect.
+12. A [[potion of lesser regeneration]] becomes a [[potion of regeneration]].
+13. A [[potion of regeneration]] becomes a [[potion of greater regeneration]].
+14. A [[potion of greater regeneration]] — No effect.
+15. A [[potion of restore ability]] becomes a [[potion of gain ability]].
+16. A [[potion of gain ability]]— No effect.
+17. A [[potion of speed]] becomes a [[potion of greater speed]].
+18. A [[potion of greater speed]] becomes a [[potion of lightning speed]].
+19. A [[potion of lightning speed]] — No effect.
+20. Any other potion becomes a [[potion of lesser rejuvenation]].
 
 ### Dipping Other Items
 Charges the dipped item.
