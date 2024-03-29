@@ -8,7 +8,7 @@
 
 * [[Build Instructions for ASCII Version on Linux]]
 
-## Windows Development Machine + Windows Targets (Win32)
+## Windows Development Machine + Windows Target (Win32)
 
 * [[Build Instructions for ASCII Version on Windows]] — Win32 Console Application
 * [[Build Instructions for Windows GUI Version on Windows]] — Win32 Application with ComCtl32 Controls
