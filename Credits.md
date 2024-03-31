@@ -2,4 +2,4 @@
 
 * [GnollHack on IMDB](https://www.imdb.com/title/tt20859530/)
 * [Credits file in the repository](https://github.com/hyvanmielenpelit/GnollHack/blob/master/dat/credits)
-* Artwork in the wiki by Bing Image Creator, edited by Tommi Gustafsson
+* Artwork in the wiki by Image Creator from Microsoft Designer, edited by Tommi Gustafsson
