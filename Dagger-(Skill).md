@@ -1,6 +1,6 @@
 ## Weapon Skill
 
-Increases to-hit, damage, and the chance of a critical strike of daggers. Only affects melee combat, not thrown daggers.
+Increases to-hit, damage, and the chance of a critical strike of daggers.
 
 ## Unskilled
 
