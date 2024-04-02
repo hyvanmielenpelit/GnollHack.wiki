@@ -15,7 +15,7 @@ GnollHack is aimed at making NetHack more beginner-friendly while at the same ti
 - Large number of new late game monsters
 - Interesting late game items
 
-GnollHack can also be regarded as a NetHack remaster, adding the following modern features:
+GnollHack can also be viewed as a NetHack remaster, adding the following modern features:
 
 - Graphics
 - Animations
@@ -25,7 +25,7 @@ GnollHack can also be regarded as a NetHack remaster, adding the following moder
 - Cross-platform support for modern OSs: Android and iOS
 - Mobile touch-based UI on Android and iOS
 
-In addition, there are also several gameplay change with the aim of reducing surprising deaths and promoting a larger variety of interesting character builds, GnollHack may have a different gameplay feel to NetHack, and can thus be viewed as a separate game.
+In addition, there are also several gameplay change with the aim of reducing surprising deaths and promoting a larger variety of interesting character builds, GnollHack may have a different gameplay feel to NetHack, and can thus be regarded as a separate game.
 
 
 ## Getting Started
