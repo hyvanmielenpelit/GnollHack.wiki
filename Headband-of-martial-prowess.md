@@ -5,4 +5,4 @@
 - **Material:** Cloth
 
 ## Conferred powers
-1. Raises martial arts skill to expert when worn
+1. Raises martial arts skill by two skill levels when worn
