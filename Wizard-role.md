@@ -17,6 +17,7 @@ Powerful spell caster who can specialize in many spell schools.
 - [[Chaotic]]
 
 ## Class Traits
+- Gains extra score from learnt spells of unrestricted schools
 - Special achievement is to successfully cast a spell of level 10 or higher
 
 ## Intrinsics
