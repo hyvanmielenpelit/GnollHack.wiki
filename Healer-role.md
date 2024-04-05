@@ -15,6 +15,7 @@ Rich physician, adept at healing spells.
 - [[Neutral]]
 
 ## Class Traits
+- Gains extra score from learnt spells of unrestricted schools
 - Special achievement is to successfully cast a healing or abjuration spell of level 9 or higher
 
 ## Intrinsics
