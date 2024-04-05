@@ -18,6 +18,7 @@ Potent archer, adept at ranged combat.
 - [[Chaotic]]
 
 ## Class Traits
+- Gains extra score from ranged weapons of at least artifact, elite, or mythic quality
 - Special achievement is to attain the level of Grand Master in Bows or Crossbows
 
 ## Intrinsics
