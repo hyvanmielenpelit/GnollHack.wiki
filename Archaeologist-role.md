@@ -16,6 +16,7 @@ Lightly equipped explorer. The archaeologist starts with a touchstone, which can
 - [[Neutral]]
 
 ## Class Traits
+- Gains extra score from artifacts
 - Special achievement is to defeat Amonket, Ruler of Greater Mummies
 
 ## Intrinsics
