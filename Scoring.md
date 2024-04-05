@@ -22,12 +22,12 @@ The scoring system has been designed so that your current score can be shown at 
 
 ### 1.2. You Do Not Gain Score From
 
-Contrary to NetHack, unless you are a Rogue, you do not get score from:
+Contrary to NetHack, you do not get score from:
 
-1. Artifacts
-2. Amulets
-3. Gold pieces
-4. Gems
+1. Artifacts — Unless you have [[Archaeologist role]].
+2. Amulets — Unless you have [[Caveman role]], and then only from each [[Amulet of Life Saving]].
+3. Gold pieces — Unless you have [[Rogue role]].
+4. Gems — Unless you have [[Rogue role]].
 
 ## 2. Calculating Score
 
@@ -75,7 +75,7 @@ This means that you do not lose score from ascensions slower than 200000 turns a
     - [[Vegetarian]]: 10 *(does not stack with foodless and vegan)*
     - [[Atheist]]: 15
     - [[Pacifist]]: 60
-    - [[Never hit with a wielded weapon]]: 15
+    - [[Never hit with a wielded weapon]]: 20
     - [[Illiterate]]: 30
     - [[Never polymorphed an object]]: 2
     - [[Never change a form]]: 2
@@ -124,12 +124,68 @@ Until 6 deaths, **Modern_Multiplier** penalizes each character death by dividing
 
 Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score. The multiplier starts at 1/3 at 0 deaths, which is the scoring difference between classic and modern modes if the character survives without being killed.
 
-### 2.6 Rogue Loot Score
+### 2.6 Archaeologist Artifact Score
+
+Archaeologist gains 25000 score for each artifact carried in the inventory or in bags.
+
+### 2.7 Barbarian Melee Weapon Score
+
+Barbarian gains score equal to the gold value of melee weapons of artifact or legendary quality carried in the inventory or in bags.
+
+### 2.8 Caveman Artifact Score
+
+Caveman gains 25000 score for each [[Amulet of Life Saving]] carried in the inventory or in bags.
+
+### 2.9 Healer Spell Score
+
+Healer gains score for each new spell learnt in unrestricted schools as follows:
+
+`Healer_Spell_Score = For each new spell in unrestricted schools, 600 * (Spell_Level + 2)`
+
+### 2.10 Knight Slaying Score
+
+Knight gains score for each slain demon, devil, or chaotic dragon as follows:
+
+```
+Knight_Slaying_Score = For each slain demon, devil, or chaotic dragon:
+  If Unique: 100 * (Monster_Difficulty_Level + 1)
+  Else: 5 * (Monster_Difficulty_Level + 1), plus for each type of demon, devil, or chaotic dragon made extinct: 50 * (Monster_Difficulty_Level + 1)
+```
+
+### 2.11 Monk Extra Score
+
+Monk gains 50% extra score from all conducts.
+
+### 2.12 Priest Spell Score
+
+Priest gains score for each new spell learnt in unrestricted schools as follows:
+
+`Priest_Spell_Score = For each new spell in unrestricted schools, 450 * (Spell_Level + 2)`
+
+### 2.13 Ranger Ranged Weapon Score
+
+Ranger gains score equal to the gold value of ranged weapons of artifact, elite, or mythic quality carried in the inventory or in bags.
+
+### 2.14 Rogue Loot Score
 
 Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags.
 
-### 2.7 Tourist Selfie Score
+### 2.15 Samurai Item Score
+
+Samurai gains score equal to the gold value of Japanese items of at least artifact, exceptional, or mythic quality carried in the inventory or in bags.
+
+### 2.16 Tourist Selfie Score
 
 Tourist gains score from taking selfies (with his/her camera) together with different monster types as follows:
 
-`Tourist_Selfie_Score = For each monster type, 100 * (Monster_Difficulty_Level + 1)`
+`Tourist_Selfie_Score = For each monster type, 50 * (Monster_Difficulty_Level + 1)`
+
+### 2.17 Valkyrie Item Score
+
+Valkyrie gains score equal to the gold value of celestial / primordial / infernal items (based on the Valkyrie's alignment) carried in the inventory or in bags.
+
+### 2.18 Wizard Spell Score
+
+Wizard gains score for each new spell learnt in unrestricted schools as follows:
+
+`Wizard_Spell_Score = For each new spell in unrestricted schools, 300 * (Spell_Level + 2)`
