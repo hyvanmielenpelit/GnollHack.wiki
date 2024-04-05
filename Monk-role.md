@@ -20,7 +20,8 @@ Martial artist, adept at several spells.
 2. AC and MC bonus if without weapon, shield, and suit
 3. No staggering blow when wearing a shield or suit
 4. -30 to-hit penalty when wearing a suit
-5. Special achievement is to attain the level of Grand Master in Martial Arts
+5. Gains 50% extra score from all conducts
+6. Special achievement is to attain the level of Grand Master in Martial Arts
 
 ## Intrinsics
 ### Level 1
