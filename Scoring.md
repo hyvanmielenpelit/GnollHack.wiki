@@ -37,14 +37,14 @@ The score is calculated as follows:
 
 ### 2.1. Base Score
 
-`Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000 + Rogue_Loot_Score + Tourist_Selfie_Score`
+`Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000 + Role_Achievement_Score + Role_Specific_Score`
 
 - `Deepest_Dungeon_Level` is the max dungeon depth the character has reached
 - `Achievements_Count` is the number of achievements
 - `Small_Achievements_Count` is the number of small achievements
 - `Conduct_Score` is the sum of conduct values *(see below)*
-- `Rogue_Loot_Score ` is, for the [[Rogue role]], the total gold piece value of all gold and gems *(see below)*
-- `Tourist_Selfie_Score` is, for the [[Tourist role]], the score earned from taking selfies with different monster types *(see below)*
+- `Role_Achievement_Score` is the score gained from completing the role's optional quest*
+- `Role_Specific_Score` is the score earned via a role-specific mechanic *(see below)*
 
 ### 2.2. Ascension Multiplier
 
@@ -124,24 +124,32 @@ Until 6 deaths, **Modern_Multiplier** penalizes each character death by dividing
 
 Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score. The multiplier starts at 1/3 at 0 deaths, which is the scoring difference between classic and modern modes if the character survives without being killed.
 
-### 2.6 Role Scores
+### 2.6 Role-Specific Scores
 #### 2.6.1 Archaeologist Artifact Score
 
 Archaeologist gains 25000 score for each artifact carried in the inventory or in bags.
+
+Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (40000 points).
 
 #### 2.6.2 Barbarian Melee Weapon Score
 
 Barbarian gains score equal to the gold value of melee weapons of artifact or legendary quality carried in the inventory or in bags.
 
+Barbarian's role achievement is to find two artifact weapons based on alignment (20000 points).
+
 #### 2.6.3 Caveman Artifact Score
 
 Caveman gains 25000 score for each [[Amulet of Life Saving]] carried in the inventory or in bags.
+
+Caveman's role achievement is to attain the level of Grand Master in Bludgeoning Weapons (10000 points).
 
 #### 2.6.4 Healer Spell Score
 
 Healer gains score for each new spell learnt in unrestricted schools as follows:
 
 `Healer_Spell_Score = For each new spell in unrestricted schools, 600 * (Spell_Level + 2)`
+
+Healer's role achievement is to successfully cast a healing or abjuration spell of level 9 or higher (30000 points).
 
 #### 2.6.5 Knight Slaying Score
 
@@ -153,9 +161,13 @@ Knight_Slaying_Score = For each slain demon, devil, or chaotic dragon:
   Else: 5 * (Monster_Difficulty_Level + 1), plus for each type of demon, devil, or chaotic dragon made extinct: 50 * (Monster_Difficulty_Level + 1)
 ```
 
+Knight's role achievement is to find and defeat Asmodeus, Ruler of Nine Hells (10000 points).
+
 #### 2.6.6 Monk Extra Conduct Score
 
 Monk gains 50% extra score from all conducts.
+
+Monk's role achievement is to attain the level of Grand Master in Martial Arts (60000 points).
 
 #### 2.6.7 Priest Spell Score
 
@@ -163,17 +175,25 @@ Priest gains score for each new spell learnt in unrestricted schools as follows:
 
 `Priest_Spell_Score = For each new spell in unrestricted schools, 450 * (Spell_Level + 2)`
 
+Priest's role achievement is to successfully cast a spell of level 10 or higher (30000 points).
+
 #### 2.6.8 Ranger Ranged Weapon Score
 
 Ranger gains score equal to the gold value of ranged weapons of artifact, elite, or mythic quality carried in the inventory or in bags.
+
+Ranger's role achievement is to attain the level of Grand Master in Bow or Crossbow (10000 points).
 
 #### 2.6.9 Rogue Loot Score
 
 Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags.
 
+Rogue's role achievement is find and defeat Croesus (10000 points).
+
 #### 2.6.10 Samurai Item Score
 
 Samurai gains score equal to the gold value of Japanese items of at least artifact, exceptional, or mythic quality carried in the inventory or in bags.
+
+Samurai's role achievement is to find both Katana of Masamune and the Kusanagi (40000 points).
 
 #### 2.6.11 Tourist Selfie Score
 
@@ -181,12 +201,18 @@ Tourist gains score from taking selfies (with his/her camera) together with diff
 
 `Tourist_Selfie_Score = For each monster type, 50 * (Monster_Difficulty_Level + 1)`
 
+Tourist's role achievement is to take a selfie with Demogorgon (10000 points).
+
 #### 2.6.12 Valkyrie Item Score
 
 Valkyrie gains score equal to the gold value of celestial / primordial / infernal items (based on the Valkyrie's alignment) carried in the inventory or in bags.
+
+Valkyrie's role achievement is to attain the level of Grand Master in Dual Wielding (10000 points).
 
 #### 2.6.13 Wizard Spell Score
 
 Wizard gains score for each new spell learnt in unrestricted schools as follows:
 
 `Wizard_Spell_Score = For each new spell in unrestricted schools, 300 * (Spell_Level + 2)`
+
+Wizard's role achievement is to successfully cast a spell of level 10 or higher (30000 points).
