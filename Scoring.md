@@ -135,7 +135,7 @@ Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater
 
 Barbarian gains score equal to the gold value of melee weapons of artifact or legendary quality carried in the inventory or in bags.
 
-Barbarian's role achievement is to find two artifact weapons based on alignment (20000 points).
+Barbarian's role achievement is to find Stormbringer and Mournblade if chaotic, and Vorpal Blade and Cleaver otherwise (20000 points).
 
 #### 2.6.3 Caveman Artifact Score
 
