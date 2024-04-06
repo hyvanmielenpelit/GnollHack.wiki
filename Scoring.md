@@ -127,7 +127,7 @@ Only true deaths count here, so that life being saved by [[Amulet of Life Saving
 ### 2.6 Role-Specific Scores
 #### 2.6.1 Archaeologist Artifact Score
 
-Archaeologist gains 25000 score for each artifact carried in the inventory or in bags.
+Archaeologist gains 25000 points for each artifact carried in the inventory or in bags.
 
 Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (40000 points).
 
@@ -139,7 +139,7 @@ Barbarian's role achievement is to find two artifact weapons based on alignment 
 
 #### 2.6.3 Caveman Artifact Score
 
-Caveman gains 25000 score for each [[Amulet of Life Saving]] carried in the inventory or in bags.
+Caveman gains 25000 points for each [[Amulet of Life Saving]] carried in the inventory or in bags.
 
 Caveman's role achievement is to attain the level of Grand Master in Bludgeoning Weapons (10000 points).
 
