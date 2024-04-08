@@ -43,7 +43,7 @@ The score is calculated as follows:
 - `Achievements_Count` is the number of achievements
 - `Small_Achievements_Count` is the number of small achievements
 - `Conduct_Score` is the sum of conduct values *(see below)*
-- `Role_Achievement_Score` is the score gained from completing the role's optional quest*
+- `Role_Achievement_Score` is the score gained from completing the role's optional quest
 - `Role_Specific_Score` is the score earned via a role-specific mechanic *(see below)*
 
 ### 2.2. Ascension Multiplier
