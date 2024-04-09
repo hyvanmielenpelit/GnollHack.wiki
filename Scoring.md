@@ -137,7 +137,7 @@ Barbarian gains score equal to the gold value of melee weapons of artifact or le
 
 Barbarian's role achievement is to find Stormbringer and Mournblade if chaotic, and Vorpal Blade and Cleaver otherwise (20000 points).
 
-#### 2.6.3 Caveman Artifact Score
+#### 2.6.3 Caveman Amulet Score
 
 Caveman gains 25000 points for each [[Amulet of Life Saving]] carried in the inventory or in bags.
 
