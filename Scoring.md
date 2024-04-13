@@ -165,7 +165,7 @@ Knight_Slaying_Score = For each slain demon, devil, or chaotic dragon:
   Else: 5 * (Monster_Difficulty_Level + 1), plus for each type of demon, devil, or chaotic dragon made extinct: 50 * (Monster_Difficulty_Level + 1)
 ```
 
-Knight's role achievement is to find and defeat Asmodeus, Ruler of Nine Hells (10000 points).
+Knight's role achievement is to find and defeat Asmodeus, Ruler of Nine Hells (50000 points).
 
 #### 2.6.6 Monk Extra Conduct Score
 
@@ -205,7 +205,7 @@ Tourist gains score from taking selfies (with his/her camera) together with diff
 
 `Tourist_Selfie_Score = For each monster type, 50 * (Monster_Difficulty_Level + 1)`
 
-Tourist's role achievement is to take a selfie with Demogorgon (10000 points).
+Tourist's role achievement is to take a selfie with Demogorgon (50000 points).
 
 #### 2.6.12 Valkyrie Item Score
 
