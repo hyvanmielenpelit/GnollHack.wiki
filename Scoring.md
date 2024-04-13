@@ -86,8 +86,8 @@ This means that you do not lose score from ascensions slower than 200000 turns a
     - [[Artifact Wishless]]: 2 *(does not stack with wishless)*
     - [[Zen]]: 80
     - [[Nudist]]: 60
-    - Current alignment has temporarily changed: -20 *(e.g. [[Helm of Opposite Alignment]])*
-    - Alignment is permanently converted: -20
+    - Temporary alignment change: -20 *(e.g. [[Helm of Opposite Alignment]])*
+    - Permanent alignment change: -20 *(conversion)*
 
 ### 2.4. Difficulty Multiplier
 
