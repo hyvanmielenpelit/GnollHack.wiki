@@ -38,12 +38,13 @@ The score is calculated as follows:
 
 ### 2.1. Base Score
 
-`Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 10000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000 + Role_Achievement_Score + Role_Specific_Score`
+`Base_Score = (Deepest_Dungeon_Level - 1) * 1000 + Achievements_Count * 50000 + Small_Achievements_Count * 5000 + Conduct_Score * 5000 + min(Role_Max_score, Role_Achievement_Score + Role_Specific_Score)`
 
 - `Deepest_Dungeon_Level` is the max dungeon depth the character has reached
 - `Achievements_Count` is the number of achievements
 - `Small_Achievements_Count` is the number of small achievements
 - `Conduct_Score` is the sum of conduct values *(see below)*
+- `Role_Max_Score` is `600000` *(worth 12 achievements)*
 - `Role_Achievement_Score` is the score gained from completing the role's optional quest
 - `Role_Specific_Score` is the score earned via a role-specific mechanic *(see below)*
 
@@ -85,6 +86,8 @@ This means that you do not lose score from ascensions slower than 200000 turns a
     - [[Artifact Wishless]]: 2 *(does not stack with wishless)*
     - [[Zen]]: 80
     - [[Nudist]]: 60
+    - Current alignment has temporarily changed: -20 *(e.g. [[Helm of Opposite Alignment]])*
+    - Alignment is permanently converted: -20
 
 ### 2.4. Difficulty Multiplier
 
@@ -128,29 +131,29 @@ Only true deaths count here, so that life being saved by [[Amulet of Life Saving
 ### 2.6 Role-Specific Scores
 #### 2.6.1 Archaeologist Artifact Score
 
-Archaeologist gains 25000 points for each artifact carried in the inventory or in bags.
+Archaeologist gains 40000 points for each artifact carried in the inventory or in bags.
 
-Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (40000 points).
+Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (80000 points).
 
 #### 2.6.2 Barbarian Melee Weapon Score
 
-Barbarian gains score equal to the gold value of melee weapons of artifact or legendary quality carried in the inventory or in bags.
+Barbarian gains 30000 points for each melee weapon of artifact or legendary quality carried in the inventory or in bags.
 
-Barbarian's role achievement is to find Stormbringer and Mournblade if chaotic, and Vorpal Blade and Cleaver otherwise (20000 points).
+Barbarian's role achievement is to find Stormbringer and Mournblade if chaotic, and Vorpal Blade and Cleaver otherwise (60000 points).
 
 #### 2.6.3 Caveman Amulet Score
 
-Caveman gains 25000 points for each [[Amulet of Life Saving]] carried in the inventory or in bags.
+Caveman gains 70000 points for each [[Amulet of Life Saving]] carried in the inventory or in bags.
 
-Caveman's role achievement is to attain the level of Grand Master in Bludgeoning Weapons (10000 points).
+Caveman's role achievement is to attain the level of Grand Master in Bludgeoning Weapons (40000 points).
 
 #### 2.6.4 Healer Spell Score
 
 Healer gains score for each new spell learnt in unrestricted schools as follows:
 
-`Healer_Spell_Score = For each new spell in unrestricted schools, 600 * (Spell_Level + 2)`
+`Healer_Spell_Score = For each new spell in unrestricted schools, 2000 * (Spell_Level + 2)`
 
-Healer's role achievement is to successfully cast a healing or abjuration spell of level 9 or higher (30000 points).
+Healer's role achievement is to successfully cast a healing or abjuration spell of level 9 or higher (50000 points).
 
 #### 2.6.5 Knight Slaying Score
 
@@ -174,27 +177,27 @@ Monk's role achievement is to attain the level of Grand Master in Martial Arts (
 
 Priest gains score for each new spell learnt in unrestricted schools as follows:
 
-`Priest_Spell_Score = For each new spell in unrestricted schools, 450 * (Spell_Level + 2)`
+`Priest_Spell_Score = For each new spell in unrestricted schools, 1500 * (Spell_Level + 2)`
 
-Priest's role achievement is to successfully cast a spell of level 10 or higher (30000 points).
+Priest's role achievement is to successfully cast a spell of level 10 or higher (50000 points).
 
 #### 2.6.8 Ranger Ranged Weapon Score
 
-Ranger gains score equal to the gold value of ranged weapons of artifact, elite, or mythic quality carried in the inventory or in bags.
+Ranger gains 40000 points for each ranged weapon of artifact, elite, or mythic quality carried in the inventory or in bags, and 2000 for each such ammo.
 
-Ranger's role achievement is to attain the level of Grand Master in Bow or Crossbow (10000 points).
+Ranger's role achievement is to attain the level of Grand Master in Bow or Crossbow (40000 points).
 
 #### 2.6.9 Rogue Loot Score
 
 Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags.
 
-Rogue's role achievement is find and defeat Croesus (10000 points).
+Rogue's role achievement is find and defeat Croesus (50000 points).
 
 #### 2.6.10 Samurai Item Score
 
-Samurai gains score equal to the gold value of Japanese items of at least artifact, exceptional, or mythic quality carried in the inventory or in bags.
+Samurai gains 40000 points for each Japanese item of at least artifact, exceptional, or mythic quality carried in the inventory or in bags, except for ammo for which 1500 points are gained.
 
-Samurai's role achievement is to find both Katana of Masamune and the Kusanagi (40000 points).
+Samurai's role achievement is to find both Katana of Masamune and the Kusanagi (100000 points).
 
 #### 2.6.11 Tourist Selfie Score
 
@@ -206,14 +209,14 @@ Tourist's role achievement is to take a selfie with Demogorgon (10000 points).
 
 #### 2.6.12 Valkyrie Item Score
 
-Valkyrie gains score equal to the gold value of celestial / primordial / infernal items (based on the Valkyrie's alignment) carried in the inventory or in bags.
+Valkyrie gains 40000 points for each  celestial / primordial / infernal items (based on the Valkyrie's alignment) carried in the inventory or in bags, except for ammo for which 1000 points are gained.
 
-Valkyrie's role achievement is to attain the level of Grand Master in Dual Wielding (10000 points).
+Valkyrie's role achievement is to attain the level of Grand Master in Dual Wielding (40000 points).
 
 #### 2.6.13 Wizard Spell Score
 
 Wizard gains score for each new spell learnt in unrestricted schools as follows:
 
-`Wizard_Spell_Score = For each new spell in unrestricted schools, 300 * (Spell_Level + 2)`
+`Wizard_Spell_Score = For each new spell in unrestricted schools, 1000 * (Spell_Level + 2)`
 
-Wizard's role achievement is to successfully cast a spell of level 10 or higher (30000 points).
+Wizard's role achievement is to successfully cast a spell of level 10 or higher (50000 points).
