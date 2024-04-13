@@ -106,7 +106,7 @@ or more consicely
     - Master: 1
     - Grand Master: 2
 
-Note that `10 ^ (1/4) = 1.7783` is a good approximate for the real difficulty level multiplier, which is `√(2) * 2 ^ (1/3) = 1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
+Note that `10 ^ (1/4) = 1.7783` is a good approximation for the real difficulty level multiplier, which is `√(2) * 2 ^ (1/3) = 1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
 
 **Difficulty_Multiplier** is the following on different difficulties:
 - **Standard:** 0.01 *(=1/100)*
@@ -195,7 +195,7 @@ Rogue's role achievement is find and defeat Croesus (50000 points).
 
 #### 2.6.10 Samurai Item Score
 
-Samurai gains 40000 points for each Japanese item of at least artifact, exceptional, or mythic quality carried in the inventory or in bags, except for ammo for which 1500 points are gained.
+Samurai gains 50000 points for each Japanese item of at least artifact, exceptional, or mythic quality carried in the inventory or in bags, except for ammo for which 1500 points are gained.
 
 Samurai's role achievement is to find both Katana of Masamune and the Kusanagi (100000 points).
 
