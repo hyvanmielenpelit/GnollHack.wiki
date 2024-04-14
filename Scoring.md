@@ -183,7 +183,7 @@ Priest's role achievement is to successfully cast a spell of level 10 or higher 
 
 #### 2.6.8 Ranger Ranged Weapon Score
 
-Ranger gains 40000 points for each ranged weapon of artifact, elite, or mythic quality carried in the inventory or in bags, and 2000 for each such ammo.
+Ranger gains 40000 points for each ranged weapon of at least artifact, elite, or mythic quality carried in the inventory or in bags, and 2000 for each such ammo.
 
 Ranger's role achievement is to attain the level of Grand Master in Bow or Crossbow (40000 points).
 
@@ -209,7 +209,7 @@ Tourist's role achievement is to take a selfie with Demogorgon (50000 points).
 
 #### 2.6.12 Valkyrie Item Score
 
-Valkyrie gains 40000 points for each  celestial / primordial / infernal items (based on the Valkyrie's alignment) carried in the inventory or in bags, except for ammo for which 1000 points are gained.
+Valkyrie gains 40000 points for each  celestial / primordial / infernal item (based on the Valkyrie's alignment) carried in the inventory or in bags, except for ammo for which 1000 points are gained.
 
 Valkyrie's role achievement is to attain the level of Grand Master in Dual Wielding (40000 points).
 
