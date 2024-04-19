@@ -131,9 +131,9 @@ Only true deaths count here, so that life being saved by [[Amulet of Life Saving
 ### 2.6 Role-Specific Scores
 #### 2.6.1 Archaeologist Artifact Score
 
-Archaeologist gains 40000 points for each artifact carried in the inventory or in bags.
+Archaeologist gains 30000 points for each artifact carried in the inventory or in bags.
 
-Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (80000 points).
+Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (60000 points).
 
 #### 2.6.2 Barbarian Melee Weapon Score
 
@@ -209,7 +209,7 @@ Tourist's role achievement is to take a selfie with Demogorgon (50000 points).
 
 #### 2.6.12 Valkyrie Item Score
 
-Valkyrie gains 40000 points for each  celestial / primordial / infernal item (based on the Valkyrie's alignment) carried in the inventory or in bags, except for ammo for which 1000 points are gained.
+Valkyrie gains 60000 points for each  celestial / primordial / infernal item (based on the Valkyrie's alignment) carried in the inventory or in bags, except for ammo for which 1000 points are gained.
 
 Valkyrie's role achievement is to attain the level of Grand Master in Dual Wielding (40000 points).
 
