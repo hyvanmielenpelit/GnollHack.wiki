@@ -26,7 +26,7 @@ The scoring system has been designed so that your current score can be shown at 
 Contrary to NetHack, you do not get score from:
 
 1. Artifacts — Unless you have [[Archaeologist role]].
-2. Amulets — Unless you have [[Caveman role]], and then only from each [[Amulet of Life Saving]].
+2. Amulets — Unless you have [[Caveman role]].
 3. Gold pieces — Unless you have [[Rogue role]].
 4. Gems — Unless you have [[Rogue role]].
 
@@ -72,18 +72,18 @@ This means that you do not lose score from ascensions slower than 200000 turns a
 `Conduct_Score=`
 - If you did not ascend: 0
 - If you ascended, the sum of the following values:
-    - [[Foodless]]: 50 *(does not stack with vegan and vegetarian)*
-    - [[Vegan]]: 15 *(does not stack with foodless and vegetarian)*
-    - [[Vegetarian]]: 10 *(does not stack with foodless and vegan)*
+    - [[Foodless]]: 50
+    - [[Vegan]]: 10
+    - [[Vegetarian]]: 10
     - [[Atheist]]: 15
     - [[Pacifist]]: 60
-    - [[Never hit with a wielded weapon]]: 20
+    - [[Never hit with a wielded weapon]]: 5
     - [[Illiterate]]: 30
     - [[Never polymorphed an object]]: 2
     - [[Never change a form]]: 2
-    - [[Genocideless]]: 10
-    - [[Wishless]]: 10 *(does not stack with artifact wishless)*
-    - [[Artifact Wishless]]: 2 *(does not stack with wishless)*
+    - [[Genocideless]]: 15
+    - [[Wishless]]: 15
+    - [[Artifact Wishless]]: 5
     - [[Zen]]: 80
     - [[Nudist]]: 60
     - Temporary alignment change: -20 *(e.g. [[Helm of Opposite Alignment]])*
