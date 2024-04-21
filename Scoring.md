@@ -143,7 +143,7 @@ Barbarian's role achievement is to find Stormbringer and Mournblade if chaotic, 
 
 #### 2.6.3 Caveman Amulet Score
 
-Caveman gains 70000 points for each [[Amulet of Life Saving]] carried in the inventory or in bags.
+Caveman gains 70000 points for each [[Amulet of Life Saving]] and 15000 points for each non-prediscovered amulet carried in the inventory or in bags. Prediscovered amulets are Amulet of Life Saving and the amulet the caveman starts with.
 
 Caveman's role achievement is to attain the level of Grand Master in Bludgeoning Weapons (40000 points).
 
