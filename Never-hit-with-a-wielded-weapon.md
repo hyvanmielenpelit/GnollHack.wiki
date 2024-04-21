@@ -4,4 +4,4 @@ This is mostly self-explanatory. Throwing weapons, firing missiles and using wan
 
 ## Conduct Multiplier
 
-15
+5
