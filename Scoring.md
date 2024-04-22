@@ -157,13 +157,15 @@ Healer's role achievement is to successfully cast a healing or abjuration spell 
 
 #### 2.6.5 Knight Slaying Score
 
-Knight gains score for each slain demon, devil, or chaotic dragon as follows:
+A lawful Knight gains score for each slain demon, devil, or chaotic dragon, including imps, as follows:
 
 ```
 Knight_Slaying_Score = For each slain demon, devil, or chaotic dragon:
-  If Unique: 100 * (Monster_Difficulty_Level + 1)
-  Else: 5 * (Monster_Difficulty_Level + 1), plus for each type of demon, devil, or chaotic dragon made extinct: 50 * (Monster_Difficulty_Level + 1)
+  If Unique: 200 * (Monster_Difficulty_Level + 1)
+  Else: 50 * (Monster_Difficulty_Level + 1)
 ```
+
+A chaotic Knight gains score for each slain angel and lawful dragon in the same way. Neutral Knight does not gain extra score.
 
 Knight's role achievement is to find and defeat Asmodeus, Ruler of Nine Hells (50000 points).
 
