@@ -38,7 +38,7 @@ These are mostly unchanged from NetHack and new ones don't have many special pro
 - [[Morning star]] — Uses the *flail skill*
 - [[War hammer]]
 - [[Club]]
-- [[Jagged-toothed club]]
+- [[Two-handed club]]
 - [[Rubber hose]]
 - [[Quarterstaff]]
 - [[Flail]]
