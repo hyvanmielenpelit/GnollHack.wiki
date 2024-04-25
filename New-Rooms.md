@@ -4,7 +4,7 @@
 - [[Dwarven Geologist (Room)]]
 - [[Garden]]
 - [[Library]]
-- [[Practice Hall]] — Lindisse, Elven Bard is found here.
+- [[Practice Hall]] — Lindisse, [[Elven Bard]] is found here.
 - [[Smithy]]
 
 ## Shops
