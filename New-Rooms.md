@@ -15,7 +15,7 @@
 
 ## Special Rooms
 
-- [[Deserted Shop]] — [[Gargantuan Mimic]] is found here
+- [[Deserted Shop]] — [[Gargantuan Mimic]] is found here.
 
 ## Special Closets
 
