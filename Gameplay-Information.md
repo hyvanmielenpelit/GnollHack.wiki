@@ -28,10 +28,10 @@
 
 ## Monsters
 * [[Monsters]] — Learn about monsters in GnollHack.
-* [[New Rooms]] — New dungeon rooms in GnollHack.
 
 ## Dungeon Features
 * [[Fountains]] — Learn about new fountain types in GnollHack.
+* [[New Rooms]] — New dungeon rooms in GnollHack.
 
 ## Frequently Asked Questions
 * [[How to Cure Various Conditions]] — For example, mummy rot and stoning.
