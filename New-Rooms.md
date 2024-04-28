@@ -3,6 +3,7 @@
 ## Generic Rooms
 
 - [[Artificer (Room)]]
+- [[Dragon Lair]]
 - [[Dwarven Geologist (Room)]]
 - [[Garden]]
 - [[Library]]
