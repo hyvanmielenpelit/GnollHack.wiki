@@ -41,7 +41,7 @@
 * [[Tips for the Modron Planes]] — How to complete the Modron planes.
 
 ## Advanced Topics
+* [[Crowning]] — Gifts obtained from crowning by your god.
 * [[Resistances and Saving Throws]] — Learn about how resistances and saving throws work in GnollHack.
 * [[Scoring]] — Learn about the scoring system in GnollHack.
 * [[Wishing Guide]] — Wishing rules for new items in GnollHack.
-* [[Crowning]] — Gifts obtained from crowning by your god.
