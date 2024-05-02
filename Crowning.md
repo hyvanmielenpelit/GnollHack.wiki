@@ -37,7 +37,7 @@ A crowned character receives the following intrinsics:
 
 ### Samurai
 
-[[Katana of Masamune]]
+[[The Katana of Masamune]]
 
 ### wizard
 
