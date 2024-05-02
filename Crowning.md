@@ -18,7 +18,7 @@ A crowned character receives the following intrinsics:
 
 ### Archaeologist
 
-[[Holy Grail]]
+[[The Holy Grail]]
 
 ### Knight
 
@@ -26,7 +26,7 @@ A crowned character receives the following intrinsics:
 
 ### Monk
 
-[[Gauntlets of Yin and Yang]]
+[[The Gauntlets of Yin and Yang]]
 
 ### Priest
 
