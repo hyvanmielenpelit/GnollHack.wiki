@@ -45,7 +45,7 @@ A crowned character receives the following intrinsics:
 
 ### All other roles
 
-* **Lawful**: [[Excalibur]]
+* **Lawful**: [[The Katana of Masamune]], or a long sword in hand may become [[Excalibur]], or [[Sword of Holy Vengeance]].
 * **Neutral**: [[Vorpal Blade]]
 * **Chaotic**: [[Stormbringer]] or [[Mournblade]], or [[Howling Flail]] if the character is gnoll
 
