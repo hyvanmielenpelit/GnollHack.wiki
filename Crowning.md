@@ -39,7 +39,7 @@ A crowned character receives the following intrinsics:
 
 [[The Katana of Masamune]]
 
-### wizard
+### Wizard
 
 [[Golden chest]] containing [[Robe of the Archmagi]], [[Staff of the Magi]], [[Magic Marker]], [[Spellbook of Greater Magic Missile]], [[Spellbook of Wish]] and one random high-level spellbook.
 
