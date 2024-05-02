@@ -35,10 +35,6 @@ A crowned character receives the following intrinsics:
 * **Neutral**: [[Robe of Magic Resistance]], [[Staff of Life]], [[Bracers of Reflection]], [[Spellbook of Gaze of Petrification]], [[Spellbook of Stick to Boa]], and [[Spellbook of Summon Elder Treant]]
 * **Chaotic**: [[Robe of Magic Resistance]], a witch-king's mace, [[Ring of the Serpent God]], [[Spellbook of Finger of Death]], [[Spellbook of Create Dracolich]], and [[Spellbook of Greater Undeath Replenishment]].
 
-### Samurai
-
-[[The Katana of Masamune]]
-
 ### Wizard
 
 [[Golden chest]] containing [[Robe of the Archmagi]], [[Staff of the Magi]], [[Magic Marker]], [[Spellbook of Greater Magic Missile]], [[Spellbook of Wish]] and one random high-level spellbook.
