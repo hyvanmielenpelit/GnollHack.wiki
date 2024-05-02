@@ -47,5 +47,5 @@ A crowned character receives the following intrinsics:
 
 Lawful: [[Excalibur]]
 Neutral: [[Vorpal Blade]]
-Chaotic: [[Stormbringer]]
+Chaotic: [[Stormbringer]] or [[Mournblade]], or [[The Howling Flail]] if the character is gnoll
 
