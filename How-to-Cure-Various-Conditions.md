@@ -15,7 +15,7 @@ You can contract mummy rot from mummies in the game. If their melee attack bypas
 
 ## Stoning/Petrification
 
-When a [[cockatrice]] touches you and its attack bypasses your [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation), you will quickly turn to stone. You have a few turns time to cure the condition. It can be cured as follows:
+When a [[cockatrice]] touches you and its attack bypasses your [Magic Cancellation](https://github.com/hyvanmielenpelit/GnollHack/wiki/Resistances-and-Saving-Throws#4-magic-cancellation), you will quickly turn to stone. You have exactly one turn time to cure the condition. It can be cured as follows:
 
 - Eat a [[lizard corpse]]
 - Eat a [[dragon fruit]]
