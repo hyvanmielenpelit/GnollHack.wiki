@@ -23,6 +23,8 @@ When a [[cockatrice]] touches you and its attack bypasses your [Magic Cancellati
 
 These will convey you also a 13-turn stoning resistance. Because you need to act quickly when the stoning occurs, most players keep a [[lizard corpse]] or a [[dragon fruit]] in open inventory when playing the game.
 
+Note that once the stoning process has started putting on an item that protects you from petrification, such as an [[amulet vs petrification]] does not protect you from being petrified. 
+
 ## Blindness
 
 - Eat a [[carrot]]
