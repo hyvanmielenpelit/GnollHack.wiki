@@ -1,3 +1,5 @@
+![crowning-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/7550dabd-d3c1-4af2-95f0-61a1b45b5ee2)
+
 A character may be crowned by his or her god upon praying if the character is at least piously aligned and extremely lucky.
 
 ## Intrinsics
