@@ -27,7 +27,7 @@
 
 ### Suffixes
 - **of banishment:** (W) Triple damage against undead and demons
-- **of cockatrice slaying:** Triple damage against cockatrices
+- **of cockatrice slaying:** Triple damage against cockatrices, petrification resistance
 - **of defense:** Enchantment provides AC and MC bonus
 - **of demon slaying:** Triple damage against demons
 - **of disruption:** Triple damage against undead
