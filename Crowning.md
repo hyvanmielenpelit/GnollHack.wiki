@@ -16,7 +16,7 @@ A crowned character receives the following intrinsics:
 * Lycanthropy resistance
 * Fear resistance
 
-## Crowing gifts
+## Crowing Gifts
 
 ### Archaeologist
 
