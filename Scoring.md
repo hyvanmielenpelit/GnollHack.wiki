@@ -205,7 +205,7 @@ Samurai's role achievement is to find both Katana of Masamune and the Kusanagi (
 
 Tourist gains score from taking selfies (with his/her camera) together with different monster types as follows:
 
-`Tourist_Selfie_Score = For each monster type, 85 * (Monster_Difficulty_Level + 1)`
+`Tourist_Selfie_Score = For each monster type, 100 * (Monster_Difficulty_Level + 1)`
 
 Tourist's role achievement is to take a selfie with Demogorgon (50000 points).
 
