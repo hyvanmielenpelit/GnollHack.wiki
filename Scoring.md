@@ -165,7 +165,7 @@ Knight_Slaying_Score = For each slain demon, devil, or chaotic dragon:
   Else: 50 * (Monster_Difficulty_Level + 1)
 ```
 
-A chaotic Knight gains score for each slain angel and lawful dragon in the same way. Neutral Knight does not gain extra score.
+A chaotic Knight gains score for each slain angel and lawful dragon in the same way. A neutral Knight gains extra score from slaying undead creatures.
 
 Knight's role achievement is to find and defeat Asmodeus, Ruler of Nine Hells (50000 points).
 
