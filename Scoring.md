@@ -106,7 +106,7 @@ or more consicely
     - Master: 1
     - Grand Master: 2
 
-Note that `10 ^ (1/4) = 1.7783` is a good approximation for the real difficulty level multiplier, which is `√(2) * 2 ^ (1/3) = 1.7818`. We have chosen to use this multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
+Note that `10 ^ (1/4) = 1.7783`, which comes from the monster damage multiplier of `1.3` per difficulty level and the monster hit point multiplier of `1.7783 / 1.3 = 1.3679` per difficulty level. We have chosen to use this total multiplier to get nicely rounded scores for non-ascensions on Standard, Adept, Expert, and Grand Master difficulties.
 
 **Difficulty_Multiplier** is the following on different difficulties:
 - **Standard:** 0.01 *(=1/100)*
