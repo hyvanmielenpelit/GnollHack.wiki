@@ -13,3 +13,5 @@
 3. a noncursed death-magical dagger as a catalyst
 ## Description
 Kills all creatures on the level
+## Notes
+Armageddon is a particularly precarious spell to cast. It may kill also the caster one out of three times. Pets are killed at two out of three times.
