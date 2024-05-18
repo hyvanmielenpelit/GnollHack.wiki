@@ -1,4 +1,4 @@
-## All pets
+## All Pets
 
 * [[Little Dog]] ⇒ [[Dog]] ⇒ [[Large Dog]]
 * [[Kitten]] ⇒ [[Housecat]] ⇒ [[Large Cat]]
@@ -7,12 +7,12 @@
 * [[Direwolf Cub]] ⇒ [[Direwolf]] ⇒ [[Large Direwolf]]
 * [[Small Luggage]] ⇒ [[Medium Luggage]] ⇒ [[Large Luggage]] ⇒ [[Giant Luggage]]
 
-## Certain canines
+## Certain Canines
 
 * [[Hell Hound Pup]] ⇒ [[Hell Hound]]
 * [[Winter Wolf Cub]] ⇒ [[Winter Wolf]]
 
-## All dragons and dracoliches
+## All Dragons and Dracoliches
 
 * Dragon hatchlings grow into normal dragons, and normal dragons grow into ancient dragons
 * [[Dracolich]] ⇒ [[Elder Dracolich]]
@@ -41,7 +41,13 @@
 * [[Golden Naga Hatchling]] ⇒ [[Golden Naga]]
 * [[Guardian Naga Hatchling]] ⇒ [[Guardian Naga]]
 
-## Certain humanoids
+## Mercenaries, Kops, and Watchmen
+
+* [[Soldier]] ⇒ [[Sergeant]] ⇒ [[Lieutenant]] ⇒ [[Captain]]
+* [[Keystone Kop]] ⇒ [[Kop Sergeant]] ⇒ [[Kop Lieutenant]] ⇒ [[Kop Kaptain]]
+* [[Watchman]] ⇒ [[Watch Captain]]
+
+## Certain Humanoids
 
 * [[Kobold]] ⇒ [[Large Kobold]]
 * [[Large Kobold]] ⇒ [[Kobold Lord]]
@@ -68,12 +74,6 @@
 * [[Elf Lord]] ⇒ [[Elvenking]]
 * [[Quantum Mechanic]] ⇒ [[Elder Quantum Mechanic]]
 
-## Mercenaries, Kops, and Watchmen
-
-* [[Soldier]] ⇒ [[Sergeant]] ⇒ [[Lieutenant]] ⇒ [[Captain]]
-* [[Keystone Kop]] ⇒ [[Kop Sergeant]] ⇒ [[Kop Lieutenant]] ⇒ [[Kop Kaptain]]
-* [[Watchman]] ⇒ [[Watch Captain]]
-
 ## Quest Guardians
 
 * Quest guardians can grow to monster corresponding to the player role (e.g., [[Apprentice]] into a [[Wizard]]).
@@ -83,7 +83,7 @@
 * Modrons drones can grow up to the next level modron drone, except for [[Modron Pentadrone]].
 * Hierarch modrons can grow up to the next level hierarch modron, except for [[Modron Secundus]] and [[Modron Primus]].
 
-## Various other monsters
+## Various Other Monsters
 
 * [[Sewer Rat]] ⇒ [[Giant Rat]]
 * [[Cave Spider]] ⇒ [[Giant Spider]]
