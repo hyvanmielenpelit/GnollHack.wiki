@@ -34,7 +34,7 @@
 * [[Vampire]] ⇒ [[Vampire Lord]]
 * [[Vampire Lord]] ⇒ [[Vampire King]]
 
-# Nagas
+## Nagas
 
 * [[Red Naga Hatchling]] ⇒ [[Red Naga]]
 * [[Black Naga Hatchling]] ⇒ [[Black Naga]]
@@ -64,7 +64,7 @@
 * [[Elf]] ⇒ [[Elf Lord]]
 * [[Woodland Elf]] ⇒ [[Elf Lord]]
 * [[Green Elf]] ⇒ [[Elf Lord]]
-* [[Gray Elf]] ⇒ [[Elf Lord]]
+* [[Grey Elf]] ⇒ [[Elf Lord]]
 * [[Elf Lord]] ⇒ [[Elvenking]]
 * [[Quantum Mechanic]] ⇒ [[Elder Quantum Mechanic]]
 
