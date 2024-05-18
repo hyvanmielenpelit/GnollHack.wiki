@@ -78,7 +78,7 @@
 
 ## Quest Guardians
 
-* Quest guardians can grow to monster corresponding to the player role (e.g., [[Apprentice]] into a [[Wizard]]).
+* Quest guardians can grow into the monster corresponding to the player role (e.g., [[Apprentice]] into a [[Wizard]]).
 
 ## Modrons
 
