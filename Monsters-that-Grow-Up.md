@@ -7,7 +7,7 @@
 * [[Direwolf Cub]] ⇒ [[Direwolf]] ⇒ [[Large Direwolf]]
 * [[Small Luggage]] ⇒ [[Medium Luggage]] ⇒ [[Large Luggage]] ⇒ [[Giant Luggage]]
 
-# Certain canines
+## Certain canines
 
 * [[Hell Hound Pup]] ⇒ [[Hell Hound]]
 * [[Winter Wolf Cub]] ⇒ [[Winter Wolf]]
@@ -23,7 +23,25 @@
 * [[Cockatrice]] ⇒ [[Giant Cockatrice]]
 * [[Giant Cockatrice]] ⇒ [[Gargantuan Cockatrice]]
 
-# Certain humanoids
+## Liches
+
+* [[Lich]] ⇒ [[Demilich]]
+* [[Demilich]] ⇒ [[Master Lich]]
+* [[Master Lich]]] ⇒ [[Arch-Lich]]
+
+## Vampires
+
+* [[Vampire]] ⇒ [[Vampire Lord]]
+* [[Vampire Lord]] ⇒ [[Vampire King]]
+
+# Nagas
+
+* [[Red Naga Hatchling]] ⇒ [[Red Naga]]
+* [[Black Naga Hatchling]] ⇒ [[Black Naga]]
+* [[Golden Naga Hatchling]] ⇒ [[Golden Naga]]
+* [[Guardian Naga Hatchling]] ⇒ [[Guardian Naga]]
+
+## Certain humanoids
 
 * [[Kobold]] ⇒ [[Large Kobold]]
 * [[Large Kobold]] ⇒ [[Kobold Lord]]
@@ -31,85 +49,52 @@
 * [[Gnome Lord]] ⇒ [[Gnome King]]
 * [[Dwarf]] ⇒ [[Dwarf Lord]]
 * [[Dwarf Lord]] ⇒ [[Dwarf King]]
+* [[Gnoll]] ⇒ [[Gnoll Lord]]
+* [[Gnoll Lord]] ⇒ [[Gnoll King]]
+* [[Gnoll Warden]] ⇒ [[Gnoll Supreme Warden]]
+* [[Flind]] ⇒ [[Flind Lord]]
+* [[Tentacled One]] ⇒ [[Elder Tentacled One]]
+* [[Orc]] ⇒ [[Orc-Captain]]
+* [[Hill Orc]] ⇒ [[Orc-Captain]]
+* [[Black Orc]] ⇒ [[Orc-Captain]]
+* [[Great Orc]] ⇒ [[Orc-Captain]]
+* [[Ogre]] ⇒ [[Ogre Lord]]
+* [[Ogre Lord]] ⇒ [[Ogre Overlord]]
+* [[Ogre Overlord]] ⇒ [[Ogre King]]
+* [[Elf]] ⇒ [[Elf Lord]]
+* [[Woodland Elf]] ⇒ [[Elf Lord]]
+* [[Green Elf]] ⇒ [[Elf Lord]]
+* [[Gray Elf]] ⇒ [[Elf Lord]]
+* [[Elf Lord]] ⇒ [[Elvenking]]
+* [[Quantum Mechanic]] ⇒ [[Elder Quantum Mechanic]]
 
+## Mercenaries, Kops, and Watchmen
 
-STATIC_VAR const short grownups[][2] = {
-    { PM_GNOLL, PM_GNOLL_LORD },
-    { PM_GNOLL_LORD, PM_GNOLL_KING },
-    { PM_GNOLL_WARDEN, PM_GNOLL_SUPREME_WARDEN },
-    { PM_FLIND, PM_FLIND_LORD },
-    { PM_TENTACLED_ONE, PM_ELDER_TENTACLED_ONE },
-    { PM_ORC, PM_ORC_CAPTAIN },
-    { PM_HILL_ORC, PM_ORC_CAPTAIN },
-    { PM_BLACK_ORC, PM_ORC_CAPTAIN },
-    { PM_GREAT_ORC, PM_ORC_CAPTAIN },
-    { PM_SEWER_RAT, PM_GIANT_RAT },
-    { PM_CAVE_SPIDER, PM_GIANT_SPIDER },
-    { PM_GIANT_SPIDER, PM_PHASE_SPIDER },
-    { PM_OGRE, PM_OGRE_LORD },
-    { PM_OGRE_LORD, PM_OGRE_OVERLORD },
-    { PM_OGRE_OVERLORD, PM_OGRE_KING },
-    { PM_ELF, PM_ELF_LORD },
-    { PM_WOODLAND_ELF, PM_ELF_LORD },
-    { PM_GREEN_ELF, PM_ELF_LORD },
-    { PM_GREY_ELF, PM_ELF_LORD },
-    { PM_ELF_LORD, PM_ELVENKING },
-    { PM_LICH, PM_DEMILICH },
-    { PM_DEMILICH, PM_MASTER_LICH },
-    { PM_MASTER_LICH, PM_ARCH_LICH },
-    { PM_VAMPIRE, PM_VAMPIRE_LORD },
-    { PM_VAMPIRE_LORD, PM_VAMPIRE_KING },
-    { PM_BAT, PM_GIANT_BAT },
-    { PM_GRAY_DRAGON_HATCHLING, PM_GRAY_DRAGON },
-    { PM_SILVER_DRAGON_HATCHLING, PM_SILVER_DRAGON },
-    { PM_RED_DRAGON_HATCHLING, PM_RED_DRAGON },
-    { PM_WHITE_DRAGON_HATCHLING, PM_WHITE_DRAGON },
-    { PM_ORANGE_DRAGON_HATCHLING, PM_ORANGE_DRAGON },
-    { PM_BLACK_DRAGON_HATCHLING, PM_BLACK_DRAGON },
-    { PM_BLUE_DRAGON_HATCHLING, PM_BLUE_DRAGON },
-    { PM_GREEN_DRAGON_HATCHLING, PM_GREEN_DRAGON },
-    { PM_YELLOW_DRAGON_HATCHLING, PM_YELLOW_DRAGON },
-    { PM_GRAY_DRAGON, PM_ANCIENT_GRAY_DRAGON },
-    { PM_SILVER_DRAGON, PM_ANCIENT_SILVER_DRAGON },
-    { PM_RED_DRAGON, PM_ANCIENT_RED_DRAGON },
-    { PM_WHITE_DRAGON, PM_ANCIENT_WHITE_DRAGON },
-    { PM_ORANGE_DRAGON, PM_ANCIENT_ORANGE_DRAGON },
-    { PM_BLACK_DRAGON, PM_ANCIENT_BLACK_DRAGON },
-    { PM_BLUE_DRAGON, PM_ANCIENT_BLUE_DRAGON },
-    { PM_GREEN_DRAGON, PM_ANCIENT_GREEN_DRAGON },
-    { PM_YELLOW_DRAGON, PM_ANCIENT_YELLOW_DRAGON },
-    { PM_DRACOLICH, PM_ELDER_DRACOLICH },
-    { PM_RED_NAGA_HATCHLING, PM_RED_NAGA },
-    { PM_BLACK_NAGA_HATCHLING, PM_BLACK_NAGA },
-    { PM_GOLDEN_NAGA_HATCHLING, PM_GOLDEN_NAGA },
-    { PM_GUARDIAN_NAGA_HATCHLING, PM_GUARDIAN_NAGA },
-    { PM_SMALL_MIMIC, PM_LARGE_MIMIC },
-    { PM_LARGE_MIMIC, PM_GIANT_MIMIC },
-    { PM_GIANT_MIMIC, PM_CHAOS_MIMIC },
-    { PM_BABY_LONG_WORM, PM_LONG_WORM },
-    { PM_LONG_WORM, PM_ELDER_LONG_WORM },
-    { PM_BABY_PURPLE_WORM, PM_PURPLE_WORM },
-    { PM_BABY_CROCODILE, PM_CROCODILE },
-    { PM_SOLDIER, PM_SERGEANT },
-    { PM_SERGEANT, PM_LIEUTENANT },
-    { PM_LIEUTENANT, PM_CAPTAIN },
-    { PM_WATCHMAN, PM_WATCH_CAPTAIN },
-    { PM_ALIGNED_PRIEST, PM_HIGH_PRIEST },
-    { PM_STUDENT, PM_ARCHAEOLOGIST },
-    { PM_ATTENDANT, PM_HEALER },
-    { PM_PAGE, PM_KNIGHT },
-    { PM_ACOLYTE, PM_PRIEST },
-    { PM_APPRENTICE, PM_WIZARD },
-    { PM_MANES, PM_LEMURE },
-    { PM_KEYSTONE_KOP, PM_KOP_SERGEANT },
-    { PM_KOP_SERGEANT, PM_KOP_LIEUTENANT },
-    { PM_KOP_LIEUTENANT, PM_KOP_KAPTAIN },
-    { PM_MODRON_MONODRONE, PM_MODRON_DUODRONE },
-    { PM_MODRON_DUODRONE, PM_MODRON_TRIDRONE },
-    { PM_MODRON_TRIDRONE, PM_MODRON_QUADRONE },
-    { PM_MODRON_QUADRONE, PM_MODRON_PENTADRONE },
-    { PM_MODRON_QUINTON, PM_MODRON_QUARTON },
-    { PM_MODRON_QUARTON, PM_MODRON_TERTIAN },
-    { PM_MODRON_TERTIAN, PM_MODRON_SECUNDUS },
-    { PM_TREANT, PM_ELDER_TREANT },
-    { PM_QUANTUM_MECHANIC, PM_ELDER_QUANTUM_MECHANIC }, 
+* [[Soldier]] ⇒ [[Sergeant]] ⇒ [[Lieutenant]] ⇒ [[Captain]]
+* [[Keystone Kop]] ⇒ [[Kop Sergeant]] ⇒ [[Kop Lieutenant]] ⇒ [[Kop Kaptain]]
+* [[Watchman]] ⇒ [[Watch Captain]]
+
+## Quest Guardians
+
+* Quest guardians can grow to monster corresponding to the player role (e.g., [[Apprentice]] into a [[Wizard]]).
+
+## Modrons
+
+* Modrons drones can grow up to the next level modron drone, except for [[Modron Pentadrone]].
+* Hierarch modrons can grow up to the next level hierarch modron, except for [[Modron Secundus]] and [[Modron Primus]].
+
+## Various other monsters
+
+* [[Sewer Rat]] ⇒ [[Giant Rat]]
+* [[Cave Spider]] ⇒ [[Giant Spider]]
+* [[Giant Spider]] ⇒ [[Phase Spider]]
+* [[Bat]] ⇒ [[Giant Bat]]
+* [[Small Mimic]] ⇒ [[Large Mimic]]
+* [[Large Mimic]] ⇒ [[Giant Mimic]]
+* [[Giant Mimic]] ⇒ [[Chaos Mimic]]
+* [[Baby Long Worm]] ⇒ [[Long Worm]]
+* [[Long Worm]] ⇒ [[Elder Long Worm]]
+* [[Baby Purple Worm]] ⇒ [[Purple Worm]]
+* [[Baby Crocodile]] ⇒ [[Crocodile]]
+* [[Treant]] ⇒ [[Elder Treant]]
+* [[Manes]] ⇒ [[Lemure]]
