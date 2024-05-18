@@ -5,7 +5,7 @@
 * [[Pony]] ⇒ [[Horse]] ⇒ [[Warhorse]]
 * [[Ram]] =⇒ [[Large Ram]] ⇒ [[Warram]]
 * [[Direwolf Cub]] ⇒ [[Direwolf]] ⇒ [[Large Direwolf]]
-* [[Small Luggage]] ⇒ [[Medium Luggage]] ⇒ [[Large Luggage]] ⇒ [[GiantLuggage]]
+* [[Small Luggage]] ⇒ [[Medium Luggage]] ⇒ [[Large Luggage]] ⇒ [[Giant Luggage]]
 
 # Certain canines
 
