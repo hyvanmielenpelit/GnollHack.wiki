@@ -28,6 +28,7 @@
 
 ## Monsters
 * [[Monsters]] — Learn about monsters in GnollHack.
+* [[Monsters that Grow Up]] — Certain monsters can grow up to a stronger type of monster.
 
 ## Dungeon Features
 * [[Fountains]] — Learn about new fountain types in GnollHack.
