@@ -27,7 +27,7 @@
 
 * [[Lich]] ⇒ [[Demilich]]
 * [[Demilich]] ⇒ [[Master Lich]]
-* [[Master Lich]]] ⇒ [[Arch-Lich]]
+* [[Master Lich]] ⇒ [[Arch-Lich]]
 
 ## Vampires
 
