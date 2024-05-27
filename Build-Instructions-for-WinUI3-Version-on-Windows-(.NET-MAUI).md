@@ -10,7 +10,7 @@ You need the following devices to follow these instructions:
 1. Install the latest Visual Studio version with up-to-date support for .NET MAUI 9.0 Preview 4.
 2. Clone this [GnollHack repository](https://github.com/hyvanmielenpelit/GnollHack) — [[Clone Repository in Visual Studio]].
 
-### Build
+## Build
 
 1. [[Install Tile Sets and FMOD Sound Banks]].
 2. [[Install Secrets File]].
