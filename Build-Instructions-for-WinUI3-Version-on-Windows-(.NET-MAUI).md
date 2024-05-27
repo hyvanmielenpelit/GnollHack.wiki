@@ -7,13 +7,14 @@ You need the following devices to follow these instructions:
 
 ### Software Installation
 
-1. Install the latest Visual Studio version with up-to-date support for .NET MAUI.
-2. [[Install Tile Sets and FMOD Sound Banks]].
-3. [[Install Secrets File]].
-4. (You probably do not need to build Android or iOS Xamarin.Forms apps. They will create various files for the .NET MAUI app based on Xamarin.Forms files, but most likely you won't need these files for .NET MAUI Windows version.)
-5. Locate `GnollHack.sln` in `win\win32\vs` directory and follow the instructions to build Windows version of the game using [[Build Instructions for Windows GUI Version on Windows]]. This will create NetHack game data file called `nhdat` and copy it and `credit`, `defaults.gnh`, `license`, `symbols`, `sysconf`,  and `xcredits `to `win\win32\xpl\GnollHackM/Platforms\Windows\gnh`.
-6. Locate `GnollHackM.sln` in `win\win32\xpl\GnollHackM` directory and open it in Visual Studio.
-7. Rebuild the GnollHackM solution.
+1. Install the latest Visual Studio version with up-to-date support for .NET MAUI 9.0 Preview 4.
+2. Clone this [GnollHack repository](https://github.com/hyvanmielenpelit/GnollHack)
+3. [[Install Tile Sets and FMOD Sound Banks]].
+4. [[Install Secrets File]].
+5. (You probably do not need to build Android or iOS Xamarin.Forms apps. They will create various files for the .NET MAUI app based on Xamarin.Forms files, but most likely you won't need these files for .NET MAUI Windows version.)
+6. Locate `GnollHack.sln` in `win\win32\vs` directory and follow the instructions to build Windows version of the game using [[Build Instructions for Windows GUI Version on Windows]]. This will create NetHack game data file called `nhdat` in Windows format and copy it together with `credit`, `defaults.gnh`, `license`, `symbols`, `sysconf`,  and `xcredits `to `win\win32\xpl\GnollHackM\Platforms\Windows\gnh`.
+7. Locate `GnollHackM.sln` in `win\win32\xpl\GnollHackM` directory and open it in Visual Studio.
+8. Rebuild the GnollHackM solution.
 
 ## Starting Debugging or Creating Archive
 
@@ -26,4 +27,3 @@ You need the following devices to follow these instructions:
 
 1. [[Rebuild Solution]].
 2. Hit the green **Start button** to start debugging.
-    - If the deployment succeeds but debugging does not start, please just try again. It works at some point.
