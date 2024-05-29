@@ -1,6 +1,6 @@
 # Setup and Registration Instructions
 
-To participate in JunetHack using the mobile GnollHack app, you need to do the following:
+To participate in [JunetHack](https://junethack.net/) using the mobile GnollHack app, you need to do the following:
 
 ## 1. JunetHack Web Site
 - Register a **JunetHack username** at https://junethack.net/register
