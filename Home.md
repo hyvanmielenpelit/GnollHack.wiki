@@ -48,6 +48,7 @@ In addition, there are also several gameplay changes with the aim of reducing su
 - **[[Features]]** — Main features of GnollHack
 - **[[GnollHack Account]]** — Top scores and bones sharing online *(mobile only)*
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
+- **[[Tournaments]]** — How to participate in tournaments *(mobile only)*
 - **[[Privacy Policy]]**
 - **[[Credits]]**
 
