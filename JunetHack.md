@@ -1,3 +1,7 @@
+# Setup and Registration Instructions
+
+To participate in JunetHack using the mobile GnollHack client, you need to do the following:
+
 ## 1. JunetHack Web Site
 - Register a **JunetHack username** at https://junethack.net/register
 
@@ -17,4 +21,4 @@
 - Enable **Auto-Upload to Cloud**.
 
 ### 3.3 Under General
-- Enable **Tournament Mode**.
+- Enable **Tournament Mode**. _(This is very important!)_
