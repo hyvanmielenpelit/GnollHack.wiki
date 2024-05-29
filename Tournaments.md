@@ -1,0 +1,1 @@
+- [[JunetHack]] — Cross-variant tournament held in June
