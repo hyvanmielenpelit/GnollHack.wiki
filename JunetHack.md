@@ -6,9 +6,9 @@
 - Enter **JunetHack username** to your profile at https://account.gnollhack.com/Identity/Account/Manage/JunetHack
 
 ## 3. GnollHack App
-- Open Settings
+- Open Settings, and the do the following:
 
-### 3.1.1 Under Server Posting
+### 3.1 Under Server Posting
 - Enter your GnollHack Account User Name and Password to their respective fields under **Server Posting**.
 - Enable **Post Top Scores**.
 
