@@ -1,0 +1,20 @@
+## 1. JunetHack Web Site
+- Register a **JunetHack username** at https://junethack.net/register
+
+## 2. GnollHack Account Web Site
+- Register a **Gnollhack account** at https://account.gnollhack.com/Identity/Account/Register
+- Enter **JunetHack username** to your profile at https://account.gnollhack.com/Identity/Account/Manage/JunetHack
+
+## 3. GnollHack App
+- Open Settings
+
+### 3.1.1 Under Server Posting
+- Enter your GnollHack Account User Name and Password to their respective fields under **Server Posting**.
+- Enable **Post Top Scores**.
+
+### 3.2 Under Replays
+- Enable **Record Game**.
+- Enable **Auto-Upload to Cloud**.
+
+### 3.3 Under General
+- Enable **Tournament Mode**.
