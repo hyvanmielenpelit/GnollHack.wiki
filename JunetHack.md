@@ -1,3 +1,5 @@
+![junethack-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/5fba0101-7944-4159-be74-50bca816501e)
+
 # Setup and Registration Instructions
 
 To participate in [JunetHack](https://junethack.net/) using the mobile GnollHack app, you need to do the following:
