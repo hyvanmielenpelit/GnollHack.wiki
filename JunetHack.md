@@ -39,4 +39,4 @@ Enabling the **Tournament mode** will result in the following restrictions:
 - Games need to be played on **Expert or higher difficulty**.
 
 ## 6. Remarks
-- You do not need to enter any comments about your JunetHack username into your options file as you must do with other servers hosting GnollHack. 
+- You do not need to enter a comment line about your JunetHack username into your options file (`#junethack username`) but you register your JunetHack account name in the GnollHack Account web site. 
