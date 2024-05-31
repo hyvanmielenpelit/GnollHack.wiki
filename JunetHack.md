@@ -37,3 +37,6 @@ To participate in [JunetHack](https://junethack.net/) using the mobile GnollHack
 Enabling the **Tournament mode** will result in the following restrictions:
 - Games need to be played in the **Classic mode** (permadeath).
 - Games need to be played on **Expert or higher difficulty**.
+
+## 6. Remarks
+- You do not need to enter any comments about your JunetHack username into your options file as you must do with other servers hosting GnollHack. 
