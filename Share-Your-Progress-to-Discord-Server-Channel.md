@@ -2,6 +2,8 @@
 
 *These instructions pertain only to **GnollHack Android** and **GnollHack iOS**.*
 
+## Overview
+
 There are two sets of instructions:
 1. Normal case, where you post your progress to GnollHack Discord server.
 2. Special case, where you want to post your progress to a custom Discord server, for example, to your own Discord server.
