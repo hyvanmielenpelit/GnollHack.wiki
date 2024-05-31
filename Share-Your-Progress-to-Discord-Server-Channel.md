@@ -2,7 +2,11 @@
 
 *These instructions pertain only to **GnollHack Android** and **GnollHack iOS**.*
 
-## 1. Share Progress to GnollHack Discord Server
+There are two sets of instructions:
+1. Normal case, where you post your progress to GnollHack Discord server.
+2. Special case, where you want to post your progress to a custom Discor server, for example, your own Discord server.
+
+## Normal Case: Share Progress to GnollHack Discord Server
 
 Please follow these steps to send your progress to the `#player-log` channel on the GnollHack Discord server.
 
@@ -14,11 +18,11 @@ Please follow these steps to send your progress to the `#player-log` channel on 
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/fe27a6c8-8628-4071-8fac-b0c256b09c14)
     - If not, click the **Add button** and **delete all text** in the popup text box. Then, click OK.
 
-## 2. Share Progress to Custom Discord Server and Channel
+## Special Case: Share Progress to Custom Discord Server and Channel
 
 Please follow these steps to share your progress to a custom Discord server and channel.
 
-### 2.1. Discord Setup
+### Discord Setup
 
 *You need to be Discord administrator to do this. The instructions are for the Discord desktop client.*
 
@@ -40,7 +44,7 @@ Please follow these steps to share your progress to a custom Discord server and 
 9. Paste the webhook URL from your clipboard to somewhere, where you can access it on the mobile device.
 
 
-## 2.2. GnollHack Setup
+### GnollHack Setup
 
 1. Copy the webhook URL to the clipboard on the mobile device.
 2. Start **GnollHack**.
