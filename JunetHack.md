@@ -8,7 +8,7 @@ To participate in [JunetHack](https://junethack.net/) using the mobile GnollHack
 - Register a **JunetHack username** at https://junethack.net/register
 
 ## 2. GnollHack Account Web Site
-- Register a **Gnollhack account** at https://account.gnollhack.com/Identity/Account/Register
+- Register a **GnollHack account** at https://account.gnollhack.com/Identity/Account/Register
 - Enter **JunetHack username** to your profile at https://account.gnollhack.com/Identity/Account/Manage/JunetHack
 
 ## 3. JunetHack Web Site (Second Time)
