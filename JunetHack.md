@@ -28,7 +28,7 @@ To participate in [JunetHack](https://junethack.net/) using the **mobile GnollHa
 ### Under General
 - Enable **Tournament Mode**.
 
-## 5. Resulting Restrictions
+## Resulting Restrictions
 Enabling the **Tournament mode** will result in the following restrictions:
 - **Classic mode** (permadeath) is enabled.
 - **Expert difficulty** is the minimum difficulty.
@@ -36,5 +36,5 @@ Enabling the **Tournament mode** will result in the following restrictions:
 - **Record Game** is enabled.
 - **Auto-Upload to Cloud** is enabled.
 
-## 6. Remarks
+## Remarks
 - You do **not** need to enter a comment line with your JunetHack username into your options file (`#junethack username`) but instead you register your JunetHack username in the GnollHack Account web site as described in the step 2. 
