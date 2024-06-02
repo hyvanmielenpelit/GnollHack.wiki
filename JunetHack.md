@@ -30,8 +30,8 @@ To participate in [JunetHack](https://junethack.net/) using the **mobile GnollHa
 
 ## 5. Resulting Restrictions
 Enabling the **Tournament mode** will result in the following restrictions:
-- Games need to be played in the **Classic mode** (permadeath).
-- Games need to be played on **Expert or higher difficulty**.
+- **Classic mode** (permadeath) is enabled.
+- **Expert difficulty** is the minimum difficulty.
 - **Post Top Scores** is enabled.
 - **Record Game** is enabled.
 - **Auto-Upload to Cloud** is enabled.
