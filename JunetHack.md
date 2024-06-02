@@ -15,7 +15,7 @@ To participate in [JunetHack](https://junethack.net/) using the **mobile GnollHa
 - Login to JunetHack at https://junethack.net/login
 - You should be redirected to your profile page at https://junethack.net/home
 
-### 3.1 Under Manage Your Accounts
+### Under Manage Your Accounts
 - Select **account.gnollhack.com** in a picker under **Server / Add an account to your name**.
 - Click the **add account** button.
 
