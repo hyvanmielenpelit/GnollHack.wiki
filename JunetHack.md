@@ -20,23 +20,21 @@ To participate in [JunetHack](https://junethack.net/) using the **mobile GnollHa
 - Click the **add account** button.
 
 ## 4. GnollHack App
-- Open **Settings**, and the do the following:
+- Open **Settings**.
 
-### 4.1 Under Server Posting
+### Under Server Posting
 - Enter your **GnollHack Account** **User Name** and **Password** to their respective fields.
-- Enable **Post Top Scores**.
 
-### 4.2 Under Replays
-- Enable **Record Game**.
-- Enable **Auto-Upload to Cloud**.
-
-### 4.3 Under General
-- Enable **Tournament Mode**. _(This is very important!)_
+### Under General
+- Enable **Tournament Mode**.
 
 ## 5. Resulting Restrictions
 Enabling the **Tournament mode** will result in the following restrictions:
 - Games need to be played in the **Classic mode** (permadeath).
 - Games need to be played on **Expert or higher difficulty**.
+- **Post Top Scores** is enabled.
+- **Record Game** is enabled.
+- **Auto-Upload to Cloud** is enabled.
 
 ## 6. Remarks
 - You do **not** need to enter a comment line with your JunetHack username into your options file (`#junethack username`) but instead you register your JunetHack username in the GnollHack Account web site as described in the step 2. 
