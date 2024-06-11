@@ -1,0 +1,19 @@
+## Overview
+
+You build the .NET MAUI version of GnollHack with a two-step process. This is because we are keeping the Xamarin.Forms version of GnollHack for compatibility reasons and we are sharing code between both architectures. This allows us to maintain both Xamarin.Forms and .NET MAUI versions of GnollHack at the same time.
+
+## 1. Build GnollHackX
+
+1. Start **Visual Studio 2022 Community**.
+2. Open `GnollHack.sln` that is located in the `win\win32\vs` directory.
+3. Build `GnollHackX`, which is the Xamarin.Forms version of GnollHack, using [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#xamarinforms). 
+
+This builds necessary native libraries required by .NET MAUI versions of the game. You need to repeat this step whenever you change code in the native libraries.
+
+## 2. Build GnollHackM
+
+1. Start **Visual Studio 2022 Community *Preview***.
+2. Open `GnollHackM.sln` that is located in the `win\win32\xpl\GnollHackM` directory.
+3. Build `GnollHackM`, which is the .NET MAUI version of GnollHack, using [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#net-maui).
+
+This builds the .NET MAUI version of the game. You need to repeat this step whenever you change code in the managed C# code.
