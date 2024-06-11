@@ -16,4 +16,4 @@ This builds the necessary native libraries required by the .NET MAUI versions of
 2. Open `GnollHackM.sln` that is located in the `win\win32\xpl\GnollHackM` directory.
 3. Build `GnollHackM`, which is the .NET MAUI version of GnollHack, using [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#net-maui).
 
-This builds the .NET MAUI version of the game. You need to repeat this step whenever you change code in the managed C# code.
+This builds the .NET MAUI version of the game. You need to repeat this step whenever you change things in XAML or the managed C# code.
