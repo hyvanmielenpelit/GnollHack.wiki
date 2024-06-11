@@ -23,6 +23,7 @@
 
 ### .NET MAUI
 
+* [[Overview of Building GnollHack with .NET MAUI]]
 * [[Build Instructions for Android Version on Windows (.NET MAUI)]]
 * [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
 
