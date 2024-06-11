@@ -8,7 +8,7 @@ You build the .NET MAUI version of GnollHack with a two-step process. This is be
 2. Open `GnollHack.sln` that is located in the `win\win32\vs` directory.
 3. Build `GnollHackX`, which is the Xamarin.Forms version of GnollHack, using [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#xamarinforms). 
 
-This builds necessary native libraries required by .NET MAUI versions of the game. You need to repeat this step whenever you change code in the native libraries.
+This builds the necessary native libraries required by the .NET MAUI versions of the game. You need to repeat this step whenever you change code in the native libraries.
 
 ## 2. Build GnollHackM
 
