@@ -4,11 +4,11 @@ GnollHack is compiled on Windows using Visual Studio. The Visual Studio solution
 
 - Windows/ASCII *(Windows console)*
 - Windows/GUI *(ComCtl32)*
-- Android *(Xamarin.Forms)*
-- iOS *(Xamarin.Forms)*
-- Android *(.NET MAUI)*
-- iOS *(.NET MAUI)*
-- Windows *(.NET MAUI)*
+- Android/Xamarin.Forms
+- iOS/Xamarin.Forms
+- Android/.NET MAUI
+- iOS/.NET MAUI
+- Windows/.NET MAUI
 
 # Solutions
 
