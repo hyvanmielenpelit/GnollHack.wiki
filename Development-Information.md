@@ -22,7 +22,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 * [[Build Instructions for ASCII Version on Windows]] — Win32 Console Application
 * [[Build Instructions for Windows GUI Version on Windows]] — Win32 Application with ComCtl32 Controls
 
-#### New Projects from 2020s
+#### New Projects from 2020s — .NET MAUI
 
 Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects are also in development and not yet released.
 
