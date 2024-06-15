@@ -110,6 +110,16 @@ The solution contains the following projects:
 
 The Visual Studio 2022 Preview solution `GnollHackM.sln` is found under `win\win32\vs\xpl\GnollHackM`.
 
+### Projects
+
+#### GnollHackM
+
+- .NET MAUI project for all platforms (Android, iOS, macOS, Windows)
+
+#### gnollhackwin
+
+- GnollHack C library project for .NET MAUI Windows (WinUI 3)
+
 # Folders
 
 Root
