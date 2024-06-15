@@ -30,7 +30,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 #### Xamarin.Forms
 
-Note that Xamarin.Forms is out-of-support as of May 2024 and has been replaced by .NET MAUI.
+Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced by .NET MAUI.
 
 * [[Build Instructions for Android Version on Windows]]
 * [[Android Version Building Checklist]]
