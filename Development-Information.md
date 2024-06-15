@@ -32,7 +32,7 @@ Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects 
 
 #### Xamarin.Forms
 
-Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced by .NET MAUI.
+Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced by .NET MAUI. However, we continue to maintain our Xamarin.Forms projects until .NET 9.0 is officially released in November 2024 and we can officially release our GnollHack ports that use .NET MAUI.
 
 * [[Build Instructions for Android Version on Windows]]
 * [[Android Version Building Checklist]]
