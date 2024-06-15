@@ -2,6 +2,8 @@
 
 ## Overview
 
+GnollHack can be built for several platforms using either a Linux or Windows development machine.
+
 * [[Repository Structure]]
 * [[Overview of Building GnollHack with .NET MAUI]]
 
