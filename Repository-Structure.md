@@ -106,7 +106,7 @@ The solution contains the following projects:
 - C# project for time stamping source files
 - C# console application
 
-## GnollHackM .NET MAUI Solution
+## GnollHackM — .NET MAUI Solution
 
 The Visual Studio 2022 Preview solution `GnollHackM.sln` is found under `win\win32\vs\xpl\GnollHackM`.
 
