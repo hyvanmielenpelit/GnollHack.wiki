@@ -3,29 +3,38 @@
 ## Overview
 
 * [[Repository Structure]]
+* [[Overview of Building GnollHack with .NET MAUI]]
 
-## Linux Development Machine + Linux Build Target
+## Linux Development Machine
+
+### Linux Build Target
 
 * [[Build Instructions for ASCII Version on Linux]]
 
-## Windows Development Machine + Windows Target (Win32)
+## Windows Development Machine
+
+### Windows Build Target
+
+#### Old Projects from 1990s
 
 * [[Build Instructions for ASCII Version on Windows]] — Win32 Console Application
 * [[Build Instructions for Windows GUI Version on Windows]] — Win32 Application with ComCtl32 Controls
 
-## Windows Development Machine + Android and iOS Targets
+#### New Projects from 2020s (WinUI 3 with .NET MAUI)
 
-### Xamarin.Forms
+* [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
+
+### Android and iOS Build Targets
+
+#### Xamarin.Forms
 
 * [[Build Instructions for Android Version on Windows]]
 * [[Android Version Building Checklist]]
 * [[Build Instructions for iOS Version on Windows]]
 
-### .NET MAUI
+#### .NET MAUI
 
-* [[Overview of Building GnollHack with .NET MAUI]]
 * [[Build Instructions for Android Version on Windows (.NET MAUI)]]
-* [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
 
 ## Miscellaneous Info
 
