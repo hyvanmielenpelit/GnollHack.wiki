@@ -1,4 +1,4 @@
-# Platform Support
+# Platform Support on Windows using Visual Studio
 
 GnollHack is compiled on Windows using Visual Studio. The Visual Studio solution is used to compile the following versions of GnollHack:
 
