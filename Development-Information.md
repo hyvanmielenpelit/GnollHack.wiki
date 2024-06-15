@@ -17,14 +17,14 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 ### Windows Build Target
 
-#### Old Projects from 1990s
+#### Old Windows Ports from 1990s
 
 * [[Build Instructions for ASCII Version on Windows]] — Win32 Console Application
 * [[Build Instructions for Windows GUI Version on Windows]] — Win32 Application with ComCtl32 Controls
 
-#### New Projects from 2020s — .NET MAUI with WinUI 3
+#### New Windows Ports from 2020s — .NET MAUI with WinUI 3
 
-Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects are also in development and not yet released.
+Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI ports of the game are also in development and not yet released.
 
 * [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
 
@@ -32,7 +32,7 @@ Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects 
 
 #### Xamarin.Forms
 
-Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced by .NET MAUI. However, we continue to maintain our Xamarin.Forms projects until .NET 9.0 is officially released in November 2024 and we can officially release our GnollHack ports that use .NET MAUI.
+Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced by .NET MAUI. However, we continue to maintain our Xamarin.Forms ports until .NET 9.0 is officially released in November 2024 and we can officially release our GnollHack ports that use .NET MAUI.
 
 * [[Build Instructions for Android Version on Windows]]
 * [[Android Version Building Checklist]]
@@ -40,7 +40,7 @@ Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced b
 
 #### .NET MAUI
 
-This is the latest technology since May 2024. Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects are also in development and not yet released.
+This is the latest technology since May 2024. Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI ports of the game are also in development and not yet released.
 
 * [[Build Instructions for Android Version on Windows (.NET MAUI)]]
 
