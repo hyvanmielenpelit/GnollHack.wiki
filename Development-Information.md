@@ -24,6 +24,8 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 #### New Projects from 2020s
 
+Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects are also in development and not yet released.
+
 * [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
 
 ### Android and iOS Build Targets
@@ -38,7 +40,7 @@ Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced b
 
 #### .NET MAUI
 
-This is the latest technology since May 2024. Note that .NET 9.0 is still in preview, as of June 2024.
+This is the latest technology since May 2024. Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI projects are also in development and not yet released.
 
 * [[Build Instructions for Android Version on Windows (.NET MAUI)]]
 
