@@ -6,100 +6,109 @@ GnollHack is compiled on Windows using Visual Studio. The Visual Studio solution
 - Windows/GUI *(ComCtl32)*
 - Android *(Xamarin.Forms)*
 - iOS *(Xamarin.Forms)*
+- Android *(.NET MAUI)*
+- iOS *(.NET MAUI)*
+- Windows *(.NET MAUI)*
 
-## Solution File
+# Solutions
+
+## GnollHack Solution
 
 The Visual Studio 2022 solution `GnollHack.sln` is found under `win\win32\vs`.
 
-## Projects
+### Projects
 
 The solution contains the following projects:
 
-### dgncomp
+#### dgncomp
 - Dungeon compiler for Windows
 
-### dgncompdroid
+#### dgncompdroid
 - Dungeon compiler for Android and iOS
 - Linux C project
 
-### dlb
+#### dlb
 - GnollHack data librarian
 - File archiving tool in the spirit of tar. It is used to maintain the archive files from which GnollHack reads special level files and other read-only information.
 - For Windows
 
-### dlbdroid
+#### dlbdroid
 - dlb for Android and iOS
 - Linux C project
 
-### GnollHack
+#### GnollHack
 - ASCII version of GnollHack on Windows
 - Win32 console application
 
-### gnollhackdroid
+#### gnollhackdroid
 - GnollHack C library for Android
 - Compiles into a .so file
 
-### gnollhackios
+#### gnollhackios
 - GnollHack C library for iOS
 - Compiles into a .a file
 
-### gnollhackwin
+#### gnollhackwin
 - GnollHack C library for Windows
 - Compiles into a .dll file
 - Currently unused
 
-### GnollHackW
+#### GnollHackW
 - Graphical version of GnollHack on Windows
 - Win32 project using ComCtl32 controls
 - See https://learn.microsoft.com/en-us/windows/win32/controls/window-controls
 
-### GnollHackX
+#### GnollHackX
 - Xamarin.Forms common project (for Android and iOS)
 
-### GnollHackX.Android
+#### GnollHackX.Android
 - Xamarin.Forms / Xamarin.Android project (main project for Android)
 
-### GnollHackX.Android.Bindings
+#### GnollHackX.Android.Bindings
 - Xamarin.Forms / Xamarin.Android Bindings project (for FMOD on Android)
 
-### GnollHackX.iOS
+#### GnollHackX.iOS
 - Xamarin.Forms / Xamarin.iOS project (main project for iOS)
 
-### levcomp
+#### levcomp
 - Special level compiler for Windows
 
-### levcompdroid
+#### levcompdroid
 - Special level compiler for Android and iOS
 - Linux C project
 
-### makedefs
+#### makedefs
 - GnollHack miscellaneous build-time functions
 - For Windows
 
-### makedefsdroid
+#### makedefsdroid
 - GnollHack miscellaneous build-time functions
 - For Android and iOS
 - Linux C project
 
-### nh340key
+#### nh340key
 - Keyboard input handler
 
-### nhdefkey
+#### nhdefkey
 - Keyboard input handler
 
-### nhraykey
+#### nhraykey
 - Keyboard input handler
 
-### PDCurses
+#### PDCurses
 - PDCurses is a public domain curses library for DOS, OS/2, Windows console, X11, and SDL, implementing most of the functions available in X/Open and System V R4 curses.
 - See https://pdcurses.org/
 
-### recover
+#### recover
 - Crash recovery utility
 
-### SourceFileTimeStamper
+#### SourceFileTimeStamper
 - C# project for time stamping source files
 - C# console application
+
+## GnollHackM .NET MAUI Solution
+
+The Visual Studio 2022 Preview solution `GnollHackM.sln` is found under `win\win32\vs\xpl\GnollHackM`.
 
 # Folders
 
@@ -133,3 +142,7 @@ Root
            - gnollhackios – GnollHack C library for iOS
            - libshare — GnollHack C library files shared by gnollhackdroid and gnollhackios
            - SourceFileTimeStamper — Console C# project, [see above](#sourcefiletimestamper).
+           - GnollHackM — .NET MAUI solution and project folder
+               - GnollHackM.sln — .NET MAUI solution
+               - GnollHackM.csproj — .NET MAUI project for all platforms
+           - gnollhackwin — GnollHack C library for .NET MAUI Windows (WinUI 3)
