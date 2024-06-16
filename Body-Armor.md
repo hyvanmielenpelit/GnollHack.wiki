@@ -18,8 +18,8 @@
 
 All ordinary body armor can be mythic and legendary.
 
-## Dragon scale mails
-Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty, except for white dragon scale mails that are conductive of magic and incur no such penalty. Thus, except for the white variant, dragon scale mails are not a very good choice for a wizard.
+## Dragon scale mails and dragon scales
+Dragon scale mails are changed from NetHack. They are heavier and incur a spell casting penalty, except for white dragon scale mails that are conductive of magic and incur no such penalty. Thus, except for the white variant, dragon scale mails are not a very good choice for a wizard. Dragon scale mails *cannot* be mythic or legendary.
 
 - [[Black dragon scale mail]]
 - [[Blue dragon scale mail]]
@@ -31,7 +31,17 @@ Dragon scale mails are changed from NetHack. They are heavier and incur a spell 
 - [[White dragon scale mail]] — No spell casting penalty
 - [[Yellow dragon scale mail]]
 
-Dragon scale mails *cannot* be mythic or legendary.
+Dragons drop dragon scales that can be crafted into dragon scale mails. Dragon scales are weaker version of dragon scales mails, yielding an AC of 5 and only the weakest of the powers conferred by the corresponding dragon scale mail.
+
+- [[Black dragon scales]]
+- [[Blue dragon scales]]
+- [[Gray dragon scales]]
+- [[Green dragon scales]]
+- [[Orange dragon scales]]
+- [[Red dragon scales]]
+- [[Silver dragon scales]]
+- [[White dragon scales]] — No spell casting penalty
+- [[Yellow dragon scales]]
 
 ## Mithril-coats
 - [[Dwarvish mithril-coat]]
