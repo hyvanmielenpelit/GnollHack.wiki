@@ -37,7 +37,7 @@ Dragons drop dragon scales that can be crafted into dragon scale mails. Dragon s
 - [[Blue dragon scales]]
 - [[Gray dragon scales]] — No magic resistance
 - [[Green dragon scales]]
-- [[Orange dragon scales]]
+- [[Orange dragon scales]] — No free action
 - [[Red dragon scales]]
 - [[Silver dragon scales]] — No reflection
 - [[White dragon scales]] — No spell casting penalty
