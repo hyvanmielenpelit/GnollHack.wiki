@@ -33,7 +33,7 @@ Dragon scale mails are changed from NetHack. They are heavier and incur a spell 
 
 Dragons drop dragon scales that can be crafted into dragon scale mails. Dragon scales are weaker version of dragon scales mails, improving AC only by 3 and yielding only the one (usually the weakest) of the powers conferred by the corresponding dragon scale mail.
 
-- [[Black dragon scales]]
+- [[Black dragon scales]] — No death resistance
 - [[Blue dragon scales]]
 - [[Gray dragon scales]] — No magic resistance
 - [[Green dragon scales]]
