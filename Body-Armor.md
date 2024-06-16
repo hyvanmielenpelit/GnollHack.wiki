@@ -35,13 +35,13 @@ Dragons drop dragon scales that can be crafted into dragon scale mails. Dragon s
 
 - [[Black dragon scales]]
 - [[Blue dragon scales]]
-- [[Gray dragon scales]]
+- [[Gray dragon scales]] — No magic resistance
 - [[Green dragon scales]]
 - [[Orange dragon scales]]
 - [[Red dragon scales]]
-- [[Silver dragon scales]]
+- [[Silver dragon scales]] — No reflection
 - [[White dragon scales]] — No spell casting penalty
-- [[Yellow dragon scales]]
+- [[Yellow dragon scales]] — No petrification resistance
 
 ## Mithril-coats
 - [[Dwarvish mithril-coat]]
