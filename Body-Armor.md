@@ -31,7 +31,7 @@ Dragon scale mails are changed from NetHack. They are heavier and incur a spell 
 - [[White dragon scale mail]] — No spell casting penalty
 - [[Yellow dragon scale mail]]
 
-Dragons drop dragon scales that can be crafted into dragon scale mails. Dragon scales are weaker version of dragon scales mails, yielding an AC of 5 and only the weakest of the powers conferred by the corresponding dragon scale mail.
+Dragons drop dragon scales that can be crafted into dragon scale mails. Dragon scales are weaker version of dragon scales mails, yielding an AC of 5 and only the one (usually the weakest) of the powers conferred by the corresponding dragon scale mail.
 
 - [[Black dragon scales]]
 - [[Blue dragon scales]]
