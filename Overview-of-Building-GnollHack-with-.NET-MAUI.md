@@ -12,6 +12,13 @@ This builds the necessary native libraries required by the .NET MAUI versions of
 
 ## 2. Build GnollHackM
 
+### Prerequisites
+
+- Install .NET SDK 9.0 Preview 5 from https://dotnet.microsoft.com/en-us/download/dotnet/9.0
+- Install .NET MAUI 9.0 Preview 5 using `dotnet workload install maui` in PowerShell
+
+### Building
+
 1. Start **Visual Studio 2022 Community *Preview***.
 2. Open `GnollHackM.sln` that is located in the `win\win32\xpl\GnollHackM` directory.
 3. Build `GnollHackM`, which is the .NET MAUI version of GnollHack, using [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#net-maui).
