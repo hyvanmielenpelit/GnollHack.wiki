@@ -1,6 +1,7 @@
 ## Download Visual Studio 2022 Community
 
-- [Download Visual Studio 2022 Preview](https://visualstudio.microsoft.com/vs/preview/)
+- [Download Visual Studio 2022 Preview Installer](https://visualstudio.microsoft.com/vs/preview/)
+- Use Visual Studio Installer to install Visual Studio 2022 Community Preview
 - These installation instructions pertain to Visual Studio 2022 Community 17.11.0 Preview 2.0
 
 ## Workloads
