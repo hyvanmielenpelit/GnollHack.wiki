@@ -6,6 +6,10 @@ You build the .NET MAUI version of GnollHack with a two-step process. This is be
 
 GnollHackX is the Xamarin.Forms version of GnollHack.
 
+### Prerequisites
+
+Check [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#xamarinforms) for prerequisites of building GnollHackX.
+
 ### Building
 
 1. Start **Visual Studio Community 2022**.
