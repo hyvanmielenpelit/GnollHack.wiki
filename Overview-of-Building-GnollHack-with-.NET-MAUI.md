@@ -16,6 +16,7 @@ This builds the necessary native libraries required by the .NET MAUI versions of
 
 - Install .NET SDK 9.0 Preview 5 from https://dotnet.microsoft.com/en-us/download/dotnet/9.0
 - Install .NET MAUI 9.0 Preview 5 using `dotnet workload install maui` in PowerShell
+- [[Install Visual Studio 2022 Preview for .NET MAUI Development]]
 
 ### Building
 
