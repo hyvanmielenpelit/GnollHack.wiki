@@ -7,12 +7,6 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 * [[Repository Structure]]
 * [[Overview of Building GnollHack with .NET MAUI]] — Please read this first before building anything with .NET MAUI.
 
-## Linux Development Machine
-
-### Linux Build Target
-
-* [[Build Instructions for ASCII Version on Linux]]
-
 ## Windows Development Machine
 
 ### Windows Build Target
@@ -44,11 +38,19 @@ This is the latest technology since May 2024. Note that .NET 9.0 is still in pre
 
 * [[Build Instructions for Android Version on Windows (.NET MAUI)]]
 
+## Linux Development Machine
+
+### Linux Build Target
+
+* [[Build Instructions for ASCII Version on Linux]]
+
+
 ## Miscellaneous Info
 
 * [[Debugging Linux Version in WSL using Visual Studio Code]]
 * [[Release Checklist]]
 * [[SkiaSharp Build Instructions]]
+
 
 ## Articles
 
