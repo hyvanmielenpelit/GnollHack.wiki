@@ -1,11 +1,17 @@
 ## Secrets File
 
-Secrets file is json file called `ghsecrets.sjson`. It is used for storing private webhook links. You can create a new file containing the following text:
+The secrets file is a json file called `ghsecrets.sjson`. It is used for storing private webhook links. You can create a new file containing the following text:
 
-`{
+```
+{
    "EncodedDefaultGamePostAddress": "",
-   "EncodedDefaultDiagnosticDataPostAddress": ""
-}`
+   "EncodedDefaultDiagnosticDataPostAddress": "",
+   "EncodedDefaultXlogRegisterationAddress": "",
+   "EncodedDefaultXlogPostAddress": "",
+   "EncodedDefaultXlogAntiForgeryToken": "",
+   "EncodedDefaultAzureBlobStorageConnectionString": ""
+}
+```
 
 
 ## Installing the File
