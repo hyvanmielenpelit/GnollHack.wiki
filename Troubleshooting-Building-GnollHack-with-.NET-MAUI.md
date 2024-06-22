@@ -8,7 +8,7 @@
 Try building on the command line:
 
 ### 1. Open Developer PowerShell
-- **View → Terminal**
+- In Visual Studio, open Developer PowerShell using the menu with **View → Terminal**
 - Ensure that you are in the `GnollHackM` base directory.
 
 ### 2.1 Build Project Only
