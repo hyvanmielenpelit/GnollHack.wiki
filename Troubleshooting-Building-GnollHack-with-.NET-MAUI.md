@@ -7,9 +7,13 @@
 
 Try building on the command line:
 
-- **Project:** `dotnet build .\GnollHackM.csproj -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
-- **Solution:** `dotnet build .\GnollHackM.sln -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
+### Build Project Only
+`dotnet build .\GnollHackM.csproj -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
 
+### Build Solution
+`dotnet build .\GnollHackM.sln -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
+
+### Parameters
 - -f defines the target framework you are building for.
 - -c defines the build configuration.
 - --no-incremental defines that it is rebuilding. You can omit this, if you want incremental building, which can be faster.
