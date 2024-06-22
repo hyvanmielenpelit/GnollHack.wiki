@@ -7,13 +7,17 @@
 
 Try building on the command line:
 
-### Build Project Only
+### 1. Open Developer PowerShell
+- **View → Terminal**
+- Ensure that you are in the `GnollHackM` base directory.
+
+### 2.1 Build Project Only
 `dotnet build .\GnollHackM.csproj -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
 
-### Build Solution
+### 2.2 Build Solution
 `dotnet build .\GnollHackM.sln -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
 
-### Parameters
+### 2.3 Parameters
 - `-f` defines the target framework you are building for.
 - `-c` defines the build configuration.
 - `--no-incremental` defines that it is rebuilding. You can omit this, if you want incremental building, which can be faster.
