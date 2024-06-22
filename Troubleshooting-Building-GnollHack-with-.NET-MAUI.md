@@ -12,12 +12,17 @@ Try building on the command line:
 - Ensure that you are in the `GnollHackM` base directory.
 
 ### 2.1 Build Project Only
+In the Developer PowerShell, type:
+
 `dotnet build .\GnollHackM.csproj -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
 
 ### 2.2 Build Solution
+
+In the Developer PowerShell, type:
+
 `dotnet build .\GnollHackM.sln -f:net9.0-windows10.0.19041.0 -c:Debug --no-incremental`
 
-### 2.3 Parameters
+### Parameter Description
 - `-f` defines the target framework you are building for.
 - `-c` defines the build configuration.
 - `--no-incremental` defines that it is rebuilding. You can omit this, if you want incremental building, which can be faster.
