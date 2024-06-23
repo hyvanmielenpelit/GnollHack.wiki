@@ -1,4 +1,7 @@
-There are 4 possible modes how to use CPU and GPU for rendering GnollHack on Windows (WinUI 3), when you have both integrated and dedicated GPU in your system.
+There are 4 possible modes how to use CPU and GPU for rendering GnollHack on Windows (WinUI 3), when you have both integrated and dedicated GPU in your system. The mode used depends on two settings:
+
+1. In Windows 11, **Settings → System → Display → Graphics** *(GnollHack needs to be added there as Microsoft Store app)*
+2. **Use GPU Acceleration** in GnollHack Settings
 
 ## 1. Mainly on CPU
 
