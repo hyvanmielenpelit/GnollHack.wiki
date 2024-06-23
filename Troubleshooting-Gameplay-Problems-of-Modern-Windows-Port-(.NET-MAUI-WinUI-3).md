@@ -1,0 +1,12 @@
+## Game Screen Turns White for a While When Starting the Game
+
+### Reason
+
+You are using NVIDIA GPU and an in-game overlay.
+
+### Solution
+
+1. Go to Geforce Experience.
+2. Click a gear icon near the top-right corner of the app.
+3. You should be in the General tab.
+4. Find the IN-GAME OVERLAY switch and turn it off.
