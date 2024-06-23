@@ -1,9 +1,9 @@
-## Error: Another Process is Locking a File or Folder (During Build or Deployment)
+## Problem: Error — Another Process is Locking a File or Folder (During Build or Deployment)
 
 - Find out which process is interfering with the build process with **Process Explorer**, using these instructions: https://superuser.com/a/399660/2026464
 - In **Task Manager**, kill the interfering process.
 
-## Building Builds All Platforms and is Therefore Slow
+## Problem: Building Builds All Platforms and is Therefore Slow
 
 Try building on the command line:
 
