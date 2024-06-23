@@ -1,4 +1,4 @@
-## Game Screen Turns White for a While When Starting the Game
+## Problem: Game Screen Turns White for a While When Starting the Game
 
 ### Reason
 
@@ -15,7 +15,7 @@ You are using an NVIDIA GPU and with an in-game overlay.
 
 Wait until the NVIDIA in-game overlay popup has disappeared.
 
-## Game Does Not Use My Dedicated GPU But Integrated One
+## Problem: Game Does Not Use My Dedicated GPU But Integrated One
 
 ### Reason
 
