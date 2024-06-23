@@ -2,20 +2,20 @@ There are 4 possible modes how to use CPU and GPU for rendering GnollHack on Win
 
 ## 1. Mainly on CPU
 
-- **Graphics Setting in Windows:** Let Windows Decide or Power Saving
+- **Graphics Setting in Windows:** Let Windows decide or Power saving
 - **Use GPU Acceleration in GnollHack Settings:** Off
 
 ## 2. Mainly on Integrated GPU
 
-- **Graphics Setting in Windows:** Let Windows Decide or Power Saving
+- **Graphics Setting in Windows:** Let Windows decide or Power saving
 - **Use GPU Acceleration in GnollHack Settings:** On
 
 ## 3. With Both Integrated GPU and Dedicated GPU
 
-- **Graphics Setting in Windows:** High Performance
+- **Graphics Setting in Windows:** High performance
 - **Use GPU Acceleration in GnollHack Settings:** Off
 
 ## 4. Mainly on Dedicated GPU
 
-- **Graphics Setting in Windows:** High Performance
+- **Graphics Setting in Windows:** High performance
 - **Use GPU Acceleration in GnollHack Settings:** On
