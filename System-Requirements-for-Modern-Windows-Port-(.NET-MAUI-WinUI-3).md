@@ -10,6 +10,7 @@ Windows 10 October 2018 Update (Version 1809, OS build 17763)
 
 - 8 GB RAM
 - 1.5 GB free disk space
+- 5th generation Intel Core processor (2015) or later 
 - Mouse or Touch Screen
 - Integrated GPU
 
@@ -17,5 +18,6 @@ Windows 10 October 2018 Update (Version 1809, OS build 17763)
 
 - 8 GB RAM
 - 1.5 GB free disk space
+- 5th generation Intel Core processor (2015) or later
 - Mouse or Touch Screen
 - Dedicated GPU
