@@ -21,7 +21,7 @@ Wait until the NVIDIA in-game overlay popup has disappeared.
 
 Windows detects WinUI 3 apps by default as apps and not games.
 
-### Solution 1: Windows 11
+### Solution 1: Use Windows 11 Settings App to Enable Dedicated GPU
 
 1. Open the **Settings** app.
 2. Go to **System → Display → Graphics**.
