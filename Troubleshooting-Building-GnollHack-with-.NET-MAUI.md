@@ -26,3 +26,7 @@ In the Developer PowerShell, type:
 - `-f` defines the target framework you are building for.
 - `-c` defines the build configuration.
 - `--no-incremental` defines that it is rebuilding. You can omit this, if you want incremental building, which can be faster.
+
+## Problem: Build Process Does Not Find Splash Screen Icon
+
+Please rebuild again until it works.
