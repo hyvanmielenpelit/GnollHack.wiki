@@ -3,7 +3,7 @@ There are 4 possible modes how to use CPU and GPU for rendering GnollHack on Win
 1. In Windows 11, **Settings → System → Display → Graphics** (**GnollHack** needs to be added there as a Microsoft Store app)
 2. **Use GPU Acceleration** in GnollHack settings
 
-## 1. Mainly on CPU
+## 1. With Both CPU and Integrated GPU
 
 - **Graphics Setting in Windows:** Let Windows decide or Power saving
 - **Use GPU Acceleration in GnollHack Settings:** Off
@@ -22,3 +22,7 @@ There are 4 possible modes how to use CPU and GPU for rendering GnollHack on Win
 
 - **Graphics Setting in Windows:** High performance
 - **Use GPU Acceleration in GnollHack Settings:** On
+
+## Remarks
+
+GnollHack always renders graphics on an integrated or dedicated GPU, regardless of whether **Use GPU Acceleration** is enabled in the game settings, because both controls that are used to render graphics in On and Off modes, use GPU on Windows/WinUI 3.
