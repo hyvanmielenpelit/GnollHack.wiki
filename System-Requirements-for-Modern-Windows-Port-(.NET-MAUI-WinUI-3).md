@@ -12,7 +12,7 @@ Windows 10 October 2018 Update (Version 1809, OS build 17763)
 - 1.5 GB free disk space
 - 5th generation Intel Core processor (2015) or later 
 - Mouse or Touch Screen
-- Integrated GPU
+- Integrated GPU with 2 GB or more shared GPU memory
 
 ### Recommended Hardware Requirements
 
@@ -20,4 +20,4 @@ Windows 10 October 2018 Update (Version 1809, OS build 17763)
 - 1.5 GB free disk space
 - 5th generation Intel Core processor (2015) or later
 - Mouse or Touch Screen
-- Dedicated GPU
+- Dedicated GPU with 2 GB or more VRAM
