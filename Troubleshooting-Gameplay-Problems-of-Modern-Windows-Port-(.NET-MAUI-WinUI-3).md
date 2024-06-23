@@ -4,7 +4,7 @@
 
 You are using an NVIDIA GPU and with an in-game overlay.
 
-### Solution 1
+### Solution 1: Disable NVIDIA In-Game Overlay
 
 1. Go to Geforce Experience.
 2. Click a gear icon near the top-right corner of the app.
