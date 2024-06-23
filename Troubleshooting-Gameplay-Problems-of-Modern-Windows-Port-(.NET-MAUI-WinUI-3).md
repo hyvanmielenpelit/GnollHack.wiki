@@ -2,7 +2,7 @@
 
 ### Reason
 
-You are using NVIDIA GPU and an in-game overlay.
+You are using an NVIDIA GPU and with an in-game overlay.
 
 ### Solution
 
