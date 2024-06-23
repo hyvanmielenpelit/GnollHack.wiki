@@ -25,4 +25,4 @@ There are 4 possible modes how to use CPU and GPU for rendering GnollHack on Win
 
 ## Remarks
 
-GnollHack always renders graphics on an integrated or dedicated GPU, regardless of whether **Use GPU Acceleration** is enabled in the game settings, because both controls that are used to render graphics in On and Off modes, use GPU on Windows/WinUI 3.
+GnollHack always renders graphics on an integrated or dedicated GPU, regardless of whether **Use GPU Acceleration** is enabled in the game settings. This is because both controls that are used to render graphics in the On and Off modes use GPU on Windows/WinUI 3.
