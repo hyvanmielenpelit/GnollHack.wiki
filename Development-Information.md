@@ -51,7 +51,7 @@ This is the latest technology since May 2024. Note that .NET 9.0 is still in pre
 * [[Debugging Linux Version in WSL using Visual Studio Code]]
 * [[Release Checklist]]
 * [[SkiaSharp Build Instructions]]
-
+* [[Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
 
 ## Articles
 
