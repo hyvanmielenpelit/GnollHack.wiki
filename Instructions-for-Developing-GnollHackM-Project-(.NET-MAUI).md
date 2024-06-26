@@ -1,4 +1,4 @@
-Because how the things are setup, there are some limitations how you can develop .NET MAUI version of the project right now.
+Because how the things are setup, there are some limitations how you can develop the GnollHackM (.NET MAUI) project right now.
 
 ## 1. Edit XAML in GnollHackX (Xamarin.Forms)
 
