@@ -33,14 +33,17 @@ In addition, there are also several gameplay changes with the aim of reducing su
 - **[[Download]]** — Downloading GnollHack and installation instructions
 - **[[Troubleshooting]]** — How to solve various technical problems
 - **[[Tutorials]]** _(for keyboard-based versions)_
+- **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
+- **[[Choosing the Right Difficulty Level]]**
 
 ## Playing
 
 ![DungeonsOfDoom-4k-rounded-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/202613eb-6f1a-474c-8783-f610402241b4)
 
 - **[[Gameplay Information]]** — Everything from items to monsters
-- **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
-- **[[Choosing the Right Difficulty Level]]**
+
+## Settings
+
 - **[[Game Configuration]]** — Everything about settings and options
 
 ## Additional Information
