@@ -1,0 +1,14 @@
+Because how the things are setup, there are some limitations how you can develop .NET MAUI version of the project right now.
+
+## 1. Edit XAML in GnollHackX (Xamarin.Forms)
+
+- XAML files are copied from GnollHackX project, so you need to edit them there.
+- If you edit them in GnollHackM project, your changes will be overwritten.
+
+## 2. Write C# that compliant with .NET Core 3.1 (Xamarin.Forms)
+
+- Because .cs files are shared between GnollHackX (Xamarin.Forms) and GnollHackM (.NET MAUI), you need to write C# that is compliant with GnollHackX (Xamarin.Forms), that is, with .NET Core 3.1.
+
+## Future
+
+These things will change in the future, when GnollHackX (Xamarin.Forms) project is no longer needed and GnollHackM (.NET MAUI) becomes the only project for developing Android and iOS ports.
