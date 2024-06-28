@@ -62,6 +62,7 @@ This is the latest technology since May 2024. Note that .NET 9.0 is still in pre
 * [[Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
 * [[System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
 * [[CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
+* [[Troubleshooting Modern Windows Port]]
 
 ## Articles
 
