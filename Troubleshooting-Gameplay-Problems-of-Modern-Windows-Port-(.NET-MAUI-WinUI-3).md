@@ -35,6 +35,8 @@ Windows detects WinUI 3 apps by default as apps and not games.
 
 ## Problem: Red Lines Appear During the Game While Rendering the Screen
 
+### Reason
+
 These are rendering artefacts, which are probably caused by video card drivers. 
 
 ### Solution
