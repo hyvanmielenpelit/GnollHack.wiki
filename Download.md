@@ -26,9 +26,9 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ## Modern Windows (2024)
 
-*Beta coming soon*
+*Beta coming soon!*
 
-<img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80">
+<p><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80"></p>
 
 **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
 
