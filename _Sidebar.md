@@ -1,3 +1,5 @@
+### [[Download]]
+
 ### [[Gameplay Information]]
 
 * [[Character Classes]]
