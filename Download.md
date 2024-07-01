@@ -24,7 +24,13 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 - [[iOS Releases]] — Rollback to a previous iOS release here.
 - [[Game performance in CPU rendering on iPhones and iPads]] — Discover how fast GnollHack renders on CPU.
 
-## Windows Binaries (64-bit)
+## Modern Windows (2024)
+
+*Beta coming soon*
+
+<img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80">
+
+## Legacy Windows (Based on 1990s Technology)
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 
 ## macOS and Linux
