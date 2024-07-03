@@ -32,10 +32,11 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
 
-* [[Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
-* [[System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
-* [[CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
-* [[Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- Requires 8 GB RAM but may work with 4 or 6 GB RAM.
+- [[Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
 
 ## Legacy Windows
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
