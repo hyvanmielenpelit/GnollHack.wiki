@@ -34,3 +34,9 @@ We recommend using Modes 2 and 4 for playing, that is, using the following setti
 - **Use GPU Acceleration in GnollHack Settings:** On
 
 This usually yields enough GPU computing power to run GnollHack. It doesn't usually matter whether you use the dedicated GPU or not. This should be the default setting, which means that you don't need to change anything by yourself.
+
+## Technical Details
+
+If **Use GPU Acceleration** in GnollHack Settings is enabled, the game renders itself using SkiaSharp's `SKGLView`, which uses `SKSwapChainPanel` in WinUI 3.
+
+If **Use GPU Acceleration** in GnollHack Settings is disabled, the game renders itself using SkiaSharp's `SKCanvasView`, Which uses `Canvas` in WinUI 3.
