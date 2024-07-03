@@ -29,7 +29,7 @@ GnollHack always renders graphics on an integrated or dedicated GPU, regardless 
 
 ## Recommended Mode for Playing
 
-We recommend using Modes 2 or 4 for playing that is, using the following setting:
+We recommend using Modes 2 and 4 for playing, that is, using the following setting:
 
 - **Use GPU Acceleration in GnollHack Settings:** On
 
