@@ -39,4 +39,4 @@ This usually yields enough GPU computing power to run GnollHack. It doesn't usua
 
 If **Use GPU Acceleration** in GnollHack Settings is enabled, the game renders itself using SkiaSharp's `SKGLView`, which uses `SKSwapChainPanel` in WinUI 3.
 
-If **Use GPU Acceleration** in GnollHack Settings is disabled, the game renders itself using SkiaSharp's `SKCanvasView`, Which uses `Canvas` in WinUI 3.
+If **Use GPU Acceleration** in GnollHack Settings is disabled, the game renders itself using SkiaSharp's `SKCanvasView`, which uses `Canvas` in WinUI 3.
