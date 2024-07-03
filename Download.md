@@ -32,6 +32,8 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
 
+### Additional Information
+
 - Requires 8 GB RAM but may work with 4 or 6 GB RAM.
 - [[Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
 - [[System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
