@@ -1,7 +1,7 @@
-## 1. Top 32 pixels of Game Screen has Wrong Cursor and Does Not Respond to Mouse Clicks
+## 1. Top 32 pixels of the game screen has a wrong cursor and does not respond to mouse clicks
 
 This is a bug in .NET MAUI 9.0 Preview 5. Microsoft needs to fix it.
 
-### Related Issue in .NET MAUI GitHub Repository
+### Related issue in .NET MAUI GitHub repository
 
 https://github.com/dotnet/maui/issues/22784
