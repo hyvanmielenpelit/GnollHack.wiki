@@ -33,4 +33,4 @@ We recommend using Modes 2 and 4 for playing, that is, using the following setti
 
 - **Use GPU Acceleration in GnollHack Settings:** On
 
-This usually yields enough GPU computing power to run GnollHack. It doesn't usually matter whether you use the dedicated GPU or not.
+This usually yields enough GPU computing power to run GnollHack. It doesn't usually matter whether you use the dedicated GPU or not. This should be the default setting, which means that you don't need to change anything by yourself.
