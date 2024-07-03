@@ -46,10 +46,10 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the graphical user interface code to Linux and macOS.
 
 # Installation Instructions
-## Windows 64-bit
+## Legacy Windows
 1. Download the **zip file** attached to the latest release.
 2. Unzip it to a folder on your computer.
 3. Click GnollHackW.exe to play.
 
 ## macOS and Linux
-Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program, and then follow Windows instructions.
+Install [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Legacy Windows version of the game, and then follow the installation instructions for Legacy Windows.
