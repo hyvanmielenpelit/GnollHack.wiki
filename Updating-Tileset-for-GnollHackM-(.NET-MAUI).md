@@ -46,9 +46,9 @@
 - Copy `gnollhack_64x96_transparent_32bits.png` and `gnollhack_64x96_transparent_32bits-2.png` from the root of the GnollHackTileSet repository to `win\win32` in the GnollHack solution repository.
 
 ## 3. Rebuild GnollHack Solution
-- Using `Android + Windows` solution platform, Rebuild GnollHack Solution.
+- Using `Android + Windows` solution platform, rebuild the GnollHack solution.
 - This will copy necessary files to the GnollHackM project.
 
 ## 4. Rebuild GnollHackM Solution
 
-- Using Visual Studio 2022 Preview, rebuild the GnollHackM Solution.
+- Using Visual Studio 2022 Preview, rebuild the GnollHackM solution.
