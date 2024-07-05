@@ -28,7 +28,7 @@
 - Start Debugging GnollHackW in Visual Studio
 - Start a game.
 - Type `#wizsavetiledata` to create a tile data file.
-- `tile_definition.csv` will appear in the game directory `C:\hmp\GnollHack\bin\Debug\x64`.
+- `tile_definition.csv` will appear in the game directory `bin\Debug\x64`.
 
 ## 2. Create Tileset
 
