@@ -6,7 +6,7 @@
 
 ### 1.2 Get Sound Banks
 
-- Ensure that there are necessary Sound Banks built and copied to `C:\hmp\GnollHack\win\win32\bank`.
+- Ensure that there are necessary Sound Banks built and copied to `win\win32\bank` of the GnollHack solution repository.
 
 ### 1.3 Get Temporary Tile Sets
 
