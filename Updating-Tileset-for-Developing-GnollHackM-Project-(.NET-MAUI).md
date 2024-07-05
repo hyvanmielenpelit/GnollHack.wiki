@@ -36,10 +36,11 @@
 ### 2.2 Run TilesetCompiler
 
 - Run TileSetCompiler using the right Launch Configuration (it needs to point to the GnollHackTileSet repository location).
+- This will create `gnollhack_64x96_transparent_32bits.png` and `gnollhack_64x96_transparent_32bits-2.png` to the root of the GnollHackTileSet repository.
 
 ### 2.3 Copy Tileset Files to GnollHack repository
 
-- Copy `gnollhack_64x96_transparent_32bits.png` and `gnollhack_64x96_transparent_32bits-2.png` to `win\win32`.
+- Copy `gnollhack_64x96_transparent_32bits.png` and `gnollhack_64x96_transparent_32bits-2.png` from the root of the GnollHackTileSet repository to `win\win32` in the GnollHack solution repository.
 
 ## 3. Rebuild GnollHack Solution
 - Using `Android + Windows` solution platform, Rebuild GnollHack Solution.
