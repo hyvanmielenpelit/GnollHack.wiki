@@ -34,7 +34,7 @@
 
 ### 2.1. Copy `tile_definition.csv` to GnollHackTileSet repository
 
-- Copy `tile_definition.csv` to the root of the GnollHackTileSet repository
+- Copy `tile_definition.csv` to the root of the GnollHackTileSet repository.
 
 ### 2.2 Run TilesetCompiler
 
