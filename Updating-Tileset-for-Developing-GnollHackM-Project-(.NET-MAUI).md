@@ -8,10 +8,11 @@
 
 - Ensure that there are necessary Sound Banks built and copied to `win\win32\bank` of the GnollHack solution repository.
 
-### 1.3 Get Temporary Tile Sets
+### 1.3 Get Temporary Tilesets
 
-- You may download some necessary Tilesets for compiling GnollHackW from https://github.com/hyvanmielenpelit/GnollHackTileSet/releases
+- You may download some necessary tilesets for compiling GnollHackW from https://github.com/hyvanmielenpelit/GnollHackTileSet/releases
 - The game will be messed up, but don't worry about it.
+- They need to be placed to `win\win32`.
 
 ### 1.4 Rebuild GnollHack Solution
 
