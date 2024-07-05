@@ -47,7 +47,7 @@
 
 ## 3. Rebuild GnollHack Solution
 - Using `Android + Windows` solution platform, Rebuild GnollHack Solution.
-- This will copy necessary files for the GnollHackM project.
+- This will copy necessary files to the GnollHackM project.
 
 ## 4. Rebuild GnollHackM Solution
 
