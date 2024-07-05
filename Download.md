@@ -26,7 +26,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ## Modern Windows
 
-***Not Yet Released — Coming later this year!***
+***Not yet released — Coming later this year!***
 
 <p><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80"></p>
 
