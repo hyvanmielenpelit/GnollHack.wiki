@@ -8,7 +8,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 * [[Overview of Building GnollHack with .NET MAUI]] — Please read this first before building anything with .NET MAUI.
 * [[Troubleshooting Building GnollHack with .NET MAUI]]
 * [[Instructions for Developing GnollHackM Project (.NET MAUI)]]
-* [[Updating Tileset for Developing GnollHackM Project (.NET MAUI)]]
+* [[Updating Tileset for GnollHackM (.NET MAUI)]]
 
 ## Windows Development Machine
 
