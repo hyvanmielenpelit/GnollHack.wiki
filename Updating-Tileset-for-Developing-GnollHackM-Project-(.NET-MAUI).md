@@ -11,6 +11,7 @@
 ### 1.3 Get Temporary Tilesets
 
 - You may download some necessary tilesets for compiling GnollHackW from https://github.com/hyvanmielenpelit/GnollHackTileSet/releases
+- They are named `gnollhack_64x96_transparent_32bits.png` and `gnollhack_64x96_transparent_32bits-2.png`.
 - The game will be messed up, but don't worry about it.
 - They need to be placed to `win\win32`.
 
