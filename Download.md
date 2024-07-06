@@ -62,5 +62,5 @@ The legacy Windows version of GnollHack is available on the GitHub releases page
 
 ## Legacy macOS and Linux
 
-1. Download the **legacy Windows app**.
+1. Download the <a href="#legacy-windows">legacy Windows app</a>.
 2. Run it with [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/).
