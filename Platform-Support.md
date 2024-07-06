@@ -10,6 +10,9 @@
 * Windows
 * Touch, mouse, and keyboard support
 
+![GnollHack-Modern-Windows-Screenshot](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/20ca6588-582d-467c-8a8d-a7a5b50a22be)
+
+
 ## Keyboard-based desktop GUI _(old)_
 * Windows
 
