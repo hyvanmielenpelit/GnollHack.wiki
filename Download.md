@@ -34,10 +34,10 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ### Additional Information
 
-- [[System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
-- [[Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
-- [[CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
-- [[Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[Troubleshooting Gameplay Problems of Modern Windows Port|Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[CPU and GPU Usage Modes in Modern Windows Port|CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[Known Issues in Modern Windows Port|Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
 
 ## Legacy Windows
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
