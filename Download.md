@@ -43,7 +43,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ***Not yet released — Coming later this year or in 2025!***
 
-![macOS-AppStore-Badge-h167](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664)
+<p><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664" height="80"></p>
 
 ## Legacy Windows
 
