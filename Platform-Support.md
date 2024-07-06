@@ -6,6 +6,10 @@
 
 ![GnollHack Android Screenshot](https://images.gnollhack.com/android/android-screenshot1-w360.png)
 
+## Modern Desktop GUI _(new)_
+* Windows
+* Touch, mouse, and keyboard support
+
 ## Keyboard-based desktop GUI _(old)_
 * Windows
 
