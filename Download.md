@@ -51,14 +51,14 @@ The legacy Windows version of GnollHack is available on hte GitHub releases page
 
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 
-- `GnollHack.exe` is the ASCII version of the game. It has no sounds.
-- `GnollHackW.exe` is the graphical version of the game. It also has sounds.
+- **GnollHack.exe** is the ASCII version of the game. It has no sounds.
+- **GnollHackW.exe** is the graphical version of the game. It also has sounds.
 
 ### Installation Instructions
 
 1. Download the **zip file** attached to the latest release.
 2. Unzip it to a folder on your computer.
-3. Click `GnollHackW.exe` to play.
+3. Click **GnollHackW.exe** to play.
 
 ## Legacy macOS and Linux
 
