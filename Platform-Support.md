@@ -1,4 +1,5 @@
 ## Touch-based mobile GUI _(new)_
+
 * Android
 * iOS
 * View [[supported Android devices]].
@@ -6,8 +7,10 @@
 
 ![GnollHack Android Screenshot](https://images.gnollhack.com/android/android-screenshot1-w360.png)
 
-## Modern Desktop GUI _(new, coming soon)_
-* Windows
+## Modern Desktop GUI _(new)_
+
+* Windows _(Coming soon)_
+* macOS _(Coming later this year)_
 * Touch, mouse, and keyboard support
 
 ![GnollHack-Modern-Windows-Screenshot](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/20ca6588-582d-467c-8a8d-a7a5b50a22be)
