@@ -47,7 +47,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ## Legacy Windows
 
-The legacy Windows version of GnollHack is available on hte GitHub releases page. 
+The legacy Windows version of GnollHack is available on the GitHub releases page. 
 
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 
@@ -62,4 +62,5 @@ The legacy Windows version of GnollHack is available on hte GitHub releases page
 
 ## Legacy macOS and Linux
 
-You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the legacy Windows app.
+1. Download the **legacy Windows app**.
+2. Run it with [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/).
