@@ -39,11 +39,24 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 - [[CPU and GPU Usage Modes in Modern Windows Port|CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
 - [[Known Issues in Modern Windows Port|Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
 
+## Modern macOS
+
+***Not yet released — Coming later this year or in 2025!***
+
+![macOS-AppStore-Badge-h167](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664)
+
 ## Legacy Windows
+
+The legacy Windows version of GnollHack is available on hte GitHub releases page. 
+
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
 
-## macOS and Linux
-You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the Windows program. We are investigating possibilities of porting the graphical user interface code to Linux and macOS.
+- `GnollHack.exe` is the ASCII version of the game. It has no sounds.
+- `GnollHackW.exe` is the graphical version of the game. It also has sounds.
+
+## Legacy macOS and Linux
+
+You must use [Wine](https://www.winehq.org/) or [PlayOnMac](https://www.playonmac.com/en/) to run the legacy Windows app.
 
 # Installation Instructions
 ## Legacy Windows
