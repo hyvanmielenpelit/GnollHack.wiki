@@ -2,6 +2,6 @@
 
 # Instructions for Participating in Tournaments
 
-## Using Mobile App
+## Modern Ports
 
 - [[JunetHack]] — NetHack cross-variant tournament held in June.
