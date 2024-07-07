@@ -34,7 +34,7 @@ In addition, there are also several gameplay changes with the aim of reducing su
 - **[[Download]]** — Downloading GnollHack and installation instructions
 - **[[Troubleshooting]]** — How to solve various technical problems
 - **[[Tutorials]]** _(for keyboard-based versions)_
-- **[[Choosing the Right Gameplay Mode]]** *(mobile only)*
+- **[[Choosing the Right Gameplay Mode]]** *(modern ports only)*
 - **[[Choosing the Right Difficulty Level]]**
 
 ## Playing
@@ -50,9 +50,9 @@ In addition, there are also several gameplay changes with the aim of reducing su
 ## Additional Information
 
 - **[[Features]]** — Main features of GnollHack
-- **[[GnollHack Account]]** — Top scores and bones sharing online *(mobile only)*
+- **[[GnollHack Account]]** — Top scores and bones sharing online *(modern ports only)*
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
-- **[[Tournaments]]** — How to participate in tournaments *(mobile only)*
+- **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
 - **[[Privacy Policy]]**
 - **[[Credits]]**
 
