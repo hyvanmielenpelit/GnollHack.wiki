@@ -33,7 +33,7 @@ In addition, there are also several gameplay changes with the aim of reducing su
 
 - **[[Download]]** — Downloading GnollHack and installation instructions
 - **[[Troubleshooting]]** — How to solve various technical problems
-- **[[Tutorials]]** _(for keyboard-based versions)_
+- **[[Tutorials]]** _(for legacy ports)_
 - **[[Choosing the Right Gameplay Mode]]** *(modern ports only)*
 - **[[Choosing the Right Difficulty Level]]**
 
