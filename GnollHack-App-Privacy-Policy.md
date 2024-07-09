@@ -15,7 +15,7 @@ GnollHack app does not collect any data with the default settings.
 
 ### Post Game Status
 
-If you enable **Post Game Status** in the settings, the game will post the following data to the #player-log channel of the GnollHack Discord server, or another Discord server and channel specified by the user.
+If you enable **Post Game Status** in the settings, the game will post the following data to the **#player-log channel of the GnollHack Discord server**, or another Discord server and channel specified by the user.
 
 #### Regular Event
 
