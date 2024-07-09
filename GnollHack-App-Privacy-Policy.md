@@ -89,6 +89,24 @@ If the user registers a GnollHack account and types the login information to the
 - Number of the game crashes
 - Plain text dumplog
 - HTML dumplog
+- GnollHack account user name
+- GnollHack account password
+
+### Bones Sharing
+
+If you have **Allow Ghost Levels** and **Share Bones Files** enabled in the settings and you have **GnollHack account** registered, the game may post the following data to the GnollHack account server upon a death of a character:
+- Bones file
+- Difficulty level
+- Allowed users for bones sharing
+- Game version number
+- Game version compatibility number
+- Operating system name
+- Operating system version number
+- Game port name
+- Game port version
+- Game port build number
+- GnollHack account user name
+- GnollHack account password
 
 ### Send Diagnostic Data
 
