@@ -15,7 +15,7 @@ GnollHack app does not collect any data with the default settings.
 
 ### Post Game Status
 
-If you enable **Post Game Status** in the settings, the game will post the following data to the **#player-log channel of the GnollHack Discord server**, or another Discord server and channel specified by the user.
+If you enable **Post Game Status** in the settings, the game will post the following data to the public **#player-log channel of the GnollHack Discord server**, or another Discord server and channel specified by the user.
 
 #### Regular Event
 
@@ -27,7 +27,7 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 - Account name, if registered
 - Port version and port letter
 
-#### Death
+#### Character Death
 
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
@@ -40,9 +40,24 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 - Plain text dumplog
 - HTML dumplog
 
+#### Game Saved or Loaded
+
+Additionally, the game will post the following data to the private **diagnostics channel of the GnollHack Discord** server.
+
+- Character name
+- Character stats, including role, race, gender, alignment, and experience level
+- Event description
+- Turn count and time elapsed
+- Difficulty level
+- Account name, if registered
+- Saved game code
+- Port version and port letter
+
 ### GnollHack Account
 
-If the user registers a **GnollHack account** and types the login information to the app, the following data will be posted to the **GnollHack Account server** upon the death of a character:
+If the user registers a **GnollHack account** and types the login information to the app, the following data will be posted to the **GnollHack Account server**.
+
+#### Character Death
 
 - Game version number
 - Game edit level
@@ -95,6 +110,7 @@ If the user registers a **GnollHack account** and types the login information to
 ### Bones Sharing
 
 If you have **Allow Ghost Levels** and **Share Bones Files** enabled in the settings and you have a **GnollHack account** registered, the game may post the following data to the GnollHack account server upon a death of a character:
+
 - Bones file
 - Difficulty level
 - Allowed users for bones sharing
@@ -110,18 +126,7 @@ If you have **Allow Ghost Levels** and **Share Bones Files** enabled in the sett
 
 ### Send Diagnostic Data
 
-If **Send Diagnostic Data** is enabled in the settings, the game will post the following data to the diagnostics channel of the GnollHack Discord server.
-
-#### Game Saved or Loaded
-
-- Character name
-- Character stats, including role, race, gender, alignment, and experience level
-- Event description
-- Turn count and time elapsed
-- Difficulty level
-- Account name, if registered
-- Saved game code
-- Port version and port letter
+If **Send Diagnostic Data** is enabled in the settings, the game will post the following data to the private **diagnostics channel of the GnollHack Discord** server.
 
 #### Regular Event
 
@@ -133,7 +138,7 @@ If **Send Diagnostic Data** is enabled in the settings, the game will post the f
 - Account name, if registered
 - Port version and port letter
 
-#### Death
+#### Character Death
 
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
