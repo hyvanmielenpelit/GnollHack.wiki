@@ -110,8 +110,8 @@ If the user registers a **GnollHack account** and types the login information to
 - Number of the game crashes
 - Plain text dumplog
 - HTML dumplog
-- GnollHack account user name
-- GnollHack account password
+- GnollHack account user name 
+- GnollHack account password *(This will not be saved to the database; it is used for logging in only.)*
 
 ### 2.3. Bones Sharing
 
@@ -128,7 +128,7 @@ If you have **Allow Ghost Levels** and **Share Bones Files** enabled in the sett
 - Game port version
 - Game port build number
 - GnollHack account user name
-- GnollHack account password
+- GnollHack account password *(This will not be saved to the database; it is used for logging in only.)*
 
 ### 2.4. Send Diagnostic Data
 
