@@ -93,7 +93,7 @@ If the user registers a GnollHack account and types the login information to the
 
 ### Send Diagnostic Data
 
-If send diagnostic data is enabled, the game will post the following data to the diagnostics channel of the GnollHack Discord server.
+If **Send Diagnostic Data** is enabled in the settings, the game will post the following data to the diagnostics channel of the GnollHack Discord server.
 
 #### Game Saved or Loaded
 
