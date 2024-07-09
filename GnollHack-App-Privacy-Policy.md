@@ -19,7 +19,6 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 
 #### Regular Event
 
-The posted data contains normally:
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
 - Event description
@@ -30,7 +29,6 @@ The posted data contains normally:
 
 #### Death
 
-If the character dies, the following data will be posted:
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
 - Score
@@ -108,7 +106,6 @@ If **Send Diagnostic Data** is enabled in the settings, the game will post the f
 
 #### Regular Event
 
-The posted data contains normally:
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
 - Event description
@@ -119,7 +116,6 @@ The posted data contains normally:
 
 #### Death
 
-If the character dies, the following data will be posted:
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
 - Score
