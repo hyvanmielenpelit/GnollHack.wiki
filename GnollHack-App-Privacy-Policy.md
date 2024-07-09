@@ -1,0 +1,86 @@
+## Disclaimer
+
+This Privacy Policy pertains to the following ports of GnollHack:
+- Android port, available on the Google Play Store
+- iOS port, available on the Apple App Store
+- Modern Windows port, available on the Microsoft Store
+
+## Collection of Data
+
+### General
+
+GnollHack app does not collect any data with the default settings.
+
+### Optional Settings
+
+#### Post Game Status
+
+If you enable **Post Game Status** in the settings, the game will post the following data to the #player-log channel of the GnollHack Discord server, or another Discord server and channel specified by the user. The data contains:
+- Character name
+- Character stats, including role, race, gender, alignment, and experience level
+- Event description
+- Turn count and time elapsed
+- Difficulty level
+- Account name, if registered
+- Port version and port letter
+
+If the character dies, the following data will be posted:
+- Character name
+- Character stats, including role, race, gender, alignment, and experience level
+- Score
+- Turn count and time elapsed
+- Death reason
+- Difficulty level
+- Account name, if registered
+- Port version and port letter
+- Plain text dumplog
+- HTML dumplog
+
+#### GnollHack Account
+
+If the user registers a GnollHack account and types the login information to the app, the following data will be posted to the GnollHack Account server:
+- Game version number
+- Game edit level
+- Plarform
+- Platform version
+- Port
+- Port version
+- Port build
+- Score
+- Dungeon number of death location
+- Dungeon level of death location
+- Deepest dungeon level visited-
+- Hit points
+- Maximum hit ponts
+- Number of deaths
+- Death date
+- Birth date
+- Local user ID
+- Role
+- Race
+- Gender
+- Alignment
+- Account name
+- Character name
+- Death reason
+- Condition while death happened
+- Conduct number (flags)
+- Turn count
+- Achievement number (flags)
+- Achievements as a comma-separated list
+- Conducts as a comma-separated list
+- Real time elapsed
+- Start time
+- Start time in UTC time zone
+- End time
+- End time in UTC time zone
+- Starting gender
+- Starting alignment
+- Flags
+- Difficulty
+- Game mode
+- If game is eligible for scoring
+- If tournament mode is enabled
+- Number of the game crashes
+- Plain text dumplog
+- HTML dumplog
