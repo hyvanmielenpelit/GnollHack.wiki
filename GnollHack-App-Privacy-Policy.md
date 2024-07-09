@@ -139,6 +139,7 @@ If **Send Diagnostic Data** is enabled in the settings, the game will post the f
 - Version display number
 - Port backend name
 - Port backend version number
-- Computer name
-- Computer RAM
-- Computer free disk space and total disk space
+- Device name
+- Device RAM
+- Device free storage space
+- Device total storage space
