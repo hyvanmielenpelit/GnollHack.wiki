@@ -42,7 +42,7 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 
 ### GnollHack Account
 
-If the user registers a GnollHack account and types the login information to the app, the following data will be posted to the GnollHack Account server upon the death of the character:
+If the user registers a GnollHack account and types the login information to the app, the following data will be posted to the GnollHack Account server upon the death of a character:
 
 - Game version number
 - Game edit level
