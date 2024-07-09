@@ -15,9 +15,13 @@ GnollHack app does not collect any data with the default settings.
 
 ### Post Game Status
 
-If you enable **Post Game Status** in the settings, the game will post the following data to the public **#player-log channel of the GnollHack Discord server**, or another Discord server and channel specified by the user.
+If you enable **Post Game Status** in the settings, the following data will be posted.
 
-#### Regular Event
+#### Data to Public #player-log Channel of GnollHack Discord Server
+
+The game will post the following data to the public **#player-log channel of the GnollHack Discord server**, or another Discord server and channel specified by the user.
+
+##### Regular Event
 
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
@@ -27,7 +31,7 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 - Account name, if registered
 - Port version and port letter
 
-#### Character Death
+##### Character Death
 
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
@@ -40,9 +44,11 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 - Plain text dumplog
 - HTML dumplog
 
-#### Game Saved or Loaded
+#### Data to Private Diagnostics Channel of the GnollHack Discord Server
 
 Additionally, the game will post the following data to the private **diagnostics channel of the GnollHack Discord** server.
+
+##### Game Saved or Loaded
 
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
