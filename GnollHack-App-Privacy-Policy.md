@@ -130,8 +130,6 @@ If **Send Diagnostic Data** is enabled in the settings, the game will post the f
 
 #### Error
 
-If an error occurs, the following data will be posted:
-
 - Error type (e.g. Impossible or Panic)
 - Error description
 - Port version
