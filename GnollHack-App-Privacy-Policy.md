@@ -1,19 +1,19 @@
-## Disclaimer
+# Disclaimer
 
 This Privacy Policy pertains to the following ports of GnollHack:
 - Android port, available on the Google Play Store
 - iOS port, available on the Apple App Store
 - Modern Windows port, available on the Microsoft Store
 
-## Collection of Data
+# Collection of Data
 
-### General
+## General
 
 GnollHack app does not collect any data with the default settings.
 
-### Optional Settings
+## Optional Settings
 
-#### Post Game Status
+### Post Game Status
 
 If you enable **Post Game Status** in the settings, the game will post the following data to the #player-log channel of the GnollHack Discord server, or another Discord server and channel specified by the user. The data contains:
 - Character name
@@ -36,7 +36,7 @@ If the character dies, the following data will be posted:
 - Plain text dumplog
 - HTML dumplog
 
-#### GnollHack Account
+### GnollHack Account
 
 If the user registers a GnollHack account and types the login information to the app, the following data will be posted to the GnollHack Account server:
 - Game version number
