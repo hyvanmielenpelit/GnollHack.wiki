@@ -15,7 +15,11 @@ GnollHack app does not collect any data with the default settings.
 
 ### Post Game Status
 
-If you enable **Post Game Status** in the settings, the game will post the following data to the #player-log channel of the GnollHack Discord server, or another Discord server and channel specified by the user. The data contains:
+If you enable **Post Game Status** in the settings, the game will post the following data to the #player-log channel of the GnollHack Discord server, or another Discord server and channel specified by the user.
+
+#### Regular Event
+
+The posted data contains normally:
 - Character name
 - Character stats, including role, race, gender, alignment, and experience level
 - Event description
@@ -23,6 +27,8 @@ If you enable **Post Game Status** in the settings, the game will post the follo
 - Difficulty level
 - Account name, if registered
 - Port version and port letter
+
+#### Death
 
 If the character dies, the following data will be posted:
 - Character name
@@ -49,7 +55,7 @@ If the user registers a GnollHack account and types the login information to the
 - Score
 - Dungeon number of death location
 - Dungeon level of death location
-- Deepest dungeon level visited-
+- Deepest dungeon level visited
 - Hit points
 - Maximum hit ponts
 - Number of deaths
@@ -84,3 +90,60 @@ If the user registers a GnollHack account and types the login information to the
 - Number of the game crashes
 - Plain text dumplog
 - HTML dumplog
+
+### Send Diagnostic Data
+
+If send diagnostic data is enabled, the game will post the following data to the diagnostics channel of the GnollHack Discord server.
+
+#### Game Saved or Loaded
+
+- Character name
+- Character stats, including role, race, gender, alignment, and experience level
+- Event description
+- Turn count and time elapsed
+- Difficulty level
+- Account name, if registered
+- Saved game code
+- Port version and port letter
+
+#### Regular Event
+
+The posted data contains normally:
+- Character name
+- Character stats, including role, race, gender, alignment, and experience level
+- Event description
+- Turn count and time elapsed
+- Difficulty level
+- Account name, if registered
+- Port version and port letter
+
+#### Death
+
+If the character dies, the following data will be posted:
+- Character name
+- Character stats, including role, race, gender, alignment, and experience level
+- Score
+- Turn count and time elapsed
+- Death reason
+- Difficulty level
+- Account name, if registered
+- Port version and port letter
+- Plain text dumplog
+- HTML dumplog
+
+#### Error
+
+If an error occurs, the following data will be posted:
+
+- Error type (e.g. Impossible or Panic)
+- Error description
+- Port version
+- Port letter
+- Version number
+- Edit level
+- Version display number
+- Port backend name
+- Port backend version number
+- Computer name
+- Computer RAM
+- Computer free disk space and total disk space
