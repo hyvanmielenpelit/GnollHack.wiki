@@ -8,7 +8,7 @@ Windows 10 October 2018 Update (Version 1809, OS build 17763)
 
 ### Minimum Hardware Requirements
 
-- 8 GB RAM
+- 6 GB RAM
 - 1.5 GB free disk space
 - 5th generation Intel Core processor (2015) or later 
 - Mouse or Touch Screen
