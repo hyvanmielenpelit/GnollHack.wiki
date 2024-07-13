@@ -163,7 +163,7 @@ The character will move at 1/8 speed.
 ### Symbol
 ![status_overloaded](https://github.com/user-attachments/assets/b423639e-c10d-4e10-87f1-51876b2d9af0)
 ### Effect
-You cannot move.
+The character cannot move.
 
 
 # Hunger Statuses
