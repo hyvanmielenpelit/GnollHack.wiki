@@ -12,6 +12,7 @@
 ## Character Stats
 * [[Attribute Scores]] — Learn about what strength, dexterity, constitution, intelligence, wisdom, and charisma do.
 * [[Skills]] — Learn about skills in GnollHack.
+* [[Conditions]] — Learn what different conditions that are displayed in the status bar mean.
 
 ## Items
 
