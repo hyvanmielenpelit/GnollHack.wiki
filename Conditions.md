@@ -57,7 +57,7 @@ The character sees things as random monsters and items.
 ### Symbol
 ![condition_lev](https://github.com/user-attachments/assets/4b33a9cd-f8b7-4f9d-9ca1-dcfdc8c4929b)
 ### Effect
-Character levitates in the air and cannot reach ground. Firing a missile weapon will make the character to move in the opposite direction.
+The character levitates in the air and cannot reach ground. Firing a missile weapon will make the character to move in the opposite direction.
 
 ## Lycanthropy
 ### Symbol
@@ -136,10 +136,8 @@ The character will die in 10–19 turns.
 ## Burdened
 ### Symbol
 ![status_burdened](https://github.com/user-attachments/assets/17d028e7-89b0-4791-af81-e5db58fb3132)
-
 ### Effect
 The character moves at 3/4 speed.
-
 
 ## Stressed
 ### Symbol
