@@ -1,3 +1,4 @@
+# General Conditions
 ## Blind
 
 ### Symbol
@@ -8,6 +9,7 @@
 
 The character cannot see, except via blind telepathy.
 
+
 ## Cancelled
 ### Symbol
 ![condition_cancl](https://github.com/user-attachments/assets/e6c7d92c-f70c-46cf-90ae-f930cfa23af7)
@@ -15,6 +17,7 @@ The character cannot see, except via blind telepathy.
 ### Effect
 
 The character cannot cast spells or use wands.
+
 
 ## Confused
 ### Symbol
@@ -24,12 +27,14 @@ The character cannot cast spells or use wands.
 
 The character may move in a random direction. The character will also miscast spells and misread scrolls.
 
+
 ## Deaf
 ### Symbol
 ![condition_deaf](https://github.com/user-attachments/assets/0a89f2fa-b6cb-4b39-b7dc-99d3ae1b5115)
 
 ### Effect
 The character cannot hear. Sounds dependent on hearing will stop playing as long as the character is deaf.
+
 
 ## Fear
 ### Symbol
@@ -38,12 +43,14 @@ The character cannot hear. Sounds dependent on hearing will stop playing as long
 ### Effect (Monsters Only)
 The monster will flee.
 
+
 ## Flying
 ### Symbol
 ![condition_fly](https://github.com/user-attachments/assets/330dabae-d94e-4534-9a28-86515f76fe9c)
 
 ### Effect
 The character flies but can also access items on the ground, opposite to levitation.
+
 
 ## Food Poisoning
 ### Symbol
@@ -52,12 +59,14 @@ The character flies but can also access items on the ground, opposite to levitat
 ### Effect
 The character will die in 10–19 turns.
 
+
 ## Grabbed
 ### Symbol
 ![condition_foodpois](https://github.com/user-attachments/assets/1cfaeeb5-54a7-4e51-a58b-034d39100739)
 
 ### Effect
 The character cannot move away from the grabbing monster. An attempt to do so wastes a turn.
+
 
 ## Hallucinating
 ### Symbol
@@ -66,6 +75,7 @@ The character cannot move away from the grabbing monster. An attempt to do so wa
 ### Effect
 The character sees things as random monsters and items.
 
+
 ## Levitating
 ### Symbol
 ![condition_lev](https://github.com/user-attachments/assets/4b33a9cd-f8b7-4f9d-9ca1-dcfdc8c4929b)
@@ -73,11 +83,13 @@ The character sees things as random monsters and items.
 ### Effect
 Character levitates in the air and cannot reach ground. Firing a missile weapon will make the character to move in the opposite direction.
 
+
 ## Lycanthropy
 ### Symbol
 ![condition_lyca](https://github.com/user-attachments/assets/0556c81e-b08e-4791-a1a7-846fa5f161f5)
 ### Effect
 The character is infected with lycanthropy, making him or her into a were-animal, which turns into the animal form at random times. In the wereform, the character can summon animals of the same kind for help.
+
 
 ## Mummy Rot
 ### Symbol
@@ -85,11 +97,13 @@ The character is infected with lycanthropy, making him or her into a were-animal
 ### Effect
 The character is infected with mummy rot, which prevents the character from healing and reduces his or her constitution and charisma over time.
 
+
 ## Paralyzed
 ### Symbol
 ![condition_paral](https://github.com/user-attachments/assets/20a20358-053b-41b7-80eb-1075f7f07bae)
 ### Effect
 The character cannot move or act.
+
 
 ## Riding
 ### Symbol
@@ -97,11 +111,13 @@ The character cannot move or act.
 ### Effect
 The character is riding on a steed, effectively moving at the speed of the steed.
 
+
 ## Sleeping
 ### Symbol
 ![condition_sleep](https://github.com/user-attachments/assets/52436846-7a12-44aa-8feb-5a22ec7786b5)
 ### Effect
 The character is asleep, not being able to move or act.
+
 
 ## Sliming
 ### Symbol
@@ -109,11 +125,13 @@ The character is asleep, not being able to move or act.
 ###
 The character will turn into a green slime in nine turns. This will effectively kill the character and end the game. It's not a polymorph form.
 
+
 ## Slowed
 ### Symbol
 ![condition_slow](https://github.com/user-attachments/assets/2cdd62a2-7a13-449a-b74f-9e07e9b30084)
 ### Effect
 The character's speed is reduced by 1/3.
+
 
 ## Stoning
 ### Symbol
@@ -122,11 +140,13 @@ The character's speed is reduced by 1/3.
 ### Effect
 The character will turned into stone in 1 turn.
 
+
 ## Strangulation
 ### Symbol
 ![condition_strngl](https://github.com/user-attachments/assets/0d6a1238-534b-4f93-a468-5f062c1cbaf1)
 ### Effect
 The character will die in 6 turns, unless you are in a non-breathing polymorph form.
+
 
 ## Stun
 ### Symbol
@@ -135,14 +155,76 @@ The character will die in 6 turns, unless you are in a non-breathing polymorph f
 ### Effect
 The character can't move or act straight. If he or she tries to move or do something requiring a direction, a random direction will be chosen for the action.
 
+
 ## Suffocating
 ### Symbol
 ![condition_suffoc](https://github.com/user-attachments/assets/4955dcfa-63ad-4a77-a11a-af57fa7ec3ce)
 ### Effect
 The character will die in 6 turns.
 
+
 ## Terminal Illness
 ### Symbol
 ![condition_termill](https://github.com/user-attachments/assets/65efae64-a3a4-4fba-9b7e-05e1fbe1c534)
 ### Effect
 The character will die in 10–19 turns.
+
+
+# Encumbrance
+## Burdened
+### Symbol
+![status_burdened](https://github.com/user-attachments/assets/17d028e7-89b0-4791-af81-e5db58fb3132)
+
+### Effect
+The character moves at 3/4 speed.
+
+
+## Stressed
+### Symbol
+![status_stressed](https://github.com/user-attachments/assets/10ec4b42-9977-4ce8-934c-2ce69c56cbc3)
+### Effect
+The character will move at 1/2 speed.
+
+## Strained
+### Symbol
+![status_strained](https://github.com/user-attachments/assets/e61c03ff-2de3-4322-87df-9d09f6583efd)
+### Effect
+The character will move at 1/4 speed.
+
+## Overtaxed
+### Symbol
+![status_overtaxed](https://github.com/user-attachments/assets/7c27b5db-ceec-4e4d-a7d7-e9b8547774b1)
+### Effect
+The character will move at 1/8 speed.
+
+## Overloaded
+### Symbol
+![status_overloaded](https://github.com/user-attachments/assets/b423639e-c10d-4e10-87f1-51876b2d9af0)
+### Effect
+You cannot move.
+
+
+# Hunger Statuses
+## Hungry
+### Symbol
+![status_hungry](https://github.com/user-attachments/assets/edc02c74-0581-4059-a54a-82bfc79f9508)
+### Effect
+No effect.
+
+## Weak
+### Symbol
+![status_weak](https://github.com/user-attachments/assets/8cf9475d-b999-457c-a397-5ca66ea63cfb)
+### Effect
+The character's strength is decreased.
+
+## Fainting
+### Symbol
+![status_faint](https://github.com/user-attachments/assets/e15c35ac-b806-4063-8e32-4e6b095d4c0c)
+### Effect
+The character has a chance of temporary paralysis.
+
+## Satiated
+### Symbol
+![status_satiated](https://github.com/user-attachments/assets/81d8f8d9-276a-4caa-a7ed-c872ca486014)
+### Effect
+No effect.
