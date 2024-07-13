@@ -92,7 +92,7 @@ The character is asleep, not being able to move or act.
 ## Sliming
 ### Symbol
 ![condition_slime](https://github.com/user-attachments/assets/43f57413-c885-42c5-8662-cbb53c8ec925)
-###
+### Effect
 The character will turn into a green slime in nine turns. This will effectively kill the character and end the game. It's not a polymorph form.
 
 ## Slowed
