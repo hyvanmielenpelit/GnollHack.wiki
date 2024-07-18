@@ -22,7 +22,7 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 - Sounds
 - Music
 - Voice Overs
-- Cross-platform support for modern OSs: Android and iOS
+- Cross-platform support: Android, iOS, and Windows
 - Mobile touch-based UI on Android and iOS
 - Modern UI for Windows desktop, supporting touch, mouse, and keyboard
 
