@@ -35,3 +35,9 @@ GnollHackM is the .NET MAUI version of GnollHack.
 3. Build `GnollHackM`, which is the .NET MAUI version of GnollHack, using [appropriate build instructions](https://github.com/hyvanmielenpelit/GnollHack/wiki/Development-Information#net-maui).
 
 This builds the .NET MAUI version of the game. You need to repeat this step whenever you change things in XAML or the managed C# code.
+
+## Remarks
+
+### Changing Solution Configuration
+
+If you change the solution configuration between **Debug** and **Release**, you need to rebuild both **GnollHack** solution and **GnollHackM** solution with the appropriate solution configuratoin. This is because you need appropriately built libraries for the **GnollHackM** solution from the **GnollHack** solution. So, you need to build the **GnollHack** solution first and then the **GnollHackM** solution.
