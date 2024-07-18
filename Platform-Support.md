@@ -9,7 +9,7 @@
 
 ## Modern Desktop GUI _(new)_
 
-* Windows _(Coming soon)_
+* Windows
 * macOS _(Coming later this year)_
 * Touch, mouse, and keyboard support
 
