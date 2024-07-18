@@ -26,7 +26,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ## Modern Windows
 
-<p><a href="https://apps.microsoft.com/store/detail/9P6SBLH8ZR41?cid=DevShareMCLPCS"><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80"></a></p>
+<p><a href="https://apps.microsoft.com/store/detail/9P6SBLH8ZR41"><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80"></a></p>
 
 **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
 
