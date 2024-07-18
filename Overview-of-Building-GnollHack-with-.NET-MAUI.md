@@ -40,4 +40,7 @@ This builds the .NET MAUI version of the game. You need to repeat this step when
 
 ### Changing Solution Configuration
 
-If you change the solution configuration between **Debug** and **Release**, you need to rebuild both **GnollHack** solution and **GnollHackM** solution with the appropriate solution configuratoin. This is because you need appropriately built libraries for the **GnollHackM** solution from the **GnollHack** solution. So, you need to build the **GnollHack** solution first and then the **GnollHackM** solution.
+If you change the solution configuration between **Debug** and **Release**, you need to rebuild both **GnollHack** solution and **GnollHackM** solution with the appropriate solution configuration. This is because you need appropriately built libraries for the **GnollHackM** solution from the **GnollHack** solution. So, you need to:
+
+1. Build the **GnollHack** solution first.
+2. Then, build the **GnollHackM** solution.
