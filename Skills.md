@@ -7,6 +7,7 @@ Combat skills give different kinds of bonuses to combat.
 ### Full Cost Skills
 
 - [[Dual wielding]]
+- [[Thrown weapon]]
 - [[Two-handed weapon]]
 - [[Wand|Wand (Skill)]]
 
@@ -40,7 +41,6 @@ Weapon skills give bonuses to hit and to damage as well as increase the chance o
 - [[Quarterstaff|Quarterstaff (Skill)]]
 - [[Sling|Sling (Skill)]]
 - [[Sword|Sword (Skill)]]
-- [[Thrown weapon]]
 - [[Thrusting weapon]]
 - [[Whip|Whip (Skill)]]
 
