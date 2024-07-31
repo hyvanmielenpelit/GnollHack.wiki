@@ -13,6 +13,56 @@ You can download old **APKs** and **AABs** here. If this page is missing the ver
 
 # Releases
 
+## Version 1.73
+
+### Information
+
+- **GnollHack Library Version:** 4.2.0 Build 3
+- **Android Version Code:** 129
+- **Release Date:** 30th July, 2024
+
+### Download
+
+- **APK** — [129.apk](https://drive.google.com/file/d/1NtgJO8RuW5mwC8B6yxxex_gd9cTFfRSr/view?usp=sharing)
+
+
+## Version 1.72
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 55
+- **Android Version Code:** 128
+- **Release Date:** 1st July, 2024
+
+### Download
+
+- **APK** — [128.apk](https://drive.google.com/file/d/1NpQDIbDU-0gZWqcwR4n7-zphv7j5eSu_/view?usp=sharing)
+
+## Version 1.71
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 54
+- **Android Version Code:** 127
+- **Release Date:** 1st June, 2024
+
+### Download
+
+- **APK** — [127.apk](https://drive.google.com/file/d/1Nnh9bNYllnSnFmLBcZ5IFyPrsZzRp88B/view?usp=sharing)
+
+
+## Version 1.70
+
+### Information
+
+- **GnollHack Library Version:** 4.1.3 Build 53
+- **Android Version Code:** 126
+- **Release Date:** 28th May, 2024
+
+### Download
+
+- **APK** — [126.apk](https://drive.google.com/file/d/1NjorR42qnM-P20svzbKud8ckRjFjFMzM/view?usp=sharing)
+
 ## Version 1.42
 
 ### Information
