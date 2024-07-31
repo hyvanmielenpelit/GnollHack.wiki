@@ -10,7 +10,7 @@
 - **Base armor class bonus:** -1
 - **Magic cancellation:**     +0
 - **Spell casting penalty:**  +0% (somatic spells only)
-- **Safe enchantable level:** +3 or below
+- **Safe enchantable level:** +10 or below
 
 ## Conferred powers
 1. Very fast speed when worn
