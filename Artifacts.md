@@ -16,6 +16,7 @@ GnollHack has the following artifacts:
 * [[Howling Flail]]
 * [[Magicbane]]
 * [[Mattock of the Titans]]
+* [[Maul of the Titans]]
 * [[Mjollnir]]
 * [[Mournblade]] — Twin blade to Stormbringer
 * [[Ogresmasher]]
