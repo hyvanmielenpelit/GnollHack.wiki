@@ -1,6 +1,6 @@
 ## Windowed Mode
 
-- **Windowed Mode** in the settings allows you to switch between the full-screen mode and windowed mode.
+**Windowed Mode** in the settings allows you to switch between the full-screen mode and windowed mode.
 
 ## Quick Actions for Right and Middle Mouse Buttons
 
