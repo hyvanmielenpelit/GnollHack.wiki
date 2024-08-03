@@ -32,6 +32,7 @@ In addition, there are also several gameplay changes with the aim of reducing su
 ## Getting Started
 
 - **[[Download]]** — Downloading GnollHack and installation instructions
+- **[[Save Game Compatibility]]** — Check which patches are compatible with each other
 - **[[Troubleshooting]]** — How to solve various technical problems
 - **[[Tutorials]]** _(for legacy ports)_
 - **[[Choosing the Right Gameplay Mode]]** *(modern ports only)*
@@ -42,7 +43,6 @@ In addition, there are also several gameplay changes with the aim of reducing su
 ![DungeonsOfDoom-4k-rounded-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/202613eb-6f1a-474c-8783-f610402241b4)
 
 - **[[Gameplay Information]]** — Everything from items to monsters
-- **[[Save Game Compatibility]]** — Check which patches are compatible with each other
 
 ## Settings
 
