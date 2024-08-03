@@ -1,12 +1,18 @@
-## Windowed mode
+## Windowed Mode
 
 - **Windowed Mode** in the settings allows you to switch between the full-screen mode and windowed mode.
 
 ## Quick Actions for Right and Middle Mouse Buttons
 
-- **Right Mouse Button** and **Middle Mouse Button** in the settings allow you to set a quick action for the buttons.
-- You can set **Quick Spell** in the cast menu. That spell will be cast when **Cast** at the clicked target using the appropriate mouse button.
-- You can set **Quick Wand** in the item action screen of the inventory menu. The wand will be zapped at the clicked target using the appropriate mouse button.
+**Right Mouse Button** and **Middle Mouse Button** in the settings allow you to set a quick action for the buttons.
+
+### Quick Spell
+
+You can set **Quick Spell** in the cast menu. That spell will be cast when **Cast** at the clicked target using the appropriate mouse button.
+
+### Quick Wand
+
+You can set **Quick Wand** in the item action screen of the inventory menu. The wand will be zapped at the clicked target using the appropriate mouse button.
 
 ## Right Click in the Menus is Equal to Long Tap
 
