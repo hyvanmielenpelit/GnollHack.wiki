@@ -24,4 +24,4 @@ You can right click in various menu screens to invoke the long tapping behavior.
 
 ## Desktop Buttons
 
-**Desktop Buttons** option in the settings will show the **Stats^^ and **Equipment** buttons in the lower left and lower right corners of the screen. On mobile or when Desktop Buttons is disabled, you access these buttons by tapping the upper left and upper right corners of the screen.
+**Desktop Buttons** option in the settings will show the **Stats** and **Equipment** buttons in the lower left and lower right corners of the screen. On mobile or when Desktop Buttons is disabled, you access these buttons by tapping the upper left and upper right corners of the screen.
