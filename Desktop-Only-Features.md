@@ -6,13 +6,17 @@
 
 **Right Mouse Button** and **Middle Mouse Button** in the settings allow you to set a quick action for the buttons.
 
-### Quick Spell
+### Cast Quick Spell
 
-You can set **Quick Spell** in the cast menu. That spell will be cast when **Cast** at the clicked target using the appropriate mouse button.
+When you set **Cast** to a mouse button, you can cast a quick spell at a target using it.
 
-### Quick Wand
+You can set **Quick Spell** in the cast menu.
 
-You can set **Quick Wand** in the item action screen of the inventory menu. The wand will be zapped at the clicked target using the appropriate mouse button.
+### Zap Quick Wand
+
+When you set **Zap** to a mouse button, you can zap a quick wand at a target using it.
+
+You can set **Quick Wand** in the item action screen of the inventory menu.
 
 ## Right Click in the Menus is Equal to Long Tap
 
