@@ -29,7 +29,7 @@
 | w | Wield a weapon | W | Wear | Alt-v | GnollHack library info | Ctrl-w | Level teleport _(wizard mode only)_ |
 | x | Swap weapons | X | Mix spells | Alt-x | Examine | Ctrl-x | Dual weapon mode |
 | y |  | Y |  | Alt-y |  | Ctrl-y | Yell for pets |
-| z | Zap | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
+| z | Zap wand | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
 
 <sup>1</sup>: Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
 
