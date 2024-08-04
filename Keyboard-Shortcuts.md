@@ -4,7 +4,7 @@
 
 | Key | Key Command | Shift + Key | Shift + Key Command | Alt + Key | Alt + Key Command | Ctrl + Key | Ctrl + Key Command |
 | :-: | :------ | :-: | :---------- | :-: | :--------- | :-: | :-------- |
-| a | Apply | A | Abilities | Alt-a | Adjust | Ctrl-a | Repeat |
+| a | Apply | A | Abilities (status screen) | Alt-a | Adjust | Ctrl-a | Repeat |
 | b | | B |  | Alt-b |  | Ctrl-b | Break |
 | c | Close door | C | Chat | Alt-c | Commands menu | Ctrl-c | Break |
 | d | Drop | D | Drop multiple | Alt-d | Dip | Ctrl-d | Kick |
