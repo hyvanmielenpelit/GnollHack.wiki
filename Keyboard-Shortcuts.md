@@ -18,7 +18,7 @@
 | l | Loot | L | Look | Alt-l | Loot | Ctrl-l | Light/Snuff out |
 | m | Move mode — Rush | M | Move mode — Run | Alt-m | Use monster ability | Ctrl-m |  |
 | n | Number of actions<sup>1</sup> | N | Name | Alt-n | Name| Ctrl-n | Annotate dungeon level |
-| o | Open door | O | Options | Alt-o | Offer a sacrifice | Ctrl-o | Dungeon overview |
+| o | Open door | O | Options | Alt-o | Offer sacrifice | Ctrl-o | Dungeon overview |
 | p | Pay bill | P | Put on | Alt-p | Pray | Ctrl-p |  |
 | q | Drink (quaff) | Q | Quiver | Alt-q | Quit | Ctrl-q |  |
 | r | Read | R | Remove | Alt-r | Rub | Ctrl-r | Redraw screen |
