@@ -15,12 +15,19 @@
 | k | Kick | K |  | Alt-k | Vanquished creatures | Ctrl-k |  |
 | l | Loot | L | Look | Alt-l | Loot | Ctrl-l | Light/Snuff out |
 | m | Move mode — Rush | M | Move mode — Run | Alt-m | Use monster ability | Ctrl-m |  |
-| n | Number of actions | N | Name | Alt-n | Name| Ctrl-n | Annotate dungeon level |
+| n | Number of actions<sup>1</sup> | N | Name | Alt-n | Name| Ctrl-n | Annotate dungeon level |
 | o | Open door | O | Options | Alt-o | Offer a sacrifice | Ctrl-o | Dungeon overview |
-| p | Pay | P | Put on | Alt-p | Pray | Ctrl-p |  |
+| p | Pay a bill | P | Put on | Alt-p | Pray | Ctrl-p |  |
 | q | Drink (quaff) | Q | Quiver | Alt-q | Quit | Ctrl-q |  |
 | r | Read | R | Remove | Alt-r | Rub | Ctrl-r | Redraw screen |
 | s | Search | S | Skills | Alt-s | Save | Ctrl-s | Sit |
 | t | Throw | T | Take off | Alt-t | Take off many | Ctrl-t | Teleport |
 | u | Untrap | U |  | Alt-u | Untrap | Ctrl-u |  |
 | v | Version info | V | Game history info | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
+| w | Wield a weapon | W | Wear | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
+| x | Swap weapons | X | Mix spells | Alt-x | Examine | Ctrl-x | Dual weapon mode |
+| y |  | Y |  | Alt-y |  | Ctrl-y | Yell for pets |
+| z | Zap | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
+
+
+<sup>1</sup>: Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
