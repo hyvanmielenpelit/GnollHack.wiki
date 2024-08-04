@@ -1,3 +1,3 @@
-| Key | Command | Shift + key | Alt + key | Ctrl + key |
-| :-: | :------ | :---------- | :--------- | :-------- |
-| a   | Apply | Attributes| Adjust | Repeat |
+| Key | Key Command | Shift + Key | Shift + Key Command | Alt + Key Command | Ctrl + Key Command |
+| :-: | :------ | :-: | :---------- | :--------- | :-------- |
+| a   | Apply | A |Attributes| Adjust | Repeat |
