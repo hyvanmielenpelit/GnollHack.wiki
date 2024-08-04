@@ -13,7 +13,5 @@
 ## Material components - 60 castings
 1. a nugget of silver ore
 2. a holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 35.0
 ## Description
 Causes damage to demons and undead

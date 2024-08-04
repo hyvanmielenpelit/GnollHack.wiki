@@ -13,7 +13,5 @@
 ## Material components - 100 castings
 1. a pinch of sulfurous ash
 2. a piece of wood
-## Spell statistics
-1. Average damage is 17.5
 ## Description
 Shoots an exploding fireball

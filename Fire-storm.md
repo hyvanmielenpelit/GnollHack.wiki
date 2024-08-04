@@ -14,7 +14,5 @@
 1. a pinch of sulfurous ash
 2. a piece of wood
 3. a feather
-## Spell statistics
-1. Average damage is 35.0
 ## Description
 Conjures a storm of fire

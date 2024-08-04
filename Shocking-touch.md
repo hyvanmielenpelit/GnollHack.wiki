@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 50 castings
 1. a nugget of copper ore
-## Spell statistics
-1. Average damage is 28.0
 ## Description
 Causes the target to be jolted with electricity

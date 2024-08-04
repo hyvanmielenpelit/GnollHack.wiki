@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 50 castings
 1. a nugget of copper ore
-## Spell statistics
-1. Average damage is 17.5
 ## Description
 Shoots a ray of lightning

@@ -13,7 +13,5 @@
 ## Material components - 70 castings
 1. a nugget of iron ore
 2. a feather
-## Spell statistics
-1. Average damage is 28.0
 ## Description
 Conjures a storm of cold

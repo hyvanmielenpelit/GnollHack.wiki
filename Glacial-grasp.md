@@ -13,7 +13,5 @@
 ## Material components - 100 castings
 1. 2 nuggets of iron ore
 2. a sapphire
-## Spell statistics
-1. Average damage is 84.0
 ## Description
 Causes the target to suffer cold damage

@@ -12,7 +12,5 @@
 - **Components:** Verbal, Material
 ## Material components - 20 castings
 1. a pinch of sulfurous ash
-## Spell statistics
-1. Average damage is 44.0
 ## Description
 Projects a 3x3 fiery pillar of fire at target location

@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 15 castings
 1. a dart
-## Spell statistics
-1. Average damage is 9.0
 ## Description
 Shoots a ray of magic missiles

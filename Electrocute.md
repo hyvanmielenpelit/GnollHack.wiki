@@ -13,7 +13,5 @@
 ## Material components - 130 castings
 1. 2 nuggets of copper ore
 2. a turquoise stone
-## Spell statistics
-1. Average damage is 70.0
 ## Description
 Causes the target to be jolted with electricity

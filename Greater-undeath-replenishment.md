@@ -11,7 +11,5 @@
 ## Material components - 40 castings
 1. a mandrake root
 2. a heap of sporal powder
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Heals a target undead for 12d6 hit points

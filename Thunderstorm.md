@@ -13,7 +13,5 @@
 ## Material components - 40 castings
 1. a nugget of copper ore
 2. a feather
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Conjures a storm of lightning

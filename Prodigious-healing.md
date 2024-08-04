@@ -12,7 +12,5 @@
 ## Material components - 5 castings
 1. a ginseng root
 2. a healing mushroom
-## Spell statistics
-1. Average damage is 126.0
 ## Description
 Heals a target for 36d6 hit points

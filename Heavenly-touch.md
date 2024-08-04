@@ -12,7 +12,5 @@
 - **Components:** Verbal, Material
 ## Material components - 60 castings
 1. a nugget of silver ore
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Causes the target undead or demon to suffer celestial damage

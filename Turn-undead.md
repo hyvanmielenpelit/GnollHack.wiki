@@ -11,7 +11,5 @@
 - **Components:** Verbal, Material
 ## Material components - 10 castings
 1. a clove of garlic
-## Spell statistics
-1. Average damage is 0.0
 ## Description
 Damages undead creatures and makes them flee

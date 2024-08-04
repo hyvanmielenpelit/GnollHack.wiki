@@ -14,7 +14,5 @@
 ## Material components - 3 castings
 1. a noncursed nugget of silver ore
 2. a noncursed holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 84.0
 ## Description
 Destroys the target demon

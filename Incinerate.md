@@ -13,7 +13,5 @@
 ## Material components - 150 castings
 1. 2 pinches of sulfurous ash
 2. a ruby
-## Spell statistics
-1. Average damage is 56.0
 ## Description
 Causes the target to suffer fire damage

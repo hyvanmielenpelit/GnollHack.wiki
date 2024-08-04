@@ -12,7 +12,5 @@
 - **Components:** Verbal, Material
 ## Material components - 3 castings
 1. any type of arrow
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Shoots a magical arrow causing massive damage

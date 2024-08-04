@@ -13,7 +13,5 @@
 ## Material components - 40 castings
 1. a nugget of iron ore
 2. a heap of sporal powder
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Damages the monsters around you with cold

@@ -13,7 +13,5 @@
 ## Material components - 100 castings
 1. 2 nuggets of copper ore
 2. a turquoise stone
-## Spell statistics
-1. Average damage is 56.0
 ## Description
 Shoots a great ray of lightning

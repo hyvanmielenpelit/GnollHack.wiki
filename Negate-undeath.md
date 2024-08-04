@@ -15,7 +15,5 @@
 ## Material components - 4 castings
 1. a noncursed clove of garlic
 2. a noncursed holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 84.0
 ## Description
 Destroys the target undead

@@ -10,7 +10,5 @@
 - **Components:** Verbal, Material
 ## Material components - 40 castings
 1. a mandrake root
-## Spell statistics
-1. Average damage is 21.0
 ## Description
 Heals a target undead for 6d6 hit points

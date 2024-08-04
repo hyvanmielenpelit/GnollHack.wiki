@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 120 castings
 1. a nugget of platinum ore
-## Spell statistics
-1. Average damage is 21.0
 ## Description
 Damages the monsters around you with magic

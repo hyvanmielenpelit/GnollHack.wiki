@@ -13,7 +13,5 @@
 ## Material components - 70 castings
 1. a nugget of platinum ore
 2. a feather
-## Spell statistics
-1. Average damage is 56.0
 ## Description
 Conjures a storm of arcane energy

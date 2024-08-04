@@ -13,7 +13,5 @@
 ## Material components - 150 castings
 1. 2 pinches of sulfurous ash
 2. a ruby
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Shoots a great bolt of fire

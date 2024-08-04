@@ -14,7 +14,5 @@
 1. a nugget of mithril ore
 2. a feather
 3. a noncursed holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 126.0
 ## Description
 Conjures a great storm of celestial energy upon target

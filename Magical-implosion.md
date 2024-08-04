@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 140 castings
 1. a nugget of platinum ore
-## Spell statistics
-1. Average damage is 14.0
 ## Description
 Creates a magical implosion at the target

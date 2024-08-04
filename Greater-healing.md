@@ -11,7 +11,5 @@
 - **Components:** Verbal, Material
 ## Material components - 10 castings
 1. a healing mushroom
-## Spell statistics
-1. Average damage is 84.0
 ## Description
 Heals a target for 24d6 hit points

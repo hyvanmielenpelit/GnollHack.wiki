@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 60 castings
 1. a nugget of platinum ore
-## Spell statistics
-1. Average damage is 35.0
 ## Description
 Shoots a massive ray of magic missiles

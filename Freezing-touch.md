@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 40 castings
 1. a nugget of iron ore
-## Spell statistics
-1. Average damage is 35.0
 ## Description
 Causes the target to suffer cold damage

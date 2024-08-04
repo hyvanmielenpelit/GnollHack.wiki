@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 20 castings
 1. any type of arrow
-## Spell statistics
-1. Average damage is 7.0
 ## Description
 Shoots a magical arrow

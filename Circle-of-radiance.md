@@ -14,7 +14,5 @@
 1. a nugget of silver ore
 2. a heap of sporal powder
 3. a holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 112.0
 ## Description
 Damages undead monsters and demons around you with celestial light

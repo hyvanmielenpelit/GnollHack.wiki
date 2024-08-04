@@ -13,7 +13,5 @@
 ## Material components - 60 castings
 1. any type of crossbow bolt or quarrel
 2. a nugget of platinum ore
-## Spell statistics
-1. Average damage is 42.0
 ## Description
 Shoots a powerful bolt of force

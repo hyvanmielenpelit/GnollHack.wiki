@@ -13,7 +13,5 @@
 ## Material components - 50 castings
 1. a nugget of copper ore
 2. a heap of sporal powder
-## Spell statistics
-1. Average damage is 35.0
 ## Description
 Damages the monsters around you with lightning

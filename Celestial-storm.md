@@ -14,7 +14,5 @@
 1. a nugget of silver ore
 2. a feather
 3. a noncursed holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 56.0
 ## Description
 Conjures a storm of celestial energy upon target

@@ -12,7 +12,5 @@
 - **Components:** Verbal, Material
 ## Material components - 60 castings
 1. a nugget of mithril ore
-## Spell statistics
-1. Average damage is 84.0
 ## Description
 Causes the target undead or demon to suffer celestial damage

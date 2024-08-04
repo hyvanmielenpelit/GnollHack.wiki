@@ -13,7 +13,5 @@
 1. a ginseng root
 2. a healing mushroom
 3. a heap of sporal powder
-## Spell statistics
-1. Average damage is 1000.0
 ## Description
 Heals a target to full hit points

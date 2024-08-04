@@ -13,7 +13,5 @@
 ## Material components - 90 castings
 1. a pinch of sulfurous ash
 2. a heap of sporal powder
-## Spell statistics
-1. Average damage is 28.0
 ## Description
 Damages the monsters around you with fire

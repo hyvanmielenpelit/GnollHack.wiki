@@ -11,7 +11,5 @@
 - **Components:** Verbal, Material
 ## Material components - 25 castings
 1. a ginseng root
-## Spell statistics
-1. Average damage is 7.0
 ## Description
 Heals a target for 2d6 hit points

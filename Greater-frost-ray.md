@@ -13,7 +13,5 @@
 ## Material components - 80 castings
 1. 2 nuggets of iron ore
 2. a sapphire
-## Spell statistics
-1. Average damage is 70.0
 ## Description
 Shoots a great ray of cold

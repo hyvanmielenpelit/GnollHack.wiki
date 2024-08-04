@@ -11,7 +11,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 15 castings
 1. an aquamarine stone
-## Spell statistics
-1. Average damage is 21.0
 ## Description
 Evaporates water

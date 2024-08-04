@@ -12,7 +12,5 @@
 - **Components:** Verbal, Somatic, Material
 ## Material components - 100 castings
 1. a pinch of sulfurous ash
-## Spell statistics
-1. Average damage is 21.0
 ## Description
 Causes the target to suffer fire damage

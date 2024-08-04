@@ -13,7 +13,5 @@
 ## Material components - 50 castings
 1. a nugget of mithril ore
 2. a holy symbol as a catalyst
-## Spell statistics
-1. Average damage is 84.0
 ## Description
 Causes damage to demons and undead

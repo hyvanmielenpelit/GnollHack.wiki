@@ -13,7 +13,5 @@
 ## Material components - 50 castings
 1. 4 stone pebbles
 2. 2 pinches of sulfurous ash
-## Spell statistics
-1. Average damage is 17.5
 ## Description
 Shoots 4 exploding meteors
