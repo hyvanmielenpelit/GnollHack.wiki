@@ -41,7 +41,6 @@
 | ; | Pick up and stash |
 | . | Wait |
 | : | Near look (at the ground) |
-| - |  |
 | _ | Travel |
 | < | Go up |
 | > | Go down |
