@@ -26,7 +26,7 @@
 | t | Throw | T | Take off | Alt-t | Take off many | Ctrl-t | Teleport |
 | u | Untrap | U |  | Alt-u | Untrap | Ctrl-u |  |
 | v | Version info | V | Game history info | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
-| w | Wield a weapon | W | Wear | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
+| w | Wield a weapon | W | Wear | Alt-v | GnollHack library info | Ctrl-w | Level teleport _(wizard mode only)_ |
 | x | Swap weapons | X | Mix spells | Alt-x | Examine | Ctrl-x | Dual weapon mode |
 | y |  | Y |  | Alt-y |  | Ctrl-y | Yell for pets |
 | z | Zap | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
