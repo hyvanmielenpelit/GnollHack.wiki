@@ -18,3 +18,9 @@
 | n | Number of actions | N | Name | Alt-n | Name| Ctrl-n | Annotate dungeon level |
 | o | Open door | O | Options | Alt-o | Offer a sacrifice | Ctrl-o | Dungeon overview |
 | p | Pay | P | Put on | Alt-p | Pray | Ctrl-p |  |
+| q | Drink (quaff) | Q | Quiver | Alt-q | Quit | Ctrl-q |  |
+| r | Read | R | Remove | Alt-r | Rub | Ctrl-r | Redraw screen |
+| s | Search | S | Skills | Alt-s | Save | Ctrl-s | Sit |
+| t | Throw | T | Take off | Alt-t | Take off many | Ctrl-t | Teleport |
+| u | Untrap | U |  | Alt-u | Untrap | Ctrl-u |  |
+| v | Version info | V | Game history info | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
