@@ -37,6 +37,7 @@ In addition, there are also several gameplay changes with the aim of reducing su
 - **[[Tutorials]]** _(for legacy ports)_
 - **[[Choosing the Right Gameplay Mode]]** *(modern ports only)*
 - **[[Choosing the Right Difficulty Level]]**
+- **[[Keyboard Shortcuts]]** _(modern desktop ports only)_
 
 ## Playing
 
