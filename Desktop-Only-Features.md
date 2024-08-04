@@ -2,7 +2,7 @@
 
 ## Keyboard Shortcut Support
 
-The desktop versions support playing with keyboard shortcuts, just like in the original NetHack.
+The desktop versions support playing with [[keyboard shortcuts|Keyboard Shortcuts]], just like in the original NetHack.
 
 
 ## Quick Actions for Right and Middle Mouse Buttons
