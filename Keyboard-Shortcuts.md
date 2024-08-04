@@ -1,4 +1,4 @@
-# Modern Version Keyboard Shortcuts
+# Modern Desktop Version
 
 ## Commands Bound to Letters
 
