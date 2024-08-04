@@ -1,3 +1,5 @@
+![desktop-gnoll-4k-512](https://github.com/user-attachments/assets/da20e95a-698b-4bb8-a2ff-6d8aeba7d432)
+
 ## Windowed Mode
 
 **Windowed Mode** in the settings allows you to switch between the full-screen mode and windowed mode. Changing this setting will require you to restart the game.
