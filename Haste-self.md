@@ -6,6 +6,8 @@
 - **Targeting:** None
 - **Duration:** 1d10+100 rounds
 - **Train chance:** 100%
+- **Base write cost:** 50 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 8 castings
 1. a heap of sporal powder

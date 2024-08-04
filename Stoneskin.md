@@ -7,6 +7,8 @@
 - **Effect type:** Magically stoneskinned
 - **Duration:** 2d10+130 rounds
 - **Train chance:** 100%
+- **Base write cost:** 90 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 20 castings
 1. 8 stone pebbles

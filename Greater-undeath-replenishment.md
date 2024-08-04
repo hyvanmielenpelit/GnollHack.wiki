@@ -7,6 +7,8 @@
 - **Damage:** 12d6
 - **Damage type:** Healing
 - **Train chance:** 100%
+- **Base write cost:** 60 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 40 castings
 1. a mandrake root

@@ -6,6 +6,8 @@
 - **Targeting:** None
 - **Duration:** 3d10+30 rounds
 - **Train chance:** 100%
+- **Base write cost:** 130 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 3 castings
 1. a noncursed black pearl

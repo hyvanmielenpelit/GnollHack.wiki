@@ -6,6 +6,8 @@
 - **Targeting:** One target in selected direction
 - **Range:** 5'
 - **Train chance:** 100%
+- **Base write cost:** 50 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 5 castings
 1. a dragon fruit

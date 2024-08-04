@@ -10,6 +10,8 @@
 - **Duration:** 1d50+100 rounds
 - **Magic resistance:** Affected by magic resistance
 - **Train chance:** 100%
+- **Base write cost:** 100 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 3 castings
 1. a noncursed nugget of silver ore

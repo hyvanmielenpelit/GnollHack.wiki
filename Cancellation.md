@@ -7,6 +7,8 @@
 - **Range:** 40'
 - **Duration:** 2d4 rounds
 - **Train chance:** 100%
+- **Base write cost:** 90 charges
+- **Write cost:** From half to full base cost
 - **Other:** Bypasses magic resistance for non-unique monsters
 - **Components:** Verbal, Material
 ## Material components - 5 castings

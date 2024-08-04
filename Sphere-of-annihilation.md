@@ -6,6 +6,8 @@
 - **Targeting:** None
 - **Radius:** 25'
 - **Train chance:** 100%
+- **Base write cost:** 140 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 5 castings
 1. a noncursed black pearl

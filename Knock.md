@@ -6,6 +6,8 @@
 - **Targeting:** One target in selected direction
 - **Range:** 60'
 - **Train chance:** 50%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 7 castings
 1. a piece of wood

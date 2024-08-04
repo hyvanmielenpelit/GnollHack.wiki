@@ -9,6 +9,8 @@
 - **Level bonus:** 1d10 per 4 caster levels
 - **Damage type:** Electrical
 - **Train chance:** 50%
+- **Base write cost:** 80 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 50 castings
 1. a nugget of copper ore

@@ -6,6 +6,8 @@
 - **Targeting:** One target in selected direction
 - **Range:** 60'
 - **Train chance:** 5%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 1 casting
 1. 80 gold pieces

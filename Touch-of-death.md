@@ -6,6 +6,8 @@
 - **Targeting:** Touch
 - **Range:** 5'
 - **Train chance:** 100%
+- **Base write cost:** 100 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 3 castings
 1. a death cap

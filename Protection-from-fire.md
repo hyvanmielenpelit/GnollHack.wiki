@@ -7,6 +7,8 @@
 - **Effect type:** Fully resistant to fire
 - **Duration:** 10d6+25 rounds
 - **Train chance:** 100%
+- **Base write cost:** 40 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 4 castings
 1. a clump of bat guano

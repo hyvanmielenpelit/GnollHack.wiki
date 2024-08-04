@@ -9,6 +9,8 @@
 - **Level bonus:** 1d6 per 3 caster levels
 - **Damage type:** Cold
 - **Train chance:** 20%
+- **Base write cost:** 70 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 30 castings
 1. a nugget of iron ore

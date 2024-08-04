@@ -6,6 +6,8 @@
 - **Targeting:** Touch
 - **Range:** 5'
 - **Train chance:** 100%
+- **Base write cost:** 100 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 2 castings
 1. Any cockatrice-like corpse

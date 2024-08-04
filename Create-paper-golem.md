@@ -5,6 +5,8 @@
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 100%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 5 castings
 1. a scroll of blank paper

@@ -7,6 +7,8 @@
 - **Effect type:** Life will be saved
 - **Duration:** 10d6+25 rounds
 - **Train chance:** 100%
+- **Base write cost:** 120 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 1 casting
 1. a noncursed pearl

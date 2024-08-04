@@ -9,6 +9,8 @@
 - **Level bonus:** 1d6 per 12 caster levels
 - **Damage type:** Magic
 - **Train chance:** 20%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 20 castings
 1. any type of arrow

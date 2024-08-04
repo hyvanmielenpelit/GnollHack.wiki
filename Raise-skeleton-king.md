@@ -5,6 +5,8 @@
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 200%
+- **Base write cost:** 90 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 2 castings
 1. a human skull

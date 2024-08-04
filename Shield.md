@@ -7,6 +7,8 @@
 - **Effect type:** Magically shielded
 - **Duration:** 2d10+240 rounds
 - **Train chance:** 100%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 20 castings
 1. a nugget of iron ore

@@ -5,6 +5,8 @@
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 100%
+- **Base write cost:** 140 charges
+- **Write cost:** Always base cost
 - **Other:** Learning does not yield castings
 - **Components:** Verbal, Material
 ## Material components - 1 casting

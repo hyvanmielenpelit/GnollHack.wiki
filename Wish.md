@@ -5,6 +5,8 @@
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 100%
+- **Base write cost:** 120 charges
+- **Write cost:** Always base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 1 casting
 1. a noncursed diamond

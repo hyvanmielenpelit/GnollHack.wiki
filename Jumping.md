@@ -5,6 +5,8 @@
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
 - **Train chance:** 100%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 15 castings
 1. a heap of sporal powder

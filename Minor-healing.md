@@ -8,6 +8,8 @@
 - **Healing:** 2d6
 - **Damage type:** Healing
 - **Train chance:** 50%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 25 castings
 1. a ginseng root

@@ -8,6 +8,8 @@
 - **Saving throw:** Against constitution
 - **Save adjustment:** -4
 - **Train chance:** 5%
+- **Base write cost:** 110 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal
 ## Description
 Stuns the target

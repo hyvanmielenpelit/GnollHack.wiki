@@ -8,6 +8,8 @@
 - **Saving throw:** Against wisdom
 - **Save adjustment:** -4
 - **Train chance:** 100%
+- **Base write cost:** 90 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 7 castings
 1. an oracular toadstool

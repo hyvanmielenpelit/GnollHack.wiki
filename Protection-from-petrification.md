@@ -7,6 +7,8 @@
 - **Effect type:** Resistant to stoning
 - **Duration:** 10d6+25 rounds
 - **Train chance:** 100%
+- **Base write cost:** 70 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 2 castings
 1. 3 clumps of bat guano

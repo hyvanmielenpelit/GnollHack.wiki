@@ -9,6 +9,8 @@
 - **Saving throw:** Against constitution
 - **Save adjustment:** -10
 - **Train chance:** 100%
+- **Base write cost:** 100 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal
 ## Description
 Stuns, blinds, and kills nearby enemies

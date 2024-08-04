@@ -8,6 +8,8 @@
 - **Saving throw:** Against wisdom
 - **Save adjustment:** +0
 - **Train chance:** 100%
+- **Base write cost:** 20 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 30 castings
 1. a sprig of wolfsbane

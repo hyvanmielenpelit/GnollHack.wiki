@@ -7,6 +7,8 @@
 - **Effect type:** Magically barkskinned
 - **Duration:** 2d10+130 rounds
 - **Train chance:** 100%
+- **Base write cost:** 60 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 10 castings
 1. a piece of wood

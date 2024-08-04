@@ -9,6 +9,8 @@
 - **Level bonus:** 1d10 per 4 caster levels
 - **Damage type:** Fire
 - **Train chance:** 50%
+- **Base write cost:** 80 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 60 castings
 1. a pinch of sulfurous ash

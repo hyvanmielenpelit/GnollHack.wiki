@@ -5,6 +5,8 @@
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 100%
+- **Base write cost:** 10 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 4 castings
 1. a worthless piece of violet glass

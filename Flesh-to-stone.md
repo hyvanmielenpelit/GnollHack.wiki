@@ -9,6 +9,8 @@
 - **Saving throw:** Against dexterity
 - **Save adjustment:** +0
 - **Train chance:** 100%
+- **Base write cost:** 110 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 2 castings
 1. Any cockatrice-like corpse

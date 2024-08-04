@@ -9,6 +9,8 @@
 - **Level bonus:** 1d10 per 8 caster levels
 - **Damage type:** Physical
 - **Train chance:** 100%
+- **Base write cost:** 110 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 50 castings
 1. 4 stone pebbles

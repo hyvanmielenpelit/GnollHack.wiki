@@ -7,6 +7,8 @@
 - **Effect type:** Displaced
 - **Duration:** 6d10+180 rounds
 - **Train chance:** 100%
+- **Base write cost:** 30 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 35 castings
 1. a worthless piece of white glass

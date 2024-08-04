@@ -9,6 +9,8 @@
 - **Saving throw:** Against constitution
 - **Save adjustment:** -8
 - **Train chance:** 5%
+- **Base write cost:** 80 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal
 ## Description
 Blinds the target

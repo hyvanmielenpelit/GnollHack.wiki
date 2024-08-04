@@ -7,6 +7,8 @@
 - **Range:** 50'
 - **Effect type:** Digs stone
 - **Train chance:** 100%
+- **Base write cost:** 40 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 8 castings
 1. a clump of bat guano

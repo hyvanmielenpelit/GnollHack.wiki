@@ -6,6 +6,8 @@
 - **Targeting:** None
 - **Duration:** 8d8+888 rounds
 - **Train chance:** 100%
+- **Base write cost:** 140 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 1 casting
 1. 3 noncursed opals

@@ -9,6 +9,8 @@
 - **Level bonus:** 3d6 per 2 caster levels
 - **Damage type:** Celestial
 - **Train chance:** 50%
+- **Base write cost:** 110 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 40 castings
 1. a nugget of mithril ore

@@ -5,6 +5,8 @@
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction
 - **Train chance:** 100%
+- **Base write cost:** 60 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 8 castings
 1. a worthless piece of blue glass

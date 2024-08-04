@@ -6,6 +6,8 @@
 - **Targeting:** None
 - **Duration:** 4d20+500 rounds
 - **Train chance:** 100%
+- **Base write cost:** 30 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Somatic, Material
 ## Material components - 25 castings
 1. a nugget of iron ore

@@ -9,6 +9,8 @@
 - **Level bonus:** 1d6 per 2 caster levels
 - **Damage type:** Celestial
 - **Train chance:** 50%
+- **Base write cost:** 60 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 70 castings
 1. a nugget of silver ore

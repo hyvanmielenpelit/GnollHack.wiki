@@ -8,6 +8,8 @@
 - **Healing:** 24d6
 - **Damage type:** Healing
 - **Train chance:** 100%
+- **Base write cost:** 70 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 10 castings
 1. a healing mushroom

@@ -8,6 +8,8 @@
 - **Saving throw:** Against constitution
 - **Save adjustment:** -12
 - **Train chance:** 10%
+- **Base write cost:** 140 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal
 ## Description
 Kills the target

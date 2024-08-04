@@ -7,6 +7,8 @@
 - **Effect type:** Warned
 - **Duration:** 10d10+600 rounds
 - **Train chance:** 100%
+- **Base write cost:** 100 charges
+- **Write cost:** From half to full base cost
 - **Components:** Verbal, Material
 ## Material components - 4 castings
 1. an amber stone
