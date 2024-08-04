@@ -1,5 +1,7 @@
 # Modern Version Keyboard Shortcuts
 
+## Commands Bound to Letters
+
 | Key | Key Command | Shift + Key | Shift + Key Command | Alt + Key | Alt + Key Command | Ctrl + Key | Ctrl + Key Command |
 | :-: | :------ | :-: | :---------- | :-: | :--------- | :-: | :-------- |
 | a | Apply | A | Attributes | Alt-a | Adjust | Ctrl-a | Repeat |
@@ -29,5 +31,26 @@
 | y |  | Y |  | Alt-y |  | Ctrl-y | Yell for pets |
 | z | Zap | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
 
-
 <sup>1</sup>: Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
+
+## Other Commands
+
+| Key | Key Command |
+| :-: | :---------- |
+| , | Pick up |
+| ; | Pick up and stash |
+| . | Wait |
+| : | Near look (at the ground) |
+| - |  |
+| _ | Travel |
+| < | Go up |
+| > | Go down |
+| / | Far look |
+| * | Equipment (worn items) |
+| " | Show worn amulet |
+| # | Extended command |
+| ? | Help |
+| + | Spell menu |
+| ( | List tools |
+| ) | Show weapon |
+| = | Show worn rings |
