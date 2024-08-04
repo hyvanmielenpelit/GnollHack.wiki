@@ -24,6 +24,10 @@ You can set **Quick Wand** in the item action screen of the inventory menu.
 
 You can right click in various menu screens to invoke the long tapping behavior.
 
+## Keyboard Shortcut Support
+
+The desktop versions support playing with keyboard shortcuts, just like in the original NetHack.
+
 ## Desktop Buttons
 
 **Desktop Buttons** option in the settings will show the **Stats** and **Equipment** buttons in the lower left and lower right corners of the screen. On mobile or when Desktop Buttons is disabled, you access these buttons by tapping the upper left and upper right corners of the screen.
