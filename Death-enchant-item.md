@@ -9,4 +9,4 @@
 ## Material components - 2 castings
 1. a death cap
 ## Description
-Deat. enchants one suitable item
+Death-enchants one suitable item

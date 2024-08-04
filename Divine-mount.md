@@ -9,4 +9,4 @@
 ## Material components - 1 casting
 1. a noncursed ruby
 ## Description
-Summons a permanent k. rin
+Summons a permanent ki-rin

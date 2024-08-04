@@ -14,4 +14,4 @@
 ## Spell statistics
 1. Average damage is 0.0
 ## Description
-Makes damages undead creatures and makes them flee
+Damages undead creatures and makes them flee

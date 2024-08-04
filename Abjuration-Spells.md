@@ -1,10 +1,11 @@
+## Minor Cantrip
+- [[Shield]]
 ## Major Cantrip
 - [[Protection from lycanthropy]]
 ## Level 1
 - [[Lower magic resistance]]
 - [[Protection from acid]]
 - [[Protection from poison]]
-- [[Shield]]
 ## Level 2
 - [[Protection from cold]]
 - [[Protection from fire]]

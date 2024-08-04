@@ -6,7 +6,7 @@
 - **Targeting:** None
 - **Train chance:** 100%
 - **Components:** Verbal, Material
-## Material components - 5 castings
+## Material components - 2 castings
 1. a worthless piece of green glass
 ## Description
 Detects whether an item is cursed, uncursed, or blessed

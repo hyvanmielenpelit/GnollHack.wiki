@@ -10,4 +10,4 @@
 ## Material components - 5 castings
 1. a bone
 ## Description
-Raises a zombifiable no. giant corpse into a permanent zombie
+Raises a zombifiable non-giant corpse into a permanent zombie

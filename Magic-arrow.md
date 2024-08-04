@@ -10,7 +10,7 @@
 - **Damage type:** Magic
 - **Train chance:** 20%
 - **Components:** Verbal, Somatic, Material
-## Material components - 10 castings
+## Material components - 20 castings
 1. any type of arrow
 ## Spell statistics
 1. Average damage is 7.0

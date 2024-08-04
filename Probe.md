@@ -1,6 +1,6 @@
 ## Minor divination cantrip
 - **Attributes:** Higher of intelligence, wisdom, and charisma
-- **Mana cost:** 4.0
+- **Mana cost:** 2.0
 - **Casting time:** 0 rounds
 - **Cooldown:** None
 - **Targeting:** One target in selected direction

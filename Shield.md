@@ -1,14 +1,14 @@
-## Level 1 abjuration spell
+## Minor abjuration cantrip
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 6.0
+- **Mana cost:** 3.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
 - **Effect type:** Magically shielded
-- **Duration:** 2d10+130 rounds
+- **Duration:** 2d10+240 rounds
 - **Train chance:** 100%
 - **Components:** Verbal, Material
 ## Material components - 20 castings
 1. a nugget of iron ore
 ## Description
-Gives. 6 bonus to AC and +2 to MC
+Gives -6 bonus to AC and +2 to MC

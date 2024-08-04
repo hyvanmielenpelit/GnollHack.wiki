@@ -12,4 +12,4 @@
 ## Material components - 15 castings
 1. a nugget of orichalcum ore
 ## Description
-Cuts magic resistance of the target by 50 and gives. 8 to ability saving throws%
+Cuts magic resistance of the target by 50 and gives -8 to ability saving throws%

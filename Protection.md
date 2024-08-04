@@ -1,6 +1,6 @@
-## Level 2 clerical spell
+## Major clerical cantrip
 - **Attributes:** Wisdom
-- **Mana cost:** 16.0
+- **Mana cost:** 4.0
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
@@ -12,4 +12,4 @@
 1. a nugget of iron ore
 2. a piece of wood
 ## Description
-Gives. 3 bonus to AC and +3 to MC
+Gives -3 bonus to AC and +1 to MC

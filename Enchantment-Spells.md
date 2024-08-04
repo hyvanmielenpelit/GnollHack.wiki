@@ -1,7 +1,8 @@
+## Major Cantrip
+- [[Confuse monster]]
 ## Level 1
 - [[Mirror image]]
 ## Level 2
-- [[Confuse monster]]
 - [[Fire-enchant item]]
 ## Level 3
 - [[Enchant armor]]

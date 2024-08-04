@@ -5,6 +5,7 @@
 - **Cooldown:** None
 - **Targeting:** None
 - **Train chance:** 100%
+- **Other:** Learning does not yield castings
 - **Components:** Verbal, Material
 ## Material components - 1 casting
 1. 3 noncursed diamonds

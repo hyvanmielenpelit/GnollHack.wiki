@@ -10,4 +10,4 @@
 ## Material components - 5 castings
 1. a thread of spider silk
 ## Description
-Makes a mummifiable no. giant corpse into a permanent mummy
+Makes a mummifiable non-giant corpse into a permanent mummy

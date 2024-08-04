@@ -1,12 +1,13 @@
 ## Minor Cantrip
 - [[Commune]]
+## Major Cantrip
+- [[Protection]]
 ## Level 1
 - [[Congregate]]
 - [[Create food]]
 ## Level 2
 - [[Create fruits]]
 - [[Curse]]
-- [[Protection]]
 ## Level 3
 - [[Bless]]
 - [[Create water]]
@@ -15,6 +16,7 @@
 - [[Create clay golem]]
 ## Level 5
 - [[Divine endurance]]
+- [[Divine strength]]
 - [[Flame strike]]
 - [[Protection from curses]]
 - [[Remove curse]]
@@ -22,6 +24,5 @@
 - [[Resurrection]]
 ## Level 7
 - [[Absolution]]
-- [[Divine strength]]
 ## Level 8
 - [[Prayer]]

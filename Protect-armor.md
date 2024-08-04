@@ -9,4 +9,4 @@
 ## Material components - 1 casting
 1. an agate stone
 ## Description
-Makes a piece of armor rus. or burn-proof
+Makes a piece of armor rust- or burn-proof

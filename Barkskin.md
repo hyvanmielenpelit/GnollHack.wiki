@@ -12,4 +12,4 @@
 1. a piece of wood
 2. 3 clay pebbles
 ## Description
-Gives. 12 bonus to AC and +4 to MC
+Gives -12 bonus to AC and +4 to MC

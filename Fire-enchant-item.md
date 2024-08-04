@@ -9,4 +9,4 @@
 ## Material components - 25 castings
 1. a pinch of sulfurous ash
 ## Description
-Fir. enchants one suitable item
+Fire-enchants one suitable item

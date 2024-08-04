@@ -1,6 +1,6 @@
-## Level 6 movement spell
+## Level 4 movement spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 100
+- **Mana cost:** 20.0
 - **Casting time:** 1 round
 - **Cooldown:** 2 rounds
 - **Targeting:** None

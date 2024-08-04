@@ -12,4 +12,4 @@
 1. 8 stone pebbles
 2. a nugget of adamantium ore
 ## Description
-Gives. 18 bonus to AC and +6 to MC
+Gives -18 bonus to AC and +6 to MC

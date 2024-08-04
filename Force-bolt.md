@@ -10,7 +10,7 @@
 - **Damage type:** Magic
 - **Train chance:** 20%
 - **Components:** Verbal, Somatic, Material
-## Material components - 7 castings
+## Material components - 15 castings
 1. any type of crossbow bolt or quarrel
 ## Spell statistics
 1. Average damage is 10.5

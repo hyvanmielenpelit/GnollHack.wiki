@@ -9,4 +9,4 @@
 ## Material components - 3 castings
 1. a nugget of iron ore
 ## Description
-Col. enchants one suitable item
+Cold-enchants one suitable item

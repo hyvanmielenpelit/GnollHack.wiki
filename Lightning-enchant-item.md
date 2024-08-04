@@ -9,4 +9,4 @@
 ## Material components - 7 castings
 1. a nugget of copper ore
 ## Description
-Lightnin. enchants one suitable item
+Lightning-enchants one suitable item

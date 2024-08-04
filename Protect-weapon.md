@@ -9,4 +9,4 @@
 ## Material components - 1 casting
 1. a fluorite stone
 ## Description
-Makes a weapon rus. or burn-proof
+Makes a weapon rust- or burn-proof

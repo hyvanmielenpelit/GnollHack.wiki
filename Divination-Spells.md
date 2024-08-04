@@ -15,6 +15,7 @@
 - [[Identify]]
 ## Level 4
 - [[Major consultation]]
+- [[Warning]]
 ## Level 5
 - [[Telepathy]]
 ## Level 6
@@ -22,3 +23,5 @@
 - [[Magic mapping]]
 ## Level 7
 - [[Detect traps]]
+## Level 8
+- [[X-ray vision]]

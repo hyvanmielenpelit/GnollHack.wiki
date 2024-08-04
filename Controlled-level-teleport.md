@@ -1,6 +1,6 @@
-## Level 8 movement spell
+## Level 7 movement spell
 - **Attributes:** Higher of intelligence and wisdom
-- **Mana cost:** 160
+- **Mana cost:** 45.0
 - **Casting time:** 1 round
 - **Cooldown:** 2 rounds
 - **Targeting:** None

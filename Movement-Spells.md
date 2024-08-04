@@ -6,22 +6,22 @@
 - [[Levitation]]
 ## Level 3
 - [[Haste self]]
+- [[Teleport self]]
 - [[Water walking]]
 ## Level 4
+- [[Controlled teleport]]
+- [[Haste monster]]
 - [[Hold monster]]
 - [[Mass slow]]
-- [[Teleport self]]
-## Level 5
-- [[Haste monster]]
-- [[Level teleport]]
+- [[Passwall]]
 - [[Teleport monster]]
+## Level 5
+- [[Level teleport]]
 ## Level 6
 - [[Circle of teleportation]]
-- [[Controlled teleport]]
 - [[Mass hold]]
 ## Level 7
-- [[Portal]]
-## Level 8
 - [[Controlled level teleport]]
+- [[Portal]]
 ## Level 10
 - [[Time stop]]
