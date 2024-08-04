@@ -6,7 +6,7 @@
 | :-: | :------ | :-: | :---------- | :-: | :--------- | :-: | :-------- |
 | a | Apply | A | Abilities (status screen) | Alt-a | Adjust | Ctrl-a | Repeat |
 | b | | B |  | Alt-b |  | Ctrl-b | Break |
-| c | Close door | C | Chat | Alt-c | Commands menu | Ctrl-c | Break |
+| c | Close door | C | Chat | Alt-c | Commands menu | Ctrl-c |  |
 | d | Drop | D | Drop multiple | Alt-d | Dip | Ctrl-d | Kick |
 | e | Eat | E | Engrave | Alt-e | Wipe face | Ctrl-e | Detect _(wizard mode only)_ |
 | f | Fire | F | Fight | Alt-f | Force lock | Ctrl-f | Reveal map _(wizard mode only)_ |
