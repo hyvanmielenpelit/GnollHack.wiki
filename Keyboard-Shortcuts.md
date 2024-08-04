@@ -9,7 +9,7 @@
 | c | Close door | C | Chat | Alt-c | Commands menu | Ctrl-c | Break |
 | d | Drop | D | Drop multiple | Alt-d | Dip | Ctrl-d | Kick |
 | e | Eat | E | Engrave | Alt-e | Wipe face | Ctrl-e | Detect _(wizard mode only)_ |
-| f | Fire | F | Fight | Alt-f | Force | Ctrl-f | Reveal map _(wizard mode only)_ |
+| f | Fire | F | Fight | Alt-f | Force lock | Ctrl-f | Reveal map _(wizard mode only)_ |
 | g | Go mode — Rush | G | Go mode — Run | Alt-g | Genocided monsters | Ctrl-g | Create monster _(wizard mode only)_ |
 | h | Help | H |  | Alt-h | Handedness | Ctrl-h |  |
 | i | Inventory | I | Inventory of specific types | Alt-i | Invoke | Ctrl-i | Identify _(wizard mode only)_ |
