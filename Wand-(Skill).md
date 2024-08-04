@@ -45,5 +45,5 @@ Increases to-hit and damage of wands. Also, incurs a saving throw penalty.
 * 5 skill slots to advance
 * 500 training to advance
 * To-hit bonus +20
-* Damage bonus 4.0x
+* Damage bonus 3.5x
 * Saving throw modifier -10
