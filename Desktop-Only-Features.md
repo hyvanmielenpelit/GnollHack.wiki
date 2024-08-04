@@ -1,8 +1,9 @@
 ![desktop-gnoll-4k-512](https://github.com/user-attachments/assets/da20e95a-698b-4bb8-a2ff-6d8aeba7d432)
 
-## Windowed Mode
+## Keyboard Shortcut Support
 
-**Windowed Mode** in the settings allows you to switch between the full-screen mode and windowed mode. Changing this setting will require you to restart the game.
+The desktop versions support playing with keyboard shortcuts, just like in the original NetHack.
+
 
 ## Quick Actions for Right and Middle Mouse Buttons
 
@@ -20,13 +21,16 @@ When you set **Zap** to a mouse button, you can zap a quick wand at a target usi
 
 You can set **Quick Wand** in the item action screen of the inventory menu.
 
+
 ## Right Click in the Menus is Equal to Long Tap
 
 You can right click in various menu screens to invoke the long tapping behavior.
 
-## Keyboard Shortcut Support
 
-The desktop versions support playing with keyboard shortcuts, just like in the original NetHack.
+## Windowed Mode
+
+**Windowed Mode** in the settings allows you to switch between the full-screen mode and windowed mode. Changing this setting will require you to restart the game.
+
 
 ## Desktop Buttons
 
