@@ -1,6 +1,6 @@
-# Modern Desktop Version
+## Modern Desktop Version
 
-## Commands Bound to Letters
+### Commands Bound to Letters
 
 | Key | Key Command | Shift + Key | Shift + Key Command | Alt + Key | Alt + Key Command | Ctrl + Key | Ctrl + Key Command |
 | :-: | :------ | :-: | :---------- | :-: | :--------- | :-: | :-------- |
@@ -33,7 +33,7 @@
 
 <sup>1</sup>: Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
 
-## Other Commands
+### Other Commands
 
 | Key | Key Command |
 | :-: | :---------- |
