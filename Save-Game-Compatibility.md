@@ -7,5 +7,5 @@ Save game compatibility depends on the **library version** of GnollHack included
 
 - **Android version numbers** are, first, the _number displayed to the user_ and then, in the parentheses, the internal _running version number_ as an integer.
 - **iOS version numbers** are, first, the _number displayed to the user_ and then, in the parentheses, the internal _running version number_ as an integer.
-- **Modern Windows version numbers** are not shown in the store page. Please refer to "What's new in this version" section for version information.
+- **Modern Windows version numbers** are not shown in the store page. Please refer to "What's new in this version" section for version information. That information may refer to GnollHack library version instead of Modern Windows port version.
 - **Cross-platform** means if you can transfer saved games from one platform to another. This will, however, make such games non-scoring.
