@@ -21,12 +21,9 @@ You need the following devices to follow these instructions:
 6. Change Xcode to 15.4 (might be named something like "Xcode 2") in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
 7. Disconnect from Mac and then connect to Mac again
 
-### Install Tile Sets, Sound Banks, and the Secrets File in the GnollHackM directory
+### Verify that Tile Sets, Sound Banks, and the Secrets File Have Been Installed
 
-Some files are not directly in the repository, because they are too big or they contain nonpublic information. You can copy these from the same places under the GnollHackX directory to the GnollHackM directory.
-
-1. [[Install Tile Sets and FMOD Sound Banks]].
-2. [[Install Secrets File]].
+When building Xamarin iOS (see [[Install Tile Sets and FMOD Sound Banks]]), the build process should have already copied the tile sets and sound banks to the right GnollHackM directories. Also, in [[Install Secrets File]], the secrets file should already have been copied to the GnollHackM directory.
 
 ### Provisioning
 
