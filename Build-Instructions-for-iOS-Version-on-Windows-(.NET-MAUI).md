@@ -9,16 +9,16 @@ You need the following devices to follow these instructions:
 
 ### Software Installation
 
-1. Install the latest Visual Studio version with up-to-date support for .NET MAUI.
+1. On Windows, Install the latest Visual Studio version with up-to-date support for .NET MAUI.
 2. Follow the instructions to build Xamarin.Forms version of the game using [[Build Instructions for iOS Version on Windows]].
     - Note that this uses Xcode 15.2. Make sure that Xcode is set to the 15.2 version in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
     - If you needed to change the Xcode for the Xamarin build, then after the change is done, disconnect from Mac and reconnect again.
     - Note that you can use different Visual Studio versions to build Xamarin and .NET MAUI via a side-by-side installation of Visual Studio, if need be. These, however, share the same Xcode settings.
 3. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
-4. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.4 (or whatever is the newest supported by .NET MAUI) from App Store or from [xcodereleases.com](https://xcodereleases.com/) as a side-by-side installation with XCode 15.2.
+4. On Mac, install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.4 (or whatever is the newest supported by .NET MAUI) from App Store or from [xcodereleases.com](https://xcodereleases.com/) as a side-by-side installation with XCode 15.2.
     - You can do this just by drag-and-dropping the downloaded Xcode from Downloads or where it is unpacked to Applications folder
-5. If you are using a different Visual Studio to build MAUI than Xamarin, then connect to Mac in the MAUI version
-6. Change Xcode to 15.4 (might be named something like "Xcode 2") in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
+5. On Windows, if you are using a different Visual Studio to build MAUI than Xamarin, then connect to Mac in the MAUI version
+6. In Visual Studio on Windows, change Xcode to 15.4 (might be named something like "Xcode 2") in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
 7. Disconnect from Mac and then connect to Mac again
 
 ### Verify that Tile Sets, Sound Banks, and the Secrets File Have Been Installed
@@ -27,8 +27,8 @@ When building Xamarin iOS (see [[Install Tile Sets and FMOD Sound Banks]]), the 
 
 ### Provisioning
 
-1. Create an Apple developer account if you don't already have one (already needed for the Xamarin iOS version)
-2. Create provisioning profiles for GnollHackM at developer.apple.com
+1. Create an Apple developer account if you don't already have one (already needed for the Xamarin iOS version) at [developer.apple.com](https://developer.apple.com/)
+2. Create provisioning profiles for GnollHackM at [developer.apple.com](https://developer.apple.com/)
     - Development profile for debugging on your device
     - If need be, distribution profile for distribution on App Store
 3. In Visual Studio > Tools > Options > Xamarin > Apple Accounts
