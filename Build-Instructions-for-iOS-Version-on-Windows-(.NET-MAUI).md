@@ -7,21 +7,27 @@ You need the following devices to follow these instructions:
 2. **Mac computer** — macOS 12 (Monterey) or later, M1 processor or better, 16 GB or more RAM, 512 GB or more SSD space.
 3. **iPhone or iPad** — iOS 15 or later, 3 GB or more RAM, 4 GB or more free storage space.
 
-### Software Installation
+### Build Xamarin.Forms version (GnollHackX) for iOS
 
-1. On Windows, install the latest Visual Studio version with up-to-date support for .NET MAUI.
-2. Follow the instructions to build Xamarin.Forms version of the game using [[Build Instructions for iOS Version on Windows]].
+1. Follow the instructions to build Xamarin.Forms version (GnollHackX) of the game using [[Build Instructions for iOS Version on Windows]].
     - Note that this uses Xcode 15.2. Make sure that Xcode is set to the 15.2 version in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
     - If you needed to change the Xcode for the Xamarin build, then after the change is done, disconnect from Mac and reconnect again.
     - Note that you can use different Visual Studio versions to build Xamarin and .NET MAUI via a side-by-side installation of Visual Studio, if need be. These, however, share the same Xcode settings.
-3. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
-4. On Mac, install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.4 (or whatever is the newest supported by .NET MAUI) from App Store or from [xcodereleases.com](https://xcodereleases.com/) as a side-by-side installation with XCode 15.2.
-    - You can do this just by drag-and-dropping the downloaded Xcode from Downloads or where it is unpacked to Applications folder
-5. On Windows, if you are using a different Visual Studio to build MAUI than Xamarin, then connect to Mac in the MAUI version
-6. In Visual Studio on Windows, change Xcode to 15.4 (might be named something like "Xcode 2") in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
-7. Disconnect from Mac and then connect to Mac again
+2. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
 
-### Verify that Tile Sets, Sound Banks, and the Secrets File Have Been Installed
+### Software Installation for .NET MAUI
+
+1. On Windows, install the latest Visual Studio version with up-to-date support for .NET MAUI.
+2. On Mac, install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.4 (or whatever is the newest supported by .NET MAUI) from App Store or from [xcodereleases.com](https://xcodereleases.com/) as a side-by-side installation with XCode 15.2.
+    - You can do this just by drag-and-dropping the downloaded Xcode from Downloads or where it is unpacked to Applications folder
+
+### Switch to the right Xcode for .NET MAUI in Visual Studio on Windows
+
+1. If you are using a different Visual Studio to build MAUI than Xamarin, then connect to Mac in the .NET MAUI version of Visual Studio
+2. Change Xcode to 15.4 (might be named something like "Xcode 2") in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
+3. Disconnect from Mac and then connect to Mac again
+
+### Verify that Tile Sets, Sound Banks, and the Secrets File Have Been Installed for GnollHackM
 
 When building Xamarin iOS (see [[Install Tile Sets and FMOD Sound Banks]]), the build process should have already copied the tile sets and sound banks to the right GnollHackM directories. Also, in [[Install Secrets File]], the secrets file should already have been copied to the GnollHackM directory.
 
