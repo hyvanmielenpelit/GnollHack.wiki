@@ -54,7 +54,7 @@ When building Xamarin iOS (see [[Install Tile Sets and FMOD Sound Banks]]), the 
 
 1. Attach your iOS device to your Mac using a USB cable.
 2. Connect to Mac via Pair to Mac button in the toolbar
-3. Select your device from the dropdown menu associated with the button with the green **Start button** (it normally says something like Windows Machine), from under iOS Remote Devices
+3. Select your device from the dropdown menu associated with the green **Start button** (it normally says something like Windows Machine), from under iOS Remote Devices
     - If your connected device does not show up there, then there is a problem with the Mac connection
 4. Hit the green **Start button** to start debugging.
 
