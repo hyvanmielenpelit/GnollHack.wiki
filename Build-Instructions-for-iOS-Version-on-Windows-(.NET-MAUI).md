@@ -29,7 +29,7 @@ You need the following devices to follow these instructions:
 
 ### Verify that Tile Sets, Sound Banks, and the Secrets File Have Been Installed for GnollHackM
 
-When building Xamarin iOS (see [[Install Tile Sets and FMOD Sound Banks]]), the build process should have already copied the tile sets and sound banks to the right GnollHackM directories. Also, in [[Install Secrets File]], the secrets file should already have been copied to the GnollHackM directory.
+When building Xamarin iOS version of GnollHack (GnollHackX), the build process should have already copied the tile sets and sound banks to the right GnollHackM directories (see [[Install Tile Sets and FMOD Sound Banks]]). Also, in [[Install Secrets File]], the secrets file should already have been copied to the GnollHackM directory.
 
 ### Provisioning
 
