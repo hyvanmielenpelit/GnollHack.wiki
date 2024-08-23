@@ -64,5 +64,7 @@ If you run into trouble, you can try any of the following:
 
 1. On Windows, delete `obj `and `bin `directories under `win\win32\xpl\GnollHackM`
 2. On Windows, run `dotnet restore` command via Tools > Command Line > Developer PowerShell
-3. On Mac, delete `Users/[username]/Library/Caches/mtbs` directory
-4. If the build tools are broken, then deleting some directories under `Users/[username]/Library/Caches/XMA` directory can help, too.
+3. On Windows, Visual Studio > Build > Clean Solution
+4. On Windows, Visual Studio > Build > Rebuild Solution
+5. On Mac, delete `Users/[username]/Library/Caches/mtbs` directory
+6. On Mac, if the build tools are broken, then deleting some directories under `Users/[username]/Library/Caches/XMA` directory can help, too.
