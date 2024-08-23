@@ -22,7 +22,7 @@ On the Windows computer, do the following:
 
 ### 1.3. Software Installation and Configuration on Mac Computer
 
-1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) from App Store.
+1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.2 from App Store or [xcodereleases.com](https://xcodereleases.com/).
 2. Install [Visual Studio for Mac 2022](https://visualstudio.microsoft.com/vs/mac/).
 3. [[Install Bison and Flex on Mac]].
 4. [[Enable Xamarin.iOS Connections]].
