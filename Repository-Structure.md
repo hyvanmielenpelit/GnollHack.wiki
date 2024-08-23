@@ -49,7 +49,7 @@ The solution contains the following projects:
 - Compiles into a .a file
 
 #### gnollhackwin
-- GnollHack C library for Windows (.NET MAUI)
+- GnollHack C library for .NET MAUI Windows (WinUI 3)
 - Compiles into a .dll file
 
 #### GnollHackW
@@ -118,6 +118,7 @@ The Visual Studio 2022 Preview solution `GnollHackM.sln` is found under `win\win
 #### gnollhackwin
 
 - GnollHack C library project for .NET MAUI Windows (WinUI 3)
+- The same project as the one that is part of GnollHack Solution (GnollHack.sln)
 
 # Folders
 
