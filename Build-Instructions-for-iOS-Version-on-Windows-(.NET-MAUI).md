@@ -9,7 +9,7 @@ You need the following devices to follow these instructions:
 
 ### Software Installation
 
-1. On Windows, Install the latest Visual Studio version with up-to-date support for .NET MAUI.
+1. On Windows, install the latest Visual Studio version with up-to-date support for .NET MAUI.
 2. Follow the instructions to build Xamarin.Forms version of the game using [[Build Instructions for iOS Version on Windows]].
     - Note that this uses Xcode 15.2. Make sure that Xcode is set to the 15.2 version in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
     - If you needed to change the Xcode for the Xamarin build, then after the change is done, disconnect from Mac and reconnect again.
