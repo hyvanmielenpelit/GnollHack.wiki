@@ -49,9 +49,8 @@ The solution contains the following projects:
 - Compiles into a .a file
 
 #### gnollhackwin
-- GnollHack C library for Windows
+- GnollHack C library for Windows (.NET MAUI)
 - Compiles into a .dll file
-- Currently unused
 
 #### GnollHackW
 - Graphical version of GnollHack on Windows
