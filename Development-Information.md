@@ -40,7 +40,7 @@ Note that Xamarin.Forms is out-of-support since May 2024 and has been replaced b
 This is the latest technology since May 2024. Note that .NET 9.0 is still in preview, as of June 2024. Our .NET MAUI ports of the game are also in development and not yet released.
 
 * [[Build Instructions for Android Version on Windows (.NET MAUI)]]
-* [[Build Instructions for iOS Version on Windows (.NET MAUI)]] — To be done.
+* [[Build Instructions for iOS Version on Windows (.NET MAUI)]]
 
 
 ## Linux Development Machine
