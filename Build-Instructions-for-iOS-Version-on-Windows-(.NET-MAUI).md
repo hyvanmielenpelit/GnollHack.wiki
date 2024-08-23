@@ -15,7 +15,7 @@ You need the following devices to follow these instructions:
     - If you needed to change the Xcode for the Xamarin build, then after the change is done, disconnect from Mac and reconnect again.
     - Note that you can use different Visual Studio versions to build Xamarin and .NET MAUI via a side-by-side installation of Visual Studio, if need be. These, however, share the same Xcode settings.
 3. Rebuild the Xamarin.Forms app. This will create various files for the .NET MAUI app based on Xamarin.Forms files.
-4. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.4 from App Store or from [xcodereleases.com](https://xcodereleases.com/) as a side-by-side installation with XCode 15.2.
+4. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.4 (or whatever is the newest supported by .NET MAUI) from App Store or from [xcodereleases.com](https://xcodereleases.com/) as a side-by-side installation with XCode 15.2.
     - You can do this just by drag-and-dropping the downloaded Xcode from Downloads or where it is unpacked to Applications folder
 5. If you are using a different Visual Studio to build MAUI than Xamarin, then connect to Mac in the MAUI version
 6. Change Xcode to 15.4 (might be named something like "Xcode 2") in Tools > Options > Xamarin > iOS Settings > Apple SDK / Xcode Path
