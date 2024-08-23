@@ -42,7 +42,7 @@ When building Xamarin iOS version of GnollHack (GnollHackX), the build process s
     - Then select your team on the right-hand side box and press View Details
     - The dialog box should show all of your certificates and provisioning profiles
     - Click Download All Profiles
-4. Set the provisioning profile information in GnollHackM.csproj project file to your profiles
+4. Set the provisioning profile information in `GnollHackM.csproj` project file to your profiles
     - Debug configuration should use Development profile
     - Release configuration can use either Development profile (if you do not plan to distribute on App Store) or Distribution profile
 5. On Mac, open Xcode and add your Apple developer account to Xcode 15.4 in Xcode > Settings > Accounts if it is not already there
