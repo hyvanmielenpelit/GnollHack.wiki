@@ -28,13 +28,17 @@ When building Xamarin iOS (see [[Install Tile Sets and FMOD Sound Banks]]), the 
 ### Provisioning
 
 1. Create an Apple developer account if you don't already have one (already needed for the Xamarin iOS version)
-2. Create a provisioning profile for GnollHackM at developer.apple.com
+2. Create provisioning profiles for GnollHackM at developer.apple.com
+    - Development profile for debugging on your device
+    - If need be, distribution profile for distribution on App Store
 3. In Visual Studio > Tools > Options > Xamarin > Apple Accounts
     - Add your developer AppleID
     - Then select your team on the right-hand side box and press View Details
     - The dialog box should show all of your certificates and provisioning profiles
     - Click Download All Profiles
 4. Set the provisioning profile information in GnollHackM.csproj project file to your profiles
+    - Debug configuration should use Development profile
+    - Release configuration can use either Development profile (if you do not plan to distribute on App Store) or Distribution profile
 5. On Mac, open Xcode and add your Apple developer account to Xcode 15.4 in Xcode > Settings > Accounts if it is not already there
     - Press the + in the left bottom corner of the dialog box
     - You can also download the manual profiles by clicking Download Manual Profiles and adding them then to Keychain Access, but this may not be necessary
