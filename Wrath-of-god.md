@@ -17,4 +17,4 @@
 2. a feather
 3. a noncursed holy symbol as a catalyst
 ## Description
-Conjures a great storm of celestial energy upon target
+Conjures a great storm of celestial energy upon target, causing damage to demons, undead, lycanthropes, and light-vulnerable creatures within the area

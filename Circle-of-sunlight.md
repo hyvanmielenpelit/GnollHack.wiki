@@ -17,4 +17,4 @@
 2. a heap of sporal powder
 3. a holy symbol as a catalyst
 ## Description
-Damages undead monsters and demons around you with celestial light
+Damages demons, undead, lycanthropes, and light-vulnerable creatures around you with celestial light

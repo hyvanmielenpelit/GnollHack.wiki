@@ -16,4 +16,4 @@
 1. a nugget of silver ore
 2. a holy symbol as a catalyst
 ## Description
-Causes damage to demons and undead
+Causes damage to demons, undead, lycanthropes, and light-vulnerable creatures
