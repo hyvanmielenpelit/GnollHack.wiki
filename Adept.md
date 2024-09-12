@@ -1,5 +1,5 @@
-- Monsters deal 50% of normal damage and
-- You deal 159% of normal damage
+- Monsters deal 59% of normal damage and
+- You deal 187% of normal damage
 - 2 [[scrolls of identify|scroll of identify]] in the starting inventory
 - A [[wand of probing]] in the starting inventory
 - 2 random manuals in the starting stash
