@@ -1,5 +1,5 @@
-- Monsters deal 25% of normal damage
-- You deal 252% of normal damage
+- Monsters deal 35% of normal damage
+- You deal 350% of normal damage
 - 4 [[scrolls of identify|scroll of identify]] in the starting inventory
 - A [[scroll of remove curse]] in the starting inventory
 - A [[wand of probing]] in the starting inventory
