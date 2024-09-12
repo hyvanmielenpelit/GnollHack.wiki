@@ -21,4 +21,4 @@ If you want your game to be registered for a tournament or a scoreboard, please 
 * **[NetHack Scoreboard](https://nethackscoreboard.org/):** [[Expert]]
 * **[JunetHack](https://junethack.net/):** [[Standard]]
 
-*Information based on the situation on 1st February, 2024.*
+*Information based on the situation on September 12th, 2024.*
