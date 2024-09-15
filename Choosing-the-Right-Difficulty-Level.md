@@ -8,7 +8,7 @@ GnollHack has 7 [[difficulty levels]]:
 * [[Veteran]] — You have lots of experience with GnollHack
 * [[Expert]] – You are expert at GnollHack
 * [[Master]] — You are a GnollHack professional
-* [[Grand Master]] — You are a GnollHack professional looking for ultimate challenge
+* [[Grand Master (Difficulty)]] — You are a GnollHack professional looking for ultimate challenge
 
 If you are new to GnollHack and NetHack, we recommend starting with the **[[Standard]] difficulty**.
 
@@ -21,4 +21,4 @@ If you want your game to be registered for a tournament or a scoreboard, please 
 * **[NetHack Scoreboard](https://nethackscoreboard.org/):** [[Expert]]
 * **[JunetHack](https://junethack.net/):** [[Standard]]
 
-*Information based on the situation on 1st February, 2024.*
+*Information based on the situation on September 12th, 2024.*
