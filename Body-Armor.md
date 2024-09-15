@@ -57,4 +57,4 @@ Ordinary body armor and mithril-coats can be exceptional, elite, or celestial/pr
 - **Elite:** -8 AC, +2 MC
 - **Celestial/Primordial/Infernal:** -12 AC, +4 MC, but can be used only by lawful/neutral/chaotic beings.
 
-Only dragon scale mails cannot get an armor quality modifier.
+Ancient dragons can drop exceptional dragon scales, and unique dragons elite dragon scales.
