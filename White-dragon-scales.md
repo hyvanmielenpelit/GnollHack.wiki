@@ -2,10 +2,9 @@
 - **Weight:** 34 lbs
 - **Base value:** 750 gold
 - **Base material:** Dragonhide
-- **Armor quality:** Cannot have quality
 - **Base armor class bonus:** -3
 - **Magic cancellation:** +1
-- **Spell casting penalty:** 0% (somatic spells only)
+- **Spell casting penalty:** +0% (somatic spells only)
 - **Enchantable:** Yes
 - **Safe enchantable level:** +3 or below
 - **Mythic status:** Cannot be mythic

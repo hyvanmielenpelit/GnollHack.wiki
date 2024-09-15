@@ -1,15 +1,13 @@
 ## Rock
-
 - **Weight:** 0.6 lbs
 - **Base value:** 45 gold
-- **Material:** Stone
-- **Ammunition for:** Sling
-- **Throw distance:** 45'
+- **Base material:** Stone
+- **Ammunition for:** Weapons using sling skill
+- **Throws per round:** 1
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
-
+- **Charges:** Yes
+- **Maximum charges:** 12
+- **Recharging type:** Rechargeable as normal tool
 ## Description
 A gray stone that can be applied to identify gems.
-
-## Notes
-- In GnollHack, it is enough that the touchstone is uncursed to use it to identify gems.

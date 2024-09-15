@@ -10,8 +10,6 @@
 - [[Candelabrum of Invocation]]
 - [[Candy bar]]
 - [[Carrot]]
-- [[Celestial dove]]
-- [[Celestial eagle]]
 - [[Celestial storm]]
 - [[Chain mail]]
 - [[Champignon]]

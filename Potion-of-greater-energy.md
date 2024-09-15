@@ -1,9 +1,8 @@
 ## Magical Potion
-
 - **Weight:** 0.8 lbs
-- **Base value:** 200 gold
-- **Material:** Glass
-- **Mana restored:** 12d6+60 mana
-
+- **Base value:** 250 gold
+- **Base material:** Glass
+- **Mana restored:** 36d8+60 mana
+- **Maximum mana gained:** +/-2 if blessed at max or cursed
 ## Description
-Restores a large amount of mana
+Restores a great amount of mana.

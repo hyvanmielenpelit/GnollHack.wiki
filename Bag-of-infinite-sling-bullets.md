@@ -1,9 +1,7 @@
 ## Tool: Bag
-
 - **Weight:** 0.9 lbs
 - **Base value:** 100 gold
-- **Material:** Cloth
+- **Base material:** Cloth
 - **Cooldown time:** 1000 rounds
-
-## Notes
-- Produces sling bullets when applied.
+## Description
+Generates iron or leaden sling-bullets when applied. Blessed may create silver bullets.

@@ -10,4 +10,4 @@
 - **Enchantable:** Yes
 - **Safe enchantable level:** +10 or below
 ## Item properties
-(None)
+1. Returns to hand after throwing

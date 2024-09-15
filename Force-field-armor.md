@@ -10,8 +10,8 @@
 - **Safe enchantable level:** +3 or below
 - **Mythic status:** Cannot be mythic
 ## Item properties
-1. Cold resistant
-2. Corrosion resistant
-3. Fire resistant
-4. Lightning resistant
+1. Fire resistant
+2. Cold resistant
+3. Lightning resistant
+4. Corrosion resistant
 5. Rust-proof

@@ -1,8 +1,9 @@
 ## Spellbook - Level 4 divination spell
 - **Weight:** 3.1 lbs
-- **Base value:** 425 gold
+- **Base value:** 120 gold
 - **Base material:** Paper
 - **Base write cost:** 60 charges
+- **Actual write cost:** From half to full base cost
 - **Skill:** Divination spell
 - **Level:** 4
 ## Description

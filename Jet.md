@@ -6,3 +6,8 @@
 - **Throws per round:** 1
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
+## Component for the following spells
+1. Greater animate earth
+2. Summon giant cockatrice
+3. Summon gargantuan cockatrice
+4. Raise skeleton lord

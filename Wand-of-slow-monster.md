@@ -1,6 +1,7 @@
 ## Wand
 - **Weight:** 0.4 lbs
 - **Base value:** 150 gold
+- **Base material:** Metal
 - **Skill:** Wand
 - **Wand effect duration:** 1d10+100 rounds
 - **Wand effect range:** 60'
@@ -9,4 +10,4 @@
 - **Maximum charges:** 20
 - **Recharging type:** Rechargeable normally as wand
 ## Description
-Causes the target to slow down to tw. thirds its normal speed.
+Causes the target to slow down to two-thirds its normal speed.

@@ -8,3 +8,6 @@
 - **To hit bonus:** +1
 - **Enchantable:** Yes
 - **Safe enchantable level:** +5 or below
+## Component for the following spells
+1. Magic arrow
+2. Arrow of Diana

@@ -1,8 +1,7 @@
 ## Magical Potion
-
 - **Weight:** 0.8 lbs
 - **Base value:** 400 gold
-- **Material:** Glass
-
+- **Base material:** Glass
 ## Description
-Increases a random ability score by 1. Blessed potions have twice the normal effect.
+Increases a random ability score by one.
+Blessed potions have twice the normal effect.

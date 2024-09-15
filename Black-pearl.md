@@ -6,3 +6,9 @@
 - **Throws per round:** 1
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
+## Component for the following spells
+1. Disintegrate (not cursed)
+2. Black blade of disaster (not cursed)
+3. Sphere of annihilation (not cursed)
+4. Obliterate
+5. Armageddon (not cursed)

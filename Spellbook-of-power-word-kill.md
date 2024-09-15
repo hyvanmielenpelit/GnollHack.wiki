@@ -1,8 +1,9 @@
 ## Spellbook - Level 12 necromancy spell
 - **Weight:** 3.1 lbs
-- **Base value:** 1545 gold
+- **Base value:** 488 gold
 - **Base material:** Paper
 - **Base write cost:** 140 charges
+- **Actual write cost:** From half to full base cost
 - **Skill:** Necromancy spell
 - **Level:** 12
 - **Target MC adjustment:** -12

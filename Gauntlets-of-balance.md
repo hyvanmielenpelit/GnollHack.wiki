@@ -13,10 +13,10 @@
 - **Mythic status:** Cannot be mythic
 ## Conferred powers
 1. Very fast speed when worn
-2. Free action when worn
+2. Paralysis resistance when worn
 3. Raises strength to 19 when worn
 ## Item properties
 1. Fire resistant
-2. Polymorph resistant
-3. Rot-resistant
+2. Rot-resistant
+3. Polymorph resistant
 4. Is weapon when worn

@@ -3,6 +3,7 @@
 - **Base value:** 100 gold
 - **Base material:** Paper
 - **Base write cost:** 12 charges
+- **Actual write cost:** From half to full base cost
 - **Scroll effect duration:** 1d20+20 rounds
 - **Saving throw:** Against wisdom
 ## Description

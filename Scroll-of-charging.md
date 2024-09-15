@@ -1,13 +1,8 @@
 ## Scroll
-
 - **Weight:** 0.2 lbs
 - **Base value:** 300 gold
-- **Material:** Paper
+- **Base material:** Paper
 - **Base write cost:** 24 charges
-
+- **Actual write cost:** From half to full base cost
 ## Description
 Recharges wands and other charged items.
-
-## Notes
-- The charging amount depends on the beautitude of the scroll.
-- The scroll of charging is more expensive to write in GnollHack than what it is in NetHack.

@@ -13,3 +13,7 @@
 1. Valkyries
 ## Item properties
 1. Indestructible
+2. Returns to hand after throwing
+3. Weight does not reduce throwing range
+4. Can be thrown only if wielded
+5. Throwing requires strength of 18/00 or higher

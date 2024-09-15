@@ -1,12 +1,7 @@
 ## Miscellaneous Item: Pair of Eyeglasses
-
 - **Weight:** 0.2 lbs
 - **Base value:** 150 gold
-- **Material:** Glass
-
+- **Base material:** Glass
 ## Conferred powers
-1. Lowers charisma to 3 when worn
-2. Charm resistance when worn
-
-## Notes
-- Normally generated cursed.
+1. Charm resistance when worn
+2. Lowers charisma to 3 when worn

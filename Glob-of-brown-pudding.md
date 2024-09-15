@@ -2,4 +2,4 @@
 - **Weight:** 1.2 lbs
 - **Base value:** 6 gold
 - **Nutritional value:** 20 rounds
-- **Base material:** Flesh
+- **Base material:** Organic

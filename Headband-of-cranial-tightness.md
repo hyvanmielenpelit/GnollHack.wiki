@@ -1,10 +1,8 @@
 ## Miscellaneous Item: Headband
-
 - **Weight:** 0.2 lbs
 - **Base value:** 200 gold
-- **Material:** Cloth
-
+- **Base material:** Cloth
 ## Conferred powers
-1. Lowers intelligence by 4 when worn
-2. Lowers wisdom by 4 when worn
-3. Lowers charisma by 4 when worn
+1. Causes -4 penalty to intelligence when worn
+2. Causes -4 penalty to wisdom when worn
+3. Causes -4 penalty to charisma when worn

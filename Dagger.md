@@ -10,3 +10,5 @@
 - **To hit bonus:** +2
 - **Enchantable:** Yes
 - **Safe enchantable level:** +10 or below
+## Component for the following spell
+1. Armageddon (catalyst, not cursed, death-enchanted)

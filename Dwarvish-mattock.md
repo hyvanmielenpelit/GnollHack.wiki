@@ -1,4 +1,4 @@
-## Melee Weapon: Pick-Axe
+## Melee Weapon: Mattock
 - **Weight:** 7.5 lbs
 - **Base value:** 50 gold
 - **Base material:** Iron

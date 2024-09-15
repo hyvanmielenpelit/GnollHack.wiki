@@ -1,11 +1,8 @@
 ## Miscellaneous Item: Set of Wings
-
 - **Weight:** 3.1 lbs
 - **Base value:** 200 gold
-- **Material:** Modronite
-
+- **Base material:** Modronite
 ## Conferred powers
 1. Flying when worn
-
 ## Item properties
 1. Consumes nutrition every 20 rounds when worn

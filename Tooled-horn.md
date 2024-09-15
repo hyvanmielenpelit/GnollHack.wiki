@@ -1,10 +1,10 @@
 ## Tool: Horn
-
 - **Weight:** 1.1 lbs
 - **Base value:** 15 gold
-- **Material:** Bone
-- **Maximum charges:** 30
+- **Base material:** Bone
+- **Saving throw:** Against wisdom
+- **Charges:** Yes
+- **Maximum charges:** 10
 - **Recharging type:** Rechargeable as musical instrument
-
-## Notes
-- Improvising with a tooled horn scares monsters.
+## Description
+When improvised, playing frightens nearby monsters.

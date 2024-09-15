@@ -15,8 +15,8 @@
 10. Grants -3 bonus to armor class when worn
 11. Grants +1 bonus to magic cancellation when worn
 ## Item properties
-1. Cold resistant
+1. Indestructible
 2. Disintegration resistant
 3. Fire resistant
-4. Indestructible
+4. Cold resistant
 5. Lightning resistant

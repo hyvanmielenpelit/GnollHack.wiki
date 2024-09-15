@@ -1,7 +1,6 @@
 ## J
 - [[Jacinth]]
 - [[Jade]]
-- [[Jagged-toothed club]]
 - [[Jar of basilisk blood]]
 - [[Jar of extra healing salve]]
 - [[Jar of greater healing salve]]
