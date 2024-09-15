@@ -7,7 +7,7 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Wish (not cursed)
-2. Summon elder treant
-3. Gaze of petrification
-4. Summon owlbear patriarch
+1. [[Gaze of petrification]]
+2. [[Summon elder treant]]
+3. [[Summon owlbear patriarch]]
+4. [[Wish]] (not cursed)

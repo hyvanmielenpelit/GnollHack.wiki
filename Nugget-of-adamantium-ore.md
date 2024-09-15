@@ -6,8 +6,8 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Titan strength
-2. Stoneskin
-3. Summon grizzly bear
-4. Protection from disintegration
-5. Globe of invulnerability (not cursed)
+1. [[Globe of invulnerability]] (not cursed)
+2. [[Protection from disintegration]]
+3. [[Stoneskin]]
+4. [[Summon grizzly bear]]
+5. [[Titan strength]]

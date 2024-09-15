@@ -5,8 +5,8 @@
 - **Comestible effect:** Regeneration
 - **Base material:** Vegetable
 ## Component for the following spells
-1. Greater healing
-2. Prodigious healing
-3. Full healing
+1. [[Full healing]]
+2. [[Greater healing]]
+3. [[Prodigious healing]]
 ## Description
 Confers temporary regeneration

@@ -3,16 +3,16 @@
 - **Base value:** 10 gold
 - **Base material:** Stone
 ## Component for the following spells
-1. Burning hands
-2. Fire bolt
-3. Fireball
-4. Fire storm
-5. Meteor swarm
-6. Circle of fire
-7. Incinerate
-8. Flame burst
-9. Animate fire
-10. Greater animate fire
-11. Flame strike
-12. Summon phoenix (not cursed)
-13. Fire-enchant item
+1. [[Animate fire]]
+2. [[Burning hands]]
+3. [[Circle of fire]]
+4. [[Fire bolt]]
+5. [[Fire storm]]
+6. [[Fire-enchant item]]
+7. [[Fireball]]
+8. [[Flame burst]]
+9. [[Flame strike]]
+10. [[Greater animate fire]]
+11. [[Incinerate]]
+12. [[Meteor swarm]]
+13. [[Summon phoenix]] (not cursed)

@@ -7,6 +7,6 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Create glass golem
-2. Mirror image
-3. Reflection
+1. [[Create glass golem]]
+2. [[Mirror image]]
+3. [[Reflection]]

@@ -3,20 +3,20 @@
 - **Base value:** 10 gold
 - **Base material:** Wood
 ## Component for the following spells
-1. Knock
-2. Fireball
-3. Fire storm
-4. Protection
-5. Create fruits
-6. Stick to snake
-7. Create wood golem
-8. Stick to cobra
-9. Stick to python
-10. Stick to boa
-11. Stick to giant anaconda
-12. Barkskin
-13. Summon treant
-14. Summon elder treant
-15. Summon owlbear
-16. Summon owlbear patriarch
-17. Warning
+1. [[Barkskin]]
+2. [[Create fruits]]
+3. [[Create wood golem]]
+4. [[Fire storm]]
+5. [[Fireball]]
+6. [[Knock]]
+7. [[Protection]]
+8. [[Stick to boa]]
+9. [[Stick to cobra]]
+10. [[Stick to giant anaconda]]
+11. [[Stick to python]]
+12. [[Stick to snake]]
+13. [[Summon elder treant]]
+14. [[Summon owlbear]]
+15. [[Summon owlbear patriarch]]
+16. [[Summon treant]]
+17. [[Warning]]

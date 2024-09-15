@@ -5,26 +5,26 @@
 - **Comestible type:** Rotten
 - **Base material:** Organic
 ## Component for the following spells
-1. Dig
-2. Flesh to stone
-3. Stinking cloud
-4. Create food
-5. Stick to python
-6. Gaze of petrification
-7. Summon direwolf
-8. Summon cockatrice
-9. Summon giant cockatrice
-10. Summon gargantuan cockatrice
-11. Summon gargantuan beetle
-12. Detect monsters
-13. Improved monster detection
-14. Slow monster
-15. Mass slow
-16. Hold monster
-17. Mass hold
-18. Protection from fire
-19. Protection from petrification
-20. Call ghoul
-21. Raise giant zombie
-22. Create giant mummy
-23. Mass raise zombie
+1. [[Call ghoul]]
+2. [[Create food]]
+3. [[Create giant mummy]]
+4. [[Detect monsters]]
+5. [[Dig]]
+6. [[Flesh to stone]]
+7. [[Gaze of petrification]]
+8. [[Hold monster]]
+9. [[Improved monster detection]]
+10. [[Mass hold]]
+11. [[Mass raise zombie]]
+12. [[Mass slow]]
+13. [[Protection from fire]]
+14. [[Protection from petrification]]
+15. [[Raise giant zombie]]
+16. [[Slow monster]]
+17. [[Stick to python]]
+18. [[Stinking cloud]]
+19. [[Summon cockatrice]]
+20. [[Summon direwolf]]
+21. [[Summon gargantuan beetle]]
+22. [[Summon gargantuan cockatrice]]
+23. [[Summon giant cockatrice]]

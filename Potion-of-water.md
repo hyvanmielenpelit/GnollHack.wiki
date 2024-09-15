@@ -6,8 +6,8 @@
 - **Breathe damage:** 2d6 (blessed only)
 - **Nutrition:** 1d10 rounds
 ## Component for the following spells
-1. Animate water
-2. Greater animate water
+1. [[Animate water]]
+2. [[Greater animate water]]
 ## Description
 A flask of water.
 Blessed holy water causes damage to undead, demons, and lycanthropes.

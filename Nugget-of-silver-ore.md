@@ -7,10 +7,10 @@
 - **Base damage - Large:** 1d3 (avg 2.0)
 - **Silver bonus damage:** 1d20
 ## Component for the following spells
-1. Create silver golem
-2. Banish demon (not cursed)
-3. Sunlight beam
-4. Circle of sunlight
-5. Circle of radiance
-6. Heavenly touch
-7. Celestial storm
+1. [[Banish demon]] (not cursed)
+2. [[Celestial storm]]
+3. [[Circle of radiance]]
+4. [[Circle of sunlight]]
+5. [[Create silver golem]]
+6. [[Heavenly touch]]
+7. [[Sunlight beam]]

@@ -7,6 +7,6 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Glacial grasp
-2. Greater frost ray
-3. Wish (not cursed)
+1. [[Glacial grasp]]
+2. [[Greater frost ray]]
+3. [[Wish]] (not cursed)

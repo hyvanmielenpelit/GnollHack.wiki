@@ -3,4 +3,4 @@
 - **Base value:** 10 gold
 - **Base material:** Wax
 ## Component for the following spell
-1. Light
+1. [[Light]]

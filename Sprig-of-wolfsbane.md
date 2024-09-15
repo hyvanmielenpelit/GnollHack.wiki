@@ -6,8 +6,8 @@
 - **Comestible effect:** Cures lycanthropy
 - **Base material:** Vegetable
 ## Component for the following spells
-1. Confuse monster
-2. Dominate monster
-3. Sphere of domination
-4. Mass domination
-5. Mass conflict
+1. [[Confuse monster]]
+2. [[Dominate monster]]
+3. [[Mass conflict]]
+4. [[Mass domination]]
+5. [[Sphere of domination]]

@@ -5,6 +5,6 @@
 - **Comestible effect:** Cures petrification
 - **Base material:** Vegetable
 ## Component for the following spell
-1. Stone to flesh
+1. [[Stone to flesh]]
 ## Description
 Cures petrification when eaten

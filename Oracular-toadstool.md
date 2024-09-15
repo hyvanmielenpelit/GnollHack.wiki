@@ -5,12 +5,12 @@
 - **Comestible type:** Hallucinating
 - **Base material:** Vegetable
 ## Component for the following spells
-1. Summon purple worm
-2. Charm monster
-3. Sphere of charming
-4. Mass charm
-5. Dominate monster
-6. Sphere of domination
-7. Mass domination
+1. [[Charm monster]]
+2. [[Dominate monster]]
+3. [[Mass charm]]
+4. [[Mass domination]]
+5. [[Sphere of charming]]
+6. [[Sphere of domination]]
+7. [[Summon purple worm]]
 ## Description
 Causes hallucination

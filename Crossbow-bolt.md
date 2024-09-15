@@ -8,5 +8,5 @@
 - **Enchantable:** Yes
 - **Safe enchantable level:** +5 or below
 ## Component for the following spells
-1. Force bolt
-2. Force strike
+1. [[Force bolt]]
+2. [[Force strike]]

@@ -4,6 +4,6 @@
 - **Nutritional value:** 100 rounds
 - **Base material:** Vegetable
 ## Component for the following spell
-1. Summon bison
+1. [[Summon bison]]
 ## Description
 Edible mushroom

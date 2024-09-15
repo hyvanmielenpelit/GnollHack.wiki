@@ -4,6 +4,6 @@
 - **Nutritional value:** 100 rounds
 - **Base material:** Vegetable
 ## Component for the following spell
-1. Summon pegasus
+1. [[Summon pegasus]]
 ## Description
 Edible mushroom

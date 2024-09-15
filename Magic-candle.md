@@ -3,6 +3,6 @@
 - **Base value:** 20 gold
 - **Base material:** Wax
 ## Component for the following spell
-1. Light
+1. [[Light]]
 ## Description
 An infinitely burning candle.

@@ -9,12 +9,12 @@
 - **Enchantable:** Yes
 - **Safe enchantable level:** +5 or below
 ## Component for the following spells
-1. Create stone golem
-2. Meteor swarm
-3. Animate earth
-4. Greater animate earth
-5. Create water
-6. Stoneskin
-7. Summon cockatrice
-8. Summon giant cockatrice
-9. Summon gargantuan cockatrice
+1. [[Animate earth]]
+2. [[Create stone golem]]
+3. [[Create water]]
+4. [[Greater animate earth]]
+5. [[Meteor swarm]]
+6. [[Stoneskin]]
+7. [[Summon cockatrice]]
+8. [[Summon gargantuan cockatrice]]
+9. [[Summon giant cockatrice]]

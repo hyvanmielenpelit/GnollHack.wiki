@@ -3,4 +3,4 @@
 - **Base value:** 60 gold
 - **Base material:** Paper
 ## Component for the following spell
-1. Create paper golem
+1. [[Create paper golem]]

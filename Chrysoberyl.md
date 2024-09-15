@@ -7,5 +7,5 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Create gemstone golem
-2. Detect traps
+1. [[Create gemstone golem]]
+2. [[Detect traps]]

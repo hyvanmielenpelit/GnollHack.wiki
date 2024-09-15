@@ -6,11 +6,11 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Protection from curses (not cursed)
-2. Lower magic resistance
-3. Diminish magic resistance
-4. Abolish magic resistance
-5. Negate magic resistance
-6. Cancellation
-7. Disjunction
-8. Anti-magic shell
+1. [[Abolish magic resistance]]
+2. [[Anti-magic shell]]
+3. [[Cancellation]]
+4. [[Diminish magic resistance]]
+5. [[Disjunction]]
+6. [[Lower magic resistance]]
+7. [[Negate magic resistance]]
+8. [[Protection from curses]] (not cursed)

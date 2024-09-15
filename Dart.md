@@ -11,4 +11,4 @@
 - **Enchantable:** Yes
 - **Safe enchantable level:** +10 or below
 ## Component for the following spell
-1. Magic missile
+1. [[Magic missile]]

@@ -6,10 +6,10 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Lightning bolt
-2. Shocking touch
-3. Thunderstorm
-4. Circle of lightning
-5. Electrocute
-6. Thunderstrike
-7. Lightning-enchant item
+1. [[Circle of lightning]]
+2. [[Electrocute]]
+3. [[Lightning bolt]]
+4. [[Lightning-enchant item]]
+5. [[Shocking touch]]
+6. [[Thunderstorm]]
+7. [[Thunderstrike]]

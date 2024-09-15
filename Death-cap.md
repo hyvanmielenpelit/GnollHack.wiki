@@ -5,10 +5,10 @@
 - **Comestible type:** Highly poisonous
 - **Base material:** Vegetable
 ## Component for the following spells
-1. Death-enchant item
-2. Touch of death
-3. Finger of death
-4. Deathspell
-5. Armageddon (not cursed)
+1. [[Armageddon]] (not cursed)
+2. [[Death-enchant item]]
+3. [[Deathspell]]
+4. [[Finger of death]]
+5. [[Touch of death]]
 ## Description
 Deadly poisonous mushroom

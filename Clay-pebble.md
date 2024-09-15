@@ -9,6 +9,6 @@
 - **Enchantable:** Yes
 - **Safe enchantable level:** +5 or below
 ## Component for the following spells
-1. Create clay golem (blessed)
-2. Divine strength
-3. Barkskin
+1. [[Barkskin]]
+2. [[Create clay golem]] (blessed)
+3. [[Divine strength]]

@@ -5,6 +5,6 @@
 - **Comestible effect:** Blind telepathy
 - **Base material:** Vegetable
 ## Component for the following spell
-1. Telepathy
+1. [[Telepathy]]
 ## Description
 Confers blind telepathy

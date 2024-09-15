@@ -6,9 +6,9 @@
 - **Base damage - Small:** 1d3 (avg 2.0)
 - **Base damage - Large:** 1d3 (avg 2.0)
 ## Component for the following spells
-1. Greater magic missile
-2. Magical implosion
-3. Magic storm
-4. Circle of magic
-5. Force strike
-6. Call Bahamut (not cursed)
+1. [[Call Bahamut]] (not cursed)
+2. [[Circle of magic]]
+3. [[Force strike]]
+4. [[Greater magic missile]]
+5. [[Magic storm]]
+6. [[Magical implosion]]
