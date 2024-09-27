@@ -40,7 +40,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ## Modern macOS
 
-***Not yet released — Coming later this year or in 2025!***
+***Not yet released — Coming in 2025!***
 
 <p><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664" height="80"></p>
 
