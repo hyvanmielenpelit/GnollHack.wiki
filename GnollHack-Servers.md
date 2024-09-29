@@ -1,9 +1,7 @@
 ![gnollhack-servers-4k-512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/b2a33e50-656f-4ef8-baf4-faeb58c203b2)
 
-You can play the ASCII version of GnollHack on our proprietary public servers through SSH:
+You can play the ASCII version of GnollHack on our proprietary public server through SSH:
 * `play@server.gnollhack.com` (Ohio, USA)
-* `play@eu-server.gnollhack.com` (Frankfurt, Germany)
-* `play@au-server.gnollhack.com` (Sydney, Australia)
 
 ## Curses Interface
 We recommend that you activate also the **Curses interface**. Here are instructions for the following operating systems:
