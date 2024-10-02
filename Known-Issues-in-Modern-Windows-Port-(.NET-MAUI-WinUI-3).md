@@ -2,7 +2,7 @@
 
 This is a bug in .NET MAUI 9.0 Preview 5. Microsoft needs to fix it.
 
-The same bug causes the top bar disappear in the game screen, when you switch the app between different displays with _Win+Shift+Left/Right_.
+The same bug causes the top 32 pixels to disappear in the game screen, when you switch the app between different displays with _Win+Shift+Left/Right_.
 
 ### Related issue in .NET MAUI GitHub repository
 
