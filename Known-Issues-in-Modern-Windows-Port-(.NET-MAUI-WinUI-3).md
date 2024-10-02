@@ -12,3 +12,6 @@ https://github.com/dotnet/maui/issues/22784
 
 If the keyboard shortcuts for commands do not work when you start the game, you must press Tab or open and close the menu.
 
+### Related issue in GnollHack GitHub repository
+
+https://github.com/hyvanmielenpelit/GnollHack/issues/2091
