@@ -5,4 +5,4 @@ There are four types of elemental enchantments in GnollHack:
 * Cold enchantment — 12d6 cold damage upon hit.
 * Death enchantment — Slays the target upon hit. Can be applied only on bone or glass weapons.
 
-All elemental enchantments dissipate upon successful hit for ammo, thrown weapons, and stackable weapons. For other types of weapons, fire enchantment and has a 20% chance of dissipating.
+All elemental enchantments dissipate upon successful hit for ammo, thrown weapons, and stackable weapons. For other types of weapons, elemental enchantments have a 20% chance of dissipating.
