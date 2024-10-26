@@ -21,6 +21,7 @@
 * [[Exceptional, Elite, Celestial, Primordial, and Infernal Items]] — Learn about item quality modifiers.
 * [[Mythic and Legendary Items]] — Everything about mythic and legendary items.
 * [[Object Materials]] — Learn more about object materials in GnollHack.
+* [[Elemental Enchantments]] — Learn about elemental enchantments.
 
 ## Spell Casting
 * [[Spell Casting]] — Learn about how spell casting works in GnollHack.
