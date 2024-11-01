@@ -11,7 +11,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 * [[Updating Tileset for GnollHackM (.NET MAUI)]]
 * [[Known Working Build Setups]]
 
-### Easy Build Repository
+## Easy Build Repository
 
 * [GnollHackMAUIEasyBuild Repository](https://github.com/hyvanmielenpelit/GnollHackMAUIEasyBuild) — Build GnollHack's modern ports (.NET MAUI) with ease
 
