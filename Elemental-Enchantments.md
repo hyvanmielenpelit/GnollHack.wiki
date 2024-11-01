@@ -1,3 +1,5 @@
+![storm-giant-512](https://github.com/user-attachments/assets/15e4664b-6c88-4a47-a1fe-1f7962a02594)
+
 There are four types of elemental enchantments in GnollHack:
 
 * Fire enchantment — 4d6 fire damage upon hit.
