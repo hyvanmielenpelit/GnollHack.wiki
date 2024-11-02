@@ -1,4 +1,4 @@
-![_440c9370-00c6-4620-962b-a0b11f0acea0](https://github.com/user-attachments/assets/a27f9c07-2e8a-4fe1-850b-776677c7670b)
+![three-dogs](https://github.com/user-attachments/assets/5563b1ce-49d2-48e9-9410-cd8e61035619)
 
 ## All Pets and Certain Canines
 
