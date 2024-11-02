@@ -52,14 +52,10 @@
 ## Miscellaneous Monsters
 
 * [[Sewer Rat]] ⇒ [[Giant Rat]]
-* [[Cave Spider]] ⇒ [[Giant Spider]]
-* [[Giant Spider]] ⇒ [[Phase Spider]]
+* [[Cave Spider]] ⇒ [[Giant Spider]] ⇒ [[Phase Spider]]
 * [[Bat]] ⇒ [[Giant Bat]]
-* [[Small Mimic]] ⇒ [[Large Mimic]]
-* [[Large Mimic]] ⇒ [[Giant Mimic]]
-* [[Giant Mimic]] ⇒ [[Chaos Mimic]]
-* [[Baby Long Worm]] ⇒ [[Long Worm]]
-* [[Long Worm]] ⇒ [[Elder Long Worm]]
+* [[Small Mimic]] ⇒ [[Large Mimic]] ⇒ [[Giant Mimic]] ⇒ [[Chaos Mimic]]
+* [[Baby Long Worm]] ⇒ [[Long Worm]] ⇒ [[Elder Long Worm]]
 * [[Baby Purple Worm]] ⇒ [[Purple Worm]]
 * [[Baby Crocodile]] ⇒ [[Crocodile]]
 * [[Treant]] ⇒ [[Elder Treant]]
