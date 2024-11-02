@@ -1,9 +1,11 @@
+![_440c9370-00c6-4620-962b-a0b11f0acea0](https://github.com/user-attachments/assets/a27f9c07-2e8a-4fe1-850b-776677c7670b)
+
 ## All Pets and Certain Canines
 
 * [[Little Dog]] ⇒ [[Dog]] ⇒ [[Large Dog]]
 * [[Kitten]] ⇒ [[Housecat]] ⇒ [[Large Cat]]
 * [[Pony]] ⇒ [[Horse]] ⇒ [[Warhorse]]
-* [[Ram]] =⇒ [[Large Ram]] ⇒ [[Warram]]
+* [[Ram]] ⇒ [[Large Ram]] ⇒ [[Warram]]
 * [[Direwolf Cub]] ⇒ [[Direwolf]] ⇒ [[Large Direwolf]]
 * [[Small Luggage]] ⇒ [[Medium Luggage]] ⇒ [[Large Luggage]] ⇒ [[Giant Luggage]]
 * [[Hell Hound Pup]] ⇒ [[Hell Hound]]
