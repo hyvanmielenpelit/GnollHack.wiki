@@ -25,6 +25,7 @@
 1. AI videos will not be used in the game.
 2. AI videos may be used in non-game content. This includes but is not limited to:
     - Illustrative videos in advertising
+3. Video editors *can* use AI to help their work, but this is not required.
 
 ## AI 3D Models
 
