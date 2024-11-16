@@ -2,11 +2,10 @@
 
 1. AI will not be used to generate game assets.
 2. The use of AI will not replace the work of real artists.
-3. AI may be used for non-game content that would not otherwise be created at all.
-4. AI may be used in non-game content. This includes but is not limited to:
+3. AI may be used in non-game content. This includes but is not limited to:
     - Illustrative wiki images
     - Stock graphics not related to the game
-5. Real artists *can* use AI to help their work, but this is not required.
+4. Real artists *can* use AI to help their work, but this is not required.
 
 ## AI Text
 
