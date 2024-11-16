@@ -12,7 +12,7 @@
 ## AI Text
 
 1. AI generated text will not be used in the game.
-2. AI generated text can be used in advertsing.
+2. AI generated text can be used in advertising.
 
 ## AI Voices
 
