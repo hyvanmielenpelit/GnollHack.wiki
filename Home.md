@@ -58,6 +58,7 @@ In addition, there are also several gameplay changes with the aim of reducing su
 - **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
 - **[[Privacy Policy]]**
 - **[[Credits]]**
+- **[[AI Usage Policy]]**
 
 ## Development
 
