@@ -13,7 +13,7 @@
 1. AI generated text will not be used in the game.
 2. AI generated text can be used in advertsing.
 
-## AI Voice
+## AI Voices
 
 1. AI voices will not be used in the game.
 2. AI voices will not be used in non-game content in general.
