@@ -7,6 +7,7 @@
     - Illustrative wiki images
     - Stock graphics not related to the game
     - Illustrative videos in advertising
+5. Real artists *can* use AI to help their work, but this is not required.
 
 ## AI Text
 
