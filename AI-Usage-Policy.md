@@ -6,7 +6,6 @@
 4. AI may be used in non-game content. This includes, but is not limited to:
     - Illustrative wiki images
     - Stock graphics not related to the game
-    - Illustrative videos in advertising
 5. Real artists *can* use AI to help their work, but this is not required.
 
 ## AI Text
@@ -24,4 +23,5 @@
 ## AI Videos
 
 1. AI videos will not be used in the game.
-2. AI videos may be used in non-game content.
+2. AI videos may be used in non-game content. This includes but is not restricted to:
+    - Illustrative videos in advertising
