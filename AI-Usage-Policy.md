@@ -1,0 +1,20 @@
+## AI Images
+
+1. AI will not be used to generate game assets.
+2. The use of AI will not replace the work of real artists.
+3. AI may be used for content that would not otherwise be created at all.
+4. AI may be used in non-game content. This includes, but is not limited to:
+    - Illustrative wiki images
+    - Stock graphics not related to the game
+    - Illustrative videos in advertising
+
+## AI Text
+
+1. AI generated text will not be used in the game.
+2. AI generated text can be used in advertsing.
+
+## AI Voice
+
+1. AI voices will not be used in the game.
+2. AI voices will not be used in non-game content in general.
+3. AI voices may be used in non-game content, if the voicing would otherwise not be done at all, but this should be a rare occassion.
