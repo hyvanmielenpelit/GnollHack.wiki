@@ -19,7 +19,7 @@
 1. AI voices will not be used in the game.
 2. AI voices will not be used in non-game content in general.
 3. AI voices may be used in non-game content, if the voicing would otherwise not be done at all, but this should be a rare occassion.
-4. The use of AI will not replace the work of voice actors.
+4. The use of AI will not replace the work of real voice actors.
 
 ## AI Videos
 
