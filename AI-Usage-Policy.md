@@ -4,8 +4,7 @@
 2. AI images may be used in non-game content. This includes but is not limited to:
     - Illustrative wiki images
     - Stock graphics not related to the game
-3. The use of AI will not replace the work of real artists.
-4. Artists *can* use AI to help their work, but it is not required.
+3. Artists *can* use AI to help their work, but it is not required.
 
 ## AI Text
 
@@ -18,14 +17,12 @@
 1. AI voices will not be used in the game.
 2. AI voices will not be used in non-game content in general.
 3. AI voices may be used in non-game content, if the voicing would otherwise not be done at all, but this should be a rare occassion.
-4. The use of AI will not replace the work of real voice actors.
 
 ## AI Music
 
 1. AI generated music will not be used in the game.
 2. AI generated music may be used in non-game content, such as advertising.
-3. The use of AI will not replace the work of real composers and music producers.
-4. Composers and music producers *can* use AI to help their work, but it is not required.
+3. Composers and music producers *can* use AI to help their work, but it is not required.
 
 ## AI Videos
 
