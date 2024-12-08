@@ -24,8 +24,8 @@
 
 1. AI generated music will not be used in the game.
 2. AI generated music may be used in non-game content, such as advertising.
-3. The use of AI will not replace the work of real artists, composers, and music producers.
-4. Real artists, composers, and music producers *can* use AI to help their work, but it is not required.
+3. The use of AI will not replace the work of real composers and music producers.
+4. Real composers and music producers *can* use AI to help their work, but it is not required.
 
 ## AI Videos
 
