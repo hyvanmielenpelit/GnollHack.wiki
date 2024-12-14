@@ -86,6 +86,10 @@ This means that you do not lose score from ascensions slower than 200000 turns a
     - [[Artifact Wishless]]: 5
     - [[Zen]]: 80
     - [[Nudist]]: 60
+    - [[Elberethless]]: 10
+    - [[Conflictless]]: 15
+    - [[Boneless]]: 2
+    - [[Petless]]: 2
     - Temporary alignment change: -20 *(e.g. [[Helm of Opposite Alignment]])*
     - Permanent alignment change: -20 *(conversion)*
 
