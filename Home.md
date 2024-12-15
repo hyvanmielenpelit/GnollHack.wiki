@@ -26,7 +26,7 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 - Mobile touch-based UI on Android and iOS
 - Modern UI for Windows desktop, supporting touch, mouse, and keyboard
 
-In addition, there are also several gameplay changes with the aim of reducing surprising deaths and promoting a larger variety of interesting character builds. Therefore, GnollHack may have a different gameplay feel to NetHack, and can thus be regarded as a separate game.
+In addition, there are also several gameplay changes with the aim of reducing surprising deaths and promoting a larger variety of interesting character builds.
 
 
 ## Getting Started
