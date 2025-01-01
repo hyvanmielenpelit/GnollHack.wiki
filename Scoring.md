@@ -135,19 +135,19 @@ Only true deaths count here, so that life being saved by [[Amulet of Life Saving
 ### 2.6 Role-Specific Scores
 #### 2.6.1 Archaeologist Artifact Score
 
-Archaeologist gains 30000 points for each artifact carried in the inventory or in bags.
+Archaeologist gains 30000 points for each artifact carried in the inventory or in bags, or deposited in a sandalwood chest.
 
 Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (60000 points).
 
 #### 2.6.2 Barbarian Melee Weapon Score
 
-Barbarian gains 30000 points for each melee weapon of artifact or legendary quality carried in the inventory or in bags.
+Barbarian gains 30000 points for each melee weapon of artifact or legendary quality carried in the inventory or in bags, or deposited in a sandalwood chest.
 
 Barbarian's role achievement is to find Stormbringer and Mournblade if chaotic, and Vorpal Blade and Cleaver otherwise (60000 points).
 
 #### 2.6.3 Caveman Amulet Score
 
-Caveman gains 70000 points for each [[Amulet of Life Saving]] and 15000 points for each non-prediscovered amulet carried in the inventory or in bags. Prediscovered amulets are Amulet of Life Saving and the amulet the caveman starts with.
+Caveman gains 70000 points for each [[Amulet of Life Saving]] and 15000 points for each non-prediscovered amulet carried in the inventory or in bags, or deposited in a sandalwood chest. Prediscovered amulets are Amulet of Life Saving and the amulet the caveman starts with.
 
 Caveman's role achievement is to attain the level of Grand Master in Bludgeoning Weapons (40000 points).
 
@@ -189,19 +189,19 @@ Priest's role achievement is to successfully cast a spell of level 10 or higher 
 
 #### 2.6.8 Ranger Ranged Weapon Score
 
-Ranger gains 40000 points for each ranged weapon of at least artifact, elite, or mythic quality carried in the inventory or in bags, and 2000 for each such ammo.
+Ranger gains 40000 points for each ranged weapon of at least artifact, elite, or mythic quality carried in the inventory or in bags, or deposited in a sandalwood chest, and 2000 for each such ammo.
 
 Ranger's role achievement is to attain the level of Grand Master in Bow or Crossbow (40000 points).
 
 #### 2.6.9 Rogue Loot Score
 
-Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags.
+Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags, or deposited in a sandalwood chest.
 
 Rogue's role achievement is find and defeat Croesus (50000 points).
 
 #### 2.6.10 Samurai Item Score
 
-Samurai gains 50000 points for each Japanese item of at least artifact, exceptional, or mythic quality carried in the inventory or in bags, except for ammo for which 1500 points are gained.
+Samurai gains 50000 points for each Japanese item of at least artifact, exceptional, or mythic quality carried in the inventory or in bags, or deposited in a sandalwood chest, except for ammo for which 1500 points are gained.
 
 Samurai's role achievement is to find both Katana of Masamune and the Kusanagi (100000 points).
 
@@ -215,7 +215,7 @@ Tourist's role achievement is to take a selfie with Demogorgon (50000 points).
 
 #### 2.6.12 Valkyrie Item Score
 
-Valkyrie gains 60000 points for each  celestial / primordial / infernal item (based on the Valkyrie's alignment) carried in the inventory or in bags, except for ammo for which 1000 points are gained.
+Valkyrie gains 60000 points for each  celestial / primordial / infernal item (based on the Valkyrie's alignment) carried in the inventory or in bags, or deposited in a sandalwood chest, except for ammo for which 1000 points are gained.
 
 Valkyrie's role achievement is to attain the level of Grand Master in Dual Wielding (40000 points).
 
