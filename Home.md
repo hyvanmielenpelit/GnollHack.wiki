@@ -59,6 +59,7 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 ## Development
 
 - **[[Development Information]]** — Build instructions and similar information
+- **[[Art Contribution Guidelines]]** — Read this if you want to contribute art to GnollHack
 
 ## Contact Us
 
