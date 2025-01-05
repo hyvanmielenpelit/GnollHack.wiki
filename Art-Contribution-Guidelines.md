@@ -3,7 +3,7 @@
 ### Main tile
 
 - Full size image, which is displayed in inventory
-- Also used as a floor tile, if floor tile is not provided
+- Also used as a floor tile, if the floor tile is not provided
 - 64x48 pixels
 - 32-bit transparent PNG (24-bit PNG with alpha channel)
 - Original file as PSD, if possible (other formats are fine as well)
