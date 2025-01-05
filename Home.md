@@ -54,8 +54,9 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 - **[[GnollHack Account]]** — Top scores and bones sharing online *(modern ports only)*
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
-- **[[Privacy Policy]]**
 - **[[Credits]]**
+- **[[Privacy Policy]]**
+- **[[Terms and Conditions]]**
 - **[[AI Usage Policy]]**
 
 ## Development
