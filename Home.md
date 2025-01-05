@@ -55,9 +55,6 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
 - **[[Credits]]**
-- **[[Privacy Policy]]**
-- **[[Terms and Conditions]]**
-- **[[AI Usage Policy]]**
 
 ## Development
 
@@ -67,3 +64,9 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 
 - **[[Community]]** — GnollHack Discord server
 - **[[Contact Information]]**
+
+## Legal Information
+
+- **[[Privacy Policy]]**
+- **[[Terms and Conditions]]**
+- **[[AI Usage Policy]]**
