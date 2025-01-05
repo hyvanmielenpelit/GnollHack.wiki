@@ -1,3 +1,7 @@
+## Legal
+
+If you contribute art to GnollHack, you must allow your art to be distributed with GnollHack using [Creative Commons Attribution-NonCommercial 4.0 International Public License](https://github.com/hyvanmielenpelit/GnollHackTileSet?tab=License-1-ov-file#readme). Your name will be added to the [[credits]].
+
 ## Items
 
 ### Overview
