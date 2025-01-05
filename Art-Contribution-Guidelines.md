@@ -1,6 +1,6 @@
 ## Legal
 
-If you contribute art to GnollHack, you must allow your art to be distributed with GnollHack and subject to GnollHack Tile Set's [Creative Commons Attribution-NonCommercial 4.0 International Public License](https://github.com/hyvanmielenpelit/GnollHackTileSet?tab=License-1-ov-file#readme). This means that other non-commercial projects can use your art if they attribute GnollHack as a source. Your name will be added to the [credits](https://github.com/hyvanmielenpelit/GnollHack/blob/master/dat/credits) but will not be required to be attributed by those who use GnollHack Tile Set.
+If you contribute art to GnollHack, you must allow your art to be distributed with GnollHack. It also needs to be subject to GnollHack Tile Set's [Creative Commons Attribution-NonCommercial 4.0 International Public License](https://github.com/hyvanmielenpelit/GnollHackTileSet?tab=License-1-ov-file#readme). This means that other non-commercial projects can use your art if they attribute GnollHack Tile Set as a source. Your name will be added to the [credits](https://github.com/hyvanmielenpelit/GnollHack/blob/master/dat/credits) but will not be required to be attributed by those who use graphics from the GnollHack Tile Set.
 
 ## Items
 
