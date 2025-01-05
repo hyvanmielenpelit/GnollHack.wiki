@@ -1,5 +1,10 @@
 ## Items
 
+### Reference
+
+- [GnollHack Tile Set Objects](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Objects)
+- [GnollHack Tile Set Artifacts](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Artifacts)
+
 ### Main tile
 
 - Full size image, which is displayed in the inventory
