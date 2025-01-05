@@ -29,6 +29,10 @@ Items can have two tiles:
 
 ![Fedora Floor Tile](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Objects/armor/fedora/armor_fedora_floor.png)
 
+### Notes
+
+Make sure that the tiles do not have any pixels that are almost but not fully transparent. GnollHack does not support partial transparency.
+
 ### Reference
 
 - [GnollHack Tile Set Objects](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Objects)
