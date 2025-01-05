@@ -19,7 +19,7 @@ Items can have two tiles:
 
 ### Floor Tile
 
-- Optional, needed if item looks different in the inventory and on the floor and cannot be automatically resized
+- Optional, needed if an item looks different in the inventory and on the floor and cannot be automatically resized
 - 64x48 pixels
 - 32-bit transparent PNG (24-bit PNG with alpha channel)
 - Original file as PSD, if possible (other formats are fine as well)
