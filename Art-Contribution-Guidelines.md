@@ -12,7 +12,6 @@ Items can have two tiles:
 - 64x48 pixels
 - 32-bit transparent PNG (24-bit PNG with alpha channel)
 - Original file as PSD, if possible (other formats are fine as well)
-- Should have clear borders
 
 #### Example: Fedora Main Tile
 
