@@ -3,7 +3,7 @@
 ### Main tile
 
 - Full size image, which is displayed in the inventory
-- Also used as a floor tile, if the floor tile is not provided
+- Can be automatically resized to a floor tile, if the floor tile is not provided
 - 64x48 pixels
 - 32-bit transparent PNG (24-bit PNG with alpha channel)
 - Original file as PSD, if possible (other formats are fine as well)
@@ -16,7 +16,8 @@
 ### Floor tile
 
 - Optional
-- Main tile scaled to the size it appears on the floor
+- Used if provided
+- Should be used when automatic rezing doesn't work
 - 64x48 pixels
 - 32-bit transparent PNG (24-bit PNG with alpha channel)
 - Original file as PSD, if possible (other formats are fine as well)
