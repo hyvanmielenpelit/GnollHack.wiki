@@ -13,8 +13,12 @@
 * [[Spells]]
 * [[Monsters]]
 
-### [[Development Information]]
+### Development
+
+* [[Development Information]]
+* [[Art Contribution Guidelines]]
 
 ### Contact
+
 * [[Community]]
 * [[Contact Information]]
