@@ -15,13 +15,10 @@
 
 ### Floor tile
 
-- Optional
-- Used if provided
-- Should be used when automatic rezing doesn't work
+- Optional, needed if item looks different in the inventory and on the floor and cannot be automatically resized
 - 64x48 pixels
 - 32-bit transparent PNG (24-bit PNG with alpha channel)
 - Original file as PSD, if possible (other formats are fine as well)
-- Should maintain clear borders, so automatic resizing is not recommended
 
 #### Example: Fedora Floor Tile
 
