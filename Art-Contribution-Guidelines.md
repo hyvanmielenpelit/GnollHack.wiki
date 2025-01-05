@@ -1,11 +1,11 @@
 ## Items
 
-### Reference
+### Overview
+Items can have two tiles:
+- Main Tile
+- Floor Tile
 
-- [GnollHack Tile Set Objects](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Objects)
-- [GnollHack Tile Set Artifacts](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Artifacts)
-
-### Main tile
+### Main Tile
 
 - Full size image, which is displayed in the inventory
 - Can be automatically resized to a floor tile, if the floor tile is not provided
@@ -18,7 +18,7 @@
 
 ![Fedora Main Tile](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Objects/armor/fedora/armor_fedora.png)
 
-### Floor tile
+### Floor Tile
 
 - Optional, needed if item looks different in the inventory and on the floor and cannot be automatically resized
 - 64x48 pixels
@@ -28,3 +28,8 @@
 #### Example: Fedora Floor Tile
 
 ![Fedora Floor Tile](https://github.com/hyvanmielenpelit/GnollHackTileSet/blob/main/Objects/armor/fedora/armor_fedora_floor.png)
+
+### Reference
+
+- [GnollHack Tile Set Objects](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Objects)
+- [GnollHack Tile Set Artifacts](https://github.com/hyvanmielenpelit/GnollHackTileSet/tree/main/Artifacts)
