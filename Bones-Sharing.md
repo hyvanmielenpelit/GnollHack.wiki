@@ -5,3 +5,5 @@ After you have registered a [[GnollHack Account]], you can enable **Share Bones 
 A **bones file** is a dungeon level where a character died. More info here: https://nethackwiki.com/wiki/Bones
 
 Bones files are generated and downloaded only if you play the game in the **Classic mode**. They are also separated by the difficulty and game version compatibility, so that the downloaded bones files are always compatible with the version of the game you are playing and are in the same difficulty level.
+
+You can see Bones File Sharing statistics at: https://account.gnollhack.com/BonesTransactions
