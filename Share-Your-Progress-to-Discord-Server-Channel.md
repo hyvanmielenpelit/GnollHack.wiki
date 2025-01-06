@@ -1,14 +1,12 @@
-## Disclaimer
-
-*These instructions pertain only to **GnollHack Android** and **GnollHack iOS**.*
-
 ## Overview
 
 There are two sets of instructions:
 1. Normal case, where you post your progress to GnollHack Discord server.
 2. Special case, where you want to post your progress to a custom Discord server, for example, to your own Discord server.
 
-## Normal Case: Share Progress to GnollHack Discord Server
+## I. Normal Case: Share Progress to GnollHack Discord Server
+
+***RECOMMENDED FOR MOST USERS! VERY EASY!***
 
 Please follow these steps to send your progress to the `#player-log` channel on the GnollHack Discord server.
 
@@ -20,7 +18,9 @@ Please follow these steps to send your progress to the `#player-log` channel on 
     - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/fe27a6c8-8628-4071-8fac-b0c256b09c14)
     - If not, click the **Add button** and **delete all text** in the popup text box. Then, click OK.
 
-## Special Case: Share Progress to Custom Discord Server and Channel
+## II. Special Case: Share Progress to Custom Discord Server and Channel
+
+***ABSOLUTELY NOT NEEDED BY MOST USERS! HARD!***
 
 Please follow these steps to share your progress to a custom Discord server and channel.
 
