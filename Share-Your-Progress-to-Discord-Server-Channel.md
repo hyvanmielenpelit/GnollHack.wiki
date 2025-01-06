@@ -12,10 +12,7 @@ Please follow these steps to send your progress to the `#player-log` channel on 
 
 1. Start **GnollHack**.
 2. Go to **Settings** and enable **Post Game Progress**.
-    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/f5ceedfb-95de-4c7d-8731-1b88fc100109)
-
 3. Please ensure that **Webhook Link** is at **Default**.
-    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/fe27a6c8-8628-4071-8fac-b0c256b09c14)
     - If not, click the **Add button** and **delete all text** in the popup text box. Then, click OK.
 
 ## II. Special Case: Share Progress to Custom Discord Server and Channel
