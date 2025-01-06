@@ -1,0 +1,1 @@
+After you have registered a [[GnollHack Account]], you can enable **Share Bones Files** in the settings. This will share your dead characters with others with some probability. It will also download other people's bones files for you with some probability.
