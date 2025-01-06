@@ -50,7 +50,5 @@ Please follow these steps to share your progress to a custom Discord server and 
 1. Copy the webhook URL to the clipboard on the mobile device.
 2. Start **GnollHack**.
 3. Go to **Settings** and enable **Post Game Progress**.
-    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/f5ceedfb-95de-4c7d-8731-1b88fc100109)
 4. Click the **Add button** beside **Webhook Link**.
-    - ![image](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/fe27a6c8-8628-4071-8fac-b0c256b09c14)
 5. Paste the webhook URL to the text box and click OK.
