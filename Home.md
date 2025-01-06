@@ -48,11 +48,15 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 
 - **[[Game Configuration]]** — Everything about settings and options
 
+## Online Sharing
+
+- **[[Share Your Progress to Discord Server Channel]]** — Modern clients can share your progress to Discord
+- **[[GnollHack Account]]** — GnollHack Account supports top score recording, bones sharing, JunetHack, and NetHack Scoreboard *(modern ports only)*
+- **[[Bones Sharing]]** — You can share your dead characters with others
+
 ## Additional Information
 
 - **[[Features]]** — Main features of GnollHack
-- **[[GnollHack Account]]** — Top scores and bones sharing online *(modern ports only)*
-- **[[Share Your Progress to Discord Server Channel]]** — Modern clients can share your progress to Discord.
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
 - **[[Credits]]**
