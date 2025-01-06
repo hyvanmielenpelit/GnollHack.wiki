@@ -52,7 +52,7 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 
 - **[[Share Your Progress to Discord Server Channel]]** — Modern clients can share your progress to Discord
 - **[[GnollHack Account]]** — GnollHack Account supports top score recording, bones sharing, JunetHack, and NetHack Scoreboard *(modern ports only)*
-- **[[Bones Sharing]]** — You can share your dead characters with others
+- **[[Bones Sharing]]** — You can share your dead characters with others *(modern ports only)*
 
 ## Additional Information
 
