@@ -52,6 +52,7 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 
 - **[[Features]]** — Main features of GnollHack
 - **[[GnollHack Account]]** — Top scores and bones sharing online *(modern ports only)*
+- **[[Share Your Progress to Discord Server Channel]]** — Modern clients can share your progress to Discord.
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
 - **[[Credits]]**
