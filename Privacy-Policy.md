@@ -8,3 +8,7 @@
 
 * [[GnollHack Android App Privacy Policy]]
 * [[GnollHack iOS App Privacy Policy]]
+
+## GnollHack Account
+
+* [[GnollHack Account Privacy Policy]]
