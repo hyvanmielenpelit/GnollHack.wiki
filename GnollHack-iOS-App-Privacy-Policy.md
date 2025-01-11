@@ -1,1 +1,7 @@
-GnollHack iOS app does not collect sensitive user or device data.
+## General Privacy Policy
+
+- [[GnollHack App Privacy Policy]]
+
+## iOS App Specific Additions
+
+- None
