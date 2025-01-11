@@ -1,6 +1,6 @@
 ## Registration
 
-- When you register an account, we collect the email address as a unique identifier for users. It is not used for any other purpose.
+- When you register an account, we store your user name and email address as a unique identifier for users.
 
 ## Data Collected from GnollHack Apps
 
