@@ -1,1 +1,7 @@
-GnollHack Android app does not collect sensitive user or device data.
+## General Privacy Policy
+
+https://github.com/hyvanmielenpelit/GnollHack/wiki/GnollHack-App-Privacy-Policy
+
+## Android App Specific Additions
+
+None
