@@ -6,6 +6,8 @@ A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](ht
 
 ## Overview
 
+GnollHack is a true NetHack variant, built directly from the NetHack source code, retaining its mechanics, complexity, and spirit — unlike games merely inspired by NetHack.
+
 GnollHack is aimed at making NetHack more beginner-friendly while at the same time trying to keep the game interesting for veterans, especially in the late game. In this regard, GnollHack introduces:
 
 - Difficulty Levels
