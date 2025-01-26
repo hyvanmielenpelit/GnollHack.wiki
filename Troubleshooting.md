@@ -56,7 +56,7 @@
 
 This can happen with phones with Mediatek's CPU & GPU, such as Motorola Moto G73 5G. It might have to do with GPU drivers, too.
 
-- **Fix:** Disable **Game GPU Acceleration** in the settings.
+- **Fix:** Disable **GPU Acceleration** in the settings.
 
 ####
 
