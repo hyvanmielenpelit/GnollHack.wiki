@@ -54,7 +54,7 @@
 
 ### Reason: Your phone's GPU is incompatible with Skia, our graphics rendering engine
 
-This can happen with phones with Mediatek's CPU & GPU, such as Motorola Moto G73 5G. It might have to do with GPU drivers, too.
+This can happen with phones with Mediatek's CPU & GPU, such as Motorola Moto G73 5G, which has Mediatek Dimensity 930 SoC. It might have to do with GPU drivers, too.
 
 - **Fix:** Disable **GPU Acceleration** in the settings.
 
