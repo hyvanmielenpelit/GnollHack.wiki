@@ -14,7 +14,7 @@ You will need **Administrator priviledges** on your computer to do this.
 5. In the Certificate dialog, in the General tab, click **Install Certificate**.
 6. In the Certificate Import Wizard, choose **Local Machine** as Store Location, and click Next.
 7. In the Certificate Store step, select **Place all certificates in the following store** and click **Browse...**
-8. In the Select Certifacte Store popup, select **Trusted Root Certification Authorities** and click OK.
+8. In the Select Certificate Store popup, select **Trusted Root Certification Authorities** and click OK.
 9. Click Next and then click Finish.
 10. The Certificate Import Wizard should say **"The import was successful"** if everything succeeded.
 11. You can now close all popups by clicking OK in each of them.
