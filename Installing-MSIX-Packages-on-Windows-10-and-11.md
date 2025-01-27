@@ -9,6 +9,7 @@ You will need **Administrator priviledges** on your computer to do this.
 1. Right-click the MSIX package and select **Properties**.
 2. Go to the **Digital Signatures** tab.
 3. Select the certificate in Embedded Signatures and click **Details**.
+    - Note that if there are no certificates under Embedded Signatures, the MSIX package is not signed and you won't be able to install it. You must ask the developer to sign the package first.
 4. In the Digital Signature Details, in the General tab, click **View Certificate**.
 5. In the Certificate dialog, in the General tab, click **Install Certificate**.
 6. In the Certificate Import Wizard, choose **Local Machine** as Store Location, and click Next.
