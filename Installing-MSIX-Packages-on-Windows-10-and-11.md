@@ -1,3 +1,5 @@
+![signing-512](https://github.com/user-attachments/assets/d9f033a6-1437-4e31-8e25-3247e0388c1b)
+
 ## Overview
 
 The development version of the modern Windows port of GnollHack is distributed as a **signed MSIX package**. You can't install it directly but you need to accept the signing certificate first.
