@@ -6,7 +6,7 @@
 
 - https://github.com/dotnet/maui
 
-GnollHack is one of the very few games developed with **.NET MAUI**, which is primarly a cross-platform app creation framework. GnollHack extends the boundaries of .NET MAUI by implementing a fully fledged 2D-game. .NET MAUI allows GnollHack to run on Android, iOS, Windows, and macOS.
+GnollHack is one of the very few games developed with **.NET MAUI**, which is primarily a cross-platform app creation framework. GnollHack extends the boundaries of .NET MAUI by implementing a fully fledged 2D game. .NET MAUI allows GnollHack to run on Android, iOS, Windows, and macOS.
 
 ### Graphics Drawing Engine: SkiaSharp
 
