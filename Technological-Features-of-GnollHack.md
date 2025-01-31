@@ -1,3 +1,5 @@
+![technological-features-512](https://github.com/user-attachments/assets/f88e109a-571a-47c0-96df-5444046fde79)
+
 ## GnollHack Client Software
 
 ### UI Framework: .NET MAUI
