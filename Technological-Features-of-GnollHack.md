@@ -1,0 +1,20 @@
+## GnollHack Client Software
+
+### UI Framework: .NET MAUI
+
+- https://github.com/dotnet/maui
+
+One of the very few games developed with **.NET MAUI**, which is primarly a cross-platform app creation framework. GnollHack extends the boundaries of .NET MAUI by implementing a full-fledged 2D-game.
+
+### Graphics Drawing Engine: SkiaSharp
+
+- https://github.com/mono/SkiaSharp
+- https://skia.org/
+
+GnollHack utilizes highly effective **SkiaSharp**, which is built upon Google's **Skia** graphics drawing engine, to draw its graphics in a fast and battery-efficient way.
+
+### Sound Middleware: FMOD
+
+- https://www.fmod.com/
+
+GnollHack integrates **FMOD** — a commercial cross-platform audio library — on all platforms as a sound middleware, which is a major technological advance, exemplifying that FMOD can be integrated with .NET MAUI for playing sounds and music. GnollHack is perhaps the only app in the whole world using the combination of .NET MAUI and FMOD to play sounds.
