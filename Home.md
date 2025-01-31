@@ -65,6 +65,7 @@ GnollHack can also be viewed as a NetHack remaster, adding the following modern 
 
 - **[[Development Information]]** — Build instructions and similar information
 - **[[Art Contribution Guidelines]]** — Read this if you want to contribute art to GnollHack
+- **[[Technological Features of GnollHack]]** — Major features of GnollHack from the development technology perspective
 - **[[Installing MSIX Packages on Windows 10 and 11]]** — How to install the development version of the modern Windows port of GnollHack (signed MSIX package).
 
 ## Contact Us
