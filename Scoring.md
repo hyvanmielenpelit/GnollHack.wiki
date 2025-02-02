@@ -124,11 +124,11 @@ Note that `10 ^ (1/4) = 1.7783`, which comes from the monster damage multiplier 
 
 ### 2.5 Modern Mode Multiplier
 
-Until 6 deaths, **Modern_Multiplier** penalizes each character death by dividing the score by 3. Beyond 6 deaths, it becomes linear.
+Until 2 deaths, **Modern_Multiplier** penalizes each character death by dividing the score by 3. Beyond 2 deaths, it becomes linear so that 3rd death divides the score further by 2, and 4th by 3 (instead of 2), 5th by 4 (instead of 3), and so on.
 
 `Modern_Multiplier =`
-- **If Number_of_Deaths ≤ 6:** `1 / (3 ^ (1 + Number_of_Deaths))`
-- **Else:** `1 / ((Number_of_Deaths - 5) * (3 ^ 7))`
+- **If Number_of_Deaths ≤ 2:** `1 / (3 ^ (1 + Number_of_Deaths))`
+- **Else:** `1 / ((Number_of_Deaths - 1) * (3 ^ 3))`
 
 Only true deaths count here, so that life being saved by [[Amulet of Life Saving]] does not impact the score. The multiplier starts at 1/3 at 0 deaths, which is the scoring difference between classic and modern modes if the character survives without being killed.
 
