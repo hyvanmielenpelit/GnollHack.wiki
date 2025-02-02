@@ -135,7 +135,7 @@ Only true deaths count here, so that life being saved by [[Amulet of Life Saving
 ### 2.6 Role-Specific Scores
 #### 2.6.1 Archaeologist Artifact Score
 
-Archaeologist gains 30000 points for each artifact carried in the inventory or in bags, or deposited in a sandalwood chest.
+Archaeologist gains 30000 points for each artifact, 15000 points for each historic statue, and 10 times the gold piece value of each art object, which are carried in the inventory or in bags, or deposited in a sandalwood chest.
 
 Archaeologist's role achievement is to find and defeat Amonket, Ruler of Greater Mummies (60000 points).
 
@@ -195,7 +195,7 @@ Ranger's role achievement is to attain the level of Grand Master in Bow or Cross
 
 #### 2.6.9 Rogue Loot Score
 
-Rogue gains score equal to the gold piece value of all gold and gems carried in the inventory or in bags, or deposited in a sandalwood chest.
+Rogue gains score equal to the gold piece value of all gold, gems, and art objects carried in the inventory or in bags, or deposited in a sandalwood chest.
 
 Rogue's role achievement is find and defeat Croesus (50000 points).
 
