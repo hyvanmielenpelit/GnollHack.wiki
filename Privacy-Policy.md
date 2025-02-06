@@ -12,3 +12,7 @@
 ## GnollHack Account
 
 * [[GnollHack Account Privacy Policy]]
+
+## GnollHack.com Website
+
+* [[GnollHack.com Cookie Policy]]
