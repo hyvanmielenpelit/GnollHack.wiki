@@ -7,7 +7,7 @@ The character's carrying capacity depends on Strength and Constitution as follow
 ## Encumbrance
 
 ### Unencumbered
-- Encumbrance is less than or equal to `Capacity`.
+- Encumbrance is `≤ Capacity`.
 - The character's speed is normal.
 
 ### Burdened
@@ -27,5 +27,5 @@ The character's carrying capacity depends on Strength and Constitution as follow
 - The character's speed is 1/8 normal.
 
 ### Overloaded
-- Encumbrance is greater than or equal to `3 x Capacity`.
+- Encumbrance is `≥ 3 x Capacity`.
 - The character cannot move.
