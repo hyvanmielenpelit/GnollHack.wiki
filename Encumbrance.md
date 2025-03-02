@@ -27,5 +27,5 @@ The character's carrying capacity depends on Strength and Constitution as follow
 - The character's speed is 1/8 normal.
 
 ### Overloaded
-- Encumbrance is greater than `3 x Capacity`.
+- Encumbrance is greater than or equal to `3 x Capacity`.
 - The character cannot move.
