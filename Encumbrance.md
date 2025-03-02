@@ -7,25 +7,29 @@ The character's carrying capacity depends on Strength and Constitution as follow
 ## Encumbrance
 
 ### Unencumbered
-- Encumbrance is `≤ Capacity`.
+- Encumbrance `≤ Capacity`.
 - The character's speed is normal.
 
 ### Burdened
-- Encumbrance is from `Capacity + 1` to `1.5 × Capacity − 1`.
+- Encumbrance `> Capacity`.
+- Encumbrance `< 1.5 × Capacity`.
 - The character's speed is 3/4 normal.
 
 ### Stressed
-- Encumbrance is from `1.5 x Capacity` to `2 × Capacity − 1`.
+- Encumbrance `≥ 1.5 x Capacity`.
+- Encumbrance `< 2 × Capacity`.
 - The character's speed is 1/2 normal.
 
 ### Strained
-- Encumbrance is from `2 x Capacity` to `2.5 × Capacity − 1`.
+- Encumbrance `≥ 2 x Capacity`.
+- Encumbrance `< 2.5 × Capacity`.
 - The character's speed is 1/4 normal.
 
 ### Overtaxed
-- Encumbrance is from `2.5 x Capacity` to `3 × Capacity − 1`.
+- Encumbrance `≥ 2.5 x Capacity`.
+- Encumbrance `< 3 × Capacity`.
 - The character's speed is 1/8 normal.
 
 ### Overloaded
-- Encumbrance is `≥ 3 x Capacity`.
+- Encumbrance `≥ 3 x Capacity`.
 - The character cannot move.
