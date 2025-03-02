@@ -2,7 +2,7 @@
 
 The character's carrying capacity depends on Strength and Constitution as follows:
 
-`Capacity = 3.5 lbs x (Str + Con) + 3 lbs`
+`Capacity = 3.5 lbs × (Str + Con) + 3 lbs`
 
 ## Encumbrance
 
