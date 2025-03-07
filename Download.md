@@ -47,7 +47,7 @@ Steam version does not support OpenGL, wherefore **you can't activate GPU Accele
 
 ## Modern macOS
 
-***Not yet released — Coming in 2025!***
+***Not yet released — Coming in 2026!***
 
 <p><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664" height="80"></p>
 
