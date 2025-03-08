@@ -36,8 +36,8 @@ If a spell has a **somatic component**, using heavy armor incurs a spell casting
 
 ## Spell Casting Success Chance
 Each spell has a chance to cast it successfully. It depends on the following factors:
-1. **Spell level:** -60% per each spell level
-2. **Skill level in appropriate spell school**: +80% per skill level above Unskilled
+1. **Spell level:** -50% per each spell level
+2. **Skill level in appropriate spell school**: +100% per skill level above Unskilled
 3. **Character level:** +0.25%/+0.5%/+0.75%/+1%/+1.25%/+1.5% per character level when one has Unskilled/Basic/Skilled/Expert/Master/Grand Master skill in the appropriate spell school
 4. **Attribute score:** +15% x Highest appropriate attribute score
 5. **Armor penalty:** -X% from armor spell casting penalty *for somatic spells only (see below)*
