@@ -31,7 +31,9 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
 
-### Steam — Coming Soon
+### Steam
+
+_**Coming Soon!**_
 
 <p><a href="https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki"><img src="https://github.com/user-attachments/assets/43b417d6-b2aa-42f4-87d1-be223924c51e" height="80" /></a></p>
 
