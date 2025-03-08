@@ -37,6 +37,8 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 Steam version does not support OpenGL, wherefore **you can't activate GPU Acceleration in the settings**. However, it is pretty fast without it and it still uses GPU but to a limited extent.
 
+You can't disable auto-update on Steam, but if your saved games become invalid, you can revert back to a compatible version of GnollHack by going to GnollHack Properties in Steam, going to the Betas tab, and selecting a compatible version there.
+
 ### Additional Information
 
 - [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
