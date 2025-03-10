@@ -39,7 +39,7 @@ _**Coming Soon!**_
 
 #### OpenGL Not Supported
 
-Steam version does not support OpenGL, wherefore **you can't activate GPU Acceleration in the settings**. However, the game is pretty fast even without it, because the game still uses GPU but only to a limited extent.
+Steam version does not support OpenGL, wherefore **you can't activate GPU Acceleration in the settings**. However, the game is pretty fast even without it, because it still uses GPU but only to a limited extent.
 
 #### Auto-Update Can't Be Disabled
 
