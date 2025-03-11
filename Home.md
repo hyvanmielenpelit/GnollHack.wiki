@@ -1,10 +1,23 @@
 # GnollHack
 
-A [NetHack](https://www.nethack.org/) variant developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
+A [NetHack](https://www.nethack.org/) variant and remaster developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
 
 ![gnoll-amulet-4k-v4-h512](https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/19077f94-2911-4b82-9be7-b375dcb033ce)
 
 ## Overview
+
+### Traditional Roguelike
+
+GnollHack is a traditional roguelike at its core, which means that it is based on the game design of [Rogue](https://en.wikipedia.org/wiki/Rogue_(video_game)). In this respect, GnollHack has the following features:
+
+- Turn-based gameplay
+- Grid-based movement
+- Procedural generation of dungeons and items
+- Permadeath _(classic mode only)_
+- A great number of different game mechanics
+- High fantasy world
+
+### NetHack Variant
 
 GnollHack is a true NetHack variant that retains most of its mechanics, complexity, and spirit. GnollHack is aimed at making NetHack more beginner-friendly while at the same time trying to keep the game interesting for veterans, especially in the late game. In this regard, GnollHack introduces:
 
@@ -14,6 +27,8 @@ GnollHack is a true NetHack variant that retains most of its mechanics, complexi
 - Removal of unnecessary instant death situations
 - Large number of new late game monsters
 - Interesting late game items
+
+### NetHack Remaster
 
 GnollHack can also be viewed as a NetHack remaster, adding the following modern features:
 
