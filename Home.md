@@ -19,7 +19,7 @@ GnollHack is a traditional roguelike at its core, which means that it is based o
 
 ### NetHack Variant
 
-GnollHack is a true [NetHack](https://en.wikipedia.org/wiki/NetHack) variant that retains most of its mechanics, complexity, and spirit. GnollHack is aimed at making NetHack more beginner-friendly while at the same time trying to keep the game interesting for veterans, especially in the late game. In this regard, GnollHack introduces:
+GnollHack is also a true [NetHack](https://en.wikipedia.org/wiki/NetHack) variant that retains most of its mechanics, complexity, and spirit. GnollHack is aimed at making NetHack more beginner-friendly while at the same time trying to keep the game interesting for veterans, especially in the late game. In this regard, GnollHack introduces:
 
 - Difficulty Levels
 - In-game item and monster information
@@ -30,7 +30,7 @@ GnollHack is a true [NetHack](https://en.wikipedia.org/wiki/NetHack) variant tha
 
 ### NetHack Remaster
 
-GnollHack can also be viewed as a NetHack remaster, adding the following modern features:
+Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the following modern features:
 
 - Graphics
 - Animations
