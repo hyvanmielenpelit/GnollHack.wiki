@@ -1,3 +1,18 @@
+## Overview
+
+GnollHack supports the following downloads:
+- Android
+    - Google Play Store
+- iOS
+    - Apple App Store
+- Windows
+    - Microsoft Store
+    - Steam — Coming Soon
+    - GitHub
+        - Legacy Executable with Tile Graphics
+        - Legacy Executable with ASCII Graphics
+
+
 ## Android
 
 <a href="https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack"><img alt="Get it on Google Play" src="https://images.gnollhack.com/android/google-play-badge-nospacing.png" height="80" /></a>
