@@ -49,7 +49,6 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 ### Combat Skills                                    
 * [[Bare handed combat]]: Basic/Expert
 * [[Dodge]]: Unskilled/Master
-* [[Dual wielding]]: Unskilled/Grand Master      
 * [[Shield|Shield (Skill)]]: Basic/Grand Master
 * [[Two-handed weapon]]: Unskilled/Grand Master
 * [[Wand|Wand (Skill)]]: Unskilled/Basic       
@@ -64,7 +63,6 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 * [[Flail|Flail (Skill)]]: Unskilled/Grand Master
 * [[Polearm]]: Unskilled/Grand Master
 * [[Sword|Sword (Skill)]]: Basic/Grand Master
-* [[Thrown weapon]]: Unskilled/Skilled     
 * [[Thrusting weapon]]: Basic/Grand Master
 
 ### Spell Casting Skills                             
