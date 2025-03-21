@@ -18,7 +18,9 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 
 If you want your game to be registered for a tournament or a scoreboard, please set the difficulty to at least the following level:
 
-* **[NetHack Scoreboard](https://nethackscoreboard.org/):** [[Expert]]
-* **[JunetHack](https://junethack.net/):** [[Standard]]
+- **[NetHack Scoreboard](https://nethackscoreboard.org/):** [[Expert]]
+- **[JunetHack](https://junethack.net/):**
+    - Android, iOS, Modern Windows: [[Expert]]
+    - Public Servers with Linux ASCII: [[Standard]]
 
-*Information based on the situation on September 12th, 2024.*
+*Information based on the situation on March 21, 2025.*
