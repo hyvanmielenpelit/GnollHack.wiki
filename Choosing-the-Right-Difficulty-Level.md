@@ -20,7 +20,7 @@ If you want your game to be registered for a tournament or a scoreboard, please 
 
 - **[NetHack Scoreboard](https://nethackscoreboard.org/):** [[Expert]]
 - **[JunetHack](https://junethack.net/):**
-    - Android, iOS, Modern Windows: [[Expert]]
+    - Android, iOS, and Modern Windows: [[Expert]]
     - Public Servers with Linux ASCII: [[Standard]]
 
 *Information based on the situation on March 21, 2025.*
