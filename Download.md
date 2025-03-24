@@ -1,14 +1,14 @@
 ## Overview
 
 GnollHack supports the following downloads:
-- Android
+- **Android**
     - Google Play Store
-- iOS
+- **iOS**
     - Apple App Store
-- Windows – Modern Version
+- **Windows – Modern Version**
     - Microsoft Store
     - Steam — _Coming Soon_
-- Windows – Legacy Version
+- **Windows – Legacy Version**
     - GitHub
 
 ## Android
