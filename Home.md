@@ -50,7 +50,7 @@ Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the foll
 - **[[Tutorials]]** _(for legacy ports)_
 - **[[Choosing the Right Gameplay Mode]]** *(modern ports only)*
 - **[[Choosing the Right Difficulty Level]]**
-- **[[Keyboard Shortcuts]]** _(modern desktop ports only)_
+- **[[Keyboard Shortcuts]]**
 
 ## Playing
 
