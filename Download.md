@@ -7,7 +7,7 @@ GnollHack supports the following downloads:
     - Apple App Store
 - **Windows – Modern Version**
     - Microsoft Store
-    - Steam — _Coming Soon_
+    - Steam — _In Playtest_
 - **Windows – Legacy Version**
     - GitHub
 
