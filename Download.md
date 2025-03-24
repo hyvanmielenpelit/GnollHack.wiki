@@ -22,7 +22,6 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 ### Additional Information
 
 - View [[Supported Android Devices]].
-- [[Android Releases]] — Rollback to a previous release here.
 - [[Game performance in CPU rendering on Android devices]] — Discover how fast GnollHack renders on CPU.
 
 ## iOS
@@ -34,7 +33,6 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 - Requires 3 GB RAM but may work with 2 GB RAM. View [[supported iPhones and iPads]].
 - Please [[enable Share iPhone/iPad Analytics with App Developers]] to share crash logs with us.
-- [[iOS Releases]] — Rollback to a previous iOS release here.
 - [[Game performance in CPU rendering on iPhones and iPads]] — Discover how fast GnollHack renders on CPU.
 
 ## Modern Windows
