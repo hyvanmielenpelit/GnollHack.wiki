@@ -9,12 +9,12 @@
 
 ### Main Game
 
-`C:\Users\[UserName]\AppData\Local\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340`
+`C:\Users\[UserName]\AppData\Local\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340\Data`
 
 - `[UserName]` is your user name, such as `JohnDoe`.
 
 ### Playtest Version
 
-`C:\Users\[UserName]\AppData\Local\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340.Playtest`
+`C:\Users\[UserName]\AppData\Local\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340.Playtest\Data`
 
 - `[UserName]` is your user name, such as `JohnDoe`.
