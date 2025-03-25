@@ -1,3 +1,10 @@
+## Steamworks SDK Setup
+
+- Download Steamworks SDK ZIP from Steam website:
+    - https://partner.steamgames.com/downloads/list
+- Create `C:\Steamworks` directory.
+- Unzip SDK files to `C:\Steamworks`.
+
 ## Main Game
 
 1. Update `Platforms\Windows\Package.appxmanifest`:
@@ -12,6 +19,7 @@
 8. Check that `tools\ContentBuilder\build_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
 9. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
 10. Run `tools\ContentBuilder\build_gnollhack.bat` there.
+    - You may need to enter Steam Guard code from your email before proceeding.
 
 ### Notes
 
@@ -32,6 +40,7 @@ You get `tools\ContentBuilder\scripts\gnollhack.vdf` and `tools\ContentBuilder\b
 8. Check that `tools\ContentBuilder\build_playtest_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
 9. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
 10. Run `tools\ContentBuilder\build_playtest_gnollhack.bat` there.
+    - You may need to enter Steam Guard code from your email before proceeding.
 11. Update `Platforms\Windows\Package.appxmanifest`:
     - Change **Packaging** → **Package Name** back to `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
 
