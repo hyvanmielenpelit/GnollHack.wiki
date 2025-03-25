@@ -29,6 +29,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 Note that .NET 9.0 is still in preview, as of August 2024. Our .NET MAUI ports of the game are also in development and not yet released.
 
 * [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
+* [[Data File Locations (WinUI 3 version / .NET MAUI)]] 
 
 ### Android and iOS Build Targets
 
