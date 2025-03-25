@@ -5,7 +5,7 @@
 - `[UserName]` is your user name, such as `JohnDoe`.
 - `[id]` is a random id, such as `xg5r138e1vwac`.
 
-You can quickly access this location by pressing `Win+R` and typing `%LOCALAPPDATA%\Packages\Hyvnmielenpelitry.889864DD5340_[id]\LocalState` in the text box and pressing enter. You need just first time to check what the `id` is.
+You can quickly access this location by pressing `Win+R` and typing `%LOCALAPPDATA%\Packages\Hyvnmielenpelitry.889864DD5340_[id]\LocalState` in the text box and pressing enter. You just need to check what the `id` is the first time you do this.
 
 ## Steam Version
 
