@@ -1,6 +1,6 @@
 ## Steamworks SDK Setup
 
-- Download Steamworks SDK ZIP from Steam website:
+- Download Steamworks SDK ZIP from Steamworks website:
     - https://partner.steamgames.com/downloads/list
 - Create `C:\Steamworks` directory.
 - Unzip SDK files to `C:\Steamworks`.
