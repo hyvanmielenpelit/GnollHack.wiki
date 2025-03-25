@@ -7,8 +7,9 @@
 3. Publish a Release version.
 4. Delete files in Steamworks' `tools\ContentBuilder\content` directory and copy the published files there.
 5. Edit Steamworks' `tools\ContentBuilder\scripts\gnollhack.vdf` and add a meaningful description there (it's like a build commit message).
-6. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
-7. Run `tools\ContentBuilder\build_gnollhack.bat` there.
+6. Check that `tools\ContentBuilder\build_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
+7. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
+8. Run `tools\ContentBuilder\build_gnollhack.bat` there.
 
 ### Notes
 
@@ -24,8 +25,9 @@ You get `tools\ContentBuilder\scripts\gnollhack.vdf` and `tools\ContentBuilder\b
 3. Publish a Release version.
 4. Delete files in Steamworks' `tools\ContentBuilder\content` directory and copy the published files there.
 5. Edit Steamworks' `tools\ContentBuilder\scripts\playtest_gnollhack.vdf` and add a meaningful description there (it's like a build commit message).
-6. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
-7. Run `tools\ContentBuilder\build_playtest_gnollhack.bat` there.
+6. Check that `tools\ContentBuilder\build_playtest_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
+7. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
+8. Run `tools\ContentBuilder\build_playtest_gnollhack.bat` there.
 
 ### Notes
 
