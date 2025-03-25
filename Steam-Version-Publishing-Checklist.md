@@ -10,7 +10,7 @@
 1. Update `Platforms\Windows\Package.appxmanifest`:
     - Check that **Packaging** → **Package Name** is `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
     - Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
-2. Update GnollHack Library **Build Number** in the `patchlevel.h`.
+2. Update GnollHack Library **Build Number** in `patchlevel.h`.
 3. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
 4. Delete GnollHackM's `bin` and `obj` directories.
 5. Build a Release version of GnollHackM.
@@ -31,7 +31,7 @@ You get `tools\ContentBuilder\scripts\gnollhack.vdf` and `tools\ContentBuilder\b
 1. Update `Platforms\Windows\Package.appxmanifest`:
     - Change **Packaging** → **Package Name** to `Hyvnmielenpelitry.889864DD5340.Playtest` (**Identity** → **Name** in XML).
     - Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
-2. Update GnollHack Library **Build Number** in the `patchlevel.h`.
+2. Update GnollHack Library **Build Number** in `patchlevel.h`.
 3. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
 4. Delete GnollHackM's `bin` and `obj` directories.
 5. Build a Release version of GnollHackM.
