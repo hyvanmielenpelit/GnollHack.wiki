@@ -28,6 +28,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 * [[Build Instructions for WinUI3 Version on Windows (.NET MAUI)]]
 * [[Data File Locations (WinUI 3 Version – .NET MAUI)]] 
+* [[Steam Version Publishing Checklist]]
 
 ### Android and iOS Build Targets
 
