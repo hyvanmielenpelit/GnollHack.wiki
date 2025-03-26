@@ -15,9 +15,9 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 | Platform | Technology | Status |
 |:---------|:-----------|:------:|
-| Android | Xamarin.Forms | Legacy |
+| Android | Xamarin.Forms | Almost Legacy |
 | **Android** | **.NET MAUI** | **Current** |
-| iOS | Xamarin.Forms | Legacy |
+| iOS | Xamarin.Forms | Almost Legacy |
 | **iOS** | **.NET MAUI** | **Current** |
 | Windows | Legacy ASCII | Legacy |
 | Windows | Legacy GUI (ComCtl32) | Legacy |
