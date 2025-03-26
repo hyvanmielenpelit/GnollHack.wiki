@@ -11,6 +11,21 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 * [[Updating Tileset for GnollHackM (.NET MAUI)]]
 * [[Known Working Build Setups]]
 
+## Supported Platforms
+
+- **Android**
+    - Xamarin.Forms
+    - .NET MAUI
+- **iOS**
+    - Xamarin.Forms
+    - .NET MAUI
+- **Windows**
+    - Legacy ASCII
+    - Legacy GUI
+    - .NET MAUI / WinUI 3
+- **Linux**
+    - ASCII
+
 ## Easy Build Repository
 
 * [GnollHackMAUIEasyBuild Repository](https://github.com/hyvanmielenpelit/GnollHackMAUIEasyBuild) — Build GnollHack's modern ports (.NET MAUI) with ease
