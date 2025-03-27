@@ -13,16 +13,19 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 ## Supported Platforms
 
-| Platform | Technology | Status |
-|:---------|:-----------|:-------|
-| Android | Xamarin.Forms | Transitioning Away in 2025 |
-| **Android** | **.NET MAUI** | **Transitioning To in 2025** |
-| iOS | Xamarin.Forms | Transitioning Away in 2025 |
-| **iOS** | **.NET MAUI** | **Transitioning To in 2025** |
-| Windows | Legacy ASCII | Legacy |
-| Windows | Legacy GUI (ComCtl32) | Legacy |
-| **Windows** | **.NET MAUI** | **Current** |
-| **Linux** | **ASCII** | **Current** |
+| Platform | Technology | CPU Architectures | Status |
+|:---------|:-----------|:--------------|:-------|
+| Android | Xamarin.Forms | Arm64, x64<sup>1</sup> | Transitioning Away in 2025 |
+| **Android** | **.NET MAUI** | Arm64, x64<sup>1</sup> | **Transitioning To in 2025** |
+| iOS | Xamarin.Forms | Arm64 |Transitioning Away in 2025 |
+| **iOS** | **.NET MAUI** | Arm64 | **Transitioning To in 2025** |
+| Windows | Legacy ASCII | x64 | Legacy |
+| Windows | Legacy GUI (ComCtl32) | x64 | Legacy |
+| **Windows** | **.NET MAUI** | x64, (Arm64<sup>2</sup>) | **Current** |
+| **Linux** | **ASCII** | x64 | **Current** |
+
+- <sup>1</sup> Android x64 binaries are used by Android emulators running on Windows with a x64 CPU, such as Google Games for PC emulator.
+- <sup>2</sup> .NET MAUI Windows supports Arm64 but we have not built Arm64 binaries, because we do not have a Windows test device with an Arm64 CPU.
 
 ## Easy Build Repository
 
