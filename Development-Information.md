@@ -19,7 +19,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 | **Android** | **.NET MAUI** | Arm64, x64<sup>1</sup> | **Transitioning To in 2025** |
 | iOS | Xamarin.Forms | Arm64 |Transitioning Away in 2025 |
 | **iOS** | **.NET MAUI** | Arm64 | **Transitioning To in 2025** |
-| Windows | Legacy ASCII | x64 | Legacy |
+| Windows | ASCII | x64 | Legacy |
 | Windows | Legacy GUI (ComCtl32) | x64 | Legacy |
 | **Windows** | **.NET MAUI** | x64, (Arm64<sup>2</sup>) | **Current** |
 | **Linux** | **ASCII** | x64 | **Current** |
