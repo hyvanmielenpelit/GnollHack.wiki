@@ -30,8 +30,8 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 ### Other Platforms
 
 - Support for **macOS** using **.NET MAUI / Mac Catalyst** is coming in the future, but it may take a while.
-- We don't plan to support _gaming consoles_ or _controllers_.
 - We don't plan to port our modern GUI to **Linux**, because .NET MAUI doesn't support Linux.
+- We don't plan to support _gaming consoles_ or _controllers_.
 
 ## Easy Build Repository
 
