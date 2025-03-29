@@ -13,20 +13,21 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 ## Supported Platforms
 
-| Platform | Technology | CPU Architectures | Executable | Emulator Support |  Status |
+| Platform | Technology | CPU Architectures | Executable | Emulator Support<sup>1</sup> |  Status |
 |:---------|:-----------|:------------------|:-----------|:----------------:|:--------|
 | Android | Xamarin.Forms | Arm64 | N/A | Yes | Transitioning Away in 2025 |
-| **Android** | **.NET MAUI** | **Arm64, x64<sup>1</sup>** | **N/A** | **Yes** | **Transitioning To in 2025** | 
+| **Android** | **.NET MAUI** | **Arm64, x64<sup>2</sup>** | **N/A** | **Yes** | **Transitioning To in 2025** | 
 | iOS | Xamarin.Forms | Arm64 | N/A | Yes | Transitioning Away in 2025 |
 | **iOS** | **.NET MAUI** | **Arm64** | **N/A** | **Yes** | **Transitioning To in 2025** |
 | Windows | ASCII | x64 | GnollHack.exe | Yes | Legacy | 
 | Windows | ComCtl32 Controls | x64 | GnollHackW.exe | Yes | Legacy | 
-| **Windows** | **.NET MAUI** | **x64, (Arm64<sup>2</sup>)** | **GnollHackM.exe** | **No<sup>3</sup>** | **Current** |
+| **Windows** | **.NET MAUI** | **x64, (Arm64<sup>3</sup>)** | **GnollHackM.exe** | **No<sup>4</sup>** | **Current** |
 | **Linux** | **ASCII** | **x64** | **gnollhack** | **Yes** | **Current** |
 
-- <sup>1</sup> Android x64 binaries are used by Android emulators running on a Windows machine with an x64 CPU, such as Google Games for PC emulator.
-- <sup>2</sup> .NET MAUI supports Arm64 on Windows but we have not built Arm64 binaries, because we do not have a Windows test device with an Arm64 CPU.
-- <sup>3</sup> GnollHack's modern Windows port (.NET MAUI) doesn't run on Wine or Proton, because they don't have support for running WinUI 3 apps.
+- <sup>1</sup> Emulator support refers to the fact that if the port is supported by popular cross-operating-system emulators.
+- <sup>2</sup> Android x64 binaries are used by Android emulators running on a Windows machine with an x64 CPU, such as Google Games for PC emulator.
+- <sup>3</sup> .NET MAUI supports Arm64 on Windows but we have not built Arm64 binaries, because we do not have a Windows test device with an Arm64 CPU.
+- <sup>4</sup> GnollHack's modern Windows port (.NET MAUI) doesn't run on Wine or Proton, because they don't have support for running WinUI 3 apps.
 
 ### Other Platforms
 
