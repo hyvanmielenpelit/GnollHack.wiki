@@ -32,8 +32,8 @@
 | z | Zap wand | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
 
 - <sup>1</sup>: Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
-- <sup>2</sup>: From or to a bag in inventory. (B as in bag.)
-- <sup>3</sup>: From or to a container on the floor. (Y as in yield.)
+- <sup>2</sup>: From or to a bag in inventory. (B as in Bag.)
+- <sup>3</sup>: From or to a container on the floor. (Y as in Yank.)
 
  
 ### Other Commands
