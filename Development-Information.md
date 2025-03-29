@@ -15,10 +15,10 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 | Platform | Technology | CPU Architectures | Executable | Emulator Support<sup>1</sup> |  Status |
 |:---------|:-----------|:------------------|:-----------|:-----------------------------|:--------|
-| Android | Xamarin.Forms | Arm64 | N/A | Yes, but may have odd behavour or crash | Transitioning Away in 2025 |
-| **Android** | **.NET MAUI** | **Arm64, x64<sup>2</sup>** | **N/A** | **Yes, but may have odd behavour or crash** | **Transitioning To in 2025** | 
-| iOS | Xamarin.Forms | Arm64 | N/A | Yes, but may have odd behavour or crash | Transitioning Away in 2025 |
-| **iOS** | **.NET MAUI** | **Arm64** | **N/A** | **Yes, but may have odd behavour or crash** | **Transitioning To in 2025** |
+| Android | Xamarin.Forms | Arm64 | N/A | Yes, but may have odd behavior or crash | Transitioning Away in 2025 |
+| **Android** | **.NET MAUI** | **Arm64, x64<sup>2</sup>** | **N/A** | **Yes, but may have odd behavior or crash** | **Transitioning To in 2025** | 
+| iOS | Xamarin.Forms | Arm64 | N/A | Yes, but may have odd behavior or crash | Transitioning Away in 2025 |
+| **iOS** | **.NET MAUI** | **Arm64** | **N/A** | **Yes, but may have odd behavior or crash** | **Transitioning To in 2025** |
 | Windows | ASCII | x64 | GnollHack.exe | Yes | Legacy | 
 | Windows | ComCtl32 Controls | x64 | GnollHackW.exe | Yes | Legacy | 
 | **Windows** | **.NET MAUI** | **x64, (Arm64<sup>3</sup>)** | **GnollHackM.exe** | **No<sup>4</sup>** | **Current** |
