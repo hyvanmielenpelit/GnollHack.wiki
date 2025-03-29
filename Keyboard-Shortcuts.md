@@ -28,7 +28,7 @@
 | v | Version info | V | Game history info | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
 | w | Wield weapon | W | Wear armor | Alt-v | GnollHack library info | Ctrl-w | Wish _(wizard mode only)_ |
 | x | Swap weapons | X | Mix spells | Alt-x | Examine | Ctrl-x | Dual weapon mode |
-| y | Take loot out from container on floor (**y**ank) | Y | Put loot into container on floor (**Y**ank) | Alt-y |  | Ctrl-y | Yell for pets |
+| y | Take loot out of container on floor (**y**ank) | Y | Put loot into container on floor (**Y**ank) | Alt-y |  | Ctrl-y | Yell for pets |
 | z | Zap wand | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
 
 - <sup>1</sup> Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
