@@ -5,7 +5,7 @@
 | Key | Key Command | Shift + Key | Shift + Key Command | Alt + Key | Alt + Key Command | Ctrl + Key | Ctrl + Key Command |
 | :-: | :------ | :-: | :---------- | :-: | :--------- | :-: | :-------- |
 | a | Apply | A | Abilities (status screen) | Alt-a | Adjust | Ctrl-a | Repeat |
-| b | Take items out<sup>2</sup> | B | Put items in<sup>2</sup> | Alt-b |  | Ctrl-b | Break |
+| b | Take items out of **b**ag in inventory| B | Put items into **B**ag in inventory | Alt-b |  | Ctrl-b | Break |
 | c | Close door | C | Chat | Alt-c | Commands menu | Ctrl-c |  |
 | d | Drop | D | Drop multiple | Alt-d | Dip | Ctrl-d | Kick |
 | e | Eat | E | Engrave | Alt-e | Wipe face | Ctrl-e | Detect _(wizard mode only)_ |
@@ -28,12 +28,10 @@
 | v | Version info | V | Game history info | Alt-v | GnollHack library info | Ctrl-v | Level teleport _(wizard mode only)_ |
 | w | Wield weapon | W | Wear armor | Alt-v | GnollHack library info | Ctrl-w | Wish _(wizard mode only)_ |
 | x | Swap weapons | X | Mix spells | Alt-x | Examine | Ctrl-x | Dual weapon mode |
-| y | Take out loot<sup>3</sup> | Y | Put in loot<sup>3</sup> | Alt-y |  | Ctrl-y | Yell for pets |
+| y | Take loot out (**y**ank) from container on floor | Y | Put loot into container on floor (**Y**ank) | Alt-y |  | Ctrl-y | Yell for pets |
 | z | Zap wand | Z | Cast spell | Alt-z | View spell | Ctrl-z |  |
 
 - <sup>1</sup> Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
-- <sup>2</sup> From or to a bag in inventory. (B as in Bag.)
-- <sup>3</sup> From or to a container on the floor. (Y as in Yank.)
 
  
 ### Other Commands
