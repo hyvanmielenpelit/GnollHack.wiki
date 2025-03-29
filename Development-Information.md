@@ -24,7 +24,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 | **Windows** | **.NET MAUI** | **x64, (Arm64<sup>3</sup>)** | **GnollHackM.exe** | **No<sup>4</sup>** | **Current** |
 | **Linux** | **ASCII** | **x64** | **gnollhack** | **N/A** | **Current** |
 
-- <sup>1</sup> Emulator support refers to the fact that if the port is supported by popular cross-operating-system emulators. The game can still crash often or be otherwise unplayable, even though emulators would be noted as supported. There can also be some quirks so that the game does not work as intended.
+- <sup>1</sup> Emulator support refers to the fact that if the port is supported by popular cross-operating-system emulators.
 - <sup>2</sup> Android x64 binaries are used by Android emulators running on a Windows machine with an x64 CPU, such as Google Games for PC emulator.
 - <sup>3</sup> .NET MAUI supports Arm64 on Windows but we have not built Arm64 binaries, because we do not have a Windows test device with an Arm64 CPU.
 - <sup>4</sup> GnollHack's modern Windows port (.NET MAUI) doesn't run on Wine or Proton, because they don't have support for running WinUI 3 apps.
