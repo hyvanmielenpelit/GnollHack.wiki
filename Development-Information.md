@@ -13,25 +13,27 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 
 ## Supported Platforms
 
-| Platform | Technology | CPU Architectures | Executable | Status |
-|:---------|:-----------|:------------------|:-----------|:-------|
-| Android | Xamarin.Forms | Arm64 | N/A | Transitioning Away in 2025 |
-| **Android** | **.NET MAUI** | **Arm64, x64<sup>1</sup>** | **N/A** | **Transitioning To in 2025** | 
-| iOS | Xamarin.Forms | Arm64 | N/A | Transitioning Away in 2025 |
-| **iOS** | **.NET MAUI** | **Arm64** | **N/A** | **Transitioning To in 2025** |
-| Windows | ASCII | x64 | GnollHack.exe | Legacy | 
-| Windows | ComCtl32 Controls | x64 | GnollHackW.exe | Legacy | 
-| **Windows** | **.NET MAUI** | **x64, (Arm64<sup>2</sup>)** | **GnollHackM.exe** | **Current** |
-| **Linux** | **ASCII** | **x64** | **gnollhack** | **Current** |
+| Platform | Technology | CPU Architectures | Executable | Emulator Support |  Status |
+|:---------|:-----------|:------------------|:-----------|:----------------:|:--------|
+| Android | Xamarin.Forms | Arm64 | N/A | Yes | Transitioning Away in 2025 |
+| **Android** | **.NET MAUI** | **Arm64, x64<sup>1</sup>** | **N/A** | **Yes** | **Transitioning To in 2025** | 
+| iOS | Xamarin.Forms | Arm64 | N/A | Yes | Transitioning Away in 2025 |
+| **iOS** | **.NET MAUI** | **Arm64** | **N/A** | **Yes** | **Transitioning To in 2025** |
+| Windows | ASCII | x64 | GnollHack.exe | Yes | Legacy | 
+| Windows | ComCtl32 Controls | x64 | GnollHackW.exe | Yes | Legacy | 
+| **Windows** | **.NET MAUI** | **x64, (Arm64<sup>2</sup>)** | **GnollHackM.exe** | **No<sup>3</sup>** | **Current** |
+| **Linux** | **ASCII** | **x64** | **gnollhack** | **Yes** | **Current** |
 
 - <sup>1</sup> Android x64 binaries are used by Android emulators running on a Windows machine with an x64 CPU, such as Google Games for PC emulator.
 - <sup>2</sup> .NET MAUI supports Arm64 on Windows but we have not built Arm64 binaries, because we do not have a Windows test device with an Arm64 CPU.
+- <sup>3</sup> GnollHack's modern Windows port (.NET MAUI) doesn't run on Wine or Proton, because they don't have support for running WinUI 3 apps.
 
 ### Other Platforms
 
 - Support for **macOS** using **.NET MAUI / Mac Catalyst** is coming in the future, but it may take a while.
 - We don't plan to port our modern GUI to **Linux**, because .NET MAUI doesn't support Linux.
 - We don't plan to support _gaming consoles_ or _controllers_, such as Steam Deck.
+
 
 ## Easy Build Repository
 
