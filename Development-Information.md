@@ -14,7 +14,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 ## Supported Platforms
 
 | Platform | Technology | CPU Architectures | Executable | Emulator Support<sup>1</sup> |  Status |
-|:---------|:-----------|:------------------|:-----------|:----------------:|:--------|
+|:---------|:-----------|:------------------|:-----------|:-----------------------------|:--------|
 | Android | Xamarin.Forms | Arm64 | N/A | Yes, but may have odd behavour or crash | Transitioning Away in 2025 |
 | **Android** | **.NET MAUI** | **Arm64, x64<sup>2</sup>** | **N/A** | **Yes, but may have odd behavour or crash** | **Transitioning To in 2025** | 
 | iOS | Xamarin.Forms | Arm64 | N/A | Yes, but may have odd behavour or crash | Transitioning Away in 2025 |
