@@ -22,7 +22,7 @@ GnollHack can be built for several platforms using either a Linux or Windows dev
 | Windows | ASCII | x64 | GnollHack.exe | Yes | Legacy | 
 | Windows | ComCtl32 Controls | x64 | GnollHackW.exe | Yes | Legacy | 
 | **Windows** | **.NET MAUI** | **x64, (Arm64<sup>3</sup>)** | **GnollHackM.exe** | **No<sup>4</sup>** | **Current** |
-| **Linux** | **ASCII** | **x64** | **gnollhack** | **Yes** | **Current** |
+| **Linux** | **ASCII** | **x64** | **gnollhack** | **N/A** | **Current** |
 
 - <sup>1</sup> Emulator support refers to the fact that if the port is supported by popular cross-operating-system emulators. The game can still crash often or be otherwise unplayable, even though emulators would be noted as supported. There can also be some quirks so that the game does not work as intended.
 - <sup>2</sup> Android x64 binaries are used by Android emulators running on a Windows machine with an x64 CPU, such as Google Games for PC emulator.
