@@ -7,19 +7,32 @@
 
 ## Main Game
 
-1. Update `Platforms\Windows\Package.appxmanifest`:
-    - Check that **Packaging** → **Package Name** is `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
-    - Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
-2. Update GnollHack Library **Build Number** in `patchlevel.h`.
-3. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
-4. Delete GnollHackM's `bin` and `obj` directories.
-5. Build a Release version of GnollHackM.
-6. Delete files in Steamworks' `tools\ContentBuilder\content` directory and copy the published files there.
-7. Edit Steamworks' `tools\ContentBuilder\scripts\gnollhack.vdf` and add a meaningful description there (it's like a build commit message).
-8. Check that `tools\ContentBuilder\build_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
-9. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
-10. Run `tools\ContentBuilder\build_gnollhack.bat` there.
+### 1. Edit Package Manifest 
+In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
+- Check that **Packaging** → **Package Name** is `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
+- Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
+
+### 2. Build GnollHack
+
+Build GnollHack using the instructions in <a href="#Build-GnollHack">Build GnollHack</a> section.
+
+### 3. Copy Files to Steamworks
+
+1. **Delete** files in Steamworks' `tools\ContentBuilder\content` directory and **copy** the published files there.
+2. Compare `content` and `content_old` with **WinMerge** and check that everything is ok.
+    - Click File → Open and continue from there to select the directories.
+
+### 4. Edit Steamworks Files and Upload to Steam
+
+1. Edit Steamworks' `tools\ContentBuilder\scripts\gnollhack.vdf` and add a meaningful description there (it's like a build commit message).
+2. Check that `tools\ContentBuilder\build_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
+3. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
+4. Run `tools\ContentBuilder\build_gnollhack.bat` there.
     - You may need to enter Steam Guard code from your email before proceeding.
+
+### 5. Move Published Files to Old Directory
+
+Move published files from `content` to `content_old`.
 
 ### Notes
 
@@ -28,21 +41,48 @@ You get `tools\ContentBuilder\scripts\gnollhack.vdf` and `tools\ContentBuilder\b
 
 ## Playtest Version
 
-1. Update `Platforms\Windows\Package.appxmanifest`:
-    - Change **Packaging** → **Package Name** to `Hyvnmielenpelitry.889864DD5340.Playtest` (**Identity** → **Name** in XML).
-    - Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
-2. Update GnollHack Library **Build Number** in `patchlevel.h`.
-3. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
-4. Delete GnollHackM's `bin` and `obj` directories.
-5. Build a Release version of GnollHackM.
-6. Delete files in Steamworks' `tools\ContentBuilder\content` directory and copy the published files there.
-7. Edit Steamworks' `tools\ContentBuilder\scripts\playtest_gnollhack.vdf` and add a meaningful description there (it's like a build commit message).
-8. Check that `tools\ContentBuilder\build_playtest_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
-9. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
-10. Run `tools\ContentBuilder\build_playtest_gnollhack.bat` there.
+### 1. Edit Package Manifest
+In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
+- Change **Packaging** → **Package Name** to `Hyvnmielenpelitry.889864DD5340.Playtest` (**Identity** → **Name** in XML).
+- Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
+
+### 2. Build GnollHack
+
+Build GnollHack using the instructions in <a href="#Build-GnollHack">Build GnollHack</a> section.
+
+### 3. Copy Files to Steamworks
+
+1. Delete files in Steamworks' `tools\ContentBuilder\content_playtest` directory and copy the published files there.
+2. Compare `content_playtest` and `content_old` with **WinMerge** and check that everything is ok.
+    - Click File → Open and continue from there to select the directories.
+3. Ensure that `output_playtest` folder exists. If not, create it.
+
+### 4. Edit Steamworks Files and Upload to Steam
+
+1. Edit Steamworks' `tools\ContentBuilder\scripts\playtest_gnollhack.vdf` and add a meaningful description there (it's like a build commit message).
+2. Check that `tools\ContentBuilder\build_playtest_gnollhack.bat` contains your Steamworks user name and password. If not, add them there.
+3. Open Terminal in Steamworks' `tools\ContentBuilder` folder.
+4. Run `tools\ContentBuilder\build_playtest_gnollhack.bat` there.
     - You may need to enter Steam Guard code from your email before proceeding.
-11. Update `Platforms\Windows\Package.appxmanifest`:
-    - Change **Packaging** → **Package Name** back to `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
+
+### 5. Move Published Files to Old Directory
+
+Move published files from `content_playtest` to `content_playtest_old`.
+
+## 6. Edit Package Manifest Again in GnollHackM Project
+
+In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
+- Change **Packaging** → **Package Name** back to `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
+
+## Build GnollHack
+
+1. Update GnollHack Library **Build Number** in `patchlevel.h`.
+2. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
+3. Delete GnollHackM's `bin` and `obj` directories.
+4. Build a Release version of GnollHackM.
+
+## Copy Files To Steamworks
+
 
 ### Notes
 
