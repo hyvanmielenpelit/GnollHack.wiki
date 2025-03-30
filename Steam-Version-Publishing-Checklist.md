@@ -85,7 +85,7 @@ In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 
 Move published files from `content_playtest` to `content_playtest_old`.
 
-### 6. Edit Package Manifest Again in GnollHackM Project
+### 6. Edit Package Manifest Again
 
 In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 - Change **Packaging** → **Package Name** back to `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
