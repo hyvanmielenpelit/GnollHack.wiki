@@ -14,7 +14,10 @@ In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 
 ### 2. Build GnollHack
 
-Build GnollHack using the instructions in <a href="#Build-GnollHack">Build GnollHack</a> section.
+1. Update GnollHack Library **Build Number** in `patchlevel.h`.
+2. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
+3. Delete GnollHackM's `bin` and `obj` directories.
+4. Build a Release version of GnollHackM.
 
 ### 3. Copy Files to Steamworks
 
@@ -52,7 +55,10 @@ In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 
 ### 2. Build GnollHack
 
-Build GnollHack using the instructions in <a href="#Build-GnollHack">Build GnollHack</a> section.
+1. Update GnollHack Library **Build Number** in `patchlevel.h`.
+2. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
+3. Delete GnollHackM's `bin` and `obj` directories.
+4. Build a Release version of GnollHackM.
 
 ### 3. Copy Files to Steamworks
 
@@ -81,15 +87,6 @@ Move published files from `content_playtest` to `content_playtest_old`.
 
 In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 - Change **Packaging** → **Package Name** back to `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
-
-## Build GnollHack
-
-1. Update GnollHack Library **Build Number** in `patchlevel.h`.
-2. Ensure that `WindowsPackageType` is `None` in GnollHackM.csproj. This will build an unpackaged version.
-3. Delete GnollHackM's `bin` and `obj` directories.
-4. Build a Release version of GnollHackM.
-
-## Copy Files To Steamworks
 
 
 ### Notes
