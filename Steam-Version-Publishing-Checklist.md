@@ -28,6 +28,7 @@ In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 3. **Copy** the built files there.
 4. Compare `content` and `content_old` with **WinMerge** and check that everything is ok.
     - Click File → Open and continue from there to select the directories.
+    
 
 ### 4. Edit Steamworks Files and Upload to Steam
 
@@ -69,6 +70,7 @@ In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 3. **Copy** the built files there.
 4. Compare `content_playtest` and `content_old` with **WinMerge** and check that everything is ok.
     - Click File → Open and continue from there to select the directories.
+    - Ensure especially that all icons and fonts are included.
 5. Ensure that `output_playtest` folder exists. If not, create it.
 
 ### 4. Edit Steamworks Files and Upload to Steam
