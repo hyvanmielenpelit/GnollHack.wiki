@@ -18,8 +18,12 @@ Build GnollHack using the instructions in <a href="#Build-GnollHack">Build Gnoll
 
 ### 3. Copy Files to Steamworks
 
-1. **Delete** files in Steamworks' `tools\ContentBuilder\content` directory and **copy** the published files there.
-2. Compare `content` and `content_old` with **WinMerge** and check that everything is ok.
+1. If contents of `tools\ContentBuilder\content` is not empty: 
+    - Check if `tools\ContentBuilder\content_old` is empty, move the files there.
+    - If it is not empty, delete the files in `tools\ContentBuilder\content_old` and move the files then there.
+2. Now `tools\ContentBuilder\content` directory should be empty. 
+3. **Copy** the built files there.
+4. Compare `content` and `content_old` with **WinMerge** and check that everything is ok.
     - Click File → Open and continue from there to select the directories.
 
 ### 4. Edit Steamworks Files and Upload to Steam
@@ -52,10 +56,14 @@ Build GnollHack using the instructions in <a href="#Build-GnollHack">Build Gnoll
 
 ### 3. Copy Files to Steamworks
 
-1. Delete files in Steamworks' `tools\ContentBuilder\content_playtest` directory and copy the published files there.
-2. Compare `content_playtest` and `content_old` with **WinMerge** and check that everything is ok.
+1. If contents of `tools\ContentBuilder\content_playtest` is not empty: 
+    - Check if `tools\ContentBuilder\content_playtest_old` is empty, move the files there.
+    - If it is not empty, delete the files in `tools\ContentBuilder\content_playtest_old` and move the files then there.
+2. Now `tools\ContentBuilder\content_playtest` directory should be empty. 
+3. **Copy** the built files there.
+4. Compare `content_playtest` and `content_old` with **WinMerge** and check that everything is ok.
     - Click File → Open and continue from there to select the directories.
-3. Ensure that `output_playtest` folder exists. If not, create it.
+5. Ensure that `output_playtest` folder exists. If not, create it.
 
 ### 4. Edit Steamworks Files and Upload to Steam
 
