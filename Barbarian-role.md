@@ -30,6 +30,21 @@ Strong melee warrior with poison resistance.
 ### Level 14
 - Stealth
 
+## Hit Points
+### Starting Hit Points
+
+17
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–8)
+
+1d12
+
+#### High Experience Levels (10–)
+
+3
+
 ## Mana
 ### Starting Mana
 
