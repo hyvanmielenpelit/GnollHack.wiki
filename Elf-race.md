@@ -17,6 +17,16 @@ Elves are highly intelligent but physically fragile race. This makes them excell
 - **Wisdom:** 20
 - **Charisma:** 18
 
+## Hit Points
+
+### Starting Hit Points
+
+10
+
+### Hit Points Per Experience Level
+
+1
+
 ## Mana
 ### Starting Mana
 
