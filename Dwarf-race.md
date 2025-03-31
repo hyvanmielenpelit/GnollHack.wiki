@@ -25,13 +25,8 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 17
 
 ### Hit Points Per Experience Level
-#### Low Experience Levels
 
-1d3
-
-#### High Experience Levels
-
-2
+1d3 (avg. 2)
 
 
 ## Mana
