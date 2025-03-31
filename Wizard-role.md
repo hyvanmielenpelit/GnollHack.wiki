@@ -34,13 +34,8 @@ Powerful spell caster who can specialize in many spell schools.
 
 ### Hit Points per Experience Level
 
-#### Low Experience Levels (2–11)
-
 1d6 (avg. 3.5)
 
-#### High Experience Levels (12–)
-
-1d2 (avg. 1.5)
 
 ## Mana
 ### Starting Mana
