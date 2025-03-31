@@ -17,7 +17,7 @@ Humans do not have any special abilities, but they can be of any character class
 
 12
 
-### Hit Points Per Experience Level
+### Hit Points per Experience Level
 
 1d2 (avg. 1.5)
 
