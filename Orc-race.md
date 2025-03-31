@@ -22,7 +22,7 @@ Orcs start with poison resistance and do not suffer penalty for cannibalism. How
 
 15
 
-### Hit Points Per Experience Level
+### Hit Points per Experience Level
 
 1d3 (avg. 2)
 
