@@ -27,6 +27,21 @@ Lightly equipped explorer. The archaeologist starts with a touchstone, which can
 ### Level 10
 - Searching
 
+## Hit Points
+### Starting Hit Points
+
+11
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d8
+
+#### High Experience Levels (10–)
+
+1
+
 ## Mana
 ### Starting Mana
 
