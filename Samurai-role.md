@@ -33,11 +33,11 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 
 ### Hit Points per Experience Level
 
-#### Low Experience Levels (2–9)
+#### Low Experience Levels (2–10)
 
-1d9
+1d9 (avg. 5)
 
-#### High Experience Levels (10–)
+#### High Experience Levels (11–)
 
 1d2+1 (avg. 2.5)
 
