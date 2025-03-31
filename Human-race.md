@@ -11,9 +11,20 @@ Humans do not have any special abilities, but they can be of any character class
 - **Wisdom:** 18
 - **Charisma:** 18
 
-## Starting Hit Points from Race
+## Hit Points
+
+### Starting Hit Points
 
 12
+
+### Hit Points Per Experience Level
+#### Low Experience Levels
+
+1d2
+
+#### High Experience Levels
+
+1
 
 ## Mana
 
