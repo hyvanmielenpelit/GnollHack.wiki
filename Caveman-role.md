@@ -37,7 +37,7 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 
 #### Low Experience Levels (2–9)
 
-1d12
+1d12 (avg. 6.5)
 
 #### High Experience Levels (10–)
 
