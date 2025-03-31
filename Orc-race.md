@@ -16,6 +16,22 @@ Orcs start with poison resistance and do not suffer penalty for cannibalism. How
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Hit Points
+
+### Starting Hit Points
+
+15
+
+### Hit Points Per Experience Level
+#### Low Experience Levels
+
+1d3
+
+#### High Experience Levels
+
+1
+
+
 ## Mana
 ### Starting Mana
 
