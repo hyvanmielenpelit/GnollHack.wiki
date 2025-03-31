@@ -38,13 +38,8 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 
 ### Hit Points per Experience Level
 
-#### Low Experience Levels (2–9)
-
 1d10 (avg. 5.5)
 
-#### High Experience Levels (10–)
-
-2
 
 ## Mana
 ### Starting Mana
