@@ -26,6 +26,21 @@ Strong Japanese warrior adept at both melee and ranged combat. Some item names s
 ### Level 15
 - Stealth
 
+## Hit Points
+### Starting Hit Points
+
+13
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d9
+
+#### High Experience Levels (10–)
+
+1d2+1 (avg. 2.5)
+
 ## Mana
 ### Starting Mana
 
