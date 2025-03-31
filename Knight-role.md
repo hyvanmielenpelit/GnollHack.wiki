@@ -34,6 +34,21 @@ Heavely armored melee warrior, adept at riding.
 ### Level 19
 - Curse resistance
 
+## Hit Points
+### Starting Hit Points
+
+15
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d11
+
+#### High Experience Levels (10–)
+
+1d2+2 (avg. 3.5)
+
 ## Mana
 ### Starting Mana
 
