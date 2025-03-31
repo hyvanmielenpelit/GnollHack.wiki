@@ -27,6 +27,21 @@ Versatile warrior, adept at melee and ranged combat and at disarming traps.
 ### Level 10
 - Searching
 
+## Hit Points
+### Starting Hit Points
+
+10
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–10)
+
+1d8
+
+#### High Experience Levels (11–)
+
+1
+
 ## Mana
 ### Starting Mana
 
