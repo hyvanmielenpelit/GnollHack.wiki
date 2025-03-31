@@ -39,6 +39,21 @@ Armored clerical spell caster, who automatically identifies the beautitude of it
 ### Level 19
 - Death resistance
 
+## Hit Points
+### Starting Hit Points
+
+12
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d7 (avg. 4)
+
+#### High Experience Levels (10–)
+
+1
+
 ## Mana
 ### Starting Mana
 
