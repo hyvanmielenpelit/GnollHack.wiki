@@ -28,6 +28,21 @@ Strong warrior that starts with a club and a sling. The caveman has also a rando
 ### Level 15
 - Warning
 
+## Hit Points
+### Starting Hit Points
+
+16
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d12
+
+#### High Experience Levels (10–)
+
+1d2+2 (avg. 3.5)
+
 ## Mana
 ### Starting Mana
 
