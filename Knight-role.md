@@ -43,7 +43,7 @@ Heavely armored melee warrior, adept at riding.
 
 #### Low Experience Levels (2–9)
 
-1d11
+1d11 (avg. 6)
 
 #### High Experience Levels (10–)
 
