@@ -39,7 +39,7 @@ Strong melee warrior with poison resistance.
 
 #### Low Experience Levels (2–9)
 
-1d12
+1d12 (avg. 6.5)
 
 #### High Experience Levels (10–)
 
