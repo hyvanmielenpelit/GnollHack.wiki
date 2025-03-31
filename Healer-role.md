@@ -37,7 +37,7 @@ Rich physician, adept at healing spells.
 
 #### Low Experience Levels (2–9)
 
-1d7
+1d7 (avg. 4)
 
 #### High Experience Levels (10–)
 
