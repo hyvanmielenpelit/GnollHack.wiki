@@ -41,13 +41,8 @@ Heavely armored melee warrior, adept at riding.
 
 ### Hit Points per Experience Level
 
-#### Low Experience Levels (2–9)
-
 1d11 (avg. 6)
 
-#### High Experience Levels (10–)
-
-1d2+2 (avg. 3.5)
 
 ## Mana
 ### Starting Mana
