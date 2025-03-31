@@ -1,1 +1,1 @@
-&copy; [Sound Mind Games](https://soundmindgames.org) 2020–2025
+&copy; 2020–2025 [Sound Mind Games](https://soundmindgames.org)
