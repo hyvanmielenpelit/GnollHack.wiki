@@ -38,13 +38,8 @@ Potent archer, adept at ranged combat.
 
 ### Hit Points per Experience Level
 
-#### Low Experience Levels (2–11)
+1d9 (avg. 5)
 
-1d9
-
-#### High Experience Levels (12–)
-
-1
 
 ## Mana
 ### Starting Mana
