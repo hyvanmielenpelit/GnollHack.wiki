@@ -31,6 +31,21 @@ Potent archer, adept at ranged combat.
 ### Level 15
 - See invisible
 
+## Hit Points
+### Starting Hit Points
+
+13
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–11)
+
+1d9
+
+#### High Experience Levels (12–)
+
+1
+
 ## Mana
 ### Starting Mana
 
