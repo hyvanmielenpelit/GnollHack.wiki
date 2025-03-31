@@ -33,6 +33,21 @@ Versatile traveller that can specialize in almost every combat and magic skill.
 ### Level 24
 - See invisible
 
+## Hit Points
+### Starting Hit Points
+
+12
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–13)
+
+1d6 (avg. 3.5)
+
+#### High Experience Levels (14–)
+
+1d2 (avg. 1.5)
+
 ## Mana
 ### Starting Mana
 
