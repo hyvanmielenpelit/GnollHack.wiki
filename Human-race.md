@@ -19,7 +19,7 @@ Humans do not have any special abilities, but they can be of any character class
 
 ### Hit Points Per Experience Level
 
-1d2
+1d2 (avg. 1.5)
 
 
 ## Mana
