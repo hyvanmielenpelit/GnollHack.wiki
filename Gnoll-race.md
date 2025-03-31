@@ -24,14 +24,9 @@ Gnolls are a versatile race who can smell the rottenness of food items. They are
 
 13
 
-### Hit Points Per Experience Level
-#### Low Experience Levels
+### Hit Points per Experience Level
 
-1d3
-
-#### High Experience Levels
-
-1
+1d3 (avg. 2)
 
 
 ## Mana
