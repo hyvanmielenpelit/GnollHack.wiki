@@ -31,6 +31,21 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 ### Level 15
 - 50% shock resistance
 
+## Hit Points
+### Starting Hit Points
+
+14
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d10
+
+#### High Experience Levels (10–)
+
+2
+
 ## Mana
 ### Starting Mana
 
