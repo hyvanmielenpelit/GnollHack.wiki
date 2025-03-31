@@ -49,6 +49,21 @@ Martial artist, adept at several spells.
 ### Level 34
 - Teleport Control
 
+## Hit Points
+### Starting Hit Points
+
+12
+
+### Hit Points per Experience Level
+
+#### Low Experience Levels (2–9)
+
+1d8 (avg. 4.5)
+
+#### High Experience Levels (10–)
+
+1d2+1 (avg. 2.5)
+
 ## Mana
 ### Starting Mana
 
