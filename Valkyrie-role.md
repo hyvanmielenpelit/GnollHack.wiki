@@ -40,7 +40,7 @@ Strong female melee warrior, who starts with cold resistance and stealth.
 
 #### Low Experience Levels (2–9)
 
-1d10
+1d10 (avg. 5.5)
 
 #### High Experience Levels (10–)
 
