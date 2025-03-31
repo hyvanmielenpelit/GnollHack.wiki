@@ -23,7 +23,7 @@ Elves are highly intelligent but physically fragile race. This makes them excell
 
 10
 
-### Hit Points Per Experience Level
+### Hit Points per Experience Level
 
 1
 
