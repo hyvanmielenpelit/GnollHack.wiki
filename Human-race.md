@@ -18,13 +18,9 @@ Humans do not have any special abilities, but they can be of any character class
 12
 
 ### Hit Points Per Experience Level
-#### Low Experience Levels
 
 1d2
 
-#### High Experience Levels
-
-1
 
 ## Mana
 
