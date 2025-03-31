@@ -18,6 +18,22 @@ Dwarves are sturdy, gaining bonus to physical attribute scores but having disadv
 - **Wisdom:** 16
 - **Charisma:** 16
 
+## Hit Points
+
+### Starting Hit Points
+
+17
+
+### Hit Points Per Experience Level
+#### Low Experience Levels
+
+1d3
+
+#### High Experience Levels
+
+2
+
+
 ## Mana
 ### Starting Mana
 
