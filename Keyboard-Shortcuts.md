@@ -36,6 +36,8 @@
  
 ## Other Commands
 
+- Commands in *italic* are new commands in GnollHack that do not appear in NetHack.
+
 | Key | Key Command |
 | :-: | :---------- |
 | , | Pick up |
