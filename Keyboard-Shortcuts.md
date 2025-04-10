@@ -1,6 +1,4 @@
-## Modern Desktop Version
-
-### Commands Bound to Letters
+## Commands Bound to Letters
 
 - Commands in *italic* are new commands in GnollHack that do not appear in NetHack.
 
@@ -36,7 +34,7 @@
 - <sup>1</sup> Number of actions works like this: You first press `n`, then write the number of actions in numerals, and then choose the action. For example, `n20s` searches 20 times.
 
  
-### Other Commands
+## Other Commands
 
 | Key | Key Command |
 | :-: | :---------- |
