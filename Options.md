@@ -4,9 +4,13 @@
 
 You need to enable **Developer Mode** in the settings. Then **Options** will appear in the main menu.
 
-### Linux server
+### Linux
 
 The options file is located in your home folder (~) and is named `.gnollhackrc`.
+
+### Linux Server (Hardfought, server.gnollhack.com)
+
+You use the server UI to edit the options file.
 
 ### Windows Legacy Ports
 
