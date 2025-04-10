@@ -1,14 +1,14 @@
 ## Accessing the Options File
 
-### Android and iOS
+### Modern Ports (Android, iOS, and Windows)
 
 You need to enable **Developer Mode** in the settings. Then **Options** will appear in the main menu.
 
-### Linux
+### Linux server
 
 The options file is located in your home folder (~) and is named `.gnollhackrc`.
 
-### Windows
+### Windows Legacy Ports
 
 The options file is in the same folder as the executable and is named `defaults.gnh`. It is a text file.
 
