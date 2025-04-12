@@ -41,6 +41,11 @@ Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the foll
 - Mobile touch-based UI on Android and iOS
 - Modern UI for Windows desktop, supporting touch, mouse, and keyboard
 
+### Open Source
+
+GnollHack is an open-source game, which means that you can fork it.
+- GnollHack's code is licensed under NetHack General Public License.
+- GnollHack's graphics and sounds are licensed under Creative Commons Attribution-NonCommercial 4.0 International Public License.
 
 ## Getting Started
 
