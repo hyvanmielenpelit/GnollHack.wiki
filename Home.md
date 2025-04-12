@@ -43,7 +43,7 @@ Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the foll
 
 ### Open Source
 
-GnollHack is an open-source game, which means that you can fork it.
+GnollHack is an open-source game, based on NetHack's source code. This means that you can fork it.
 - GnollHack's code is licensed under NetHack General Public License.
 - GnollHack's graphics and sounds are licensed under Creative Commons Attribution-NonCommercial 4.0 International Public License.
 
