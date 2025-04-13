@@ -17,14 +17,14 @@ You just need to check what the `[id]` is the first time you do this.
 
 ### Main Game
 
-`C:\Users\[UserName]\AppData\Local\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340\Data`
+`C:\Users\[UserName]\AppData\Local\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340.Steam\Data`
 
 - `[UserName]` is your user name, such as `JohnDoe`.
 
 You can quickly access this location by:
 
 1. Press `Win+R`.
-2. Type `%LOCALAPPDATA%\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340\Data` in the text box.
+2. Type `%LOCALAPPDATA%\Hyvän mielen pelit ry\Hyvnmielenpelitry.889864DD5340.Steam\Data` in the text box.
 3. Press enter.
 
 ### Playtest Version
