@@ -9,7 +9,7 @@
 
 ### 1. Edit Package Manifest 
 In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
-- Check that **Packaging** → **Package Name** is `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
+- Change **Packaging** → **Package Name** to `Hyvnmielenpelitry.889864DD5340.Steam` (**Identity** → **Name** in XML).
 - Change **Packaging** → **Version** to the right number (**Identity** → **Version** in XML).
 
 ### 2. Build GnollHack
@@ -41,6 +41,11 @@ In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
 ### 5. Move Published Files to Old Directory
 
 Move published files from `content` to `content_old`.
+
+### 6. Edit Package Manifest Again
+
+In the GnollHackM project, update `Platforms\Windows\Package.appxmanifest`:
+- Change **Packaging** → **Package Name** back to `Hyvnmielenpelitry.889864DD5340` (**Identity** → **Name** in XML).
 
 ### Notes
 
