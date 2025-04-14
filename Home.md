@@ -85,7 +85,6 @@ GnollHack is an open-source game, based on NetHack's source code. This means tha
 
 - **[[Development Information]]** — Build instructions and similar information
 - **[[Technological Features]]** — Major features of GnollHack from the development technology perspective
-- **[[Installing MSIX Packages on Windows 10 and 11]]** — How to install the development version of the modern Windows port of GnollHack (signed MSIX package).
 
 ## Contributions
 
