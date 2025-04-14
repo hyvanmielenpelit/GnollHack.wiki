@@ -36,7 +36,7 @@ Both desktop and mobile sound banks have the same names.
 
 ### Building
 
-You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) 2.02.15 and the files in the [GnollHackSoundSet](https://github.com/hyvanmielenpelit/GnollHackSoundSet) repository. The GnollHackSoundSet repository contains also [build instructions](https://github.com/hyvanmielenpelit/GnollHackSoundSet#readme).
+You can **build the sound banks** using [FMOD Studio](https://www.fmod.com/) and the files in the [GnollHackSoundSet](https://github.com/hyvanmielenpelit/GnollHackSoundSet) repository. The GnollHackSoundSet repository contains also [build instructions](https://github.com/hyvanmielenpelit/GnollHackSoundSet#readme).
 
 ### Prebuilt Sound Banks
 
