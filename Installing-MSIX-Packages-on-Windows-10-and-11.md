@@ -2,7 +2,7 @@
 
 ## Overview
 
-The development version of the modern Windows port of GnollHack is distributed as a **signed MSIX package**. You can't install it directly but you need to accept the signing certificate first.
+These are the instructions how to install a **signed MSIX package**. You can't install it directly but you need to accept the signing certificate first.
 
 You need **administrator priviledges** on your computer to do this.
 
