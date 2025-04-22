@@ -97,7 +97,7 @@ The legacy Windows version of GnollHack is available on the GitHub releases page
 
 1. Download the **zip file** attached to the latest release.
 2. Unzip it to a folder on your computer.
-3. Click **GnollHackW.exe** to play.
+3. Click **GnollHack.exe** or **GnollHackW.exe** to play.
 
 ## Legacy macOS and Linux
 
