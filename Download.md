@@ -37,16 +37,11 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 ## Modern Windows
 
-GnollHack's modern Windows version can be downloaded from two stores:
-
-- **Microsoft Store** — Recommended for slower computers. Supports OpenGL for maximum performance.
-- **Steam** — Recommended for faster computers. Doesn't support OpenGL but has useful platform features.
-
 ### Microsoft Store
 <p><a href="https://apps.microsoft.com/store/detail/9P6SBLH8ZR41"><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80"></a></p>
 
 - **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
-- **Supports OpenGL** — You can activate it by enabling **GPU Acceleration** in the settings. It improves game performance.
+- **Supports OpenGL** — You can activate it by enabling **GPU Acceleration** in the settings. It improves game performance but it can be _unstable_ on older computers.
 
 ### Steam
 
