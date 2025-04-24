@@ -1,4 +1,4 @@
-## 1. In the full screen mode, 32 pixels near the top of the game screen has a wrong cursor and does not respond to mouse clicks
+## 1. In the full screen mode, 32 pixels near the top of the game screen have a wrong cursor and does not respond to mouse clicks
 
 This is a bug in .NET MAUI 9.0. Microsoft needs to fix it.
 
