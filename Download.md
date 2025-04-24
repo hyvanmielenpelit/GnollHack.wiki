@@ -41,7 +41,8 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 <p><a href="https://apps.microsoft.com/store/detail/9P6SBLH8ZR41"><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/bf40c622-9ad4-43f3-b513-45f3ca741a08" height="80"></a></p>
 
 - **Please [[disable auto-update|Disable App Updates on Windows]] in the Windows Store Settings.**
-- **Supports OpenGL** — You can activate it by enabling **GPU Acceleration** in the settings. It improves game performance but it can be _unstable_ on older computers.
+- **Supports OpenGL** — You can activate it by enabling **GPU Acceleration** in the settings. It improves game performance but it can be _unstable_ on older computers. It is **not recommended** to enable GPU Acceleration unless you really need it.
+
 
 ### Steam
 
