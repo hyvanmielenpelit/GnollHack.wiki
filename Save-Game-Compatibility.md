@@ -2,7 +2,7 @@ Save game compatibility depends on the **library version** of GnollHack included
 
 | Compatibility Group | GnollHack Library Version Number | Android or iOS Version Number | Modern Windows Version Number<sup>1</sup> | Cross-platform Compatibility<sup>2</sup> |
 |:-------------------:|:-------------------------:|:---------------:|:----------------------:|:--------------:|
-| B | 4.2.0 Build 1 – Current | 1.73 – Current | _Not visible in the store until installed_ | All platforms  |
+| B | 4.2.0 Build 1 – Current | 1.73 – Current | 2.0.0 – Current | All platforms  |
 | A | 4.1.2 Build 7 – 4.1.3 Build 55 | 1.13 – 1.72 | N/A | Android & iOS |
 
 <sup>1</sup> **Finding Modern Windows version numbers**:
