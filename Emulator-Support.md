@@ -7,6 +7,8 @@ Works but some icons are of wrong size.
 
 ### iOS Version
 #### macOS Native iOS Support
+*(Apple Silicon Macs with M1 or later processor)*
+
 Works but keyboard shortcuts do not work.
 
 ## Unsupported Emulators
