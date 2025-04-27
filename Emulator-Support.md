@@ -3,7 +3,7 @@ This is a list of emulators, which we have tried with GnollHack.
 ## Supported Emulators
 ### Android Version
 #### Google Games for PC
-Works but some icons are wrong size.
+Works but some icons are of wrong size.
 
 ### iOS Version
 #### macOS Native iOS Support
