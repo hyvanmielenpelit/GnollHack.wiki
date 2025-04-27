@@ -50,6 +50,7 @@ GnollHack is an open-source game, based on NetHack's source code. This means tha
 ## Getting Started
 
 - **[[Download]]** — Downloading GnollHack and installation instructions
+- **[[Emulator Support]] — Learn about which emulators support GnollHack
 - **[[Save Game Compatibility]]** — Check which patches are compatible with each other
 - **[[Troubleshooting]]** — How to solve various technical problems
 - **[[Tutorials]]** _(for legacy ports)_
