@@ -40,7 +40,8 @@ Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the foll
 - Cross-platform support: Android, iOS, and Windows
     - macOS can run the iOS version *(Macs with an M1 or later processor)*
 - Mobile touch-based UI on Android and iOS
-- Modern UI for Windows desktop, supporting touch, mouse, and keyboard
+- Modern UI for desktop
+    - Windows supports touch, mouse, and keyboard
     - macOS supports mouse only
 
 ### Open Source
