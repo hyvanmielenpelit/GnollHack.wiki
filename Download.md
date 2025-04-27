@@ -5,6 +5,8 @@ GnollHack supports the following downloads:
     - Google Play Store
 - **iOS**
     - Apple App Store
+- **macOS** — Apple Silicon Macs with an M1 or later processor
+    - Mac App Store — Uses iOS Version
 - **Windows – Modern Version**
     - Microsoft Store
     - Steam — _In Playtest_
