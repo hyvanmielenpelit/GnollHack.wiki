@@ -76,9 +76,19 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 ## Modern macOS
 
-***Not yet released — Coming in 2026!***
+### Use macOS Native Support for iOS Apps
 
-<p><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664" height="80"></p>
+You can run the iOS version of GnollHack on Apple Silicon Macs with an M1 or later processor.
+
+<p><a href="https://apps.apple.com/app/gnollhack/id1626979951"><img src="https://github.com/hyvanmielenpelit/GnollHack/assets/16661034/4e7413e5-da90-4234-a4fc-bf8378f55664" height="80"></a></p>
+
+#### Notes
+
+- Keyboard shortcuts do not work.
+
+### Full Version using Mac Catalyst
+
+***Not yet released — Coming in 2026 or 2027!***
 
 ## Legacy Windows
 
