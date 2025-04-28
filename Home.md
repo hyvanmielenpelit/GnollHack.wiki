@@ -77,6 +77,7 @@ GnollHack is an open-source game, based on NetHack's source code. This means tha
 - **[[Share Your Progress to Discord Server Channel]]** — Modern clients can share your progress to Discord
 - **[[GnollHack Account]]** — GnollHack Account supports top score recording, bones sharing, JunetHack, and NetHack Scoreboard *(modern ports only)*
 - **[[Bones Sharing]]** — You can share your dead characters with others *(modern ports only)*
+- **[[Save File Tracking]]** — Modern Windows version requires that your save files are tracked online to make them eligible for server posting
 
 ## Additional Information
 
