@@ -9,4 +9,4 @@ This should make *save scumming* impossible.
 
 ## Android and iOS
 
-Enabling **Save File Tracking** does nothing at the moment.
+On Android and iOS, enabling **Save File Tracking** does nothing at the moment.
