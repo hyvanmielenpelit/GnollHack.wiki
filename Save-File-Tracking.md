@@ -1,4 +1,4 @@
-## Overview
+## Modern Windows
 
 When using the modern Windows port, you need to enable **Save File Tracking** in the settings before you can enable **Server Posting**. Save File Tracking tracks that:
 
@@ -6,3 +6,7 @@ When using the modern Windows port, you need to enable **Save File Tracking** in
 2. Your save files are not modified.
 
 This should make *save scumming* impossible.
+
+## Android and iOS
+
+Enabling Save File Tracking does nothing at the moment.
