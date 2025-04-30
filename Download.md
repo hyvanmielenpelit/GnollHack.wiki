@@ -76,7 +76,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 ## Modern macOS
 
-### Use macOS Native Support for iOS Apps
+### Play iOS Version Using macOS Native Support for iOS Apps
 
 You can run the iOS version of GnollHack on Apple Silicon Macs with an M1 or later processor.
 
@@ -86,7 +86,7 @@ You can run the iOS version of GnollHack on Apple Silicon Macs with an M1 or lat
 
 - Keyboard shortcuts do not work.
 
-### Full Version using Mac Catalyst
+### Full macOS Version using Mac Catalyst
 
 ***Not yet released — Coming somewhere between 2025 and 2027!***
 
