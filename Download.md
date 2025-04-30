@@ -88,7 +88,7 @@ You can run the iOS version of GnollHack on Apple Silicon Macs with an M1 or lat
 
 ### Full Version using Mac Catalyst
 
-***Not yet released — Coming in 2026 or 2027!***
+***Not yet released — Coming somewhere between 2025 and 2027!***
 
 ## Legacy Windows
 
