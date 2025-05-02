@@ -42,7 +42,7 @@ Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the foll
 - Mobile touch-based UI on Android and iOS
 - Modern UI for desktop
     - Windows supports touch, mouse, and keyboard
-    - macOS supports mouse only
+    - macOS supports mouse only *(keyboard support coming in the future)*
 
 ### Open Source
 
