@@ -37,7 +37,7 @@ Furthermore, GnollHack can also be viewed as a NetHack remaster, adding the foll
 - Sounds
 - Music
 - Voice Overs
-- Cross-platform support: Android, iOS, and Windows
+- Cross-platform support: Android, iOS, macOS, and Windows
     - macOS can run the iOS version *(Macs with an M1 or later processor)*
 - Mobile touch-based UI on Android and iOS
 - Modern UI for desktop
