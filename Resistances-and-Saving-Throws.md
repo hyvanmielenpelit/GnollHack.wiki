@@ -30,6 +30,7 @@ These resistances work similarly for players and monsters with small differences
 - **Lycanthropy Resistance** — Immunity to lycanthropy
 - **Mind Shielding** — Immunity to telepathic attacks of tentacled ones
 - **Poison Resistance** — Immunity to poison attacks
+- **Polymorph Resistance** — Immunity to polymorph traps
 - **Sickness Resistance** — Immunity to sickness attacks, including *mummy rot*
 - **Sleep Resistance** — Immunity to sleep attacks
 - **Sliming Resistance** — Immunity to sliming attacks *(namely, the green slime)*
