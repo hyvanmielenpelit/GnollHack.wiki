@@ -43,7 +43,7 @@ Note that once the stoning process has started putting on an item that protects 
 
 ## Sliming
 
-- Zap yourself with a wand of fire
+- Zap yourself with a [[wand of fire]]
 - Read a scroll of fire
 - Step into a fire trap
 - Cast a fiery spell at yourself
