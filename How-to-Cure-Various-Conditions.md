@@ -43,12 +43,12 @@ Note that once the stoning process has started putting on an item that protects 
 
 ## Sliming
 
-- Zap your self with a wand of fire
+- Zap yourself with a wand of fire
 - Read a scroll of fire
 - Step into a fire trap
 - Cast a fiery spell at yourself
 - Be damaged by a fire attack
-- Cast a cure sickness spell
+- Cast a [[cure sickness]] spell at yourself
 - Wear an [[amulet of unchanging]]
 - Pray *(only outside Gehennom, and only if it is safe to pray)*
 
