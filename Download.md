@@ -58,6 +58,10 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Save File Synchronization** — Sync your saved games across multiple PCs.
 - **Revert to Old Version** — You can revert to an old version using the Betas tab in the GnollHack properties in Steam *(see above)*.
 
+### Supported Operating System Versions
+
+- Windows 11
+
 ### Additional Information
 
 - [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
