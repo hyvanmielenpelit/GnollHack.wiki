@@ -1,0 +1,12 @@
+## Supported Windows 10 Versions
+Players have reported that the game works on these Windows 10 versions.
+
+### Windows 10 2022 Update (10.0.19045)
+- 10.0.19045.5131
+- 10.0.19045.5854
+
+## Unsupported Windows 10 Versions
+Players have reported that the game *doesn't work* on these Windows 10 versions.
+
+### Windows 10 2022 Update (10.0.19045)
+- 10.0.19045.4529
