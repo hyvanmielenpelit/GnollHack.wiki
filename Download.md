@@ -56,7 +56,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 ### Supported Operating System Versions
 
-- [[Windows 10, some versions|Windows 10 Supported Versions]]
+- [[Windows 10, some versions|Supported Windows 10 Versions]]
 - Windows 11, all versions
 
 ### Additional Information
