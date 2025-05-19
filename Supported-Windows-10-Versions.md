@@ -6,7 +6,7 @@ Players have reported that the game works on these Windows 10 versions.
 - 10.0.19045.5854
 
 ## Unsupported Windows 10 Versions
-Players have reported that the game *doesn't work* on these Windows 10 versions.
+Players have reported that the game *doesn't work* on these Windows 10 versions. The usual problem is that **the game is stuck at the loading screen** after hitting the Play Game button.
 
 ### Windows 10 2022 Update (10.0.19045)
 - 10.0.19045.4529
