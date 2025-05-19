@@ -10,3 +10,4 @@ Players have reported that the game *doesn't work* on these Windows 10 versions.
 
 ### Windows 10 2022 Update (22H2, 10.0.19045)
 - :x: 10.0.19045.4529
+- :x: 10.0.19045.5737
