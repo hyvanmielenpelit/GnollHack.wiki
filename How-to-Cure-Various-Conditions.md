@@ -49,6 +49,7 @@ Note that once the stoning process has started putting on an item that protects 
 - Cast a fiery spell at yourself
 - Be damaged by a fire attack
 - Cast a [[cure sickness]] spell at yourself
+- Eat a [[fig]]
 - Wear an [[amulet of unchanging]]
 - Pray *(only outside Gehennom, and only if it is safe to pray)*
 
