@@ -6,8 +6,8 @@ Players have reported that the game works on these Windows 10 versions.
 
 #### Windows 10 2022 Update (22H2, 10.0.19045)
 - ✅ 10.0.19045.5131 / English (Finland)
-- ✅ 10.0.19045.5854 / German (Germany)
 - ✅ 10.0.19045.5854 / English (United Kingdom)
+- ✅ 10.0.19045.5854 / German (Germany)
 - ✅ 10.0.19045.5854 / Portuguese (Brazil)
 
 ### Unsupported
