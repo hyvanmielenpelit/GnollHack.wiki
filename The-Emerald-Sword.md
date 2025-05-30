@@ -9,7 +9,7 @@
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    4d6 (avg 14.0)
 - **Base damage - Large:**    6d6 (avg 21.0)
-- **Safe enchantable level:** +15 or below
+- **Safe enchantable level:** +20 or below
 
 ## Artifact properties
 1. Alignment is neutral
