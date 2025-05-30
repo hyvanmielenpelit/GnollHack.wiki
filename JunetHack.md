@@ -29,12 +29,18 @@ To participate in [JunetHack](https://junethack.net/) using the **modern ports o
 - Enable **Tournament Mode**.
 
 ## Resulting Restrictions
+
 Enabling the **Tournament mode** will result in the following restrictions:
 - **Classic mode** (permadeath) is enabled.
 - **Expert difficulty** is the minimum difficulty.
 - **Post Top Scores** is enabled.
 - **Record Game** is enabled.
 - **Auto-Upload to Cloud** is enabled.
+- **Save File Tracking** is enabled on Windows.
+
+## Use the Latest Version of the Game
+
+Please use the latest version of the game. Otherwise your games might not be counted.
 
 ## Remarks
 - You do **not** need to enter a comment line with your JunetHack username into your options file (`#junethack username`) but instead you register your JunetHack username in the GnollHack Account web site as described in the step 2. 
