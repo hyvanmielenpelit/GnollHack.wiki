@@ -68,7 +68,7 @@ If the Steam version doesn't work for you, you can install an MSIX packaged vers
 
 <p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
-- Please note that the MSIX package has .msix extension so that you download the right file.
+- Please note that the MSIX package has a **.msix extension** so that you download the right file.
 
 #### 2. Install the Game
 
