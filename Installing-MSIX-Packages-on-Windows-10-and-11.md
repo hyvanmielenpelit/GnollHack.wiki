@@ -24,5 +24,4 @@ You need **administrator priviledges** on your computer to do this.
 
 ## Installing the MSIX package
 
-1. First check that a previous version of a GnollHack MSIX package (with a blue background) is not installed on your computer. If it is, please uninstall it.
-2. You can now double click the MSIX package and it should allow you to install GnollHack on Windows 10 and 11.
+You can now double click the MSIX package and it should allow you to install GnollHack on Windows 10 and 11.
