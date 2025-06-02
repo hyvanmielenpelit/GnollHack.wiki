@@ -8,6 +8,8 @@ You need **administrator priviledges** on your computer to do this.
 
 ## Installing the Certificate
 
+If you haven't installed the GnollHack MSIX certificate, you need to first follow these steps to do so.
+
 1. Right-click the MSIX package and select **Properties**.
 2. Go to the **Digital Signatures** tab.
 3. Select the certificate in Embedded Signatures and click **Details**.
