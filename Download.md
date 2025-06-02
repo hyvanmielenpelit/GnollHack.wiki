@@ -54,10 +54,19 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Save File Synchronization** — Sync your saved games across multiple PCs.
 - **Revert to Old Version** — You can revert to an old version using the Betas tab in the GnollHack properties in Steam *(see above)*.
 
-### Supported Operating System Versions
+##### Loading Doesn't Finish
 
-- [[Windows 10, some versions|Supported Windows 10 Versions]]
-- Windows 11, all versions
+This problem appears with some people. If it does, you need to install the game using an MSIX package (see below).
+
+### MSIX Package in GitHub Releases
+
+#### 1. Download the game as MSIX package from GitHub Releases
+
+<p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/7713f7ac-9dbe-4434-8802-9ded6010a92d" height="80" /></a></p>
+
+#### 2. Install the Game
+
+Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
 
 ### Additional Information
 
