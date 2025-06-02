@@ -62,7 +62,7 @@ This problem appears with some people. If it does, you need to install the game 
 
 #### 1. Download the game as MSIX package from GitHub Releases
 
-<p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/7713f7ac-9dbe-4434-8802-9ded6010a92d" height="80" /></a></p>
+<p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
 #### 2. Install the Game
 
