@@ -60,13 +60,17 @@ This problem appears with some people. If it does, you need to install the game 
 
 ### MSIX Package in GitHub Releases
 
-#### 1. Download the game as MSIX package from GitHub Releases
+If the Steam version doesn't work for you, you can install an MSIX packaged version from GitHub Releases.
+
+#### 1. Download the Game as MSIX Package from GitHub Releases
 
 <p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
 #### 2. Install the Game
 
 Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
+- You need admin rights to do so.
+- The icon of the MSIX packaged version has a blue background to differentiate it from the official Steam release.
 
 ### Additional Information
 
