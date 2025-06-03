@@ -103,7 +103,7 @@ You can run the iOS version of GnollHack on Apple Silicon Macs with an M1 or lat
 
 The legacy Windows version of GnollHack is available on the GitHub releases page. 
 
-<a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://images.gnollhack.com/wiki/download-button2.png"></a>
+<p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
 - You need to download **the ZIP file** and extract it.
 - **GnollHack.exe** is the ASCII version of the game. It has no sounds.
