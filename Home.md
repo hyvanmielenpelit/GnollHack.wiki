@@ -85,6 +85,7 @@ GnollHack is an open-source game, based on NetHack's source code. This means tha
 - **[[Public Servers]]** — How to play GnollHack online *(ASCII version only)*
 - **[[Tournaments]]** — How to participate in tournaments *(modern ports only)*
 - **[[Game Quirks]]** — Some non-obvious quirks how the game may work surprisingly
+- **[[Version Identifier Letters]]** — Find out what letters are used to describe different versions of GnollHack
 - **[[Credits]]**
 
 ## Development
