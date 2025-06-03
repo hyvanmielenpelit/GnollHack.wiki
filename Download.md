@@ -74,7 +74,6 @@ If the Steam version doesn't work for you, you can install an MSIX packaged vers
 
 Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
 - You need admin rights to do so.
-- The icon of the MSIX packaged version has a blue background to differentiate it from the official Steam release.
 
 ### Additional Information
 
