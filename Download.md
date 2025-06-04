@@ -70,12 +70,12 @@ If the Steam version doesn't work for you, you can install an MSIX packaged vers
 <p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
 - Please note that the MSIX package has a **.msix extension** so that you download the right file.
-- The icon of GnollHack installed using the MSIX package will have a blue background.
 
 #### 2. Install the Game
 
 Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
 - You need admin rights to do so.
+- The icon of GnollHack installed using the MSIX package will have a blue background.
 
 ### Additional Information
 
