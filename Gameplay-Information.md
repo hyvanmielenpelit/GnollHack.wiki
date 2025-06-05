@@ -14,6 +14,7 @@
 * [[Skills]] — Learn about skills in GnollHack.
 * [[Conditions]] — Learn what different conditions that are displayed in the status bar mean.
 * [[Encumbrance]] — Learn about the encumbrance system in GnollHack.
+* [[Armor Class (AC) and Magic Cancellation (MC)]] — Learn about how AC and MC work in GnollHack.
 
 ## Items
 
