@@ -9,7 +9,7 @@ GnollHack supports the following downloads:
     - Mac App Store — Uses iOS Version
 - **Windows – Modern Version**
     - Steam
-    - GitHub – Msix File
+    - GitHub – MSIX File
 - **Windows – Legacy Version**
     - GitHub – Zip File
 
