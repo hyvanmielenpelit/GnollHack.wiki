@@ -16,15 +16,3 @@ Windows detects WinUI 3 apps by default as apps and not games.
 6. Click **GnollHackM**, which should open a list of options.
 7. Select **High performance** in **GPU preference**.
 8. Start GnollHack. It should now use the dedicated GPU. It can still do some work on the integrated GPU.
-
-
-## Problem: Red Lines Appear During the Game While Rendering the Screen
-
-### Reason
-
-These are rendering artefacts, which are probably caused by video card drivers. 
-
-### Solution
-
-- If you have two or more GPUs on your system, such as an integrated GPU and a dedicated GPU, we recommend trying both of them, and seeing if it resolves the problem.
-- See [[CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]] how to enable different GPU modes.
