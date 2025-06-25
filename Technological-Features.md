@@ -27,4 +27,4 @@ GnollHack integrates **FMOD** — a commercial cross-platform audio library — 
 
 ### Native C Code Integration
 
-GnollHack integrates a native C library based on NetHack's source code to the modern frameworks, which is a small achievement by itself. This native C library integration works on all supported platforms.
+GnollHack integrates a native C library based on NetHack's source code to the modern frameworks. This native C library integration works on all supported platforms.
