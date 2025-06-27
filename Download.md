@@ -80,7 +80,6 @@ Install the game using these instructions: [[Installing MSIX Packages on Windows
 
 - [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
 - [[Selecting GPU for Modern Windows Port]]
-- [[Troubleshooting Gameplay Problems of Modern Windows Port|Troubleshooting Gameplay Problems of Modern Windows Port (.NET MAUI/WinUI 3)]]
 - [[CPU and GPU Usage Modes in Modern Windows Port|CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
 - [[Known Issues in Modern Windows Port|Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
 - [[How Modern Windows Version Differs from Legacy Windows Version]]
