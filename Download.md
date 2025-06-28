@@ -32,6 +32,8 @@ You can play the iOS version on Macs with M1 or later processor.
 
 ## Legacy Windows
 
+### ZIP File in GitHub Releases
+
 <p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
 - **Download the ZIP file.**
