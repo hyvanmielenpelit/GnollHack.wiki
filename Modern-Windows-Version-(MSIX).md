@@ -29,6 +29,8 @@
 
 ### Windows Settings → Display → Graphics
 
+In the case of multiple GPUs:
+
 - **GnollHack GPU Preference:** High Performance — _Uses the dedicated GPU_
 
 ## More Information
