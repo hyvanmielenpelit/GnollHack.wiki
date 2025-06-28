@@ -1,0 +1,30 @@
+<p><a href="https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki"><img src="https://github.com/user-attachments/assets/43b417d6-b2aa-42f4-87d1-be223924c51e" height="80" /></a></p>
+
+## Auto-Update Can't Be Disabled
+
+You can't disable auto-update in Steam, but if your saved games become invalid, you can revert back to a compatible version of GnollHack as follows:
+1. Go to GnollHack Properties in Steam.
+2. Go to the Betas tab.
+3. Select a compatible version of GnollHack there.
+
+## GPU Acceleration Can't Be Enabled
+
+- GPU Acceleration can't be enabled on Steam, which means that GnollHack uses Win2D to render its graphics instead of OpenGL.
+- Because of performance reasons, the resolution is limited to 1920x1200 or 1920x1080. 
+
+## Integrated GPU Used by Default
+
+- Be default, GnollHack uses integrated GPU to render its graphics.
+- Enabling a dedicated GPU **doesn't** usually enhance performance.
+- You can activate the dedicated GPU in Windows' Settings → Display → Graphics. Please see [[Selecting GPU for Modern Windows Port]] how to do it.
+
+## Steam Platform Features
+
+- **Save File Synchronization** — Sync your saved games across multiple PCs.
+- **Revert to Old Version** — You can revert to an old version using the Betas tab in the GnollHack properties in Steam *(see above)*.
+
+## Troubleshooting the Steam Version
+
+### Loading Doesn't Finish
+
+For some people, the loading doesn't finish after they click the Play Game button. If you encounter this problem, you need to install the game using an MSIX package (see below). For some reason, your system is incompatible with the _unpackaged_ Steam version.
