@@ -35,15 +35,17 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Screen Resolution:** 1920x1200 _or_ 1920x1080 @ Maximum Refresh Rate
 - **Screen Scale:** Default
 
+#### Notes
+
+- Screen resolution and refresh rate can only be adjusted in the full-screen mode.
+
 ### Windows Settings → System → Display → Graphics
 
 In the case of multiple GPUs:
 
 - **Desktop App (`C:\Program Files (x86)\Steam\steamapps\common\GnollHack\GnollHackM.exe`) → GPU Preference:** Not Set _or_ Power Saving _or_ Let Windows Decide — _All are the same = uses the integrated GPU_
 
-### Notes
 
-- Screen resolution and refresh rate can only be adjusted in the full-screen mode.
 
 ## Troubleshooting
 
