@@ -24,7 +24,7 @@
 
 - **GPU Acceleration:** On
 - **Max FPS:** 60
-- **Screen Resolution:** Recommended (Default) – Maximum, with maximum refresh rate
+- **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 
 ### Windows Settings → Display → Graphics
