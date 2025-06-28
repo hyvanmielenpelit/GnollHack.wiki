@@ -79,4 +79,4 @@ Starting skills / Maximum skill levels for Lawful Human Valkyrie.
 
 ## Racial Adjustments
 ### Dwarf
-- [[Digging]]: Basic/Grand Master
+- [[Digging]]: Unskilled/Grand Master
