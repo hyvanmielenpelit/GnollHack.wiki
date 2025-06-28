@@ -16,7 +16,7 @@ Windows 11
 - 1 GB free disk space
 - 5th generation Intel Core processor
 - Mouse or Touch Screen
-- Intel UHD Graphics
+- Intel HD Graphics
 
 ### Recommended Hardware Requirements
 
