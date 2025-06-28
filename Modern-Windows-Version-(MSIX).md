@@ -31,7 +31,7 @@
 
 In the case of multiple GPUs:
 
-- **GnollHack GPU Preference:** High Performance — _Uses the dedicated GPU_
+- **GnollHack (Microsoft Store App) → GPU Preference:** High Performance — _Uses the dedicated GPU_
 
 ## More Information
 
