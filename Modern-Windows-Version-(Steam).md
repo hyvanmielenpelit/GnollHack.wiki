@@ -41,6 +41,10 @@ In the case of multiple GPUs:
 
 - **Desktop App (`C:\Program Files (x86)\Steam\steamapps\common\GnollHack\GnollHackM.exe`) → GPU Preference:** Not Set _or_ Power Saving _or_ Let Windows Decide — _All are the same = uses the integrated GPU_
 
+### Notes
+
+- Screen resolution and refresh rate can only be adjusted in the full-screen mode.
+
 ## Troubleshooting
 
 ### Problem: Loading Doesn't Finish
