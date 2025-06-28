@@ -27,7 +27,7 @@
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 
-### Windows Settings → Display → Graphics
+### Windows Settings → System → Display → Graphics
 
 In the case of multiple GPUs:
 
