@@ -26,9 +26,9 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Save File Synchronization** — Sync your saved games across multiple PCs.
 - **Revert to Old Version** — You can revert to an old version using the Betas tab in the GnollHack properties in Steam *(see above)*.
 
-## Troubleshooting the Steam Version
+## Troubleshooting
 
-### Loading Doesn't Finish
+### Problem: Loading Doesn't Finish
 
 For some people, the loading doesn't finish after they click the Play Game button. If you encounter this problem, you need to install the game using an MSIX package. For some reason, your system is incompatible with the _unpackaged_ Steam version.
 - For more information, please see [[Modern Windows Version (MSIX)]].
