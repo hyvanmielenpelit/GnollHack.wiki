@@ -31,3 +31,10 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 For some people, the loading doesn't finish after they click the Play Game button. If you encounter this problem, you need to install the game using an MSIX package. For some reason, your system is incompatible with the _unpackaged_ Steam version.
 - For more information, please see [[Modern Windows Version (MSIX)]].
+
+## More Information
+
+- [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[CPU and GPU Usage Modes in Modern Windows Port|CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[Known Issues in Modern Windows Port|Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[How Modern Windows Version Differs from Legacy Windows Version]]
