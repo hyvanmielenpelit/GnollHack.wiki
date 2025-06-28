@@ -35,7 +35,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Screen Resolution:** 1920x1200 _or_ 1920x1080
 - **Screen Scale:** Default
 
-### Windows Settings → Display → Graphics
+### Windows Settings → System → Display → Graphics
 
 In the case of multiple GPUs:
 
