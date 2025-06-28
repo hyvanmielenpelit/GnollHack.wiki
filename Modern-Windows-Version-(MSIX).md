@@ -1,0 +1,25 @@
+## Download
+
+<p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
+
+- The MSIX package has a **.msix extension**.
+- Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
+    - You need admin rights to do so.
+    - The icon of GnollHack installed using the MSIX package will have a blue background.
+
+## GPU Acceleration Supported
+
+- GPU Acceleration can be enabled, which means that GnollHack can render its graphics using OpenGL.
+- Because of performance reasons, the resolution is limited to **1920x1200** or **1920x1080** by default, but it can be increased in the settings. With GPU Acceleration enabled, GnollHack should be able to render its graphics with high resolution screens.
+
+## Integrated GPU Used by Default
+
+- Be default, GnollHack uses the integrated GPU to render its graphics.
+- You can activate the dedicated GPU in Windows' Settings → Display → Graphics. Please see [[Selecting GPU for Modern Windows Port]] how to do it.
+
+## More Information
+
+- [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[CPU and GPU Usage Modes in Modern Windows Port|CPU and GPU Usage Modes in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[Known Issues in Modern Windows Port|Known Issues in Modern Windows Port (.NET MAUI/WinUI 3)]]
+- [[How Modern Windows Version Differs from Legacy Windows Version]]
