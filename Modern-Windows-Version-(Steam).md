@@ -31,7 +31,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 ### GnollHack Settings
 
 - **GPU Acceleration:** Off
-- **Max FPS:** 60
+- **Map FPS:** 60
 - **Screen Resolution:** 1920x1200 _or_ 1920x1080
 - **Screen Scale:** Default
 
