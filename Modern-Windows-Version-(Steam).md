@@ -19,7 +19,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 - Be default, GnollHack uses the integrated GPU to render its graphics.
 - Enabling a dedicated GPU **doesn't** usually enhance performance.
-- You can activate the dedicated GPU in Windows' Settings → Display → Graphics. Please see [[Selecting GPU for Modern Windows Port]] how to do it.
+- You can activate the dedicated GPU in Windows' Settings → Display → Graphics. Please see [[Selecting GPU for Modern Windows Port (Steam)]] how to do it.
 
 ## Steam Platform Features
 
