@@ -36,3 +36,8 @@ You can play the iOS version on Macs with M1 or later processor.
 **Download the ZIP file.**
 
 [[More Information on Legacy Windows Version|Legacy Windows Version]]
+
+## Linux
+
+- There's no graphical Linux desktop client.
+- However, you can play the ASCII version on [[public servers]] over SSH.
