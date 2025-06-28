@@ -16,7 +16,7 @@ Windows 11
 - 1 GB free disk space
 - 5th generation Intel Core processor
 - Mouse or Touch Screen
-- NVIDIA GeForce MX150
+- Intel UHD Graphics
 
 ### Recommended Hardware Requirements
 
@@ -24,4 +24,4 @@ Windows 11
 - 1 GB free disk space
 - 11th generation Intel Core processor or later
 - Mouse or Touch Screen
-- NVIDIA GeForce RTX 3050 or better
+- Intel UHD Graphics
