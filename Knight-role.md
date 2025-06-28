@@ -91,4 +91,4 @@ Starting skills / Maximum skill levels for Lawful Human Knight.
 
 ### Dwarf
 
-- [[Digging]]: Basic/Expert
+- [[Digging]]: Unskilled/Grand Master
