@@ -29,7 +29,7 @@
 
 ### Windows Settings → Display → Graphics
 
-- **GPU Preference:** High Performance
+- **GnollHack GPU Preference:** High Performance — _Uses the dedicated GPU_
 
 ## More Information
 
