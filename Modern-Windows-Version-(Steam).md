@@ -29,4 +29,5 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 ### Loading Doesn't Finish
 
-For some people, the loading doesn't finish after they click the Play Game button. If you encounter this problem, you need to install the game using an MSIX package (see below). For some reason, your system is incompatible with the _unpackaged_ Steam version.
+For some people, the loading doesn't finish after they click the Play Game button. If you encounter this problem, you need to install the game using an MSIX package. For some reason, your system is incompatible with the _unpackaged_ Steam version.
+- For more information, please see [[Modern Windows Version (MSIX)]].
