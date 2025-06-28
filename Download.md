@@ -9,6 +9,8 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 <a href="https://apps.apple.com/app/gnollhack/id1626979951" style="height:80px;"><img alt="Download on the App Store" src="https://user-images.githubusercontent.com/16661034/226737460-9a57591a-9ca6-4a01-ae4e-14ed454c3d02.jpg" height="80" /></a>
 
+You can play the iOS version on Macs with M1 or later processor.
+
 [[More Information on iOS Version|iOS Version]]
 
 ## Modern Windows
