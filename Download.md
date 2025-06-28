@@ -25,7 +25,8 @@ You can play the iOS version on Macs with M1 or later processor.
 
 <p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
-**Download the MSIX file.**
+- **Download the MSIX file.**
+- Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
 
 [[More Information on Modern Windows Version (MSIX) | Modern Windows Version (MSIX)]]
 
@@ -33,7 +34,7 @@ You can play the iOS version on Macs with M1 or later processor.
 
 <p><a href="https://github.com/hyvanmielenpelit/GnollHack/releases"><img src="https://github.com/user-attachments/assets/ca2218dd-3c82-41f1-907a-4d2006a46b00" height="80" /></a></p>
 
-**Download the ZIP file.**
+- **Download the ZIP file.**
 
 [[More Information on Legacy Windows Version|Legacy Windows Version]]
 
