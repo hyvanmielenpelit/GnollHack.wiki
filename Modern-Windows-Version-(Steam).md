@@ -37,6 +37,8 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 ### Windows Settings → Display → Graphics
 
+In the case of multiple GPUs:
+
 - **`C:\Program Files (x86)\Steam\steamapps\common\GnollHack\GnollHackM.exe` → GPU Preference:** Not Set _or_ Power Saving _or_ Let Windows Decide — _All are the same = uses the integrated GPU_
 
 ## Troubleshooting
