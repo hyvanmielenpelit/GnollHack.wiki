@@ -23,7 +23,7 @@
 ### GnollHack Settings
 
 - **GPU Acceleration:** On
-- **Max FPS:** 60
+- **Map FPS:** 60
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 
