@@ -18,6 +18,19 @@
 - Be default, GnollHack uses the integrated GPU to render its graphics.
 - You can activate the dedicated GPU in Windows' Settings → Display → Graphics. Please see [[Selecting GPU for Modern Windows Port (MSIX)]] how to do it.
 
+## Recommended Graphics Settings
+
+### GnollHack Settings
+
+- **GPU Acceleration:** On
+- **Max FPS:** 60
+- **Screen Resolution:** Recommended (Default) – Maximum, with maximum refresh rate
+- **Screen Scale:** Default
+
+### Windows Settings → Display → Graphics
+
+- **GPU Preference:** High Performance
+
 ## More Information
 
 - [[System Requirements for Modern Windows Port|System Requirements for Modern Windows Port (.NET MAUI/WinUI 3)]]
