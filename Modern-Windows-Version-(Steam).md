@@ -13,6 +13,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 - GPU Acceleration can't be enabled on Steam, which means that GnollHack uses Win2D to render its graphics instead of OpenGL.
 - Because of performance reasons, the resolution is limited to **1920x1200** or **1920x1080** by default, but it can be increased in the settings. 
+    - If you have a high resolution display and want to use the maximum resolution, we recommend downloading the game as an [[MSIX package from GitHub|Modern Windows Version (MSIX)]].
 
 ## Integrated GPU Used by Default
 
