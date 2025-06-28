@@ -26,6 +26,19 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Save File Synchronization** — Sync your saved games across multiple PCs.
 - **Revert to Old Version** — You can revert to an old version using the Betas tab in the GnollHack properties in Steam *(see above)*.
 
+## Recommended Graphics Settings
+
+### GnollHack Settings
+
+- **GPU Acceleration:** Off
+- **Max FPS:** 60
+- **Screen Resolution:** 1920x1200 or 1920x1080
+- **Screen Scale:** Default
+
+### Windows Settings → Display → Graphics
+
+- **GnollHackM → GPU Preference:** Not Set _or_ Power Saving _or_ Let Windows Decide — _All are the same = uses the integrated GPU_
+
 ## Troubleshooting
 
 ### Problem: Loading Doesn't Finish
