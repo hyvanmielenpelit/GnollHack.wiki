@@ -3,7 +3,7 @@
 
 Google Play and the Google Play logo are trademarks of Google LLC.
 
-[[More Information on Android Version|Android Version]]
+ℹ️ [[More Information on Android Version|Android Version]]
 
 ## iOS & macOS
 
@@ -11,7 +11,7 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 You can play the iOS version on Macs with M1 or later processor.
 
-[[More Information on iOS Version|iOS Version]]
+ℹ️ [[More Information on iOS Version|iOS Version]]
 
 ## Modern Windows
 
@@ -19,7 +19,7 @@ You can play the iOS version on Macs with M1 or later processor.
 
 <p><a href="https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki"><img src="https://github.com/user-attachments/assets/43b417d6-b2aa-42f4-87d1-be223924c51e" height="80" /></a></p>
 
-[[More Information on Modern Windows Version (Steam) | Modern Windows Version (Steam)]]
+ℹ️ [[More Information on Modern Windows Version (Steam) | Modern Windows Version (Steam)]]
 
 ### MSIX Package in GitHub Releases
 
@@ -28,7 +28,7 @@ You can play the iOS version on Macs with M1 or later processor.
 - **Download the MSIX file.**
 - Install the game using these instructions: [[Installing MSIX Packages on Windows 10 and 11]]
 
-[[More Information on Modern Windows Version (MSIX) | Modern Windows Version (MSIX)]]
+ℹ️ [[More Information on Modern Windows Version (MSIX) | Modern Windows Version (MSIX)]]
 
 ## Legacy Windows
 
@@ -38,7 +38,7 @@ You can play the iOS version on Macs with M1 or later processor.
 
 - **Download the ZIP file.**
 
-[[More Information on Legacy Windows Version|Legacy Windows Version]]
+ℹ️ [[More Information on Legacy Windows Version|Legacy Windows Version]]
 
 ## Linux
 
