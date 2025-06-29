@@ -1,6 +1,10 @@
 ### [[Download]]
 
-* [[Save Game Compatibility]]
+* [[Android Version]]
+* [[iOS Version]] — Works on macOS
+* [[Modern Windows Version (Steam)]]
+* [[Modern Windows Version (MSIX)]]
+* [[Legacy Windows Version]]
 
 ### [[Gameplay Information]]
 
