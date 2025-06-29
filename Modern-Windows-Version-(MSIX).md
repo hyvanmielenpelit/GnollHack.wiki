@@ -27,6 +27,10 @@
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 
+#### Notes
+
+- Screen resolution and refresh rate can only be adjusted in the full-screen mode.
+
 ### Windows Settings
 
 In the case of multiple GPUs, in **System → Display → Graphics**, please add:
