@@ -27,9 +27,9 @@
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 
-### Windows Settings → System → Display → Graphics
+### Windows Settings
 
-In the case of multiple GPUs:
+In the case of multiple GPUs, in **System → Display → Graphics**, please add:
 
 - **GnollHack (Microsoft Store App) → GPU Preference:** High Performance — _Uses the dedicated GPU_
 
