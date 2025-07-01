@@ -9,16 +9,9 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 2. Go to the Betas tab.
 3. Select a compatible version of GnollHack there.
 
-## GPU Acceleration Can't Be Enabled
-
-- GPU Acceleration can't be enabled on Steam, which means that GnollHack uses Win2D to render its graphics instead of OpenGL.
-- Because of performance reasons, the resolution is limited to **1920x1200** or **1920x1080** by default, but it can be increased in the settings. 
-    - If you have a high resolution display and want to use the maximum resolution, we recommend downloading the game as an [[MSIX package from GitHub|Modern Windows Version (MSIX)]].
-
 ## Integrated GPU Used by Default
 
 - Be default, GnollHack uses the integrated GPU to render its graphics.
-- Enabling a dedicated GPU **doesn't** usually enhance performance.
 - You can activate the dedicated GPU in Windows' Settings → System → Display → Graphics. Please see [[Selecting GPU for Modern Windows Port (Steam)]] how to do it.
 
 ## Steam Platform Features
@@ -30,9 +23,9 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 ### GnollHack Settings
 
-- **GPU Acceleration:** Off
+- **GPU Acceleration:** On
 - **Map FPS:** 60
-- **Screen Resolution:** 1920x1200 _or_ 1920x1080 @ Maximum Refresh Rate
+- **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 
 #### Notes
@@ -43,9 +36,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 
 In the case of multiple GPUs, in **System → Display → Graphics**, please add:
 
-- **Desktop App (`C:\Program Files (x86)\Steam\steamapps\common\GnollHack\GnollHackM.exe`) → GPU Preference:** Not Set _or_ Power Saving _or_ Let Windows Decide — _All are the same = uses the integrated GPU_
-
-
+- **Desktop App (`C:\Program Files (x86)\Steam\steamapps\common\GnollHack\GnollHackM.exe`) → GPU Preference:** High Performance — Used the dedicated GPU.
 
 ## Troubleshooting
 
