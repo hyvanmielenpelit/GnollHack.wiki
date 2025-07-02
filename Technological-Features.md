@@ -17,7 +17,7 @@ GnollHack is one of the very few games developed with **.NET MAUI**, which is pr
 - https://github.com/mono/SkiaSharp
 - https://skia.org/
 
-GnollHack utilizes highly effective **SkiaSharp**, which is built upon Google's **Skia** graphics drawing engine, to draw its graphics in a fast and battery-efficient way.
+GnollHack utilizes highly effective **SkiaSharp**, which is built upon Google's **Skia** graphics drawing engine, to draw its graphics in a fast and battery-efficient way. SkiaSharp offers a developer-friendly API to draw bitmaps, shapes, and text on a canvas, which can be GPU accelerated.
 
 ### Sound Middleware: FMOD
 
