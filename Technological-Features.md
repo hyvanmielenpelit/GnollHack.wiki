@@ -23,7 +23,7 @@ GnollHack utilizes highly effective **SkiaSharp**, which is built upon Google's 
 
 - https://www.fmod.com/
 
-GnollHack integrates **FMOD** — a commercial cross-platform audio library — on all platforms as a sound middleware, which is a major technological advance, exemplifying that FMOD can be integrated with .NET MAUI for playing sounds and music. GnollHack is one of the very few apps in the whole world using the combination of .NET MAUI and FMOD to play sounds.
+GnollHack integrates **FMOD** — a commercial cross-platform audio library — on all platforms as a sound middleware, which is a major technological advance, exemplifying that FMOD can be integrated with .NET MAUI for playing sounds and music.
 
 ### Native C Code Integration
 
