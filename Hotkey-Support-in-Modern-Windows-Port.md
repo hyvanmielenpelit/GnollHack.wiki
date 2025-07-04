@@ -1,6 +1,6 @@
 ## Background
 
-GnollHack captures all key presses by default. Allowing keys to function for other applications must be unblocked by the developer.
+GnollHack captures all key presses by default. To allowing keys to function for other applications they must be unblocked by the developer.
 
 ## Hotkeys Available for 3rd Party Applications
 
