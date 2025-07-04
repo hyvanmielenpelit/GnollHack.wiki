@@ -10,7 +10,6 @@
 ## GPU Acceleration Supported
 
 - GPU Acceleration can be enabled, which means that GnollHack can render its graphics using OpenGL.
-- Because of performance reasons, the resolution is limited to **1920x1200** or **1920x1080** by default, but it can be increased in the settings.
 - With GPU Acceleration enabled, GnollHack should be able to render its graphics on high resolution screens.
 
 ## Integrated GPU Used by Default
