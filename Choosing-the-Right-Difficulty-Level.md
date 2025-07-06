@@ -20,7 +20,7 @@ If you are a NetHack veteran but new to GnollHack, we recommend starting with a 
 
 ### NetHack Masters
 
-For people, who have mastered NetHack and have multiple ascensions, we recommend starting with the **[[Expert Difficulty]]** and after getting used to the game moving up to the **[[Master]]** and [[Grand Master|Grand Master (Difficulty)]] difficulty.
+For people, who have mastered NetHack and have multiple ascensions, we recommend starting with the **[[Expert Difficulty]]** and after getting used to the game moving up to the **[[Master]]** and **[[Grand Master|Grand Master (Difficulty)]]** difficulty.
 
 ## Minimum Difficulty
 
