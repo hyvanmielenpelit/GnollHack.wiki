@@ -10,7 +10,7 @@ GnollHack has 7 [[difficulty levels]]:
 * [[Veteran]] — You have lots of experience with GnollHack
 * [[Expert]] – You are expert at GnollHack — _This is equivalent to NetHack difficulty_
 * [[Master]] — You are a GnollHack professional
-* [[Grand Master (Difficulty)]] — You are a GnollHack professional looking for ultimate challenge
+* [[Grand Master|Grand Master (Difficulty)]] — You are a GnollHack professional looking for ultimate challenge
 
 ### New Players
 
