@@ -1,0 +1,23 @@
+## Platforms
+
+### Windows: WinUI 3 Support
+
+.NET MAUI supports creating a native Windows client with WinUI 3. WinUI 3 supports both unpackaged apps (EXE) and packaged apps (MSIX), which makes it possible to upload apps created with it to Steam and other stores, which don't support MSIX.
+
+### macOS: MacCatalyst Support
+
+.NET MAUI supports creating a native macOS client through MacCatalyst.
+
+## Platform Features
+
+### Android
+
+#### Play Asset Delivery
+
+.NET MAUI has native support for Play Asset Delivery, which is needed when uploading bigger apps to Google Play Store.
+
+## Debugging
+
+### Sentry Support
+
+.NET MAUI Supports [Sentry](https://sentry.io), which gathers information about users' crashes. It is super-helpful for debugging your application and seeing what's really going on with various ports.
