@@ -6,9 +6,9 @@
 
 .NET MAUI supports creating a native Windows client with [WinUI 3](https://learn.microsoft.com/en-us/windows/apps/winui/winui3/). WinUI 3 supports both unpackaged apps (EXE) and packaged apps (MSIX), which makes it possible to upload apps created with it to Steam and other stores, which don't support MSIX.
 
-### macOS Platform Support through MacCatalyst
+### macOS Platform Support through Mac Catalyst
 
-.NET MAUI supports creating a native macOS client through MacCatalyst.
+.NET MAUI supports creating a native macOS client through [Mac Catalyst](https://developer.apple.com/documentation/uikit/mac-catalyst).
 
 ## Additional Platform Features
 
