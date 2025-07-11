@@ -1,4 +1,4 @@
-## Platforms
+## Additional Platforms
 
 ### Windows: WinUI 3 Support
 
@@ -8,7 +8,7 @@
 
 .NET MAUI supports creating a native macOS client through MacCatalyst.
 
-## Platform Features
+## Additional Platform Features
 
 ### Android
 
@@ -16,7 +16,7 @@
 
 .NET MAUI has native support for Play Asset Delivery, which is needed when uploading bigger apps to Google Play Store.
 
-## Debugging
+## Improved Debugging
 
 ### Sentry Support
 
