@@ -16,7 +16,7 @@
 
 #### Play Asset Delivery
 
-.NET MAUI has native support for Play Asset Delivery, which is needed when uploading bigger apps to Google Play Store.
+.NET MAUI has native support for [Play Asset Delivery](https://developer.android.com/guide/playcore/asset-delivery), which is needed when uploading bigger apps to Google Play Store.
 
 ## Improved Debugging
 
