@@ -30,7 +30,7 @@ If the legendary item's probability check fails, you will get a mythic item inst
 
 The probability of getting an artifact through wishing depends on artifacts already generated in the game as follows:
 
-- 2 or fewer artifcats generated: 100 %
+- 2 or fewer artifacts generated: 100 %
 - 3 or more artifacts generated: $2/n$, where $n$ is the number of already generated artifacts
 
 | Generated artifacts | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
