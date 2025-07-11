@@ -20,4 +20,4 @@
 
 ### Sentry Support
 
-.NET MAUI Supports [Sentry](https://sentry.io), which gathers information about users' crashes. It is super-helpful for debugging your application and seeing what's really going on with various ports.
+.NET MAUI supports [Sentry](https://sentry.io), which gathers information about users' crashes. It is super-helpful for debugging your application and seeing what's really going on with various ports.
