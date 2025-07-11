@@ -98,3 +98,4 @@ As of March 26, 2025, .NET MAUI mobile ports are fully functional but not yet de
 ## Articles
 
 * [[Mobile Version Development]] — The technologies and the history of the mobile version of GnollHack.
+* [[Benefits of .NET MAUI over Xamarin.Forms]] – How is .NET MAUI better than Xamarin.Forms
