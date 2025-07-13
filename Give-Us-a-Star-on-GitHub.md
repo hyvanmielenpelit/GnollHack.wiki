@@ -2,7 +2,7 @@
 <br />
 <br />
 
-<img height="48" alt="GnollHack Stars" src="https://img.shields.io/github/stars/hyvanmielenpelit/gnollhack?style=social" />
+<img height="36" alt="GnollHack Stars" src="https://img.shields.io/github/stars/hyvanmielenpelit/gnollhack?style=social" />
 
 ## Instructions How To Give a Star to GnollHack on GitHub
 
