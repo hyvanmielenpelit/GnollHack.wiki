@@ -1,4 +1,4 @@
-<img width="454" height="512" alt="Give us a star on GitHub" src="https://github.com/user-attachments/assets/3c46fd78-9793-413a-90db-5bcca58c7a77" />
+<img alt="Give us a star on GitHub" src="https://github.com/user-attachments/assets/3c46fd78-9793-413a-90db-5bcca58c7a77" />
 <br />
 <br />
 
