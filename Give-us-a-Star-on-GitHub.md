@@ -4,7 +4,7 @@
 
 <img height="48" alt="GnollHack Stars" src="https://img.shields.io/github/stars/hyvanmielenpelit/gnollhack?style=social" />
 
-## Instructions How To Give A Star
+## Instructions How To Give a Star to GnollHack on GitHub
 
 1. Login to GitHub
 2. Go to https://github.com/hyvanmielenpelit/GnollHack
