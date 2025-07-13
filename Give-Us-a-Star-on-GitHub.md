@@ -20,7 +20,7 @@ Go to https://github.com/hyvanmielenpelit/GnollHack
 
 #### On Desktop
 
-Click the Star badge in the top right corner of the screen. It looks like this:
+Click the Star badge near the top right corner of the screen. It looks like this:
 
 <img height="36" alt="GitHub Star Button on Desktop" src="https://github.com/user-attachments/assets/03484925-ef5b-4c90-a124-1f9bb9d7b12c" />
 
