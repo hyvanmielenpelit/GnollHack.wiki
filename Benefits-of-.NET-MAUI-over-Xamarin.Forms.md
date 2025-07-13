@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="Female Gnoll Programmer" src="https://github.com/user-attachments/assets/803bdc08-16e2-46f7-962e-65ff06a9e40b" />
+<img alt="Female Gnoll Programmer" src="https://github.com/user-attachments/assets/803bdc08-16e2-46f7-962e-65ff06a9e40b" />
 
 ## Additional Platforms
 
