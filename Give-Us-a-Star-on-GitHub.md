@@ -8,15 +8,20 @@
 
 ### Register to GitHub or Login
 
-1. If you have no GitHub account, please register to GitHub. If you have a GitHub account, please login. 
+1. If you have no GitHub account, please register to GitHub. If you have a GitHub account, please login.
+
+### Go to Main Page of GnollHack Repository
+
 2. Go to https://github.com/hyvanmielenpelit/GnollHack
 
-### Desktop
+### Give a Star
+
+#### On Desktop
 
 3. Click the Star badge in the top right corner of the screen. It looks like this:<br />
     <img height="36" alt="GitHub Star Button on Desktop" src="https://github.com/user-attachments/assets/03484925-ef5b-4c90-a124-1f9bb9d7b12c" />
 
-### Mobile
+#### On Mobile
 
 3. Click the Star button. It looks like this:<br />
     <img width="36" height="36" alt="GitHub Star Button on Mobile" src="https://github.com/user-attachments/assets/afb636fb-c1e2-4f8b-a8c7-dde5334d8db5" />
