@@ -8,7 +8,9 @@
 
 ### 1. Register to GitHub or Login
 
-If you have no GitHub account, please register to GitHub. If you have a GitHub account, please login.
+If you have no GitHub account, please register to GitHub.
+
+If you have a GitHub account, please login.
 
 ### 2. Go to Main Page of GnollHack Repository
 
