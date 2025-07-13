@@ -6,7 +6,9 @@
 
 ## Instructions How To Give a Star to GnollHack on GitHub
 
-1. Login to GitHub
+### Register to GitHub or Login
+
+1. If you have no GitHub account, please register to GitHub. If you have a GitHub account, please login. 
 2. Go to https://github.com/hyvanmielenpelit/GnollHack
 
 ### Desktop
