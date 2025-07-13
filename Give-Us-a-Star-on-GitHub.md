@@ -29,3 +29,7 @@ Click the Star badge in the top right corner of the screen. It looks like this:
 Click the Star button. It looks like this:
 
 <img width="36" height="36" alt="GitHub Star Button on Mobile" src="https://github.com/user-attachments/assets/afb636fb-c1e2-4f8b-a8c7-dde5334d8db5" />
+
+## Thank You Very Much!
+
+<img alt="Thank you!" src="https://github.com/user-attachments/assets/0220bd26-8538-4482-a7c3-1944177240d8" />
