@@ -8,7 +8,6 @@
 - **Alignment:** Chaotic
 - **Size:** Small
 - **Number of attacks:** 1
-
     1. Bite, physical 8d6
 
 ## Attribute scores
