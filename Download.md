@@ -1,5 +1,6 @@
 ## Android
-<a href="https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack"><img alt="Get it on Google Play" src="https://images.gnollhack.com/android/google-play-badge-nospacing.png" height="80" /></a>
+
+<a href="https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack"><img height="80" alt="Get it on Google Play" src="https://github.com/user-attachments/assets/3a12e1e0-fd71-4a9b-a4ab-cf42f5a7dfff" /></a>
 
 Google Play and the Google Play logo are trademarks of Google LLC.
 
