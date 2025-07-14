@@ -25,6 +25,7 @@
 - **Map FPS:** 60
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
+- **Platform Render Loop:** On
 
 #### Notes
 
