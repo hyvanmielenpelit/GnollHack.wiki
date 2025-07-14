@@ -27,6 +27,7 @@ You can't disable auto-update in Steam, but if your saved games become invalid, 
 - **Map FPS:** 60
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
+- **Platform Render Loop:** On
 
 #### Notes
 
