@@ -1,3 +1,7 @@
+# ⚠️ GnollHack Wiki Has Moved to a New Location! ⚠️
+
+**https://wiki.gnollhack.com/**
+
 # GnollHack
 
 An open-source [NetHack](https://www.nethack.org/) variant and remaster developed by [Sound Mind Games](https://soundmindgames.org), a non-profit association based in Finland.
